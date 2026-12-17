@@ -1,0 +1,10 @@
+pedigree_class	sum8_mean	sum8_sd	n8_mean	n8_sd	n50_mean	n100_mean	max_mean	p_sum_tail	p_ge4_100cM	p_ge9_50cM	post_1d_sum	post_2d_sum_n	post_4d_full
+2nd_Paternal_Grandmother_Grandson	1784.3	270.8	24.1	3.3	13.9	7.15	207.3	0.0122	0.9648	0.987	0.0407	0.007	0.0023
+2nd_Paternal_HalfSibs_SameFather	1766.5	218.2	34.1	4.0	13.8	4.47	168.6	0.0037	0.6878	0.9797	0.0166	0.0333	0.0204
+2nd_Paternal_Aunt_Nephew	1746.8	189.4	43.4	4.5	12.13	2.63	143.2	0.0012	0.2583	0.9196	0.0081	0.0008	0.0005
+3rd_Paternal_GreatGrandmother_PatPat	893.4	223.4	17.8	3.7	6.91	2.25	146.3	0.103	0.1793	0.2372	0.2501	0.0345	0.0323
+3rd_Paternal_GreatGrandmother_MatPat	886.6	205.7	20.5	4.0	6.52	1.63	131.1	0.0799	0.076	0.1875	0.2229	0.3112	0.3048
+3rd_Paternal_GreatAunt_GreatNephew	870.9	183.5	26.3	4.8	5.16	0.74	105.8	0.0488	0.0052	0.0629	0.1662	0.2014	0.2134
+3rd_Paternal_FirstCousins	861.2	159.7	28.9	4.7	4.37	0.46	95.2	0.026	0.0012	0.0258	0.1064	0.0306	0.0352
+3rd_Paternal_HalfAunt_HalfNephew	877.8	190.9	24.5	5.2	5.61	0.99	112.8	0.0613	0.0207	0.103	0.189	0.3813	0.3911
+4th_Degree_Paternal	439.2	137.1	15.5	4.2	2.1	0.2	78.3	0.0	0.0	0.0002	0.0	0.0	0.0

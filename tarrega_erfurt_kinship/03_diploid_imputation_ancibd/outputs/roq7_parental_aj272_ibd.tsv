@@ -1,0 +1,16 @@
+region	haplotype	n_draws	n_ld_snps	prim_segs_mean	prim_carriers_mean	prim_cm_per_aj_mean	all_segs_mean	all_carriers_mean	all_cm_per_aj_mean
+in_IBD1_anchored	ROQ7_H_pat_anchored	1	18884	11.0	11.0	0.5779	23.0	22.0	1.0186
+in_IBD1_anchored	ROQ7_H_mat_anchored	1	18884	17.0	17.0	0.6296	43.0	40.0	1.4767
+in_IBD1_anchored	CTRL_I13869_H_pat_anchored	1	14814	14.0	13.0	0.7006	31.0	28.0	1.4341
+in_IBD1_anchored	CTRL_I13869_H_mat_anchored	1	14814	19.0	18.0	0.7726	32.0	30.0	1.2977
+in_IBD1_anchored	ROQ7_diploid_masked	5	16092	0.0	0.0	0.0	1.0	1.0	0.0404
+in_IBD1_anchored	I14852_diploid_masked	5	16092	0.6	0.6	0.0386	3.6	3.6	0.1923
+in_IBD1_anchored	ROQ4_diploid_masked	5	15707	0.8	0.8	0.0419	3.4	3.4	0.1377
+in_IBD1_anchored	ROQ2_diploid_masked	5	15584	0.8	0.8	0.0216	2.4	2.4	0.0683
+out_IBD1_clean	ROQ7_diploid_outIBD1	5	34213	1.4	1.4	0.0801	7.0	7.0	0.293
+out_IBD1_clean	I14852_diploid_outIBD1	5	34213	13.0	12.4	0.6645	26.6	25.2	1.2724
+out_IBD1_clean	ROQ4_raw_outIBD1	1	31996	2.0	2.0	0.0664	5.0	5.0	0.1414
+out_IBD1_clean	ROQ2_raw_outIBD1	1	31697	1.0	1.0	0.052	10.0	10.0	0.4666
+out_IBD1_clean	ROQ3_raw_outIBD1	1	28336	0.0	0.0	0.0	3.0	3.0	0.1623
+out_IBD1_clean	I13867_raw_outIBD1	1	22216	1.0	1.0	0.0884	5.0	5.0	0.3148
+out_IBD1_clean	I14903_raw_outIBD1	1	17135	3.0	3.0	0.1168	5.0	5.0	0.2348
