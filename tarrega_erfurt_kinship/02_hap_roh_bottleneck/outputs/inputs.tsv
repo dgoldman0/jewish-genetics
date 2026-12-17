@@ -1,0 +1,6 @@
+public_dataset	bytes	sha256	note
+PRJEB107193_Tarrega_11_called_2M	10305817	c63f90d298149a1e4fa36d91df2008f19996ff12cc1a8e824a5fed49ac091128	11 medieval 1348 CE Tàrrega genomes called on 1,145,078 AADR 2M SNPs
+AADR_v66p1_Erfurt_Norwich_50_2M	9539134	48e01165cdbca423973d25b0d4e6c76fccb38b08e7719aac03e6db4798dec89f	44 Erfurt + 6 Norwich medieval Jewish AADR v66.p1 rows on 1,145,078 SNPs
+AADR_v66p1_Ancient_Comparators_2M	41215814	9fed68dccce505a63545a2b73f4ae47dcc22104c185804abf40a7e9aed54c5dd	Public ancient/medieval comparator arrays (10 medieval European controls) and SNP grid metadata only
+AADR_v66p1_2M_SNP_map	78342453	8ded7425997160914c2f9b6e31350a6c1d9a6b9467daaca06fb66043f9a406d0	Public AADR v66.p1 2M SNP coordinates and alleles
+Ringbauer2021_1000g1240khdf5_Zenodo4992532	912002741	540a5603b5f6046cabb68fedc0a6dc5b6eec0500ce7c16a3ea1d3851a837a49f	Official hapROH 1000 Genomes 1240k HDF5 reference panel (5,008 haplotypes, Zenodo 4992532, MD5 77f84e9ebf2caab5dbc5e6b6a6f28616)
