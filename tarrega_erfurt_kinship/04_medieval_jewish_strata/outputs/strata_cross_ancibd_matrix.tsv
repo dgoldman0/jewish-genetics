@@ -1,0 +1,15 @@
+stratum_A	stratum_B	n_pairs_bg	mean_ibd1_ge8_bg	median_ibd1_ge8_bg	max_ibd1_ge8_bg	frac_pairs_ge8	mean_ibd1_ge12_bg	mean_ibd1_ge8_excl_ROQ2_13
+Tarrega_Iberian	Tarrega_Iberian	3	90.05	9.48	252.63	1.0	63.9	8.75
+Tarrega_Iberian	Tarrega_West	9	3.51	0.0	11.13	0.333	0.0	3.51
+Tarrega_Iberian	Erfurt_I14852	3	9.17	0.0	27.5	0.333	5.49	9.17
+Tarrega_Iberian	Erfurt_ME_core	36	5.2	0.0	25.9	0.361	2.06	5.2
+Tarrega_Iberian	Erfurt_EU	33	2.67	0.0	16.77	0.273	0.0	2.67
+Tarrega_West	Tarrega_West	3	2.69	0.0	8.06	0.333	0.0	2.69
+Tarrega_West	Erfurt_I14852	2	8.64	8.64	17.28	0.5	0.0	8.64
+Tarrega_West	Erfurt_ME_core	36	17.76	14.88	80.2	0.639	6.64	17.76
+Tarrega_West	Erfurt_EU	33	6.79	8.2	26.73	0.515	3.27	6.79
+Erfurt_I14852	Erfurt_ME_core	12	17.5	16.45	42.1	0.917	2.08	17.5
+Erfurt_I14852	Erfurt_EU	11	8.45	8.7	31.37	0.545	0.0	8.45
+Erfurt_ME_core	Erfurt_ME_core	66	65.74	55.45	304.14	0.985	33.03	65.74
+Erfurt_ME_core	Erfurt_EU	132	8.53	0.0	56.49	0.477	2.88	8.53
+Erfurt_EU	Erfurt_EU	53	42.1	40.48	102.15	0.962	19.38	42.1

@@ -1,0 +1,19 @@
+group	window	n_inds	n_blocks	mean_roh_cm	ne_diploid_mle	ne_ci_lo	ne_ci_hi
+Tarrega_Iberian (ROQ2,3,13)	4_20cM	3	8	21.01	1972.1	1056.3	4330.2
+Tarrega_Iberian (ROQ2,3,13)	4_12cM	3	7	15.61	2095.7	1077.9	4870.4
+Tarrega_West (ROQ4,5,7)	4_20cM	3	6	14.55	2640.6	1298.9	6654.9
+Tarrega_West (ROQ4,5,7)	4_12cM	3	5	9.64	2934.1	1363.7	8183.4
+Tarrega_Pooled (all 7)	4_20cM	7	17	20.02	2173.6	1397.2	3637.4
+Tarrega_Pooled (all 7)	4_12cM	7	13	11.94	2629.9	1597.2	4792.1
+Erfurt_I14852 (n=1)	4_20cM	1	3	26.87	1753.3	670.8	7072.1
+Erfurt_I14852 (n=1)	4_12cM	1	2	12.62	2444.8	782.5	14731.2
+Western_Bridge (ROQ4,5,7+I14852)	4_20cM	4	9	17.63	2347.7	1298.9	4890.2
+Western_Bridge (ROQ4,5,7+I14852)	4_12cM	4	7	10.39	2794.8	1443.3	6494.9
+Erfurt_ME_core (n=12)	4_20cM	12	66	42.32	950.6	754.5	1222.3
+Erfurt_ME_core (n=12)	4_12cM	12	56	29.32	1039.3	808.3	1369.2
+Erfurt_ME_Pooled (n=13)	4_20cM	13	69	41.14	985.9	785.7	1262.6
+Erfurt_ME_Pooled (n=13)	4_12cM	13	58	28.04	1086.7	848.6	1425.8
+Erfurt_EU (n=11)	4_20cM	11	40	27.39	1443.3	1073.6	2004.3
+Erfurt_EU (n=11)	4_12cM	11	34	19.37	1577.9	1145.5	2254.4
+Norwich_1190 (n=3)	4_20cM	3	22	80.91	707.1	475.2	1113.4
+Norwich_1190 (n=3)	4_12cM	3	14	35.67	1035.1	636.3	1848.2

@@ -1,0 +1,6 @@
+public_dataset	bytes	sha256	note
+AADR_v66p1_2M_TGENO_ZST	3798700047	298918b354106031b568d552e5655219a7e919c05c7f15060c5c7eb447c1bd92	Public AADR v66.p1 2M compatibility genotype archive (strictly public selected rows only)
+AADR_v66p1_2M_IND	1017856	90f4afa19115bcbacc65ad5c4cf149a80cf8b9cd7d622cf0591da64ff0e3fe8b	Public AADR v66.p1 2M compatibility individual metadata
+AADR_v66p1_1240K_ANNO	13443726	4a8e15d0b8d5a8bd6c929ccab7ff83a17091dc91b5e0d8015d9896dd9a5f7f7a	Public AADR v66.p1 sample QC, dates, and SNP depth annotations
+PRJEB107193_Tarrega_11_called_2M	10305817	c63f90d298149a1e4fa36d91df2008f19996ff12cc1a8e824a5fed49ac091128	Public 11 medieval 1348 CE Tàrrega burials called on 1,145,078 AADR 2M SNPs
+AADR_v66p1_Erfurt_Norwich_50_2M	41215814	9fed68dccce505a63545a2b73f4ae47dcc22104c185804abf40a7e9aed54c5dd	Public 44 Erfurt + 6 Norwich rows on 1,145,078 AADR 2M SNPs (extraction verification control)
