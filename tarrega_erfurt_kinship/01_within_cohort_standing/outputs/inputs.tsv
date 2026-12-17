@@ -1,0 +1,11 @@
+public_dataset	bytes	sha256	note
+PRJEB107193_Tarrega_11_called_2M	10305817	c63f90d298149a1e4fa36d91df2008f19996ff12cc1a8e824a5fed49ac091128	11 medieval 1348 CE Tàrrega genomes called on 1,145,078 AADR 2M SNPs
+AADR_v66p1_Erfurt_Norwich_50_2M	9539134	48e01165cdbca423973d25b0d4e6c76fccb38b08e7719aac03e6db4798dec89f	44 Erfurt + 6 Norwich medieval Jewish AADR v66.p1 rows on 1,145,078 SNPs
+AADR_v66p1_Ancient_Comparators_2M	41215814	9fed68dccce505a63545a2b73f4ae47dcc22104c185804abf40a7e9aed54c5dd	Public ancient/medieval comparator arrays and SNP grid metadata only
+GladsteinHammer_272_AJ_Tier2	20713516	e1f587f752b05d6f80f84b810d58e43f57daa11f98fe9109794a7b28220800a6	Public 272 modern Ashkenazi Jewish controls on 232,939 / 134,042 LD SNPs only
+1000G_CEU_TSI_Donors_2M	22363723	be35c776400960ab0b2605245dfa51d02dfbf1a3ec27c8a081c2f5c139eb0bbe	Public 1000 Genomes CEU/TSI diploid donors on 1,145,078 SNPs
+AADR_v66p1_2M_SNP_map	78342453	8ded7425997160914c2f9b6e31350a6c1d9a6b9467daaca06fb66043f9a406d0	Public AADR v66.p1 2M SNP coordinates and alleles
+Behar2013_Global_Jewish_BED	120278715	25cd5e2f24d297565b22a26a84dabdfa4863688564885f925133e4cfd74ab6e0	Public Behar et al. 2013 1,774-sample modern Jewish & West Eurasian PLINK BED
+Behar2013_Global_Jewish_BIM	7522220	14db779480560d75806d38fea3be0bdae9d2f8be4bc4ba8fec3b7a6b9e23fe27	Public Behar et al. 2013 270,898-SNP PLINK BIM
+Behar2013_Global_Jewish_FAM	51650	6843a2933eab2bda057c8df642df31c3668eb6c7be2d7cbcfbbb4953654c9c26	Public Behar et al. 2013 1,774-sample PLINK FAM
+Behar2013_Public_Metadata	157790	19430902015b9ffc741cab13e58f5c1dff7661b0390c515f7953aaa16f22bb5b	Public population labels for Behar et al. 2013 samples

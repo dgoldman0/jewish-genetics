@@ -9,8 +9,8 @@ This track builds directly on:
 
 Read [`PLAN.md`](PLAN.md) for the complete pre-registered hypotheses, diagnostic prediction matrix, public input datasets, controls, statistical limits, and verification criteria.
 
-Planned study modules inside this directory:
-1. `01_within_cohort_standing/` — Per-individual `f4` ancestry battery, within-cemetery `P0` centrality, coverage-downsampled Ashkenazi IBD rates, and projected West Eurasian/Jewish PCA across all 11 Tàrrega, 33 Erfurt, and 6 Norwich burials.
-2. `02_hap_roh_bottleneck/` — `hapROH` (`4–20 cM`) founder-bottleneck and cross-regional intermarriage testing across Tàrrega and Erfurt.
-3. `03_diploid_imputation_ancibd/` — Official `READv2` / `KIN` confirmation plus `GLIMPSE2` diploid imputation and phased `ancIBD` (`>= 4–8 cM`) breakpoint sharpening, pedigree degree posterior refinement, and deeper Y-DNA/mtDNA checks on raw public BAMs.
-4. `04_tarrega_substructure/` — Internal substructure modeling inside 1348 CE Tàrrega (`Erfurt-ME`-shifted vs. Iberian/Maghrebi-shifted strata) and contextual comparison against newly published medieval Iberian and Mediterranean ancient cohorts.
+Study modules inside this directory:
+1. **[`01_within_cohort_standing/`](01_within_cohort_standing/README.md)** *(complete, verified)* — Per-individual `f4` ancestry battery, modern Behar 2013 diaspora `f4`, within-cemetery `P0` centrality, coverage-downsampled `272`-Ashkenazi IBD rates, and projected West Eurasian/Jewish PCA across all 11 Tàrrega, 33 Erfurt, and 6 Norwich burials.
+2. `02_hap_roh_bottleneck/` *(planned)* — `hapROH` (`4–20 cM`) founder-bottleneck and cross-regional intermarriage testing across Tàrrega and Erfurt.
+3. `03_diploid_imputation_ancibd/` *(planned)* — Official `READv2` / `KIN` confirmation plus `GLIMPSE2` diploid imputation and phased `ancIBD` (`>= 4–8 cM`) breakpoint sharpening, pedigree degree posterior refinement, and deeper Y-DNA/mtDNA checks on raw public BAMs.
+4. `04_tarrega_substructure/` *(planned)* — Internal substructure modeling inside 1348 CE Tàrrega (`Erfurt-ME`-shifted vs. Iberian/Maghrebi-shifted strata) and contextual comparison against newly published medieval Iberian and Mediterranean ancient cohorts.
