@@ -15,6 +15,10 @@ Bilateral modern Ashkenazi overlap and 3-way haplotype triangulation clarify `RO
 
 Auditing the 1190 CE Norwich BAMs (`PRJEB55223`) also uncovered two concrete archive issues in the public `AADR v66.p1` release: the deposited `*_recalibrated.bam` files have base qualities recalibrated below `Q30` on interior `C/T` and `G/A` mismatches (explaining why AADR's Norwich genotypes fail all-SNP `qpAdm`, resolved by `>= 2 bp` terminal masking with `Q >= 20`), and `SB605`, `SB606`, and `SB671` are genetically identical across all 22 autosomes in the public archive rather than three distinct sisters.
 
+### Editorial Framing Note (Full Manuscript)
+
+Any full-length manuscript building on this track should center the single-generation historical arc linking post-1306 northern-French Jewish dispersal (anchored genetically to 1190 CE Anglo-Norman Norwich) into Catalonia and Thuringia with the 1348–1349 Black Death pogroms that struck both destinations within roughly forty-two years of resettlement. That framing must preserve the exact archaeological burial distinction between `ROQ7` (excavated directly from the July 1348 Tàrrega pogrom mass graves) and `I14852` (an older female, aged `60+`, buried individually in Erfurt's active 14th-century communal Jewish cemetery, whose burials ended with the March 1349 pogrom—leaving natural death shortly before 1349 and death in the 1349 destruction both open).
+
 ## Plan and Study Roadmap
 
 Read [`PLAN.md`](PLAN.md) for the complete pre-registered hypotheses, diagnostic prediction matrix, public input datasets, controls, statistical limits, and verification criteria.
