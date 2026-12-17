@@ -1,0 +1,56 @@
+# Large working caches and genomic intermediates
+**/work/
+*.bam
+*.bam.bai
+*.bai
+*.cram
+*.crai
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.vcf
+*.vcf.gz
+*.vcf.gz.tbi
+*.bcf
+*.csi
+*.tbi
+*.bed
+*.bim
+*.fam
+*.npz
+*.npy
+*.geno
+*.geno.zst
+*.zst
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.bin
+*.so
+*.o
+
+# Python / environment clutter
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# LaTeX build intermediates
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# OS / editor artifacts
+.DS_Store
+*~
+*.swp
