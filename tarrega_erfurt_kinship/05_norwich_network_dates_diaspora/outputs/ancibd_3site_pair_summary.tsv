@@ -1,0 +1,667 @@
+iid1	iid2	cohort1	cohort2	pair_type	n_ibd1_ge8	sum_ibd1_ge8	n_ibd1_ge12	sum_ibd1_ge12	n_ibd1_ge16	sum_ibd1_ge16	n_ibd1_ge20	sum_ibd1_ge20	max_ibd1_cm	n_ibd2_ge8	sum_ibd2_ge8	sum_chrx_ge8
+I14852.AG.TW	I14852.AG	Erfurt_ME	Erfurt_ME	technical_replicate	22	3512.86	22	3512.86	22	3512.86	22	3512.86	280.34	0	0.0	179.67
+I14904.AG	I13869.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	57	3210.35	56	3201.72	48	3095.62	47	3078.6	190.13	0	0.0	164.23
+I14850.AG	I14853.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	76	3181.45	73	3149.07	62	2999.99	56	2891.17	128.32	0	0.0	131.26
+I14852.AG.TW	ROQ7	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	40	784.61	32	702.87	26	621.18	15	422.09	47.31	0	0.0	0.0
+I14852.AG	ROQ7	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	41	595.06	22	405.27	12	273.31	7	187.36	39.54	0	0.0	0.0
+I13863.AG.TW	I14851.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	17	304.14	11	247.72	8	208.08	5	153.65	39.87	0	0.0	0.0
+ROQ2	ROQ13	Tarrega_1348	Tarrega_1348	within_Tarrega_1348	14	252.63	8	191.7	7	176.79	4	121.84	48.06	0	0.0	20.89
+I14741.AG.TW	I14903.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	15	244.55	12	216.19	6	132.23	5	113.11	26.82	0	0.0	0.0
+I13863.AG.TW	I13870.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	9	147.19	7	126.74	4	86.02	2	51.83	30.46	0	0.0	0.0
+I13865.AG	I13863.AG.TW	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	9	129.94	5	87.16	3	61.61	1	26.05	26.05	0	0.0	0.0
+I13863.AG.TW	I14903.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	11	128.53	3	49.5	1	22.51	1	22.51	22.51	0	0.0	0.0
+I13870.AG	I14739.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	11	122.78	3	46.75	1	16.8	0	0.0	16.8	0	0.0	0.0
+I14741.AG.TW	I13863.AG.TW	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	10	113.9	2	33.21	2	33.21	0	0.0	16.88	0	0.0	0.0
+I13867.AG	I13870.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	9	112.28	3	55.24	3	55.24	1	20.68	20.68	0	0.0	0.0
+I13865.AG	I14739.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	10	111.18	3	40.2	0	0.0	0	0.0	13.87	0	0.0	0.0
+I13870.AG	I13861.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	9	109.14	3	51.87	2	39.84	1	22.74	22.74	0	0.0	0.0
+I14847.AG	I13866.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	7	102.15	1	43.17	1	43.17	1	43.17	43.17	0	0.0	0.0
+I14741.AG.TW	I14851.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	9	97.21	3	45.72	1	18.07	0	0.0	18.07	0	0.0	0.0
+I13861.AG	I14739.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	9	96.45	4	54.53	0	0.0	0	0.0	14.57	0	0.0	0.0
+I14738.AG	I13869.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	7	94.17	5	74.58	1	21.94	1	21.94	21.94	0	0.0	0.0
+I14739.AG	I14851.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	8	91.87	2	31.5	1	16.01	0	0.0	16.01	0	0.0	0.0
+I14741.AG.TW	I13870.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	8	91.51	1	22.0	1	22.0	1	22.0	22.0	0	0.0	0.0
+I13862.AG	I14738.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	7	87.68	2	34.84	1	19.48	0	0.0	19.48	0	0.0	0.0
+I13867.AG	I14736.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	7	85.39	4	56.7	1	16.72	0	0.0	16.72	0	0.0	0.0
+I14904.AG	I13868.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	4	81.41	1	54.18	1	54.18	1	54.18	54.18	0	0.0	0.0
+I14737.AG	I14739.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	8	80.91	1	12.53	0	0.0	0	0.0	12.53	0	0.0	0.0
+I13865.AG	I14741.AG.TW	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	7	80.61	2	31.6	1	17.51	0	0.0	17.51	0	0.0	0.0
+I14847.AG	I14904.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	3	80.47	3	80.47	2	65.06	2	65.06	39.62	0	0.0	0.0
+I13870.AG	ROQ7	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	5	80.2	3	56.61	2	42.78	1	25.28	25.28	0	0.0	0.0
+I13870.AG	I14851.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	8	80.0	1	15.15	0	0.0	0	0.0	15.15	0	0.0	0.0
+I13861.AG	I14851.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	8	79.98	1	12.8	0	0.0	0	0.0	12.8	0	0.0	0.0
+I13865.AG	I13870.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	5	75.43	2	44.0	1	29.32	1	29.32	29.32	0	0.0	0.0
+I14738.AG	I14904.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	7	74.22	1	15.09	0	0.0	0	0.0	15.09	0	0.0	0.0
+I14903.AG	I14739.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	6	73.08	2	38.15	2	38.15	1	20.29	20.29	0	0.0	0.0
+I14903.AG	I13870.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	6	72.19	3	43.5	1	16.22	0	0.0	16.22	0	0.0	0.0
+I13862.AG	I13866.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	5	72.05	3	51.82	2	36.85	0	0.0	19.61	0	0.0	0.0
+I13867.AG	I13863.AG.TW	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	5	72.04	3	52.63	2	37.6	1	21.53	21.53	0	0.0	0.0
+I13865.AG	I14736.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	6	71.23	2	27.45	0	0.0	0	0.0	15.06	0	0.0	0.0
+I13864.AG	I14903.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	7	70.93	1	13.52	0	0.0	0	0.0	13.52	0	0.0	0.0
+I14741.AG.TW	I14739.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	7	70.87	1	14.11	0	0.0	0	0.0	14.11	0	0.0	0.0
+I13869.AG	I13868.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	4	68.56	3	60.37	1	32.55	1	32.55	32.55	0	0.0	0.0
+I14736.AG	I14903.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	5	68.12	2	36.52	1	23.79	1	23.79	23.79	0	0.0	0.0
+I14738.AG	I13868.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	5	65.7	4	57.38	1	16.05	0	0.0	16.05	0	0.0	0.0
+I13864.AG	I14739.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	5	65.51	3	45.3	1	18.14	0	0.0	18.14	0	0.0	0.0
+I13862.AG	I14740.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	5	65.37	2	38.65	1	26.0	1	26.0	26.0	0	0.0	0.0
+I13865.AG	I14903.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	6	65.25	1	15.26	0	0.0	0	0.0	15.26	0	0.0	0.0
+I14847.AG	I13869.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	5	63.49	2	36.67	1	23.81	1	23.81	23.81	0	0.0	0.0
+I13862.AG	I13868.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	6	62.67	0	0.0	0	0.0	0	0.0	11.74	0	0.0	0.0
+I14740.AG	I13868.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	6	61.08	0	0.0	0	0.0	0	0.0	11.76	0	0.0	0.0
+I14897.AG.TW	I13869.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	5	60.02	2	25.99	0	0.0	0	0.0	13.12	0	0.0	0.0
+I13863.AG.TW	I14739.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	5	58.24	2	27.73	0	0.0	0	0.0	14.52	0	0.0	0.0
+I13865.AG	I14851.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	5	57.62	2	26.33	0	0.0	0	0.0	14.21	0	0.0	0.0
+I13867.AG	I13865.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	5	57.04	1	15.03	0	0.0	0	0.0	15.03	0	0.0	0.0
+I14738.AG	I13867.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	5	56.49	3	37.43	0	0.0	0	0.0	12.68	0	0.0	0.0
+I14736.AG	ROQ7	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	5	55.91	1	16.42	1	16.42	0	0.0	16.42	0	0.0	0.0
+I13867.AG	I13861.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	4	55.55	2	37.25	1	22.21	1	22.21	22.21	0	0.0	0.0
+I14740.AG	I13866.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	5	55.48	1	12.73	0	0.0	0	0.0	12.73	0	0.0	0.0
+I14741.AG.TW	I14737.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	4	55.34	4	55.34	0	0.0	0	0.0	14.78	0	0.0	0.0
+I13862.AG	I13869.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	4	54.92	2	36.36	2	36.36	0	0.0	18.63	0	0.0	0.0
+I14904.AG	I14897.AG.TW	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	4	53.51	2	36.37	1	21.51	1	21.51	21.51	0	0.0	0.0
+I14903.AG	I14737.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	5	53.34	1	12.42	0	0.0	0	0.0	12.42	0	0.0	0.0
+I14736.AG	I13870.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	5	53.23	1	12.73	0	0.0	0	0.0	12.73	0	0.0	0.0
+I13864.AG	I13865.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	5	52.16	1	12.25	0	0.0	0	0.0	12.25	0	0.0	0.0
+I14897.AG.TW	I14853.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	5	50.87	1	14.39	0	0.0	0	0.0	14.39	0	0.0	0.0
+I14903.AG	I14851.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	4	48.67	3	38.67	0	0.0	0	0.0	13.75	0	0.0	0.0
+I14741.AG.TW	ROQ7	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	5	48.56	0	0.0	0	0.0	0	0.0	11.81	0	0.0	0.0
+I13862.AG	I14904.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	3	47.72	2	39.58	1	25.02	1	25.02	25.02	0	0.0	0.0
+I14740.AG	I14738.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	4	47.35	1	17.58	1	17.58	0	0.0	17.58	0	0.0	0.0
+I13867.AG	I14741.AG.TW	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	4	46.97	1	17.23	1	17.23	0	0.0	17.23	0	0.0	0.0
+I13866.AG	I13861.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	4	46.77	2	29.97	1	16.27	0	0.0	16.27	0	0.0	0.0
+I14738.AG	I13866.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	4	46.02	1	17.48	1	17.48	0	0.0	17.48	0	0.0	0.0
+I14740.AG	I14850.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	4	45.7	1	14.25	0	0.0	0	0.0	14.25	0	0.0	0.0
+I13866.AG	I14850.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	3	45.3	1	27.16	1	27.16	1	27.16	27.16	0	0.0	0.0
+I14740.AG	I14904.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	4	44.59	2	27.58	0	0.0	0	0.0	15.11	0	0.0	0.0
+I13864.AG	I14851.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	4	43.94	1	14.04	0	0.0	0	0.0	14.04	0	0.0	0.0
+I14897.AG.TW	I14850.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	4	43.82	1	12.74	0	0.0	0	0.0	12.74	0	0.0	0.0
+I13863.AG.TW	I13861.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	4	43.57	1	15.82	0	0.0	0	0.0	15.82	0	0.0	0.0
+I14847.AG	I14853.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	3	43.09	1	25.46	1	25.46	1	25.46	25.46	0	0.0	0.0
+I14897.AG.TW	I14736.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	4	42.98	1	13.94	0	0.0	0	0.0	13.94	0	0.0	0.0
+I14897.AG.TW	I14739.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	4	42.71	1	12.36	0	0.0	0	0.0	12.36	0	0.0	0.0
+I13864.AG	I13870.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	3	42.66	2	33.17	1	20.67	1	20.67	20.67	0	0.0	0.0
+I14741.AG.TW	I13861.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	4	42.39	1	13.16	0	0.0	0	0.0	13.16	0	0.0	0.0
+I14852.AG.TW	I13864.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	4	42.1	1	12.71	0	0.0	0	0.0	12.71	0	0.0	0.0
+I14852.AG.TW	I13861.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	4	41.12	1	12.2	0	0.0	0	0.0	12.2	0	0.0	0.0
+I13864.AG	I14852.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	4	41.09	0	0.0	0	0.0	0	0.0	11.36	0	0.0	0.0
+ROQ2	ROQ1	Tarrega_1348	Tarrega_1348	within_Tarrega_1348	4	40.91	1	14.05	0	0.0	0	0.0	14.05	0	0.0	0.0
+I13862.AG	I14847.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	3	40.48	1	19.9	1	19.9	0	0.0	19.9	0	0.0	0.0
+I13865.AG	I14737.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	3	40.03	2	28.43	0	0.0	0	0.0	14.57	0	0.0	0.0
+I13862.AG	I14897.AG.TW	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	4	39.93	0	0.0	0	0.0	0	0.0	10.9	0	0.0	0.0
+I14903.AG	ROQ7	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	3	39.67	2	29.28	1	17.05	0	0.0	17.05	0	0.0	0.0
+I14853.AG	I14903.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	4	39.42	0	0.0	0	0.0	0	0.0	11.94	0	0.0	0.0
+I13864.AG	I14737.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	3	38.95	2	29.37	1	16.05	0	0.0	16.05	0	0.0	0.0
+I14851.AG	ROQ1	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	3	38.95	1	19.29	1	19.29	0	0.0	19.29	0	0.0	0.0
+I13867.AG	I13864.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	4	38.84	1	13.45	0	0.0	0	0.0	13.45	0	0.0	0.0
+I14897.AG.TW	I14737.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	3	38.8	2	30.57	1	17.87	0	0.0	17.87	0	0.0	0.0
+I14850.AG	I14852.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	4	38.21	0	0.0	0	0.0	0	0.0	11.3	0	0.0	10.65
+I13861.AG	I14852.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	4	38.1	0	0.0	0	0.0	0	0.0	11.19	0	0.0	0.0
+I14738.AG	I14850.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	3	37.96	2	29.94	1	16.93	0	0.0	16.93	0	0.0	0.0
+I14903.AG	I13861.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	3	37.42	1	17.97	1	17.97	0	0.0	17.97	0	0.0	0.0
+I13861.AG	ROQ5	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	4	37.2	1	12.1	0	0.0	0	0.0	12.1	0	0.0	0.0
+I14738.AG	I13864.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	3	36.89	1	18.58	1	18.58	0	0.0	18.58	0	0.0	0.0
+I13865.AG	ROQ7	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	3	36.83	1	18.05	1	18.05	0	0.0	18.05	0	0.0	0.0
+I13867.AG	I14903.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	4	36.73	0	0.0	0	0.0	0	0.0	10.47	0	0.0	0.0
+I14737.AG	I14852.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	4	36.29	0	0.0	0	0.0	0	0.0	10.08	0	0.0	0.0
+I13865.AG	I13861.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	3	35.74	2	26.65	0	0.0	0	0.0	14.19	0	0.0	0.0
+I14897.AG.TW	I13867.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	4	35.49	0	0.0	0	0.0	0	0.0	9.51	0	0.0	0.0
+I14736.AG	I14739.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	2	35.19	2	35.19	1	21.64	1	21.64	21.64	0	0.0	0.0
+I14847.AG	I14850.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	2	35.1	2	35.1	2	35.1	0	0.0	18.85	0	0.0	0.0
+I13866.AG	I13868.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	3	34.9	1	12.94	0	0.0	0	0.0	12.94	0	0.0	0.0
+I13867.AG	I14739.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	3	34.47	1	15.36	0	0.0	0	0.0	15.36	0	0.0	0.0
+I14736.AG	I14741.AG.TW	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	3	34.14	1	17.85	1	17.85	0	0.0	17.85	0	0.0	0.0
+I14897.AG.TW	I13868.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	3	33.53	0	0.0	0	0.0	0	0.0	11.99	0	0.0	0.0
+I13863.AG.TW	ROQ7	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	3	32.57	1	15.09	0	0.0	0	0.0	15.09	0	0.0	0.0
+I13866.AG	I14853.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	2	32.16	1	23.34	1	23.34	1	23.34	23.34	0	0.0	0.0
+I14897.AG.TW	I13865.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	2	32.03	2	32.03	1	19.68	0	0.0	19.68	0	0.0	0.0
+ROQ4	ROQ1	Tarrega_1348	Tarrega_1348	within_Tarrega_1348	2	31.63	1	21.01	1	21.01	1	21.01	21.01	0	0.0	0.0
+I13864.AG	I14736.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	3	31.39	1	12.53	0	0.0	0	0.0	12.53	0	0.0	0.0
+I14897.AG.TW	I14852.AG.TW	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	3	31.37	0	0.0	0	0.0	0	0.0	11.12	0	0.0	0.0
+I13861.AG	ROQ7	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	3	31.16	1	12.88	0	0.0	0	0.0	12.88	0	0.0	0.0
+I14897.AG.TW	I14852.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	3	30.77	1	12.92	0	0.0	0	0.0	12.92	0	0.0	0.0
+I14740.AG	I13869.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	3	30.55	1	13.07	0	0.0	0	0.0	13.07	0	0.0	0.0
+I14853.AG	I14852.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	3	30.54	0	0.0	0	0.0	0	0.0	10.92	0	0.0	0.0
+I14853.AG	I13870.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	3	30.21	0	0.0	0	0.0	0	0.0	11.86	0	0.0	0.0
+I14737.AG	I13861.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	3	30.18	1	12.66	0	0.0	0	0.0	12.66	0	0.0	0.0
+I14738.AG	I13870.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	3	30.13	1	13.65	0	0.0	0	0.0	13.65	0	0.0	0.0
+I14897.AG.TW	I13861.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	3	29.92	1	12.67	0	0.0	0	0.0	12.67	0	0.0	0.0
+I13868.AG	I14903.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	2	29.82	2	29.82	0	0.0	0	0.0	15.85	0	0.0	0.0
+I14904.AG	I14850.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	3	29.79	0	0.0	0	0.0	0	0.0	11.32	0	0.0	0.0
+I13862.AG	I14850.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	3	29.12	0	0.0	0	0.0	0	0.0	11.3	0	0.0	0.0
+I14847.AG	I14897.AG.TW	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	3	28.7	0	0.0	0	0.0	0	0.0	10.24	0	0.0	0.0
+I14739.AG	ROQ7	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	3	28.32	0	0.0	0	0.0	0	0.0	10.8	0	0.0	0.0
+I13869.AG	I13867.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	3	27.72	0	0.0	0	0.0	0	0.0	9.75	0	0.0	0.0
+I13864.AG	I14741.AG.TW	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	3	27.58	0	0.0	0	0.0	0	0.0	9.76	0	0.0	0.0
+I14852.AG.TW	ROQ2	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	2	27.5	1	16.46	1	16.46	0	0.0	16.46	0	0.0	0.0
+I14740.AG	I14853.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	3	26.94	0	0.0	0	0.0	0	0.0	9.52	0	0.0	0.0
+I14850.AG	ROQ7	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	2	26.73	1	16.84	1	16.84	0	0.0	16.84	0	0.0	0.0
+I14736.AG	I14737.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	2	26.69	1	15.05	0	0.0	0	0.0	15.05	0	0.0	0.0
+I13861.AG	ROQ4	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	3	26.5	0	0.0	0	0.0	0	0.0	9.5	0	0.0	0.0
+I14737.AG	ROQ7	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	3	26.45	0	0.0	0	0.0	0	0.0	9.06	0	0.0	0.0
+I14852.AG	ROQ5	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	3	26.34	0	0.0	0	0.0	0	0.0	9.84	0	0.0	17.12
+I14739.AG	ROQ3	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	2	25.9	1	16.89	1	16.89	0	0.0	16.89	0	0.0	0.0
+I14851.AG	ROQ7	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	2	25.1	1	13.89	0	0.0	0	0.0	13.89	0	0.0	0.0
+I14853.AG	I13863.AG.TW	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	2	24.92	1	16.28	1	16.28	0	0.0	16.28	0	0.0	0.0
+I13864.AG	ROQ13	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	2	24.57	1	12.85	0	0.0	0	0.0	12.85	0	0.0	0.0
+I14740.AG	I14847.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	2	23.93	1	12.07	0	0.0	0	0.0	12.07	0	0.0	0.0
+I14736.AG	I13863.AG.TW	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	2	23.86	1	14.48	0	0.0	0	0.0	14.48	0	0.0	0.0
+I14897.AG.TW	ROQ5	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	2	23.65	1	15.07	0	0.0	0	0.0	15.07	0	0.0	0.0
+I14736.AG	I14851.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	2	23.54	1	12.22	0	0.0	0	0.0	12.22	0	0.0	0.0
+I14851.AG	ROQ4	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	2	23.51	1	14.02	0	0.0	0	0.0	14.02	0	0.0	0.0
+I13866.AG	I14851.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	2	23.18	1	12.56	0	0.0	0	0.0	12.56	0	0.0	0.0
+I13868.AG	I14736.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	2	23.13	1	14.04	0	0.0	0	0.0	14.04	0	0.0	0.0
+I14897.AG.TW	I13864.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	2	23.12	1	14.0	0	0.0	0	0.0	14.0	0	0.0	0.0
+I14847.AG	I14738.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	2	23.12	1	13.49	0	0.0	0	0.0	13.49	0	0.0	0.0
+I14740.AG	I13867.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	23.0	1	23.0	1	23.0	1	23.0	23.0	0	0.0	0.0
+I14852.AG	ROQ1	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	2	22.34	0	0.0	0	0.0	0	0.0	11.98	0	0.0	0.0
+I13865.AG	ROQ5	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	2	21.58	1	13.04	0	0.0	0	0.0	13.04	0	0.0	0.0
+I13870.AG	ROQ4	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	2	21.13	1	12.89	0	0.0	0	0.0	12.89	0	0.0	0.0
+I14740.AG	I14852.AG.TW	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	2	20.93	0	0.0	0	0.0	0	0.0	11.01	0	0.0	0.0
+I13870.AG	ROQ1	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	2	20.92	1	12.89	0	0.0	0	0.0	12.89	0	0.0	0.0
+I13870.AG	ROQ3	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	2	20.92	1	12.27	0	0.0	0	0.0	12.27	0	0.0	0.0
+I13864.AG	ROQ7	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	2	20.84	1	12.66	0	0.0	0	0.0	12.66	0	0.0	0.0
+I14740.AG	I14737.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	2	20.68	0	0.0	0	0.0	0	0.0	10.85	0	0.0	0.0
+I13867.AG	I14852.AG.TW	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	2	20.46	0	0.0	0	0.0	0	0.0	10.81	0	0.0	0.0
+I13869.AG	I14850.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	2	20.34	0	0.0	0	0.0	0	0.0	11.71	0	0.0	18.01
+I13867.AG	I14852.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	2	20.19	0	0.0	0	0.0	0	0.0	10.9	0	0.0	0.0
+I13867.AG	I14737.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	2	20.14	0	0.0	0	0.0	0	0.0	10.62	0	0.0	0.0
+I14740.AG	I14897.AG.TW	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	2	20.12	0	0.0	0	0.0	0	0.0	11.74	0	0.0	0.0
+I13868.AG	I14853.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	2	20.07	0	0.0	0	0.0	0	0.0	10.72	0	0.0	0.0
+I13869.AG	I14853.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	2	20.0	0	0.0	0	0.0	0	0.0	11.38	0	0.0	0.0
+I14850.AG	ROQ1	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	2	19.31	0	0.0	0	0.0	0	0.0	9.78	0	0.0	0.0
+I14739.AG	ROQ5	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	2	19.16	0	0.0	0	0.0	0	0.0	10.81	0	0.0	0.0
+I13866.AG	I14736.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	19.06	1	19.06	1	19.06	0	0.0	19.06	0	0.0	0.0
+I14852.AG.TW	I14737.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	2	19.04	0	0.0	0	0.0	0	0.0	10.89	0	0.0	0.0
+ROQ13	ROQ1	Tarrega_1348	Tarrega_1348	within_Tarrega_1348	2	18.97	0	0.0	0	0.0	0	0.0	9.76	0	0.0	0.0
+I13866.AG	I13869.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	2	18.81	0	0.0	0	0.0	0	0.0	10.59	0	0.0	0.0
+I14741.AG.TW	I14852.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	2	18.65	0	0.0	0	0.0	0	0.0	9.64	0	0.0	0.0
+I13866.AG	I13865.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	2	18.38	0	0.0	0	0.0	0	0.0	10.0	0	0.0	0.0
+I13863.AG.TW	I14737.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	2	18.36	0	0.0	0	0.0	0	0.0	9.97	0	0.0	0.0
+I13868.AG	ROQ1	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	1	18.19	1	18.19	1	18.19	0	0.0	18.19	0	0.0	0.0
+I14897.AG.TW	I14903.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	2	18.12	0	0.0	0	0.0	0	0.0	9.52	0	0.0	0.0
+I14903.AG	ROQ13	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	2	18.03	0	0.0	0	0.0	0	0.0	9.81	0	0.0	0.0
+I14740.AG	I13863.AG.TW	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	2	17.91	0	0.0	0	0.0	0	0.0	9.73	0	0.0	0.0
+I14847.AG	I13867.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	2	17.86	0	0.0	0	0.0	0	0.0	9.47	0	0.0	0.0
+I13865.AG	ROQ4	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	2	17.69	0	0.0	0	0.0	0	0.0	9.48	0	0.0	0.0
+I14904.AG	I14853.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	2	17.69	0	0.0	0	0.0	0	0.0	9.58	0	0.0	0.0
+I13870.AG	I14737.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	2	17.65	0	0.0	0	0.0	0	0.0	9.54	0	0.0	0.0
+I14736.AG	I13861.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	2	17.54	0	0.0	0	0.0	0	0.0	8.81	0	0.0	0.0
+I14897.AG.TW	ROQ4	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	2	17.45	0	0.0	0	0.0	0	0.0	9.35	0	0.0	0.0
+I14904.AG	I14739.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	2	17.41	0	0.0	0	0.0	0	0.0	9.17	0	0.0	0.0
+I13867.AG	I14851.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	2	17.34	0	0.0	0	0.0	0	0.0	8.77	0	0.0	0.0
+I14852.AG.TW	ROQ4	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	2	17.28	0	0.0	0	0.0	0	0.0	8.87	0	0.0	0.0
+I14737.AG	ROQ3	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	1	17.28	1	17.28	1	17.28	0	0.0	17.28	0	0.0	0.0
+I14852.AG	I14851.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	2	17.28	0	0.0	0	0.0	0	0.0	8.86	0	0.0	0.0
+I14852.AG.TW	I13870.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	2	17.2	0	0.0	0	0.0	0	0.0	8.94	0	0.0	0.0
+I14739.AG	ROQ1	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	2	17.07	0	0.0	0	0.0	0	0.0	9.05	0	0.0	0.0
+I14853.AG	ROQ13	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	2	16.77	0	0.0	0	0.0	0	0.0	8.49	0	0.0	0.0
+I14852.AG	ROQ4	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	2	16.75	0	0.0	0	0.0	0	0.0	8.56	0	0.0	0.0
+I14852.AG.TW	I14736.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	2	16.56	0	0.0	0	0.0	0	0.0	8.49	0	0.0	0.0
+I14847.AG	I14903.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	2	16.5	0	0.0	0	0.0	0	0.0	8.32	0	0.0	0.0
+I13864.AG	I13861.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	1	16.43	1	16.43	1	16.43	0	0.0	16.43	0	0.0	0.0
+I14738.AG	ROQ4	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	1	16.4	1	16.4	1	16.4	0	0.0	16.4	0	0.0	0.0
+I13862.AG	ROQ4	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	1	16.4	1	16.4	1	16.4	0	0.0	16.4	0	0.0	0.0
+I14852.AG.TW	I13863.AG.TW	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	2	16.34	0	0.0	0	0.0	0	0.0	8.17	0	0.0	0.0
+I14904.AG	ROQ4	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	1	16.21	1	16.21	1	16.21	0	0.0	16.21	0	0.0	0.0
+I13861.AG	ROQ13	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	1	14.71	1	14.71	0	0.0	0	0.0	14.71	0	0.0	0.0
+I13869.AG	ROQ4	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	1	14.2	1	14.2	0	0.0	0	0.0	14.2	0	0.0	0.0
+I13864.AG	I13863.AG.TW	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	1	13.7	1	13.7	0	0.0	0	0.0	13.7	0	0.0	0.0
+I14853.AG	ROQ1	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	1	13.33	1	13.33	0	0.0	0	0.0	13.33	0	0.0	0.0
+I14850.AG	I13870.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	12.97	1	12.97	0	0.0	0	0.0	12.97	0	0.0	0.0
+I14740.AG	ROQ5	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	1	12.9	1	12.9	0	0.0	0	0.0	12.9	0	0.0	0.0
+I14904.AG	I13865.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	12.89	1	12.89	0	0.0	0	0.0	12.89	0	0.0	0.0
+I14847.AG	I14741.AG.TW	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	12.67	1	12.67	0	0.0	0	0.0	12.67	0	0.0	0.0
+I14847.AG	I13868.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	1	12.5	1	12.5	0	0.0	0	0.0	12.5	0	0.0	0.0
+ROQ1	ROQ7	Tarrega_1348	Tarrega_1348	within_Tarrega_1348	1	12.36	1	12.36	0	0.0	0	0.0	12.36	0	0.0	0.0
+I14897.AG.TW	I14851.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	12.3	1	12.3	0	0.0	0	0.0	12.3	0	0.0	0.0
+I14741.AG.TW	ROQ4	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	1	12.07	1	12.07	0	0.0	0	0.0	12.07	0	0.0	0.0
+I14741.AG.TW	ROQ2	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	1	11.81	0	0.0	0	0.0	0	0.0	11.81	0	0.0	0.0
+I14850.AG	I14852.AG.TW	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	11.6	0	0.0	0	0.0	0	0.0	11.6	0	0.0	0.0
+I14738.AG	I14853.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	1	11.53	0	0.0	0	0.0	0	0.0	11.53	0	0.0	0.0
+I14851.AG	ROQ13	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	1	11.39	0	0.0	0	0.0	0	0.0	11.39	0	0.0	0.0
+I14904.AG	I13864.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	11.28	0	0.0	0	0.0	0	0.0	11.28	0	0.0	0.0
+I13869.AG	I13864.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	11.28	0	0.0	0	0.0	0	0.0	11.28	0	0.0	0.0
+I14736.AG	ROQ1	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	1	11.25	0	0.0	0	0.0	0	0.0	11.25	0	0.0	0.0
+ROQ4	ROQ3	Tarrega_1348	Tarrega_1348	within_Tarrega_1348	1	11.13	0	0.0	0	0.0	0	0.0	11.13	0	0.0	0.0
+I14853.AG	I13867.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	11.09	0	0.0	0	0.0	0	0.0	11.09	0	0.0	0.0
+I13861.AG	ROQ1	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	1	11.02	0	0.0	0	0.0	0	0.0	11.02	0	0.0	0.0
+I14853.AG	I14852.AG.TW	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	10.47	0	0.0	0	0.0	0	0.0	10.47	0	0.0	0.0
+I14847.AG	ROQ7	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	1	10.4	0	0.0	0	0.0	0	0.0	10.4	0	0.0	0.0
+I14852.AG.TW	I13865.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	1	10.38	0	0.0	0	0.0	0	0.0	10.38	0	0.0	0.0
+ROQ13	ROQ7	Tarrega_1348	Tarrega_1348	within_Tarrega_1348	1	10.28	0	0.0	0	0.0	0	0.0	10.28	0	0.0	0.0
+I14853.AG	I14739.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	10.2	0	0.0	0	0.0	0	0.0	10.2	0	0.0	0.0
+ROQ4	ROQ2	Tarrega_1348	Tarrega_1348	within_Tarrega_1348	1	10.19	0	0.0	0	0.0	0	0.0	10.19	0	0.0	0.0
+I14740.AG	I14903.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	10.12	0	0.0	0	0.0	0	0.0	10.12	0	0.0	0.0
+I14850.AG	I14736.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	10.1	0	0.0	0	0.0	0	0.0	10.1	0	0.0	0.0
+I14852.AG.TW	I14741.AG.TW	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	1	10.01	0	0.0	0	0.0	0	0.0	10.01	0	0.0	0.0
+I14738.AG	I14903.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	10.0	0	0.0	0	0.0	0	0.0	10.0	0	0.0	0.0
+I14850.AG	I13863.AG.TW	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	9.99	0	0.0	0	0.0	0	0.0	9.99	0	0.0	0.0
+I13868.AG	I13865.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	9.99	0	0.0	0	0.0	0	0.0	9.99	0	0.0	0.0
+I13866.AG	ROQ1	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	1	9.94	0	0.0	0	0.0	0	0.0	9.94	0	0.0	0.0
+I14738.AG	I14852.AG.TW	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	9.92	0	0.0	0	0.0	0	0.0	9.92	0	0.0	0.0
+I14853.AG	ROQ2	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	1	9.86	0	0.0	0	0.0	0	0.0	9.86	0	0.0	0.0
+I14850.AG	ROQ2	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	1	9.72	0	0.0	0	0.0	0	0.0	9.72	0	0.0	0.0
+I13867.AG	ROQ1	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	1	9.66	0	0.0	0	0.0	0	0.0	9.66	0	0.0	0.0
+I14736.AG	ROQ5	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	1	9.62	0	0.0	0	0.0	0	0.0	9.62	0	0.0	0.0
+I13869.AG	I14851.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	9.51	0	0.0	0	0.0	0	0.0	9.51	0	0.0	0.0
+ROQ3	ROQ13	Tarrega_1348	Tarrega_1348	within_Tarrega_1348	1	9.48	0	0.0	0	0.0	0	0.0	9.48	0	0.0	0.0
+I14897.AG.TW	I13870.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	9.44	0	0.0	0	0.0	0	0.0	9.44	0	0.0	0.0
+I13868.AG	I14850.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	1	9.38	0	0.0	0	0.0	0	0.0	9.38	0	0.0	0.0
+I14853.AG	I13861.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	9.38	0	0.0	0	0.0	0	0.0	9.38	0	0.0	0.0
+I14850.AG	I13861.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	9.33	0	0.0	0	0.0	0	0.0	9.33	0	0.0	0.0
+I14850.AG	ROQ5	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	1	9.32	0	0.0	0	0.0	0	0.0	9.32	0	0.0	0.0
+I13868.AG	ROQ4	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	1	9.31	0	0.0	0	0.0	0	0.0	9.31	0	0.0	0.0
+I14850.AG	I14741.AG.TW	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	9.3	0	0.0	0	0.0	0	0.0	9.3	0	0.0	0.0
+I13867.AG	ROQ13	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	1	9.16	0	0.0	0	0.0	0	0.0	9.16	0	0.0	0.0
+I14740.AG	I13861.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	9.11	0	0.0	0	0.0	0	0.0	9.11	0	0.0	0.0
+I13870.AG	I14852.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	1	9.08	0	0.0	0	0.0	0	0.0	9.08	0	0.0	0.0
+I13865.AG	I14852.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	1	9.04	0	0.0	0	0.0	0	0.0	9.04	0	0.0	0.0
+I14897.AG.TW	ROQ3	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	1	8.98	0	0.0	0	0.0	0	0.0	8.98	0	0.0	0.0
+I13866.AG	ROQ7	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	1	8.94	0	0.0	0	0.0	0	0.0	8.94	0	0.0	0.0
+I14737.AG	ROQ4	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	1	8.93	0	0.0	0	0.0	0	0.0	8.93	0	0.0	0.0
+I13869.AG	ROQ13	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	1	8.92	0	0.0	0	0.0	0	0.0	8.92	0	0.0	0.0
+I14847.AG	I14851.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	8.82	0	0.0	0	0.0	0	0.0	8.82	0	0.0	0.0
+I14897.AG.TW	ROQ13	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	1	8.8	0	0.0	0	0.0	0	0.0	8.8	0	0.0	0.0
+I14853.AG	ROQ7	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	1	8.8	0	0.0	0	0.0	0	0.0	8.8	0	0.0	0.0
+I13866.AG	I14897.AG.TW	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	1	8.78	0	0.0	0	0.0	0	0.0	8.78	0	0.0	0.0
+I14852.AG.TW	I14739.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	1	8.73	0	0.0	0	0.0	0	0.0	8.73	0	0.0	0.0
+I14847.AG	ROQ13	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	1	8.72	0	0.0	0	0.0	0	0.0	8.72	0	0.0	0.0
+I14904.AG	I14852.AG.TW	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	8.7	0	0.0	0	0.0	0	0.0	8.7	0	0.0	0.0
+I14897.AG.TW	ROQ1	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	1	8.69	0	0.0	0	0.0	0	0.0	8.69	0	0.0	0.0
+I13866.AG	ROQ5	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	1	8.65	0	0.0	0	0.0	0	0.0	8.65	0	0.0	0.0
+I13862.AG	I14737.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	8.62	0	0.0	0	0.0	0	0.0	8.62	0	0.0	0.0
+I13870.AG	ROQ2	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	1	8.62	0	0.0	0	0.0	0	0.0	8.62	0	0.0	0.0
+I13868.AG	I13867.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	8.56	0	0.0	0	0.0	0	0.0	8.56	0	0.0	0.0
+I14904.AG	I14851.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	8.55	0	0.0	0	0.0	0	0.0	8.55	0	0.0	0.0
+I14853.AG	I13865.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	8.53	0	0.0	0	0.0	0	0.0	8.53	0	0.0	0.0
+I14740.AG	I14736.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	8.47	0	0.0	0	0.0	0	0.0	8.47	0	0.0	0.0
+I14737.AG	ROQ1	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	1	8.45	0	0.0	0	0.0	0	0.0	8.45	0	0.0	0.0
+I14903.AG	ROQ2	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	1	8.39	0	0.0	0	0.0	0	0.0	8.39	0	0.0	0.0
+I13868.AG	I13870.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	8.37	0	0.0	0	0.0	0	0.0	8.37	0	0.0	0.0
+I14897.AG.TW	I13863.AG.TW	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	8.35	0	0.0	0	0.0	0	0.0	8.35	0	0.0	0.0
+I14847.AG	I13863.AG.TW	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	8.34	0	0.0	0	0.0	0	0.0	8.34	0	0.0	0.0
+I13868.AG	ROQ7	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	1	8.34	0	0.0	0	0.0	0	0.0	8.34	0	0.0	0.0
+I14739.AG	ROQ4	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	1	8.33	0	0.0	0	0.0	0	0.0	8.33	0	0.0	0.0
+I14738.AG	I13861.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	8.31	0	0.0	0	0.0	0	0.0	8.31	0	0.0	0.0
+ROQ3	ROQ1	Tarrega_1348	Tarrega_1348	within_Tarrega_1348	1	8.3	0	0.0	0	0.0	0	0.0	8.3	0	0.0	0.0
+I14850.AG	ROQ13	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	1	8.29	0	0.0	0	0.0	0	0.0	8.29	0	0.0	0.0
+I13862.AG	I13867.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	8.29	0	0.0	0	0.0	0	0.0	8.29	0	0.0	0.0
+I13869.AG	I13865.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	8.28	0	0.0	0	0.0	0	0.0	8.28	0	0.0	0.0
+I13865.AG	ROQ2	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	1	8.27	0	0.0	0	0.0	0	0.0	8.27	0	0.0	0.0
+I13867.AG	ROQ3	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	1	8.24	0	0.0	0	0.0	0	0.0	8.24	0	0.0	0.0
+I13862.AG	ROQ1	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	1	8.23	0	0.0	0	0.0	0	0.0	8.23	0	0.0	0.0
+I14904.AG	ROQ5	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	1	8.23	0	0.0	0	0.0	0	0.0	8.23	0	0.0	0.0
+I13862.AG	I14853.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	1	8.21	0	0.0	0	0.0	0	0.0	8.21	0	0.0	0.0
+I14853.AG	ROQ4	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	1	8.2	0	0.0	0	0.0	0	0.0	8.2	0	0.0	0.0
+I13862.AG	I14739.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	8.19	0	0.0	0	0.0	0	0.0	8.19	0	0.0	0.0
+I13866.AG	I14739.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	8.18	0	0.0	0	0.0	0	0.0	8.18	0	0.0	0.0
+I13863.AG.TW	I14852.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	1	8.17	0	0.0	0	0.0	0	0.0	8.17	0	0.0	0.0
+I14847.AG	I14737.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	8.15	0	0.0	0	0.0	0	0.0	8.15	0	0.0	0.0
+I14852.AG.TW	I14851.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	1	8.12	0	0.0	0	0.0	0	0.0	8.12	0	0.0	0.0
+I14740.AG	ROQ2	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	1	8.07	0	0.0	0	0.0	0	0.0	8.07	0	0.0	0.0
+I13862.AG	I13861.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	8.06	0	0.0	0	0.0	0	0.0	8.06	0	0.0	0.0
+ROQ5	ROQ7	Tarrega_1348	Tarrega_1348	within_Tarrega_1348	1	8.06	0	0.0	0	0.0	0	0.0	8.06	0	0.0	0.0
+I14736.AG	ROQ4	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	1	8.03	0	0.0	0	0.0	0	0.0	8.03	0	0.0	0.0
+ROQ2	ROQ3	Tarrega_1348	Tarrega_1348	within_Tarrega_1348	1	8.03	0	0.0	0	0.0	0	0.0	8.03	0	0.0	0.0
+I13862.AG	I13865.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	1	8.02	0	0.0	0	0.0	0	0.0	8.02	0	0.0	0.0
+I14853.AG	I13864.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14853.AG	I14736.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14850.AG	ROQ3	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	8.1
+I14850.AG	I14851.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14850.AG	I14903.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14850.AG	ROQ4	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14850.AG	I14739.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14850.AG	I13867.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14850.AG	I13864.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14850.AG	I13865.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+ROQ13	ROQ5	Tarrega_1348	Tarrega_1348	within_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13868.AG	ROQ2	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13868.AG	ROQ3	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13868.AG	ROQ13	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13868.AG	ROQ5	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+ROQ4	ROQ7	Tarrega_1348	Tarrega_1348	within_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	9.66
+ROQ2	ROQ7	Tarrega_1348	Tarrega_1348	within_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+ROQ2	ROQ5	Tarrega_1348	Tarrega_1348	within_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+ROQ3	ROQ7	Tarrega_1348	Tarrega_1348	within_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13869.AG	I14739.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13869.AG	I13861.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13869.AG	I14737.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13869.AG	I13870.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13867.AG	ROQ4	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13869.AG	I14741.AG.TW	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13869.AG	I13863.AG.TW	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14853.AG	I14741.AG.TW	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14853.AG	I14851.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14853.AG	I14737.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14853.AG	ROQ3	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14853.AG	ROQ5	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13868.AG	I14737.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13868.AG	I13863.AG.TW	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13868.AG	I14741.AG.TW	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13868.AG	I13864.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13868.AG	I14852.AG.TW	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13869.AG	ROQ5	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	15.81
+I14850.AG	I14737.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14851.AG	ROQ3	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14740.AG	I13865.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14740.AG	I13864.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13862.AG	I14852.AG.TW	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+ROQ3	ROQ5	Tarrega_1348	Tarrega_1348	within_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14851.AG	ROQ2	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14852.AG	ROQ13	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	10.71
+I14852.AG	ROQ3	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14852.AG	ROQ2	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+ROQ4	ROQ5	Tarrega_1348	Tarrega_1348	within_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+ROQ4	ROQ13	Tarrega_1348	Tarrega_1348	within_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14851.AG	ROQ5	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13862.AG	ROQ2	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13862.AG	ROQ5	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13862.AG	ROQ7	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13862.AG	ROQ13	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13862.AG	ROQ3	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13862.AG	I14851.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13862.AG	I14741.AG.TW	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13862.AG	I13864.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13862.AG	I14736.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13862.AG	I13870.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13862.AG	I14903.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13862.AG	I14852.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13862.AG	I13863.AG.TW	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14904.AG	I13867.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13866.AG	ROQ13	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14852.AG.TW	ROQ1	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13866.AG	ROQ3	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14852.AG.TW	ROQ5	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14852.AG.TW	ROQ13	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	8.85
+I14852.AG.TW	I14903.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14852.AG.TW	ROQ3	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	8.16
+I13867.AG	ROQ5	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13867.AG	ROQ7	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13868.AG	I14852.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13868.AG	I14851.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14897.AG.TW	ROQ7	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13869.AG	I14852.AG.TW	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13869.AG	I14736.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13867.AG	ROQ2	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13868.AG	I14739.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13868.AG	I13861.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14897.AG.TW	I14741.AG.TW	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14897.AG.TW	ROQ2	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13869.AG	I14903.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13869.AG	ROQ3	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13869.AG	ROQ2	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13869.AG	I14852.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	12.39
+I13869.AG	ROQ7	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13869.AG	ROQ1	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14904.AG	ROQ2	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14904.AG	I14737.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14904.AG	I13861.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14904.AG	I13870.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14904.AG	I14903.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14904.AG	I14852.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14738.AG	ROQ13	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14738.AG	ROQ3	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14738.AG	ROQ2	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14738.AG	I14851.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13866.AG	I14904.AG	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13866.AG	I13867.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14738.AG	ROQ7	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14738.AG	ROQ5	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13866.AG	I13864.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13866.AG	I14741.AG.TW	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13866.AG	I14903.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13866.AG	I13863.AG.TW	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13866.AG	I13870.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13866.AG	I14737.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13866.AG	I14852.AG.TW	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14904.AG	I14736.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14904.AG	ROQ7	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14904.AG	ROQ1	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13864.AG	ROQ4	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13864.AG	ROQ2	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13864.AG	ROQ5	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13864.AG	ROQ3	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13864.AG	ROQ1	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13865.AG	ROQ3	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13865.AG	ROQ13	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13865.AG	ROQ1	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14738.AG	I14739.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14738.AG	I14852.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14904.AG	ROQ3	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14904.AG	ROQ13	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14904.AG	I14741.AG.TW	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14904.AG	I13863.AG.TW	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13863.AG.TW	ROQ5	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13863.AG.TW	ROQ13	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13863.AG.TW	ROQ3	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13863.AG.TW	ROQ2	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13863.AG.TW	ROQ4	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14741.AG.TW	ROQ1	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14741.AG.TW	ROQ5	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14741.AG.TW	ROQ13	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14736.AG	ROQ2	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14741.AG.TW	ROQ3	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14736.AG	ROQ13	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14736.AG	ROQ3	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13866.AG	ROQ2	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14736.AG	I14852.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13866.AG	I14852.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13866.AG	ROQ4	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14738.AG	ROQ1	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14847.AG	I14852.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14847.AG	I13861.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14847.AG	I14739.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14847.AG	ROQ3	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14847.AG	ROQ5	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14847.AG	ROQ2	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14847.AG	I13870.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14903.AG	ROQ1	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14903.AG	ROQ5	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13870.AG	ROQ5	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13870.AG	ROQ13	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14903.AG	ROQ4	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14903.AG	ROQ3	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14903.AG	I14852.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13863.AG.TW	ROQ1	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14740.AG	I14741.AG.TW	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14738.AG	I14737.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14738.AG	I14741.AG.TW	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14738.AG	I13863.AG.TW	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14738.AG	I14736.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14738.AG	I13865.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14847.AG	ROQ1	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14738.AG	I14897.AG.TW	Erfurt_EU	Erfurt_EU	within_Erfurt_EU	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14847.AG	ROQ4	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14740.AG	ROQ13	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14740.AG	ROQ3	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14740.AG	I14739.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14740.AG	I14852.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14740.AG	I14851.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14740.AG	ROQ4	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14740.AG	I13870.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14847.AG	I14736.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14847.AG	I13865.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14847.AG	I13864.AG	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14847.AG	I14852.AG.TW	Erfurt_EU	Erfurt_ME	Erfurt_EU_x_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14740.AG	ROQ1	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14740.AG	ROQ7	Erfurt_EU	Tarrega_1348	Erfurt_EU_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14737.AG	ROQ2	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14737.AG	I14851.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13861.AG	ROQ3	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I13861.AG	ROQ2	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14737.AG	ROQ5	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14737.AG	ROQ13	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14739.AG	ROQ13	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14739.AG	ROQ2	Erfurt_ME	Tarrega_1348	Erfurt_ME_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+I14739.AG	I14852.AG	Erfurt_ME	Erfurt_ME	within_Erfurt_ME	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+ROQ5	ROQ1	Tarrega_1348	Tarrega_1348	within_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	0.0
+SB606.SG	SB671.SG	Norwich_1190	Norwich_1190	within_Norwich	22	3500.92	22	3500.92	22	3500.92	22	3500.92	283.93	0	0.0	
+SB606.SG	SB696.SG	Norwich_1190	Norwich_1190	within_Norwich	12	178.54	7	129.7	4	87.33	1	34.33	34.33	0	0.0	
+SB606.SG	SB605.SG	Norwich_1190	Norwich_1190	within_Norwich	22	3514.18	22	3514.18	22	3514.18	22	3514.18	284.0	1	8.05	
+SB606.SG	SB676.SG	Norwich_1190	Norwich_1190	within_Norwich	13	166.47	5	88.91	2	50.37	2	50.37	26.17	0	0.0	
+SB671.SG	SB696.SG	Norwich_1190	Norwich_1190	within_Norwich	9	129.62	6	100.67	4	74.61	1	21.52	21.52	0	0.0	
+SB671.SG	SB605.SG	Norwich_1190	Norwich_1190	within_Norwich	24	3517.64	23	3508.37	23	3508.37	23	3508.37	284.0	0	0.0	
+SB671.SG	SB676.SG	Norwich_1190	Norwich_1190	within_Norwich	10	115.88	3	39.63	0	0.0	0	0.0	14.24	0	0.0	
+SB696.SG	SB605.SG	Norwich_1190	Norwich_1190	within_Norwich	15	229.7	8	164.15	6	138.42	2	65.51	39.47	0	0.0	
+SB696.SG	SB676.SG	Norwich_1190	Norwich_1190	within_Norwich	26	380.44	15	267.76	4	111.84	3	94.31	44.67	0	0.0	
+SB605.SG	SB676.SG	Norwich_1190	Norwich_1190	within_Norwich	15	192.08	6	97.53	2	45.72	2	45.72	23.32	0	0.0	
+SB606.SG	I13862.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB606.SG	I14740.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	2	20.16	0	0.0	0	0.0	0	0.0	11.17	0	0.0	
+SB606.SG	I14847.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB606.SG	I14738.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB606.SG	I13866.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	1	10.56	0	0.0	0	0.0	0	0.0	10.56	0	0.0	
+SB606.SG	I14904.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB606.SG	I14897.AG.TW	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	4	46.62	2	26.42	0	0.0	0	0.0	14.27	0	0.0	
+SB606.SG	I13869.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB606.SG	I13868.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	2	20.15	0	0.0	0	0.0	0	0.0	10.88	0	0.0	
+SB606.SG	I14850.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB606.SG	I14853.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	3	38.22	1	18.85	1	18.85	0	0.0	18.85	0	0.0	
+SB606.SG	I13867.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB606.SG	I14852.AG.TW	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	2	24.6	1	15.1	0	0.0	0	0.0	15.1	0	0.0	
+SB606.SG	I13864.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	3	29.22	0	0.0	0	0.0	0	0.0	10.72	0	0.0	
+SB606.SG	I13865.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	4	37.71	0	0.0	0	0.0	0	0.0	10.95	0	0.0	
+SB606.SG	I14736.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	7	73.89	2	31.4	1	18.95	0	0.0	18.95	0	0.0	
+SB606.SG	I14741.AG.TW	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	3	36.77	1	15.51	0	0.0	0	0.0	15.51	0	0.0	
+SB606.SG	I13863.AG.TW	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	3	34.3	1	13.77	0	0.0	0	0.0	13.77	0	0.0	
+SB606.SG	I14903.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	2	21.42	1	13.1	0	0.0	0	0.0	13.1	0	0.0	
+SB606.SG	I13870.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	2	28.74	2	28.74	0	0.0	0	0.0	15.04	0	0.0	
+SB606.SG	I14737.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	1	10.8	0	0.0	0	0.0	0	0.0	10.8	0	0.0	
+SB606.SG	I13861.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	2	22.46	0	0.0	0	0.0	0	0.0	11.43	0	0.0	
+SB606.SG	I14739.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	3	29.29	0	0.0	0	0.0	0	0.0	10.71	0	0.0	
+SB606.SG	I14852.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	2	22.88	1	14.2	0	0.0	0	0.0	14.2	0	0.0	
+SB606.SG	I14851.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	1	9.69	0	0.0	0	0.0	0	0.0	9.69	0	0.0	
+SB606.SG	ROQ4	Norwich_1190	Tarrega_1348	Norwich_1190_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB606.SG	ROQ2	Norwich_1190	Tarrega_1348	Norwich_1190_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB606.SG	ROQ3	Norwich_1190	Tarrega_1348	Norwich_1190_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB606.SG	ROQ13	Norwich_1190	Tarrega_1348	Norwich_1190_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB606.SG	ROQ5	Norwich_1190	Tarrega_1348	Norwich_1190_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB606.SG	ROQ1	Norwich_1190	Tarrega_1348	Norwich_1190_x_Tarrega_1348	2	16.63	0	0.0	0	0.0	0	0.0	8.5	0	0.0	
+SB606.SG	ROQ7	Norwich_1190	Tarrega_1348	Norwich_1190_x_Tarrega_1348	6	59.3	1	13.51	0	0.0	0	0.0	13.51	0	0.0	
+SB671.SG	I13862.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	1	8.39	0	0.0	0	0.0	0	0.0	8.39	0	0.0	
+SB671.SG	I14740.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	1	11.17	0	0.0	0	0.0	0	0.0	11.17	0	0.0	
+SB671.SG	I14847.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB671.SG	I14738.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB671.SG	I13866.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	1	10.57	0	0.0	0	0.0	0	0.0	10.57	0	0.0	
+SB671.SG	I14904.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB671.SG	I14897.AG.TW	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	4	52.16	2	32.54	1	18.27	0	0.0	18.27	0	0.0	
+SB671.SG	I13869.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB671.SG	I13868.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	1	8.31	0	0.0	0	0.0	0	0.0	8.31	0	0.0	
+SB671.SG	I14850.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB671.SG	I14853.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	4	39.32	0	0.0	0	0.0	0	0.0	11.45	0	0.0	
+SB671.SG	I13867.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	1	14.56	1	14.56	0	0.0	0	0.0	14.56	0	0.0	
+SB671.SG	I14852.AG.TW	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	5	50.07	1	13.16	0	0.0	0	0.0	13.16	0	0.0	
+SB671.SG	I13864.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	3	33.51	1	13.62	0	0.0	0	0.0	13.62	0	0.0	
+SB671.SG	I13865.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	4	44.14	1	13.28	0	0.0	0	0.0	13.28	0	0.0	
+SB671.SG	I14736.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	7	74.9	1	18.95	1	18.95	0	0.0	18.95	0	0.0	
+SB671.SG	I14741.AG.TW	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	2	21.66	0	0.0	0	0.0	0	0.0	11.98	0	0.0	
+SB671.SG	I13863.AG.TW	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	1	18.45	1	18.45	1	18.45	0	0.0	18.45	0	0.0	
+SB671.SG	I14903.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	3	33.9	1	13.59	0	0.0	0	0.0	13.59	0	0.0	
+SB671.SG	I13870.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	3	42.25	2	32.04	1	16.99	0	0.0	16.99	0	0.0	
+SB671.SG	I14737.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	2	25.02	1	14.0	0	0.0	0	0.0	14.0	0	0.0	
+SB671.SG	I13861.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB671.SG	I14739.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	1	12.79	1	12.79	0	0.0	0	0.0	12.79	0	0.0	
+SB671.SG	I14852.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	4	39.96	0	0.0	0	0.0	0	0.0	10.91	0	0.0	
+SB671.SG	I14851.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB671.SG	ROQ4	Norwich_1190	Tarrega_1348	Norwich_1190_x_Tarrega_1348	1	11.96	0	0.0	0	0.0	0	0.0	11.96	0	0.0	
+SB671.SG	ROQ2	Norwich_1190	Tarrega_1348	Norwich_1190_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB671.SG	ROQ3	Norwich_1190	Tarrega_1348	Norwich_1190_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB671.SG	ROQ13	Norwich_1190	Tarrega_1348	Norwich_1190_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB671.SG	ROQ5	Norwich_1190	Tarrega_1348	Norwich_1190_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB671.SG	ROQ1	Norwich_1190	Tarrega_1348	Norwich_1190_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB671.SG	ROQ7	Norwich_1190	Tarrega_1348	Norwich_1190_x_Tarrega_1348	3	27.66	0	0.0	0	0.0	0	0.0	11.31	0	0.0	
+SB696.SG	I13862.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB696.SG	I14740.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB696.SG	I14847.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	1	11.15	0	0.0	0	0.0	0	0.0	11.15	0	0.0	
+SB696.SG	I14738.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB696.SG	I13866.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB696.SG	I14904.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB696.SG	I14897.AG.TW	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	2	18.21	0	0.0	0	0.0	0	0.0	9.76	0	0.0	
+SB696.SG	I13869.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB696.SG	I13868.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB696.SG	I14850.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	2	17.93	0	0.0	0	0.0	0	0.0	9.48	0	0.0	
+SB696.SG	I14853.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	6	72.36	2	31.98	1	19.38	0	0.0	19.38	0	0.0	
+SB696.SG	I13867.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	4	44.61	1	16.75	1	16.75	0	0.0	16.75	0	0.0	
+SB696.SG	I14852.AG.TW	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	4	46.65	2	26.42	0	0.0	0	0.0	14.19	0	0.0	
+SB696.SG	I13864.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	4	60.65	2	42.23	2	42.23	2	42.23	21.44	0	0.0	
+SB696.SG	I13865.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	3	32.41	1	12.99	0	0.0	0	0.0	12.99	0	0.0	
+SB696.SG	I14736.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	4	46.78	2	26.89	0	0.0	0	0.0	14.67	0	0.0	
+SB696.SG	I14741.AG.TW	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	3	36.35	2	27.78	0	0.0	0	0.0	15.62	0	0.0	
+SB696.SG	I13863.AG.TW	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB696.SG	I14903.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	4	36.1	0	0.0	0	0.0	0	0.0	9.71	0	0.0	
+SB696.SG	I13870.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	1	10.14	0	0.0	0	0.0	0	0.0	10.14	0	0.0	
+SB696.SG	I14737.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	3	34.94	1	13.13	0	0.0	0	0.0	13.13	0	0.0	
+SB696.SG	I13861.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	1	9.32	0	0.0	0	0.0	0	0.0	9.32	0	0.0	
+SB696.SG	I14739.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	4	36.21	0	0.0	0	0.0	0	0.0	9.83	0	0.0	
+SB696.SG	I14852.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	2	20.15	0	0.0	0	0.0	0	0.0	11.78	0	0.0	
+SB696.SG	I14851.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB696.SG	ROQ4	Norwich_1190	Tarrega_1348	Norwich_1190_x_Tarrega_1348	1	11.21	0	0.0	0	0.0	0	0.0	11.21	0	0.0	
+SB696.SG	ROQ2	Norwich_1190	Tarrega_1348	Norwich_1190_x_Tarrega_1348	1	8.9	0	0.0	0	0.0	0	0.0	8.9	0	0.0	
+SB696.SG	ROQ3	Norwich_1190	Tarrega_1348	Norwich_1190_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB696.SG	ROQ13	Norwich_1190	Tarrega_1348	Norwich_1190_x_Tarrega_1348	1	8.32	0	0.0	0	0.0	0	0.0	8.32	0	0.0	
+SB696.SG	ROQ5	Norwich_1190	Tarrega_1348	Norwich_1190_x_Tarrega_1348	1	13.14	1	13.14	0	0.0	0	0.0	13.14	0	0.0	
+SB696.SG	ROQ1	Norwich_1190	Tarrega_1348	Norwich_1190_x_Tarrega_1348	2	20.51	0	0.0	0	0.0	0	0.0	11.69	0	0.0	
+SB696.SG	ROQ7	Norwich_1190	Tarrega_1348	Norwich_1190_x_Tarrega_1348	4	55.64	2	33.88	1	21.85	1	21.85	21.85	0	0.0	
+SB605.SG	I13862.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	1	8.59	0	0.0	0	0.0	0	0.0	8.59	0	0.0	
+SB605.SG	I14740.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	1	11.17	0	0.0	0	0.0	0	0.0	11.17	0	0.0	
+SB605.SG	I14847.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB605.SG	I14738.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB605.SG	I13866.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	1	10.57	0	0.0	0	0.0	0	0.0	10.57	0	0.0	
+SB605.SG	I14904.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB605.SG	I14897.AG.TW	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	3	37.15	2	28.27	0	0.0	0	0.0	14.86	0	0.0	
+SB605.SG	I13869.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB605.SG	I13868.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	1	11.6	0	0.0	0	0.0	0	0.0	11.6	0	0.0	
+SB605.SG	I14850.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	1	9.99	0	0.0	0	0.0	0	0.0	9.99	0	0.0	
+SB605.SG	I14853.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	2	18.84	0	0.0	0	0.0	0	0.0	10.21	0	0.0	
+SB605.SG	I13867.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	3	39.41	1	16.01	1	16.01	0	0.0	16.01	0	0.0	
+SB605.SG	I14852.AG.TW	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	3	37.28	2	28.09	0	0.0	0	0.0	15.09	0	0.0	
+SB605.SG	I13864.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	4	43.53	1	16.36	1	16.36	0	0.0	16.36	0	0.0	
+SB605.SG	I13865.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	5	48.07	0	0.0	0	0.0	0	0.0	10.79	0	0.0	
+SB605.SG	I14736.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	9	99.63	3	41.06	0	0.0	0	0.0	14.81	0	0.0	
+SB605.SG	I14741.AG.TW	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	3	39.13	2	28.79	0	0.0	0	0.0	14.69	0	0.0	
+SB605.SG	I13863.AG.TW	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	3	44.98	2	35.53	2	35.53	0	0.0	19.32	0	0.0	
+SB605.SG	I14903.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	3	33.14	1	13.11	0	0.0	0	0.0	13.11	0	0.0	
+SB605.SG	I13870.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	3	39.11	2	30.69	1	16.99	0	0.0	16.99	0	0.0	
+SB605.SG	I14737.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	2	19.07	0	0.0	0	0.0	0	0.0	10.79	0	0.0	
+SB605.SG	I13861.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	2	21.0	1	12.83	0	0.0	0	0.0	12.83	0	0.0	
+SB605.SG	I14739.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	3	31.57	1	12.84	0	0.0	0	0.0	12.84	0	0.0	
+SB605.SG	I14852.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	4	41.9	1	13.99	0	0.0	0	0.0	13.99	0	0.0	
+SB605.SG	I14851.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB605.SG	ROQ4	Norwich_1190	Tarrega_1348	Norwich_1190_x_Tarrega_1348	1	13.27	1	13.27	0	0.0	0	0.0	13.27	0	0.0	
+SB605.SG	ROQ2	Norwich_1190	Tarrega_1348	Norwich_1190_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB605.SG	ROQ3	Norwich_1190	Tarrega_1348	Norwich_1190_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB605.SG	ROQ13	Norwich_1190	Tarrega_1348	Norwich_1190_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB605.SG	ROQ5	Norwich_1190	Tarrega_1348	Norwich_1190_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB605.SG	ROQ1	Norwich_1190	Tarrega_1348	Norwich_1190_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB605.SG	ROQ7	Norwich_1190	Tarrega_1348	Norwich_1190_x_Tarrega_1348	4	34.88	0	0.0	0	0.0	0	0.0	9.62	0	0.0	
+SB676.SG	I13862.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB676.SG	I14740.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB676.SG	I14847.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	2	22.56	1	13.34	0	0.0	0	0.0	13.34	0	0.0	
+SB676.SG	I14738.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB676.SG	I13866.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB676.SG	I14904.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB676.SG	I14897.AG.TW	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB676.SG	I13869.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB676.SG	I13868.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB676.SG	I14850.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	1	9.48	0	0.0	0	0.0	0	0.0	9.48	0	0.0	
+SB676.SG	I14853.AG	Norwich_1190	Erfurt_EU	Erfurt_EU_x_Norwich_1190	6	74.64	2	36.29	2	36.29	0	0.0	19.72	0	0.0	
+SB676.SG	I13867.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	5	60.74	1	21.08	1	21.08	1	21.08	21.08	0	0.0	
+SB676.SG	I14852.AG.TW	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	8	90.09	2	32.1	1	17.71	0	0.0	17.71	0	0.0	
+SB676.SG	I13864.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	2	16.93	0	0.0	0	0.0	0	0.0	8.77	0	0.0	
+SB676.SG	I13865.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	1	9.47	0	0.0	0	0.0	0	0.0	9.47	0	0.0	
+SB676.SG	I14736.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	3	29.88	1	12.13	0	0.0	0	0.0	12.13	0	0.0	
+SB676.SG	I14741.AG.TW	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	2	32.01	2	32.01	1	17.3	0	0.0	17.3	0	0.0	
+SB676.SG	I13863.AG.TW	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	2	22.12	1	13.97	0	0.0	0	0.0	13.97	0	0.0	
+SB676.SG	I14903.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	4	48.96	2	27.03	0	0.0	0	0.0	13.9	0	0.0	
+SB676.SG	I13870.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	3	32.49	1	13.75	0	0.0	0	0.0	13.75	0	0.0	
+SB676.SG	I14737.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	2	18.37	0	0.0	0	0.0	0	0.0	10.2	0	0.0	
+SB676.SG	I13861.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	2	20.01	0	0.0	0	0.0	0	0.0	10.71	0	0.0	
+SB676.SG	I14739.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	1	10.3	0	0.0	0	0.0	0	0.0	10.3	0	0.0	
+SB676.SG	I14852.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	4	41.38	0	0.0	0	0.0	0	0.0	11.33	0	0.0	
+SB676.SG	I14851.AG	Norwich_1190	Erfurt_ME	Erfurt_ME_x_Norwich_1190	2	16.57	0	0.0	0	0.0	0	0.0	8.45	0	0.0	
+SB676.SG	ROQ4	Norwich_1190	Tarrega_1348	Norwich_1190_x_Tarrega_1348	3	29.93	0	0.0	0	0.0	0	0.0	11.81	0	0.0	
+SB676.SG	ROQ2	Norwich_1190	Tarrega_1348	Norwich_1190_x_Tarrega_1348	1	11.49	0	0.0	0	0.0	0	0.0	11.49	0	0.0	
+SB676.SG	ROQ3	Norwich_1190	Tarrega_1348	Norwich_1190_x_Tarrega_1348	2	23.81	1	12.27	0	0.0	0	0.0	12.27	0	0.0	
+SB676.SG	ROQ13	Norwich_1190	Tarrega_1348	Norwich_1190_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB676.SG	ROQ5	Norwich_1190	Tarrega_1348	Norwich_1190_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB676.SG	ROQ1	Norwich_1190	Tarrega_1348	Norwich_1190_x_Tarrega_1348	0	0.0	0	0.0	0	0.0	0	0.0	0.0	0	0.0	
+SB676.SG	ROQ7	Norwich_1190	Tarrega_1348	Norwich_1190_x_Tarrega_1348	7	89.29	4	59.43	1	18.72	0	0.0	18.72	0	0.0	

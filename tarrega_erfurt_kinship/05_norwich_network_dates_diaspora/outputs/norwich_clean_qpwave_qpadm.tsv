@@ -1,0 +1,57 @@
+tool	snp_mode	model	target	other_or_sources	dof	chisq	p_value	weights	ses
+qpWave	all	R16_deep	Norwich_clean	Norwich_AADR_raw	15	1103.93	6.90842188e-226		
+qpWave	all	R22_highres	Norwich_clean	Norwich_AADR_raw	21	1375.99	1.30929249e-278		
+qpWave	tv	R16_deep	Norwich_clean	Norwich_AADR_raw	15	47.64	2.90955395e-05		
+qpWave	tv	R22_highres	Norwich_clean	Norwich_AADR_raw	21	87.93	3.66184174e-10		
+qpWave	all	R16_deep	Norwich_clean	Tarrega_Iberian	15	18.38	0.243284833		
+qpWave	all	R22_highres	Norwich_clean	Tarrega_Iberian	21	23.61	0.312448444		
+qpWave	tv	R16_deep	Norwich_clean	Tarrega_Iberian	15	15.68	0.403766114		
+qpWave	tv	R22_highres	Norwich_clean	Tarrega_Iberian	21	23.32	0.327400359		
+qpWave	all	R16_deep	Norwich_clean	Tarrega_West	15	6.73	0.964632791		
+qpWave	all	R22_highres	Norwich_clean	Tarrega_West	21	11.93	0.94149876		
+qpWave	tv	R16_deep	Norwich_clean	Tarrega_West	15	14.69	0.474111472		
+qpWave	tv	R22_highres	Norwich_clean	Tarrega_West	21	17.97	0.651154545		
+qpWave	all	R16_deep	Norwich_clean	Erfurt_I14852	15	18.53	0.235611299		
+qpWave	all	R22_highres	Norwich_clean	Erfurt_I14852	21	24.62	0.264011825		
+qpWave	tv	R16_deep	Norwich_clean	Erfurt_I14852	15	20.4	0.157168309		
+qpWave	tv	R22_highres	Norwich_clean	Erfurt_I14852	21	26.18	0.199509915		
+qpWave	all	R16_deep	Norwich_clean	Erfurt_ME_core	15	21.68	0.116582991		
+qpWave	all	R22_highres	Norwich_clean	Erfurt_ME_core	21	26.56	0.185781552		
+qpWave	tv	R16_deep	Norwich_clean	Erfurt_ME_core	15	36.18	0.00166338896		
+qpWave	tv	R22_highres	Norwich_clean	Erfurt_ME_core	21	42.0	0.00421044174		
+qpWave	all	R16_deep	Norwich_clean	Erfurt_EU	15	130.37	1.79887586e-20		
+qpWave	all	R22_highres	Norwich_clean	Erfurt_EU	21	172.27	9.36047076e-26		
+qpWave	tv	R16_deep	Norwich_clean	Erfurt_EU	15	69.44	5.62078319e-09		
+qpWave	tv	R22_highres	Norwich_clean	Erfurt_EU	21	95.57	1.73721567e-11		
+qpAdm	all	3way_LevIbeGua	Norwich_clean	Lebanon_Roman,Spain_LateAntiquity,Canary_Guanche	13	8.84	0.784873	0.659,0.315,0.026	0.039,0.033,0.019
+qpAdm	all	3way_LevItaGua	Norwich_clean	Lebanon_Roman,Italy_Medieval,Canary_Guanche	13	6.14	0.940894	0.320,0.613,0.066	0.070,0.062,0.018
+qpAdm	all	3way_LevFrIGua	Norwich_clean	Lebanon_Roman,France_IA_GrandEst,Canary_Guanche	13	13.62	0.401007	0.705,0.252,0.043	0.036,0.027,0.019
+qpAdm	all	3way_LevFrSGua	Norwich_clean	Lebanon_Roman,France_South_IA,Canary_Guanche	13	10.11	0.685334	0.649,0.296,0.055	0.042,0.032,0.019
+qpAdm	all	3way_LevNItaGua	Norwich_clean	Lebanon_Roman,Italy_North_EarlyMed,Canary_Guanche	13	19.06	0.121302	0.716,0.234,0.051	0.037,0.027,0.020
+qpAdm	all	4way_LevIbeGuaSla	Norwich_clean	Lebanon_Roman,Spain_LateAntiquity,Canary_Guanche,Poland_EarlySlav	12	13.64	0.32416	0.643,0.360,0.029,-0.033	0.042,0.097,0.020,0.070
+qpAdm	all	2way_LevFrI	Norwich_clean	Lebanon_Roman,France_IA_GrandEst	14	17.1	0.251058	0.756,0.244	0.028,0.028
+qpAdm	all	2way_LevIta	Norwich_clean	Lebanon_Roman,Italy_Medieval	14	17.25	0.243347	0.439,0.561	0.062,0.062
+qpAdm	tv	3way_LevIbeGua	Norwich_clean	Lebanon_Roman,Spain_LateAntiquity,Canary_Guanche	13	12.78	0.464993	0.683,0.287,0.030	0.058,0.051,0.027
+qpAdm	tv	3way_LevItaGua	Norwich_clean	Lebanon_Roman,Italy_Medieval,Canary_Guanche	13	11.17	0.596911	0.310,0.622,0.067	0.124,0.114,0.026
+qpAdm	tv	3way_LevFrIGua	Norwich_clean	Lebanon_Roman,France_IA_GrandEst,Canary_Guanche	13	13.96	0.376685	0.716,0.242,0.042	0.055,0.044,0.028
+qpAdm	tv	3way_LevFrSGua	Norwich_clean	Lebanon_Roman,France_South_IA,Canary_Guanche	13	9.46	0.73772	0.656,0.291,0.052	0.062,0.051,0.028
+qpAdm	tv	3way_LevNItaGua	Norwich_clean	Lebanon_Roman,Italy_North_EarlyMed,Canary_Guanche	13	15.8	0.260208	0.743,0.210,0.047	0.052,0.040,0.028
+qpAdm	tv	4way_LevIbeGuaSla	Norwich_clean	Lebanon_Roman,Spain_LateAntiquity,Canary_Guanche,Poland_EarlySlav	12	15.97	0.192385	0.679,0.273,0.035,0.013	0.065,0.160,0.029,0.114
+qpAdm	tv	2way_LevFrI	Norwich_clean	Lebanon_Roman,France_IA_GrandEst	14	15.57	0.34033	0.762,0.238	0.046,0.046
+qpAdm	tv	2way_LevIta	Norwich_clean	Lebanon_Roman,Italy_Medieval	14	16.64	0.275888	0.435,0.565	0.114,0.114
+qpAdm	all	3way_LevIbeGua	Norwich_AADR_raw	Lebanon_Roman,Spain_LateAntiquity,Canary_Guanche	13	488.45	0.0	-0.038,0.524,0.514	0.105,0.058,0.060
+qpAdm	all	3way_LevItaGua	Norwich_AADR_raw	Lebanon_Roman,Italy_Medieval,Canary_Guanche	13	291.48	0.0	-2.742,2.886,0.856	1.419,1.234,0.196
+qpAdm	all	3way_LevFrIGua	Norwich_AADR_raw	Lebanon_Roman,France_IA_GrandEst,Canary_Guanche	13	392.37	0.0	-0.026,0.501,0.525	0.073,0.040,0.046
+qpAdm	all	3way_LevFrSGua	Norwich_AADR_raw	Lebanon_Roman,France_South_IA,Canary_Guanche	13	418.14	0.0	-0.234,0.636,0.598	0.125,0.076,0.062
+qpAdm	all	3way_LevNItaGua	Norwich_AADR_raw	Lebanon_Roman,Italy_North_EarlyMed,Canary_Guanche	13	356.46	0.0	-0.085,0.514,0.570	0.083,0.045,0.049
+qpAdm	all	4way_LevIbeGuaSla	Norwich_AADR_raw	Lebanon_Roman,Spain_LateAntiquity,Canary_Guanche,Poland_EarlySlav	12	231.6	0.0	0.713,-1.874,0.512,1.650	0.195,0.545,0.043,0.365
+qpAdm	all	2way_LevFrI	Norwich_AADR_raw	Lebanon_Roman,France_IA_GrandEst	14	853.0	0.0	0.770,0.230	0.052,0.052
+qpAdm	all	2way_LevIta	Norwich_AADR_raw	Lebanon_Roman,Italy_Medieval	14	428.47	0.0	10.455,-9.455	155.769,155.769
+qpAdm	tv	3way_LevIbeGua	Norwich_AADR_raw	Lebanon_Roman,Spain_LateAntiquity,Canary_Guanche	13	33.21	0.00158327	0.539,0.376,0.085	0.064,0.053,0.027
+qpAdm	tv	3way_LevItaGua	Norwich_AADR_raw	Lebanon_Roman,Italy_Medieval,Canary_Guanche	13	36.13	0.000567014	0.054,0.808,0.138	0.193,0.172,0.031
+qpAdm	tv	3way_LevFrIGua	Norwich_AADR_raw	Lebanon_Roman,France_IA_GrandEst,Canary_Guanche	13	27.49	0.0106576	0.549,0.348,0.103	0.059,0.047,0.028
+qpAdm	tv	3way_LevFrSGua	Norwich_AADR_raw	Lebanon_Roman,France_South_IA,Canary_Guanche	13	27.49	0.0106415	0.490,0.390,0.119	0.072,0.058,0.029
+qpAdm	tv	3way_LevNItaGua	Norwich_AADR_raw	Lebanon_Roman,Italy_North_EarlyMed,Canary_Guanche	13	28.8	0.00698139	0.586,0.305,0.110	0.056,0.042,0.028
+qpAdm	tv	4way_LevIbeGuaSla	Norwich_AADR_raw	Lebanon_Roman,Spain_LateAntiquity,Canary_Guanche,Poland_EarlySlav	12	26.43	0.00933063	0.601,0.021,0.105,0.273	0.071,0.167,0.029,0.119
+qpAdm	tv	2way_LevFrI	Norwich_AADR_raw	Lebanon_Roman,France_IA_GrandEst	14	40.73	0.000196065	0.677,0.323	0.048,0.048
+qpAdm	tv	2way_LevIta	Norwich_AADR_raw	Lebanon_Roman,Italy_Medieval	14	61.65	6.00831e-08	0.415,0.585	0.150,0.150

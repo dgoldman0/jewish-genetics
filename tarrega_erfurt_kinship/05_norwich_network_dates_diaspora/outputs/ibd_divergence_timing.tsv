@@ -1,0 +1,16 @@
+stratum_A	stratum_B	n_segs_ge8	mean_len_cm	median_len_cm	frac_ge12	frac_ge16	frac_ge20	t_coal_gen_before_older	t_ci_lo_gen	t_ci_hi_gen	ref_site_ce	est_coal_year_ce
+Tarrega_Iberian	Erfurt_ME_core	17	11.02	9.81	0.294	0.118	0.0	16.6	11.1	30.9	1350	886.0
+Tarrega_Iberian	Erfurt_EU	10	8.81	8.76	0.0	0.0	0.0	61.6	42.4	100.0	1350	-374.0
+Tarrega_Iberian	Norwich_1190	5	10.51	11.49	0.2	0.0	0.0	17.1	10.3	43.5	1190	710.0
+Tarrega_West	Erfurt_ME_core	59	10.84	9.68	0.271	0.085	0.017	17.6	13.5	24.4	1350	856.0
+Tarrega_West	Erfurt_EU	20	11.21	9.33	0.35	0.2	0.0	15.6	10.6	27.2	1350	913.0
+Tarrega_West	Norwich_1190	21	11.78	11.36	0.381	0.095	0.048	10.4	6.5	17.9	1190	898.0
+Erfurt_I14852	Erfurt_ME_core	22	9.55	9.28	0.091	0.0	0.0	32.3	23.5	49.9	1350	446.0
+Erfurt_I14852	Erfurt_EU	9	10.33	10.47	0.0	0.0	0.0	21.4	17.1	28.9	1350	750.0
+Erfurt_I14852	Norwich_1190	15	11.6	10.78	0.4	0.067	0.0	11.1	7.1	18.9	1190	880.0
+Erfurt_ME_core	Erfurt_ME_core	356	12.19	10.89	0.374	0.143	0.067	11.9	10.8	13.5	1350	1016.0
+Erfurt_ME_core	Erfurt_EU	107	10.52	9.47	0.243	0.065	0.009	19.8	16.4	24.6	1350	795.0
+Erfurt_ME_core	Norwich_1190	100	11.24	10.29	0.31	0.1	0.03	12.6	10.1	16.0	1190	837.0
+Erfurt_EU	Erfurt_EU	179	12.46	10.72	0.313	0.14	0.073	11.2	9.3	13.7	1350	1036.0
+Erfurt_EU	Norwich_1190	30	11.14	10.1	0.233	0.1	0.0	13.1	8.9	20.3	1190	823.0
+Norwich_1190	Norwich_1190	56	14.33	12.33	0.518	0.214	0.125	7.9	6.1	10.7	1190	969.0
