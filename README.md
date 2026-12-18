@@ -4,7 +4,8 @@ Standalone public ancient-DNA and population-genetics research repository invest
 
 ## Active Study Tracks
 
-- **[`tarrega_erfurt_kinship/`](tarrega_erfurt_kinship/README.md):** Follow-up and comparative investigations anchored by the apparent paternal-line second-degree relative pair linking 1348 CE Tàrrega (`ROQ7`) and 14th-century Erfurt (`I14852`), including within-cohort standing, `hapROH` founder-bottleneck analysis, diploid imputation / `ancIBD` confirmation, and internal Tàrrega substructure. See [`tarrega_erfurt_kinship/PLAN.md`](tarrega_erfurt_kinship/PLAN.md) for the full pre-registered research plan.
+- **[`tarrega_erfurt_kinship/`](tarrega_erfurt_kinship/README.md):** Six completed and verified studies anchored by the apparent paternal-line second-degree relative pair linking 1348 CE Tàrrega (`ROQ7`) and 14th-century Erfurt (`I14852`), covering within-cohort standing, `hapROH` founder-bottleneck analysis, diploid imputation and `ancIBD` confirmation, four-way medieval Jewish stratification, 1190 CE Norwich network and multi-epoch chronology, and archival/bioarchaeological cross-checks. See [`tarrega_erfurt_kinship/PLAN.md`](tarrega_erfurt_kinship/PLAN.md).
+- **[`medieval_tsarfat/`](medieval_tsarfat/README.md):** Standalone track reconstructing and characterizing the integrated paleogenomic profile of medieval ***Tsarfat*** (northern-French and Anglo-Norman) Jewry from its dispersed archaeological edges (`Norwich_1190`, `Tarrega_West`, and `Erfurt_I14852`), contrasted systematically against ***Ashkenaz*** (`Erfurt_ME_core`), ***Knaan*** (`Erfurt_EU`), ***Sepharad*** (`Tarrega_Iberian`), and living Jewish diaspora populations. See [`medieval_tsarfat/PLAN.md`](medieval_tsarfat/PLAN.md).
 
 ## Repository Conventions
 

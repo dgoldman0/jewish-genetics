@@ -1,0 +1,77 @@
+ascertainment	snp_mode	group	n_ind	n_snps_ascertained	n_snps_called	mean_base_af	mean_aj_heldout_af	mean_group_af	drift_capture_pct	drift_capture_se_pct
+delta_ge_0.15	all	AJ272_heldout	136	2256	2256	0.44	0.5452	0.5452	100.0	0.0
+delta_ge_0.15	all	Tsarfat_5	5	2256	2221	0.4407	0.546	0.4919	48.69	6.79
+delta_ge_0.15	all	Tsarfat_4_ROQ	4	2256	2153	0.4406	0.5459	0.4888	45.8	7.49
+delta_ge_0.15	all	Tsarfat_4_I14852	4	2256	2216	0.4404	0.5457	0.4905	47.52	7.17
+delta_ge_0.15	all	Erfurt_I14852	1	2256	1416	0.4374	0.5433	0.5071	65.8	11.82
+delta_ge_0.15	all	Ashkenaz_ErfME	12	2256	2123	0.4389	0.5445	0.5566	111.4	5.73
+delta_ge_0.15	all	Knaan_ErfEU	11	2256	2125	0.439	0.5442	0.4991	57.2	5.02
+delta_ge_0.15	all	Sepharad_TarIbe	3	2256	2174	0.4412	0.5464	0.4841	40.82	7.33
+delta_ge_0.15	all	TSI_heldout_ctrl	31	2256	2256	0.44	0.5452	0.4459	5.59	0.65
+delta_ge_0.15	all	CEU_ctrl	44	2256	2256	0.44	0.5452	0.4457	5.38	1.52
+delta_ge_0.15	all	DIFF:Ashkenaz_ErfME_minus_Tsarfat_4_ROQ	0	2256	2024				66.07	9.5
+delta_ge_0.15	all	DIFF:Ashkenaz_ErfME_minus_Tsarfat_5	0	2256	2090				63.41	8.98
+delta_ge_0.15	all	DIFF:Tsarfat_4_ROQ_minus_Sepharad_TarIbe	0	2256	2099				6.29	10.66
+delta_ge_0.15	all	DIFF:Tsarfat_5_minus_Sepharad_TarIbe	0	2256	2149				7.27	10.06
+delta_ge_0.15	all	DIFF:Ashkenaz_ErfME_minus_Sepharad_TarIbe	0	2256	2043				72.04	9.19
+delta_ge_0.15	all	DIFF:Ashkenaz_ErfME_minus_Knaan_ErfEU	0	2256	2048				54.23	7.57
+delta_ge_0.15	all	DIFF:Tsarfat_5_minus_Knaan_ErfEU	0	2256	2094				-6.69	8.67
+delta_ge_0.15	tv	AJ272_heldout	136	348	348	0.4385	0.5422	0.5422	100.0	0.0
+delta_ge_0.15	tv	Norwich_1190	3	348	341	0.4372	0.5402	0.5147	75.23	20.08
+delta_ge_0.15	tv	Tsarfat_5	5	348	343	0.4389	0.5425	0.4922	51.49	16.3
+delta_ge_0.15	tv	Tsarfat_4_ROQ	4	348	335	0.4382	0.5415	0.4888	49.03	17.98
+delta_ge_0.15	tv	Tsarfat_4_I14852	4	348	343	0.4389	0.5425	0.4956	54.78	16.75
+delta_ge_0.15	tv	Erfurt_I14852	1	348	220	0.4433	0.5456	0.5091	64.29	29.15
+delta_ge_0.15	tv	Ashkenaz_ErfME	12	348	327	0.4405	0.5439	0.5628	118.23	14.29
+delta_ge_0.15	tv	Knaan_ErfEU	11	348	324	0.4394	0.5432	0.4999	58.27	12.49
+delta_ge_0.15	tv	Sepharad_TarIbe	3	348	336	0.4429	0.5464	0.506	60.95	17.53
+delta_ge_0.15	tv	TSI_heldout_ctrl	31	348	348	0.4385	0.5422	0.4448	6.02	1.46
+delta_ge_0.15	tv	CEU_ctrl	44	348	348	0.4385	0.5422	0.4474	8.6	3.55
+delta_ge_0.15	tv	DIFF:Ashkenaz_ErfME_minus_Tsarfat_4_ROQ	0	348	315				67.47	23.01
+delta_ge_0.15	tv	DIFF:Ashkenaz_ErfME_minus_Tsarfat_5	0	348	323				68.12	21.46
+delta_ge_0.15	tv	DIFF:Tsarfat_4_ROQ_minus_Sepharad_TarIbe	0	348	324				-12.2	25.03
+delta_ge_0.15	tv	DIFF:Tsarfat_5_minus_Sepharad_TarIbe	0	348	331				-16.06	24.33
+delta_ge_0.15	tv	DIFF:Ashkenaz_ErfME_minus_Sepharad_TarIbe	0	348	315				56.28	22.48
+delta_ge_0.15	tv	DIFF:Ashkenaz_ErfME_minus_Knaan_ErfEU	0	348	312				60.68	18.35
+delta_ge_0.15	tv	DIFF:Tsarfat_5_minus_Knaan_ErfEU	0	348	319				-10.28	22.24
+delta_ge_0.15	tv	DIFF:Norwich_1190_minus_Tsarfat_4_ROQ	0	348	328				19.83	26.79
+delta_ge_0.15	tv	DIFF:Norwich_1190_minus_Ashkenaz_ErfME	0	348	320				-49.0	27.12
+delta_ge_0.15	tv	DIFF:Norwich_1190_minus_Sepharad_TarIbe	0	348	329				18.24	26.57
+delta_ge_0.20	all	AJ272_heldout	136	277	277	0.4156	0.5537	0.5537	100.0	0.0
+delta_ge_0.20	all	Tsarfat_5	5	277	273	0.4157	0.554	0.4888	52.89	14.57
+delta_ge_0.20	all	Tsarfat_4_ROQ	4	277	268	0.4151	0.5531	0.4953	58.14	16.18
+delta_ge_0.20	all	Tsarfat_4_I14852	4	277	273	0.4157	0.554	0.4853	50.38	15.36
+delta_ge_0.20	all	Erfurt_I14852	1	277	166	0.4138	0.5481	0.488	55.23	27.48
+delta_ge_0.20	all	Ashkenaz_ErfME	12	277	260	0.4146	0.5526	0.5401	90.96	13.09
+delta_ge_0.20	all	Knaan_ErfEU	11	277	254	0.4142	0.5517	0.4958	59.31	11.27
+delta_ge_0.20	all	Sepharad_TarIbe	3	277	265	0.4155	0.5533	0.5031	63.61	15.55
+delta_ge_0.20	all	TSI_heldout_ctrl	31	277	277	0.4156	0.5537	0.4198	3.07	1.35
+delta_ge_0.20	all	CEU_ctrl	44	277	277	0.4156	0.5537	0.4339	13.27	3.14
+delta_ge_0.20	all	DIFF:Ashkenaz_ErfME_minus_Tsarfat_4_ROQ	0	277	251				26.29	22.14
+delta_ge_0.20	all	DIFF:Ashkenaz_ErfME_minus_Tsarfat_5	0	277	256				30.07	20.54
+delta_ge_0.20	all	DIFF:Tsarfat_4_ROQ_minus_Sepharad_TarIbe	0	277	262				-8.52	23.12
+delta_ge_0.20	all	DIFF:Tsarfat_5_minus_Sepharad_TarIbe	0	277	263				-10.71	21.56
+delta_ge_0.20	all	DIFF:Ashkenaz_ErfME_minus_Sepharad_TarIbe	0	277	248				37.21	19.36
+delta_ge_0.20	all	DIFF:Ashkenaz_ErfME_minus_Knaan_ErfEU	0	277	248				36.69	15.23
+delta_ge_0.20	all	DIFF:Tsarfat_5_minus_Knaan_ErfEU	0	277	250				3.12	18.67
+delta_ge_0.20	tv	AJ272_heldout	136	54	54	0.432	0.5761	0.5761	100.0	0.0
+delta_ge_0.20	tv	Norwich_1190	3	54	53	0.4343	0.5771	0.5692	94.45	37.89
+delta_ge_0.20	tv	Tsarfat_5	5	54	54	0.432	0.5761	0.5031	49.32	32.94
+delta_ge_0.20	tv	Tsarfat_4_ROQ	4	54	54	0.432	0.5761	0.534	70.74	35.77
+delta_ge_0.20	tv	Tsarfat_4_I14852	4	54	54	0.432	0.5761	0.5123	55.74	33.6
+delta_ge_0.20	tv	Erfurt_I14852	1	54	32	0.4446	0.5843	0.4688		
+delta_ge_0.20	tv	Ashkenaz_ErfME	12	54	48	0.4445	0.5875	0.5484		
+delta_ge_0.20	tv	Knaan_ErfEU	11	54	45	0.4428	0.5851	0.5607		
+delta_ge_0.20	tv	Sepharad_TarIbe	3	54	53	0.4337	0.5771	0.5975	114.24	29.54
+delta_ge_0.20	tv	TSI_heldout_ctrl	31	54	54	0.432	0.5761	0.4352	2.19	2.36
+delta_ge_0.20	tv	CEU_ctrl	44	54	54	0.432	0.5761	0.4581	18.11	6.88
+delta_ge_0.20	tv	DIFF:Ashkenaz_ErfME_minus_Tsarfat_4_ROQ	0	54	48					
+delta_ge_0.20	tv	DIFF:Ashkenaz_ErfME_minus_Tsarfat_5	0	54	48					
+delta_ge_0.20	tv	DIFF:Tsarfat_4_ROQ_minus_Sepharad_TarIbe	0	54	53				-50.45	54.89
+delta_ge_0.20	tv	DIFF:Tsarfat_5_minus_Sepharad_TarIbe	0	54	53				-65.8	52.93
+delta_ge_0.20	tv	DIFF:Ashkenaz_ErfME_minus_Sepharad_TarIbe	0	54	47					
+delta_ge_0.20	tv	DIFF:Ashkenaz_ErfME_minus_Knaan_ErfEU	0	54	43					
+delta_ge_0.20	tv	DIFF:Tsarfat_5_minus_Knaan_ErfEU	0	54	45					
+delta_ge_0.20	tv	DIFF:Norwich_1190_minus_Tsarfat_4_ROQ	0	54	53				24.23	52.4
+delta_ge_0.20	tv	DIFF:Norwich_1190_minus_Ashkenaz_ErfME	0	54	47					
+delta_ge_0.20	tv	DIFF:Norwich_1190_minus_Sepharad_TarIbe	0	54	52				-15.8	46.72

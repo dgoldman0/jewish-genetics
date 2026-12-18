@@ -1,0 +1,33 @@
+metric_type	snp_mode	pop1	pop2	n_chrX_alleles_max	n_males_females	val_chrX	se_chrX	n_snps_chrX	val_autosome	se_autosome	n_snps_autosome	ratio_or_Q	se_ratio_or_Q	z_vs_neutral	female_obs_het_X_over_A
+within_sphere_diversity_rel1000G	all	Tsarfat_5		7	3M/2F	0.317545	0.007042	163905	0.30215	0.00088	283992	0.9947	0.0222	-0.24	0.8775
+within_sphere_diversity_rel1000G	all	Tsarfat_4_ROQ		5	3M/1F	0.325141	0.009867	160344	0.300992	0.000989	277780	1.0201	0.0311	0.64	0.9557
+within_sphere_diversity_rel1000G	all	Tsarfat_4_I14852		6	2M/2F	0.306887	0.007441	161230	0.305209	0.000908	282227	0.9525	0.0233	-2.04	0.8782
+within_sphere_diversity_rel1000G	all	Ashkenaz_ErfME		21	3M/9F	0.297431	0.006724	164900	0.300914	0.000694	286013	0.9363	0.0213	-2.99	0.9145
+within_sphere_diversity_rel1000G	all	Knaan_ErfEU		16	6M/5F	0.316815	0.005083	164906	0.3084	0.000711	286024	0.9731	0.0158	-1.7	0.9564
+within_sphere_diversity_rel1000G	all	Sepharad_TarIbe		5	1M/2F	0.292549	0.011128	162851	0.310229	0.001116	281164	0.8924	0.0341	-3.16	0.9019
+within_sphere_diversity_rel1000G	tv	Tsarfat_5		7	3M/2F	0.315849	0.00732	54651	0.303202	0.001073	91331	0.9894	0.0232	-0.46	0.8731
+within_sphere_diversity_rel1000G	tv	Tsarfat_4_ROQ		5	3M/1F	0.324436	0.01008	53580	0.302688	0.001194	89446	1.0157	0.0318	0.49	0.9513
+within_sphere_diversity_rel1000G	tv	Tsarfat_4_I14852		6	2M/2F	0.30458	0.007751	53759	0.305979	0.001109	90735	0.9462	0.0243	-2.21	0.8738
+within_sphere_diversity_rel1000G	tv	Ashkenaz_ErfME		21	3M/9F	0.295767	0.007038	54978	0.302164	0.000837	91933	0.9304	0.0223	-3.12	0.9086
+within_sphere_diversity_rel1000G	tv	Knaan_ErfEU		16	6M/5F	0.315686	0.005298	54981	0.308953	0.000882	91937	0.9713	0.0165	-1.74	0.9545
+within_sphere_diversity_rel1000G	tv	Sepharad_TarIbe		5	1M/2F	0.289817	0.011504	54312	0.31072	0.001332	90389	0.8858	0.0354	-3.23	0.8926
+pairwise_fst_Q	all	Tsarfat_4_ROQ	Ashkenaz_ErfME	5	4vs12	-0.00604	0.005508	160338	0.007316	0.001	277770				
+pairwise_fst_Q	all	Tsarfat_4_I14852	Ashkenaz_ErfME	6	4vs12	0.003644	0.006419	161224	0.007866	0.000895	282216	2.168	3.8415	0.37	
+pairwise_fst_Q	all	Tsarfat_5	Ashkenaz_ErfME	7	5vs12	-0.000203	0.00555	163899	0.010847	0.000874	283981				
+pairwise_fst_Q	all	Tsarfat_4_ROQ	Knaan_ErfEU	5	4vs11	-0.00563	0.006608	160344	0.010908	0.001019	277780				
+pairwise_fst_Q	all	Tsarfat_5	Knaan_ErfEU	7	5vs11	0.003157	0.005772	163905	0.01434	0.000869	283992	4.5948	8.433	0.46	
+pairwise_fst_Q	all	Tsarfat_4_ROQ	Sepharad_TarIbe	5	4vs3	0.013285	0.010935	158680	0.006174	0.001497	273984	0.4614	0.401	-0.72	
+pairwise_fst_Q	all	Tsarfat_5	Sepharad_TarIbe	7	5vs3	0.01645	0.01156	161960	0.009291	0.001413	279468	0.5607	0.4098	-0.46	
+pairwise_fst_Q	all	Ashkenaz_ErfME	Knaan_ErfEU	21	12vs11	0.030692	0.006743	164900	0.015137	0.000581	286013	0.4853	0.1117	-2.37	
+pairwise_fst_Q	all	Ashkenaz_ErfME	Sepharad_TarIbe	21	12vs3	0.024416	0.008268	162845	0.013747	0.001221	281154	0.5568	0.1998	-0.97	
+pairwise_fst_Q	all	Knaan_ErfEU	Sepharad_TarIbe	16	11vs3	0.027554	0.010684	162851	0.014389	0.001232	281164	0.5151	0.2103	-1.12	
+pairwise_fst_Q	tv	Tsarfat_4_ROQ	Ashkenaz_ErfME	5	4vs12	-0.006231	0.005783	53577	0.007105	0.001111	89442				
+pairwise_fst_Q	tv	Tsarfat_4_I14852	Ashkenaz_ErfME	6	4vs12	0.003404	0.006684	53756	0.007983	0.001035	90731	2.3557	4.6512	0.35	
+pairwise_fst_Q	tv	Tsarfat_5	Ashkenaz_ErfME	7	5vs12	-0.00035	0.005838	54648	0.010835	0.000975	91327				
+pairwise_fst_Q	tv	Tsarfat_4_ROQ	Knaan_ErfEU	5	4vs11	-0.006042	0.006717	53580	0.010576	0.001133	89446				
+pairwise_fst_Q	tv	Tsarfat_5	Knaan_ErfEU	7	5vs11	0.003182	0.005739	54651	0.013998	0.00096	91331	4.448	8.0551	0.46	
+pairwise_fst_Q	tv	Tsarfat_4_ROQ	Sepharad_TarIbe	5	4vs3	0.013785	0.011372	53026	0.007439	0.001708	88196	0.5362	0.4654	-0.46	
+pairwise_fst_Q	tv	Tsarfat_5	Sepharad_TarIbe	7	5vs3	0.017707	0.012023	54021	0.010291	0.00159	89881	0.5768	0.4088	-0.42	
+pairwise_fst_Q	tv	Ashkenaz_ErfME	Knaan_ErfEU	21	12vs11	0.030551	0.006982	54978	0.015261	0.000647	91933	0.4917	0.1179	-2.19	
+pairwise_fst_Q	tv	Ashkenaz_ErfME	Sepharad_TarIbe	21	12vs3	0.026154	0.008856	54309	0.013667	0.001351	90386	0.5159	0.1868	-1.25	
+pairwise_fst_Q	tv	Knaan_ErfEU	Sepharad_TarIbe	16	11vs3	0.028589	0.010953	54312	0.014459	0.001424	90389	0.4984	0.2029	-1.24	

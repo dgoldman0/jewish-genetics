@@ -1,0 +1,183 @@
+category	model_name	snp_mode	target	sources	n_sources	n_right	dof	chisq	p_value	feasible	near_feasible	weights	ses	src1	w1	se1	src2	w2	se2	src3	w3	se3	src4	w4	se4
+modern_4sphere	1way_Ashkenaz_ErfME	all	Balkan_Sephardic	Ashkenaz_ErfME	1	12				True	True	0.0000	0.0000	Ashkenaz_ErfME	0.0	0.0									
+modern_4sphere	1way_Knaan_ErfEU	all	Balkan_Sephardic	Knaan_ErfEU	1	12				True	True	0.0000	0.0000	Knaan_ErfEU	0.0	0.0									
+modern_4sphere	1way_Sepharad_TarIbe	all	Balkan_Sephardic	Sepharad_TarIbe	1	12				True	True	0.0000	0.0000	Sepharad_TarIbe	0.0	0.0									
+modern_4sphere	1way_Tsarfat4_I14852	all	Balkan_Sephardic	Tsarfat_4_I14852	1	12				True	True	0.0000	0.0000	Tsarfat_4_I14852	0.0	0.0									
+modern_4sphere	1way_Tsarfat4_ROQ	all	Balkan_Sephardic	Tsarfat_4_ROQ	1	12				True	True	0.0000	0.0000	Tsarfat_4_ROQ	0.0	0.0									
+modern_4sphere	2way_Ashkenaz_Knaan	all	Balkan_Sephardic	Ashkenaz_ErfME,Knaan_ErfEU	2	12	10.0	19.017	0.0400478	False	False	1.0890,-0.0890	0.1060,0.1060	Ashkenaz_ErfME	1.089	0.106	Knaan_ErfEU	-0.089	0.106						
+modern_4sphere	2way_Sepharad_Knaan	all	Balkan_Sephardic	Sepharad_TarIbe,Knaan_ErfEU	2	12	10.0	10.055	0.43572	True	True	0.9710,0.0290	0.1030,0.1030	Sepharad_TarIbe	0.971	0.103	Knaan_ErfEU	0.029	0.103						
+modern_4sphere	2way_Sepharad_Moroccans	all	Balkan_Sephardic	Sepharad_TarIbe,Moroccans	2	12	10.0	11.729	0.303595	False	True	1.0210,-0.0210	0.0190,0.0190	Sepharad_TarIbe	1.021	0.019	Moroccans	-0.021	0.019						
+modern_4sphere	2way_Tsarfat4I14852_Knaan	all	Balkan_Sephardic	Tsarfat_4_I14852,Knaan_ErfEU	2	12	10.0	20.483	0.0249979	False	False	1.2240,-0.2240	0.1770,0.1770	Tsarfat_4_I14852	1.224	0.177	Knaan_ErfEU	-0.224	0.177						
+modern_4sphere	2way_Tsarfat4ROQ_Ashkenaz	all	Balkan_Sephardic	Tsarfat_4_ROQ,Ashkenaz_ErfME	2	12	10.0	5.607	0.84712	False	False	-9.0950,10.0950	399.7220,399.7220	Tsarfat_4_ROQ	-9.095	399.722	Ashkenaz_ErfME	10.095	399.722						
+modern_4sphere	2way_Tsarfat4ROQ_Knaan	all	Balkan_Sephardic	Tsarfat_4_ROQ,Knaan_ErfEU	2	12	10.0	13.374	0.203496	False	False	1.2000,-0.2000	0.1800,0.1800	Tsarfat_4_ROQ	1.2	0.18	Knaan_ErfEU	-0.2	0.18						
+modern_4sphere	2way_Tsarfat4ROQ_Sepharad	all	Balkan_Sephardic	Tsarfat_4_ROQ,Sepharad_TarIbe	2	12	10.0	7.823	0.646104	False	False	-1.2130,2.2130	246.5630,246.5630	Tsarfat_4_ROQ	-1.213	246.563	Sepharad_TarIbe	2.213	246.563						
+modern_4sphere	3way_Tsarfat4ROQ_Ashkenaz_Knaan	all	Balkan_Sephardic	Tsarfat_4_ROQ,Ashkenaz_ErfME,Knaan_ErfEU	3	12	9.0	5.083	0.827044	False	False	-8.8600,9.1270,0.7330	48.7400,46.8630,4.5530	Tsarfat_4_ROQ	-8.86	48.74	Ashkenaz_ErfME	9.127	46.863	Knaan_ErfEU	0.733	4.553			
+modern_4sphere	1way_Ashkenaz_ErfME	tv	Balkan_Sephardic	Ashkenaz_ErfME	1	12				True	True	0.0000	0.0000	Ashkenaz_ErfME	0.0	0.0									
+modern_4sphere	1way_Knaan_ErfEU	tv	Balkan_Sephardic	Knaan_ErfEU	1	12				True	True	0.0000	0.0000	Knaan_ErfEU	0.0	0.0									
+modern_4sphere	1way_Sepharad_TarIbe	tv	Balkan_Sephardic	Sepharad_TarIbe	1	12				True	True	0.0000	0.0000	Sepharad_TarIbe	0.0	0.0									
+modern_4sphere	1way_Tsarfat4_I14852	tv	Balkan_Sephardic	Tsarfat_4_I14852	1	12				True	True	0.0000	0.0000	Tsarfat_4_I14852	0.0	0.0									
+modern_4sphere	1way_Tsarfat4_ROQ	tv	Balkan_Sephardic	Tsarfat_4_ROQ	1	12				True	True	0.0000	0.0000	Tsarfat_4_ROQ	0.0	0.0									
+modern_4sphere	2way_Ashkenaz_Knaan	tv	Balkan_Sephardic	Ashkenaz_ErfME,Knaan_ErfEU	2	12	10.0	15.885	0.102978	True	True	0.9830,0.0170	2.5460,2.5460	Ashkenaz_ErfME	0.983	2.546	Knaan_ErfEU	0.017	2.546						
+modern_4sphere	2way_Sepharad_Knaan	tv	Balkan_Sephardic	Sepharad_TarIbe,Knaan_ErfEU	2	12	10.0	10.594	0.389989	False	False	1.1660,-0.1660	7.2360,7.2360	Sepharad_TarIbe	1.166	7.236	Knaan_ErfEU	-0.166	7.236						
+modern_4sphere	2way_Sepharad_Moroccans	tv	Balkan_Sephardic	Sepharad_TarIbe,Moroccans	2	12	10.0	12.02	0.283715	True	True	0.9980,0.0020	0.0340,0.0340	Sepharad_TarIbe	0.998	0.034	Moroccans	0.002	0.034						
+modern_4sphere	2way_Tsarfat4I14852_Knaan	tv	Balkan_Sephardic	Tsarfat_4_I14852,Knaan_ErfEU	2	12	10.0	14.585	0.147939	False	False	1.1400,-0.1400	26.9760,26.9760	Tsarfat_4_I14852	1.14	26.976	Knaan_ErfEU	-0.14	26.976						
+modern_4sphere	2way_Tsarfat4ROQ_Ashkenaz	tv	Balkan_Sephardic	Tsarfat_4_ROQ,Ashkenaz_ErfME	2	12	10.0	3.051	0.980191	False	False	10.5620,-9.5620	152.7990,152.7990	Tsarfat_4_ROQ	10.562	152.799	Ashkenaz_ErfME	-9.562	152.799						
+modern_4sphere	2way_Tsarfat4ROQ_Knaan	tv	Balkan_Sephardic	Tsarfat_4_ROQ,Knaan_ErfEU	2	12	10.0	9.189	0.514237	False	False	1.2160,-0.2160	18.4650,18.4650	Tsarfat_4_ROQ	1.216	18.465	Knaan_ErfEU	-0.216	18.465						
+modern_4sphere	2way_Tsarfat4ROQ_Sepharad	tv	Balkan_Sephardic	Tsarfat_4_ROQ,Sepharad_TarIbe	2	12	10.0	8.377	0.59207	True	True	0.7020,0.2980	39.7370,39.7370	Tsarfat_4_ROQ	0.702	39.737	Sepharad_TarIbe	0.298	39.737						
+modern_4sphere	3way_Tsarfat4ROQ_Ashkenaz_Knaan	tv	Balkan_Sephardic	Tsarfat_4_ROQ,Ashkenaz_ErfME,Knaan_ErfEU	3	12	9.0	2.765	0.972899	False	False	-10.5840,9.8280,1.7560	2399.4180,1675.4980,724.1560	Tsarfat_4_ROQ	-10.584	2399.418	Ashkenaz_ErfME	9.828	1675.498	Knaan_ErfEU	1.756	724.156			
+modern_4sphere	1way_Ashkenaz_ErfME	all	Eastern_Ashkenazi	Ashkenaz_ErfME	1	12				True	True	0.0000	0.0000	Ashkenaz_ErfME	0.0	0.0									
+modern_4sphere	1way_Knaan_ErfEU	all	Eastern_Ashkenazi	Knaan_ErfEU	1	12				True	True	0.0000	0.0000	Knaan_ErfEU	0.0	0.0									
+modern_4sphere	1way_Sepharad_TarIbe	all	Eastern_Ashkenazi	Sepharad_TarIbe	1	12				True	True	0.0000	0.0000	Sepharad_TarIbe	0.0	0.0									
+modern_4sphere	1way_Tsarfat4_I14852	all	Eastern_Ashkenazi	Tsarfat_4_I14852	1	12				True	True	0.0000	0.0000	Tsarfat_4_I14852	0.0	0.0									
+modern_4sphere	1way_Tsarfat4_ROQ	all	Eastern_Ashkenazi	Tsarfat_4_ROQ	1	12				True	True	0.0000	0.0000	Tsarfat_4_ROQ	0.0	0.0									
+modern_4sphere	2way_Ashkenaz_Knaan	all	Eastern_Ashkenazi	Ashkenaz_ErfME,Knaan_ErfEU	2	12	10.0	6.819	0.742404	True	True	0.5490,0.4510	0.0620,0.0620	Ashkenaz_ErfME	0.549	0.062	Knaan_ErfEU	0.451	0.062						
+modern_4sphere	2way_Sepharad_Knaan	all	Eastern_Ashkenazi	Sepharad_TarIbe,Knaan_ErfEU	2	12	10.0	14.741	0.141788	True	True	0.4920,0.5080	0.0710,0.0710	Sepharad_TarIbe	0.492	0.071	Knaan_ErfEU	0.508	0.071						
+modern_4sphere	2way_Sepharad_Moroccans	all	Eastern_Ashkenazi	Sepharad_TarIbe,Moroccans	2	12	10.0	44.422	2.76373e-06	False	False	1.0570,-0.0570	0.0200,0.0200	Sepharad_TarIbe	1.057	0.02	Moroccans	-0.057	0.02						
+modern_4sphere	2way_Tsarfat4I14852_Knaan	all	Eastern_Ashkenazi	Tsarfat_4_I14852,Knaan_ErfEU	2	12	10.0	11.604	0.312461	True	True	0.5850,0.4150	0.1050,0.1050	Tsarfat_4_I14852	0.585	0.105	Knaan_ErfEU	0.415	0.105						
+modern_4sphere	2way_Tsarfat4ROQ_Ashkenaz	all	Eastern_Ashkenazi	Tsarfat_4_ROQ,Ashkenaz_ErfME	2	12	10.0	5.347	0.866845	False	False	6.7450,-5.7450	133.6050,133.6050	Tsarfat_4_ROQ	6.745	133.605	Ashkenaz_ErfME	-5.745	133.605						
+modern_4sphere	2way_Tsarfat4ROQ_Knaan	all	Eastern_Ashkenazi	Tsarfat_4_ROQ,Knaan_ErfEU	2	12	10.0	7.435	0.683838	True	True	0.6220,0.3780	0.1080,0.1080	Tsarfat_4_ROQ	0.622	0.108	Knaan_ErfEU	0.378	0.108						
+modern_4sphere	2way_Tsarfat4ROQ_Sepharad	all	Eastern_Ashkenazi	Tsarfat_4_ROQ,Sepharad_TarIbe	2	12	10.0	6.262	0.79277	False	False	2.6940,-1.6940	672.2880,672.2880	Tsarfat_4_ROQ	2.694	672.288	Sepharad_TarIbe	-1.694	672.288						
+modern_4sphere	3way_Tsarfat4ROQ_Ashkenaz_Knaan	all	Eastern_Ashkenazi	Tsarfat_4_ROQ,Ashkenaz_ErfME,Knaan_ErfEU	3	12	9.0	5.386	0.799449	False	False	-2.0360,2.4190,0.6180	54.7480,43.7250,11.2250	Tsarfat_4_ROQ	-2.036	54.748	Ashkenaz_ErfME	2.419	43.725	Knaan_ErfEU	0.618	11.225			
+modern_4sphere	1way_Ashkenaz_ErfME	tv	Eastern_Ashkenazi	Ashkenaz_ErfME	1	12				True	True	0.0000	0.0000	Ashkenaz_ErfME	0.0	0.0									
+modern_4sphere	1way_Knaan_ErfEU	tv	Eastern_Ashkenazi	Knaan_ErfEU	1	12				True	True	0.0000	0.0000	Knaan_ErfEU	0.0	0.0									
+modern_4sphere	1way_Sepharad_TarIbe	tv	Eastern_Ashkenazi	Sepharad_TarIbe	1	12				True	True	0.0000	0.0000	Sepharad_TarIbe	0.0	0.0									
+modern_4sphere	1way_Tsarfat4_I14852	tv	Eastern_Ashkenazi	Tsarfat_4_I14852	1	12				True	True	0.0000	0.0000	Tsarfat_4_I14852	0.0	0.0									
+modern_4sphere	1way_Tsarfat4_ROQ	tv	Eastern_Ashkenazi	Tsarfat_4_ROQ	1	12				True	True	0.0000	0.0000	Tsarfat_4_ROQ	0.0	0.0									
+modern_4sphere	2way_Ashkenaz_Knaan	tv	Eastern_Ashkenazi	Ashkenaz_ErfME,Knaan_ErfEU	2	12	10.0	8.66	0.56467	True	True	0.3850,0.6150	1.0350,1.0350	Ashkenaz_ErfME	0.385	1.035	Knaan_ErfEU	0.615	1.035						
+modern_4sphere	2way_Sepharad_Knaan	tv	Eastern_Ashkenazi	Sepharad_TarIbe,Knaan_ErfEU	2	12	10.0	12.336	0.263178	True	True	0.3910,0.6090	7.8200,7.8200	Sepharad_TarIbe	0.391	7.82	Knaan_ErfEU	0.609	7.82						
+modern_4sphere	2way_Sepharad_Moroccans	tv	Eastern_Ashkenazi	Sepharad_TarIbe,Moroccans	2	12	10.0	15.882	0.103054	False	True	1.0210,-0.0210	0.0340,0.0340	Sepharad_TarIbe	1.021	0.034	Moroccans	-0.021	0.034						
+modern_4sphere	2way_Tsarfat4I14852_Knaan	tv	Eastern_Ashkenazi	Tsarfat_4_I14852,Knaan_ErfEU	2	12	10.0	8.485	0.581618	True	True	0.4240,0.5760	7.4460,7.4460	Tsarfat_4_I14852	0.424	7.446	Knaan_ErfEU	0.576	7.446						
+modern_4sphere	2way_Tsarfat4ROQ_Ashkenaz	tv	Eastern_Ashkenazi	Tsarfat_4_ROQ,Ashkenaz_ErfME	2	12	10.0	2.253	0.994012	False	False	3.4100,-2.4100	719.2450,719.2450	Tsarfat_4_ROQ	3.41	719.245	Ashkenaz_ErfME	-2.41	719.245						
+modern_4sphere	2way_Tsarfat4ROQ_Knaan	tv	Eastern_Ashkenazi	Tsarfat_4_ROQ,Knaan_ErfEU	2	12	10.0	4.504	0.921778	True	True	0.5150,0.4850	2.4930,2.4930	Tsarfat_4_ROQ	0.515	2.493	Knaan_ErfEU	0.485	2.493						
+modern_4sphere	2way_Tsarfat4ROQ_Sepharad	tv	Eastern_Ashkenazi	Tsarfat_4_ROQ,Sepharad_TarIbe	2	12	10.0	7.73	0.655204	True	True	0.8590,0.1410	17.6340,17.6340	Tsarfat_4_ROQ	0.859	17.634	Sepharad_TarIbe	0.141	17.634						
+modern_4sphere	3way_Tsarfat4ROQ_Ashkenaz_Knaan	tv	Eastern_Ashkenazi	Tsarfat_4_ROQ,Ashkenaz_ErfME,Knaan_ErfEU	3	12	9.0	2.306	0.985653	False	False	1.9090,-1.2550,0.3470	53.3070,74.4170,24.0940	Tsarfat_4_ROQ	1.909	53.307	Ashkenaz_ErfME	-1.255	74.417	Knaan_ErfEU	0.347	24.094			
+modern_4sphere	1way_Ashkenaz_ErfME	all	France_Jew	Ashkenaz_ErfME	1	12				True	True	0.0000	0.0000	Ashkenaz_ErfME	0.0	0.0									
+modern_4sphere	1way_Knaan_ErfEU	all	France_Jew	Knaan_ErfEU	1	12				True	True	0.0000	0.0000	Knaan_ErfEU	0.0	0.0									
+modern_4sphere	1way_Sepharad_TarIbe	all	France_Jew	Sepharad_TarIbe	1	12				True	True	0.0000	0.0000	Sepharad_TarIbe	0.0	0.0									
+modern_4sphere	1way_Tsarfat4_I14852	all	France_Jew	Tsarfat_4_I14852	1	12				True	True	0.0000	0.0000	Tsarfat_4_I14852	0.0	0.0									
+modern_4sphere	1way_Tsarfat4_ROQ	all	France_Jew	Tsarfat_4_ROQ	1	12				True	True	0.0000	0.0000	Tsarfat_4_ROQ	0.0	0.0									
+modern_4sphere	2way_Ashkenaz_Knaan	all	France_Jew	Ashkenaz_ErfME,Knaan_ErfEU	2	12	10.0	10.798	0.373455	True	True	0.9300,0.0700	0.0940,0.0940	Ashkenaz_ErfME	0.93	0.094	Knaan_ErfEU	0.07	0.094						
+modern_4sphere	2way_Sepharad_Knaan	all	France_Jew	Sepharad_TarIbe,Knaan_ErfEU	2	12	10.0	10.225	0.42094	True	True	0.8410,0.1590	0.1000,0.1000	Sepharad_TarIbe	0.841	0.1	Knaan_ErfEU	0.159	0.1						
+modern_4sphere	2way_Sepharad_Moroccans	all	France_Jew	Sepharad_TarIbe,Moroccans	2	12	10.0	16.157	0.0952163	False	True	1.0290,-0.0290	0.0200,0.0200	Sepharad_TarIbe	1.029	0.02	Moroccans	-0.029	0.02						
+modern_4sphere	2way_Tsarfat4I14852_Knaan	all	France_Jew	Tsarfat_4_I14852,Knaan_ErfEU	2	12	10.0	11.529	0.317791	False	True	1.0060,-0.0060	0.1410,0.1410	Tsarfat_4_I14852	1.006	0.141	Knaan_ErfEU	-0.006	0.141						
+modern_4sphere	2way_Tsarfat4ROQ_Ashkenaz	all	France_Jew	Tsarfat_4_ROQ,Ashkenaz_ErfME	2	12	10.0	4.646	0.91353	False	False	1.9740,-0.9740	46.6170,46.6170	Tsarfat_4_ROQ	1.974	46.617	Ashkenaz_ErfME	-0.974	46.617						
+modern_4sphere	2way_Tsarfat4ROQ_Knaan	all	France_Jew	Tsarfat_4_ROQ,Knaan_ErfEU	2	12	10.0	5.745	0.836192	False	True	1.0060,-0.0060	0.1470,0.1470	Tsarfat_4_ROQ	1.006	0.147	Knaan_ErfEU	-0.006	0.147						
+modern_4sphere	2way_Tsarfat4ROQ_Sepharad	all	France_Jew	Tsarfat_4_ROQ,Sepharad_TarIbe	2	12	10.0	5.796	0.832111	False	False	1.0810,-0.0810	50.9910,50.9910	Tsarfat_4_ROQ	1.081	50.991	Sepharad_TarIbe	-0.081	50.991						
+modern_4sphere	3way_Tsarfat4ROQ_Ashkenaz_Knaan	all	France_Jew	Tsarfat_4_ROQ,Ashkenaz_ErfME,Knaan_ErfEU	3	12	9.0	4.67	0.862102	False	False	2.7300,-1.6300,-0.1000	107.4990,111.6290,5.9490	Tsarfat_4_ROQ	2.73	107.499	Ashkenaz_ErfME	-1.63	111.629	Knaan_ErfEU	-0.1	5.949			
+modern_4sphere	1way_Ashkenaz_ErfME	tv	France_Jew	Ashkenaz_ErfME	1	12				True	True	0.0000	0.0000	Ashkenaz_ErfME	0.0	0.0									
+modern_4sphere	1way_Knaan_ErfEU	tv	France_Jew	Knaan_ErfEU	1	12				True	True	0.0000	0.0000	Knaan_ErfEU	0.0	0.0									
+modern_4sphere	1way_Sepharad_TarIbe	tv	France_Jew	Sepharad_TarIbe	1	12				True	True	0.0000	0.0000	Sepharad_TarIbe	0.0	0.0									
+modern_4sphere	1way_Tsarfat4_I14852	tv	France_Jew	Tsarfat_4_I14852	1	12				True	True	0.0000	0.0000	Tsarfat_4_I14852	0.0	0.0									
+modern_4sphere	1way_Tsarfat4_ROQ	tv	France_Jew	Tsarfat_4_ROQ	1	12				True	True	0.0000	0.0000	Tsarfat_4_ROQ	0.0	0.0									
+modern_4sphere	2way_Ashkenaz_Knaan	tv	France_Jew	Ashkenaz_ErfME,Knaan_ErfEU	2	12	10.0	10.645	0.385816	True	True	0.6100,0.3900	4.6470,4.6470	Ashkenaz_ErfME	0.61	4.647	Knaan_ErfEU	0.39	4.647						
+modern_4sphere	2way_Sepharad_Knaan	tv	France_Jew	Sepharad_TarIbe,Knaan_ErfEU	2	12	10.0	14.279	0.160637	True	True	0.7950,0.2050	6.4480,6.4480	Sepharad_TarIbe	0.795	6.448	Knaan_ErfEU	0.205	6.448						
+modern_4sphere	2way_Sepharad_Moroccans	tv	France_Jew	Sepharad_TarIbe,Moroccans	2	12	10.0	12.206	0.271489	False	True	1.0150,-0.0150	0.0350,0.0350	Sepharad_TarIbe	1.015	0.035	Moroccans	-0.015	0.035						
+modern_4sphere	2way_Tsarfat4I14852_Knaan	tv	France_Jew	Tsarfat_4_I14852,Knaan_ErfEU	2	12	10.0	13.033	0.221815	True	True	0.7500,0.2500	11.5200,11.5200	Tsarfat_4_I14852	0.75	11.52	Knaan_ErfEU	0.25	11.52						
+modern_4sphere	2way_Tsarfat4ROQ_Ashkenaz	tv	France_Jew	Tsarfat_4_ROQ,Ashkenaz_ErfME	2	12	10.0	2.355	0.992824	False	False	3.0240,-2.0240	36.3070,36.3070	Tsarfat_4_ROQ	3.024	36.307	Ashkenaz_ErfME	-2.024	36.307						
+modern_4sphere	2way_Tsarfat4ROQ_Knaan	tv	France_Jew	Tsarfat_4_ROQ,Knaan_ErfEU	2	12	10.0	5.892	0.824265	True	True	0.8250,0.1750	2.7130,2.7130	Tsarfat_4_ROQ	0.825	2.713	Knaan_ErfEU	0.175	2.713						
+modern_4sphere	2way_Tsarfat4ROQ_Sepharad	tv	France_Jew	Tsarfat_4_ROQ,Sepharad_TarIbe	2	12	10.0	5.85	0.827684	True	True	0.8930,0.1070	36.7330,36.7330	Tsarfat_4_ROQ	0.893	36.733	Sepharad_TarIbe	0.107	36.733						
+modern_4sphere	3way_Tsarfat4ROQ_Ashkenaz_Knaan	tv	France_Jew	Tsarfat_4_ROQ,Ashkenaz_ErfME,Knaan_ErfEU	3	12	9.0	2.582	0.978604	False	False	3.9970,-2.8700,-0.1280	38.5570,32.6050,9.9330	Tsarfat_4_ROQ	3.997	38.557	Ashkenaz_ErfME	-2.87	32.605	Knaan_ErfEU	-0.128	9.933			
+modern_4sphere	1way_Ashkenaz_ErfME	all	Italy_Jew	Ashkenaz_ErfME	1	12				True	True	0.0000	0.0000	Ashkenaz_ErfME	0.0	0.0									
+modern_4sphere	1way_Knaan_ErfEU	all	Italy_Jew	Knaan_ErfEU	1	12				True	True	0.0000	0.0000	Knaan_ErfEU	0.0	0.0									
+modern_4sphere	1way_Sepharad_TarIbe	all	Italy_Jew	Sepharad_TarIbe	1	12				True	True	0.0000	0.0000	Sepharad_TarIbe	0.0	0.0									
+modern_4sphere	1way_Tsarfat4_I14852	all	Italy_Jew	Tsarfat_4_I14852	1	12				True	True	0.0000	0.0000	Tsarfat_4_I14852	0.0	0.0									
+modern_4sphere	1way_Tsarfat4_ROQ	all	Italy_Jew	Tsarfat_4_ROQ	1	12				True	True	0.0000	0.0000	Tsarfat_4_ROQ	0.0	0.0									
+modern_4sphere	2way_Ashkenaz_Knaan	all	Italy_Jew	Ashkenaz_ErfME,Knaan_ErfEU	2	12	10.0	12.634	0.244846	False	False	1.1260,-0.1260	0.0930,0.0930	Ashkenaz_ErfME	1.126	0.093	Knaan_ErfEU	-0.126	0.093						
+modern_4sphere	2way_Sepharad_Knaan	all	Italy_Jew	Sepharad_TarIbe,Knaan_ErfEU	2	12	10.0	8.633	0.56728	False	True	1.0090,-0.0090	0.1030,0.1030	Sepharad_TarIbe	1.009	0.103	Knaan_ErfEU	-0.009	0.103						
+modern_4sphere	2way_Sepharad_Moroccans	all	Italy_Jew	Sepharad_TarIbe,Moroccans	2	12	10.0	11.243	0.338918	False	True	1.0350,-0.0350	0.0190,0.0190	Sepharad_TarIbe	1.035	0.019	Moroccans	-0.035	0.019						
+modern_4sphere	2way_Tsarfat4I14852_Knaan	all	Italy_Jew	Tsarfat_4_I14852,Knaan_ErfEU	2	12	10.0	9.336	0.500511	False	False	1.1920,-0.1920	0.1450,0.1450	Tsarfat_4_I14852	1.192	0.145	Knaan_ErfEU	-0.192	0.145						
+modern_4sphere	2way_Tsarfat4ROQ_Ashkenaz	all	Italy_Jew	Tsarfat_4_ROQ,Ashkenaz_ErfME	2	12	10.0	5.631	0.845223	False	False	8.2290,-7.2290	317.6910,317.6910	Tsarfat_4_ROQ	8.229	317.691	Ashkenaz_ErfME	-7.229	317.691						
+modern_4sphere	2way_Tsarfat4ROQ_Knaan	all	Italy_Jew	Tsarfat_4_ROQ,Knaan_ErfEU	2	12	10.0	6.218	0.796616	False	False	1.1980,-0.1980	0.1580,0.1580	Tsarfat_4_ROQ	1.198	0.158	Knaan_ErfEU	-0.198	0.158						
+modern_4sphere	2way_Tsarfat4ROQ_Sepharad	all	Italy_Jew	Tsarfat_4_ROQ,Sepharad_TarIbe	2	12	10.0	8.728	0.55809	True	True	0.7810,0.2190	36.0780,36.0780	Tsarfat_4_ROQ	0.781	36.078	Sepharad_TarIbe	0.219	36.078						
+modern_4sphere	3way_Tsarfat4ROQ_Ashkenaz_Knaan	all	Italy_Jew	Tsarfat_4_ROQ,Ashkenaz_ErfME,Knaan_ErfEU	3	12	9.0	4.903	0.842695	False	False	4.1300,-2.7490,-0.3800	46.3080,40.9390,5.7710	Tsarfat_4_ROQ	4.13	46.308	Ashkenaz_ErfME	-2.749	40.939	Knaan_ErfEU	-0.38	5.771			
+modern_4sphere	1way_Ashkenaz_ErfME	tv	Italy_Jew	Ashkenaz_ErfME	1	12				True	True	0.0000	0.0000	Ashkenaz_ErfME	0.0	0.0									
+modern_4sphere	1way_Knaan_ErfEU	tv	Italy_Jew	Knaan_ErfEU	1	12				True	True	0.0000	0.0000	Knaan_ErfEU	0.0	0.0									
+modern_4sphere	1way_Sepharad_TarIbe	tv	Italy_Jew	Sepharad_TarIbe	1	12				True	True	0.0000	0.0000	Sepharad_TarIbe	0.0	0.0									
+modern_4sphere	1way_Tsarfat4_I14852	tv	Italy_Jew	Tsarfat_4_I14852	1	12				True	True	0.0000	0.0000	Tsarfat_4_I14852	0.0	0.0									
+modern_4sphere	1way_Tsarfat4_ROQ	tv	Italy_Jew	Tsarfat_4_ROQ	1	12				True	True	0.0000	0.0000	Tsarfat_4_ROQ	0.0	0.0									
+modern_4sphere	2way_Ashkenaz_Knaan	tv	Italy_Jew	Ashkenaz_ErfME,Knaan_ErfEU	2	12	10.0	21.527	0.0177022	False	False	1.2340,-0.2340	114.8770,114.8770	Ashkenaz_ErfME	1.234	114.877	Knaan_ErfEU	-0.234	114.877						
+modern_4sphere	2way_Sepharad_Knaan	tv	Italy_Jew	Sepharad_TarIbe,Knaan_ErfEU	2	12	10.0	13.476	0.198276	False	False	1.3980,-0.3980	639.6570,639.6570	Sepharad_TarIbe	1.398	639.657	Knaan_ErfEU	-0.398	639.657						
+modern_4sphere	2way_Sepharad_Moroccans	tv	Italy_Jew	Sepharad_TarIbe,Moroccans	2	12	10.0	16.407	0.0885487	False	True	1.0160,-0.0160	0.0340,0.0340	Sepharad_TarIbe	1.016	0.034	Moroccans	-0.016	0.034						
+modern_4sphere	2way_Tsarfat4I14852_Knaan	tv	Italy_Jew	Tsarfat_4_I14852,Knaan_ErfEU	2	12	10.0	18.446	0.0478906	False	False	1.7990,-0.7990	110.9930,110.9930	Tsarfat_4_I14852	1.799	110.993	Knaan_ErfEU	-0.799	110.993						
+modern_4sphere	2way_Tsarfat4ROQ_Ashkenaz	tv	Italy_Jew	Tsarfat_4_ROQ,Ashkenaz_ErfME	2	12	10.0	3.043	0.9804	False	False	11.5830,-10.5830	105.6420,105.6420	Tsarfat_4_ROQ	11.583	105.642	Ashkenaz_ErfME	-10.583	105.642						
+modern_4sphere	2way_Tsarfat4ROQ_Knaan	tv	Italy_Jew	Tsarfat_4_ROQ,Knaan_ErfEU	2	12	10.0	11.116	0.348524	False	False	1.5620,-0.5620	27.0570,27.0570	Tsarfat_4_ROQ	1.562	27.057	Knaan_ErfEU	-0.562	27.057						
+modern_4sphere	2way_Tsarfat4ROQ_Sepharad	tv	Italy_Jew	Tsarfat_4_ROQ,Sepharad_TarIbe	2	12	10.0	11.859	0.294574	False	False	2.3820,-1.3820	71.5340,71.5340	Tsarfat_4_ROQ	2.382	71.534	Sepharad_TarIbe	-1.382	71.534						
+modern_4sphere	3way_Tsarfat4ROQ_Ashkenaz_Knaan	tv	Italy_Jew	Tsarfat_4_ROQ,Ashkenaz_ErfME,Knaan_ErfEU	3	12	9.0	2.782	0.972299	False	False	-40.1170,35.2570,5.8600	118.1390,93.8320,38.0910	Tsarfat_4_ROQ	-40.117	118.139	Ashkenaz_ErfME	35.257	93.832	Knaan_ErfEU	5.86	38.091			
+modern_4sphere	1way_Ashkenaz_ErfME	all	Morocco_Jew	Ashkenaz_ErfME	1	12				True	True	0.0000	0.0000	Ashkenaz_ErfME	0.0	0.0									
+modern_4sphere	1way_Knaan_ErfEU	all	Morocco_Jew	Knaan_ErfEU	1	12				True	True	0.0000	0.0000	Knaan_ErfEU	0.0	0.0									
+modern_4sphere	1way_Sepharad_TarIbe	all	Morocco_Jew	Sepharad_TarIbe	1	12				True	True	0.0000	0.0000	Sepharad_TarIbe	0.0	0.0									
+modern_4sphere	1way_Tsarfat4_I14852	all	Morocco_Jew	Tsarfat_4_I14852	1	12				True	True	0.0000	0.0000	Tsarfat_4_I14852	0.0	0.0									
+modern_4sphere	1way_Tsarfat4_ROQ	all	Morocco_Jew	Tsarfat_4_ROQ	1	12				True	True	0.0000	0.0000	Tsarfat_4_ROQ	0.0	0.0									
+modern_4sphere	2way_Ashkenaz_Knaan	all	Morocco_Jew	Ashkenaz_ErfME,Knaan_ErfEU	2	12	10.0	25.738	0.00410887	False	False	1.3540,-0.3540	0.1210,0.1210	Ashkenaz_ErfME	1.354	0.121	Knaan_ErfEU	-0.354	0.121						
+modern_4sphere	2way_Sepharad_Knaan	all	Morocco_Jew	Sepharad_TarIbe,Knaan_ErfEU	2	12	10.0	5.366	0.865435	False	False	1.2050,-0.2050	0.1110,0.1110	Sepharad_TarIbe	1.205	0.111	Knaan_ErfEU	-0.205	0.111						
+modern_4sphere	2way_Sepharad_Moroccans	all	Morocco_Jew	Sepharad_TarIbe,Moroccans	2	12	10.0	10.508	0.397117	True	True	0.9520,0.0480	0.0170,0.0170	Sepharad_TarIbe	0.952	0.017	Moroccans	0.048	0.017						
+modern_4sphere	2way_Tsarfat4I14852_Knaan	all	Morocco_Jew	Tsarfat_4_I14852,Knaan_ErfEU	2	12	10.0	15.639	0.110447	False	False	1.4850,-0.4850	0.1800,0.1800	Tsarfat_4_I14852	1.485	0.18	Knaan_ErfEU	-0.485	0.18						
+modern_4sphere	2way_Tsarfat4ROQ_Ashkenaz	all	Morocco_Jew	Tsarfat_4_ROQ,Ashkenaz_ErfME	2	12	10.0	5.464	0.858074	False	False	-7.9480,8.9480	117.0420,117.0420	Tsarfat_4_ROQ	-7.948	117.042	Ashkenaz_ErfME	8.948	117.042						
+modern_4sphere	2way_Tsarfat4ROQ_Knaan	all	Morocco_Jew	Tsarfat_4_ROQ,Knaan_ErfEU	2	12	10.0	14.745	0.141646	False	False	1.5500,-0.5500	0.2210,0.2210	Tsarfat_4_ROQ	1.55	0.221	Knaan_ErfEU	-0.55	0.221						
+modern_4sphere	2way_Tsarfat4ROQ_Sepharad	all	Morocco_Jew	Tsarfat_4_ROQ,Sepharad_TarIbe	2	12	10.0	4.141	0.940738	False	False	-0.7980,1.7980	56.3080,56.3080	Tsarfat_4_ROQ	-0.798	56.308	Sepharad_TarIbe	1.798	56.308						
+modern_4sphere	3way_Tsarfat4ROQ_Ashkenaz_Knaan	all	Morocco_Jew	Tsarfat_4_ROQ,Ashkenaz_ErfME,Knaan_ErfEU	3	12	9.0	6.183	0.721498	False	False	-26.7070,25.4730,2.2340	38.4740,36.0740,4.2420	Tsarfat_4_ROQ	-26.707	38.474	Ashkenaz_ErfME	25.473	36.074	Knaan_ErfEU	2.234	4.242			
+modern_4sphere	1way_Ashkenaz_ErfME	tv	Morocco_Jew	Ashkenaz_ErfME	1	12				True	True	0.0000	0.0000	Ashkenaz_ErfME	0.0	0.0									
+modern_4sphere	1way_Knaan_ErfEU	tv	Morocco_Jew	Knaan_ErfEU	1	12				True	True	0.0000	0.0000	Knaan_ErfEU	0.0	0.0									
+modern_4sphere	1way_Sepharad_TarIbe	tv	Morocco_Jew	Sepharad_TarIbe	1	12				True	True	0.0000	0.0000	Sepharad_TarIbe	0.0	0.0									
+modern_4sphere	1way_Tsarfat4_I14852	tv	Morocco_Jew	Tsarfat_4_I14852	1	12				True	True	0.0000	0.0000	Tsarfat_4_I14852	0.0	0.0									
+modern_4sphere	1way_Tsarfat4_ROQ	tv	Morocco_Jew	Tsarfat_4_ROQ	1	12				True	True	0.0000	0.0000	Tsarfat_4_ROQ	0.0	0.0									
+modern_4sphere	2way_Ashkenaz_Knaan	tv	Morocco_Jew	Ashkenaz_ErfME,Knaan_ErfEU	2	12	10.0	15.225	0.124063	False	False	1.3100,-0.3100	1.2500,1.2500	Ashkenaz_ErfME	1.31	1.25	Knaan_ErfEU	-0.31	1.25						
+modern_4sphere	2way_Sepharad_Knaan	tv	Morocco_Jew	Sepharad_TarIbe,Knaan_ErfEU	2	12	10.0	7.042	0.721428	False	False	1.3790,-0.3790	0.6230,0.6230	Sepharad_TarIbe	1.379	0.623	Knaan_ErfEU	-0.379	0.623						
+modern_4sphere	2way_Sepharad_Moroccans	tv	Morocco_Jew	Sepharad_TarIbe,Moroccans	2	12	10.0	9.108	0.521866	True	True	0.9410,0.0590	0.0310,0.0310	Sepharad_TarIbe	0.941	0.031	Moroccans	0.059	0.031						
+modern_4sphere	2way_Tsarfat4I14852_Knaan	tv	Morocco_Jew	Tsarfat_4_I14852,Knaan_ErfEU	2	12	10.0	13.044	0.221242	False	False	1.4560,-0.4560	27.6480,27.6480	Tsarfat_4_I14852	1.456	27.648	Knaan_ErfEU	-0.456	27.648						
+modern_4sphere	2way_Tsarfat4ROQ_Ashkenaz	tv	Morocco_Jew	Tsarfat_4_ROQ,Ashkenaz_ErfME	2	12	10.0	3.032	0.980672	False	False	-8.9790,9.9790	160.2410,160.2410	Tsarfat_4_ROQ	-8.979	160.241	Ashkenaz_ErfME	9.979	160.241						
+modern_4sphere	2way_Tsarfat4ROQ_Knaan	tv	Morocco_Jew	Tsarfat_4_ROQ,Knaan_ErfEU	2	12	10.0	9.928	0.446837	False	False	1.7280,-0.7280	9.4530,9.4530	Tsarfat_4_ROQ	1.728	9.453	Knaan_ErfEU	-0.728	9.453						
+modern_4sphere	2way_Tsarfat4ROQ_Sepharad	tv	Morocco_Jew	Tsarfat_4_ROQ,Sepharad_TarIbe	2	12	10.0	10.031	0.4378	False	False	-0.2650,1.2650	11.8320,11.8320	Tsarfat_4_ROQ	-0.265	11.832	Sepharad_TarIbe	1.265	11.832						
+modern_4sphere	3way_Tsarfat4ROQ_Ashkenaz_Knaan	tv	Morocco_Jew	Tsarfat_4_ROQ,Ashkenaz_ErfME,Knaan_ErfEU	3	12	9.0	2.679	0.975679	False	False	-6.2500,6.2450,1.0040	72.3300,56.5820,22.3800	Tsarfat_4_ROQ	-6.25	72.33	Ashkenaz_ErfME	6.245	56.582	Knaan_ErfEU	1.004	22.38			
+modern_4sphere	1way_Ashkenaz_ErfME	all	Turkish_Sephardic	Ashkenaz_ErfME	1	12				True	True	0.0000	0.0000	Ashkenaz_ErfME	0.0	0.0									
+modern_4sphere	1way_Knaan_ErfEU	all	Turkish_Sephardic	Knaan_ErfEU	1	12				True	True	0.0000	0.0000	Knaan_ErfEU	0.0	0.0									
+modern_4sphere	1way_Sepharad_TarIbe	all	Turkish_Sephardic	Sepharad_TarIbe	1	12				True	True	0.0000	0.0000	Sepharad_TarIbe	0.0	0.0									
+modern_4sphere	1way_Tsarfat4_I14852	all	Turkish_Sephardic	Tsarfat_4_I14852	1	12				True	True	0.0000	0.0000	Tsarfat_4_I14852	0.0	0.0									
+modern_4sphere	1way_Tsarfat4_ROQ	all	Turkish_Sephardic	Tsarfat_4_ROQ	1	12				True	True	0.0000	0.0000	Tsarfat_4_ROQ	0.0	0.0									
+modern_4sphere	2way_Ashkenaz_Knaan	all	Turkish_Sephardic	Ashkenaz_ErfME,Knaan_ErfEU	2	12	10.0	11.118	0.348405	False	False	1.2000,-0.2000	0.0970,0.0970	Ashkenaz_ErfME	1.2	0.097	Knaan_ErfEU	-0.2	0.097						
+modern_4sphere	2way_Sepharad_Knaan	all	Turkish_Sephardic	Sepharad_TarIbe,Knaan_ErfEU	2	12	10.0	6.844	0.740047	False	False	1.0850,-0.0850	0.1050,0.1050	Sepharad_TarIbe	1.085	0.105	Knaan_ErfEU	-0.085	0.105						
+modern_4sphere	2way_Sepharad_Moroccans	all	Turkish_Sephardic	Sepharad_TarIbe,Moroccans	2	12	10.0	14.013	0.172401	False	True	1.0120,-0.0120	0.0180,0.0180	Sepharad_TarIbe	1.012	0.018	Moroccans	-0.012	0.018						
+modern_4sphere	2way_Tsarfat4I14852_Knaan	all	Turkish_Sephardic	Tsarfat_4_I14852,Knaan_ErfEU	2	12	10.0	6.392	0.781305	False	False	1.2500,-0.2500	0.1440,0.1440	Tsarfat_4_I14852	1.25	0.144	Knaan_ErfEU	-0.25	0.144						
+modern_4sphere	2way_Tsarfat4ROQ_Ashkenaz	all	Turkish_Sephardic	Tsarfat_4_ROQ,Ashkenaz_ErfME	2	12	10.0	5.204	0.877157	False	False	3.2390,-2.2390	1475.1730,1475.1730	Tsarfat_4_ROQ	3.239	1475.173	Ashkenaz_ErfME	-2.239	1475.173						
+modern_4sphere	2way_Tsarfat4ROQ_Knaan	all	Turkish_Sephardic	Tsarfat_4_ROQ,Knaan_ErfEU	2	12	10.0	3.261	0.974602	False	False	1.2630,-0.2630	0.1560,0.1560	Tsarfat_4_ROQ	1.263	0.156	Knaan_ErfEU	-0.263	0.156						
+modern_4sphere	2way_Tsarfat4ROQ_Sepharad	all	Turkish_Sephardic	Tsarfat_4_ROQ,Sepharad_TarIbe	2	12	10.0	7.714	0.656796	True	True	0.0160,0.9840	39.8060,39.8060	Tsarfat_4_ROQ	0.016	39.806	Sepharad_TarIbe	0.984	39.806						
+modern_4sphere	3way_Tsarfat4ROQ_Ashkenaz_Knaan	all	Turkish_Sephardic	Tsarfat_4_ROQ,Ashkenaz_ErfME,Knaan_ErfEU	3	12	9.0	3.331	0.94971	False	False	1.6870,-0.4050,-0.2820	28.5890,26.5010,2.9120	Tsarfat_4_ROQ	1.687	28.589	Ashkenaz_ErfME	-0.405	26.501	Knaan_ErfEU	-0.282	2.912			
+modern_4sphere	1way_Ashkenaz_ErfME	tv	Turkish_Sephardic	Ashkenaz_ErfME	1	12				True	True	0.0000	0.0000	Ashkenaz_ErfME	0.0	0.0									
+modern_4sphere	1way_Knaan_ErfEU	tv	Turkish_Sephardic	Knaan_ErfEU	1	12				True	True	0.0000	0.0000	Knaan_ErfEU	0.0	0.0									
+modern_4sphere	1way_Sepharad_TarIbe	tv	Turkish_Sephardic	Sepharad_TarIbe	1	12				True	True	0.0000	0.0000	Sepharad_TarIbe	0.0	0.0									
+modern_4sphere	1way_Tsarfat4_I14852	tv	Turkish_Sephardic	Tsarfat_4_I14852	1	12				True	True	0.0000	0.0000	Tsarfat_4_I14852	0.0	0.0									
+modern_4sphere	1way_Tsarfat4_ROQ	tv	Turkish_Sephardic	Tsarfat_4_ROQ	1	12				True	True	0.0000	0.0000	Tsarfat_4_ROQ	0.0	0.0									
+modern_4sphere	2way_Ashkenaz_Knaan	tv	Turkish_Sephardic	Ashkenaz_ErfME,Knaan_ErfEU	2	12	10.0	12.336	0.263229	False	True	1.0250,-0.0250	1.3860,1.3860	Ashkenaz_ErfME	1.025	1.386	Knaan_ErfEU	-0.025	1.386						
+modern_4sphere	2way_Sepharad_Knaan	tv	Turkish_Sephardic	Sepharad_TarIbe,Knaan_ErfEU	2	12	10.0	7.011	0.724391	False	False	1.1140,-0.1140	2.7260,2.7260	Sepharad_TarIbe	1.114	2.726	Knaan_ErfEU	-0.114	2.726						
+modern_4sphere	2way_Sepharad_Moroccans	tv	Turkish_Sephardic	Sepharad_TarIbe,Moroccans	2	12	10.0	7.644	0.663555	True	True	0.9770,0.0230	0.0330,0.0330	Sepharad_TarIbe	0.977	0.033	Moroccans	0.023	0.033						
+modern_4sphere	2way_Tsarfat4I14852_Knaan	tv	Turkish_Sephardic	Tsarfat_4_I14852,Knaan_ErfEU	2	12	10.0	6.764	0.747546	False	True	1.0460,-0.0460	2.1320,2.1320	Tsarfat_4_I14852	1.046	2.132	Knaan_ErfEU	-0.046	2.132						
+modern_4sphere	2way_Tsarfat4ROQ_Ashkenaz	tv	Turkish_Sephardic	Tsarfat_4_ROQ,Ashkenaz_ErfME	2	12	10.0	2.82	0.985339	False	False	4.2530,-3.2530	45.8420,45.8420	Tsarfat_4_ROQ	4.253	45.842	Ashkenaz_ErfME	-3.253	45.842						
+modern_4sphere	2way_Tsarfat4ROQ_Knaan	tv	Turkish_Sephardic	Tsarfat_4_ROQ,Knaan_ErfEU	2	12	10.0	6.64	0.758968	False	False	1.2240,-0.2240	23.2610,23.2610	Tsarfat_4_ROQ	1.224	23.261	Knaan_ErfEU	-0.224	23.261						
+modern_4sphere	2way_Tsarfat4ROQ_Sepharad	tv	Turkish_Sephardic	Tsarfat_4_ROQ,Sepharad_TarIbe	2	12	10.0	2.974	0.982026	True	True	0.5280,0.4720	3.7840,3.7840	Tsarfat_4_ROQ	0.528	3.784	Sepharad_TarIbe	0.472	3.784						
+modern_4sphere	3way_Tsarfat4ROQ_Ashkenaz_Knaan	tv	Turkish_Sephardic	Tsarfat_4_ROQ,Ashkenaz_ErfME,Knaan_ErfEU	3	12	9.0	2.768	0.972784	False	False	9.8500,-7.6500,-1.2000	343.4420,317.4040,91.9120	Tsarfat_4_ROQ	9.85	343.442	Ashkenaz_ErfME	-7.65	317.404	Knaan_ErfEU	-1.2	91.912			
+modern_4sphere	1way_Ashkenaz_ErfME	all	Western_Ashkenazi	Ashkenaz_ErfME	1	12				True	True	0.0000	0.0000	Ashkenaz_ErfME	0.0	0.0									
+modern_4sphere	1way_Knaan_ErfEU	all	Western_Ashkenazi	Knaan_ErfEU	1	12				True	True	0.0000	0.0000	Knaan_ErfEU	0.0	0.0									
+modern_4sphere	1way_Sepharad_TarIbe	all	Western_Ashkenazi	Sepharad_TarIbe	1	12				True	True	0.0000	0.0000	Sepharad_TarIbe	0.0	0.0									
+modern_4sphere	1way_Tsarfat4_I14852	all	Western_Ashkenazi	Tsarfat_4_I14852	1	12				True	True	0.0000	0.0000	Tsarfat_4_I14852	0.0	0.0									
+modern_4sphere	1way_Tsarfat4_ROQ	all	Western_Ashkenazi	Tsarfat_4_ROQ	1	12				True	True	0.0000	0.0000	Tsarfat_4_ROQ	0.0	0.0									
+modern_4sphere	2way_Ashkenaz_Knaan	all	Western_Ashkenazi	Ashkenaz_ErfME,Knaan_ErfEU	2	12	10.0	18.895	0.0416109	True	True	0.5810,0.4190	0.0810,0.0810	Ashkenaz_ErfME	0.581	0.081	Knaan_ErfEU	0.419	0.081						
+modern_4sphere	2way_Sepharad_Knaan	all	Western_Ashkenazi	Sepharad_TarIbe,Knaan_ErfEU	2	12	10.0	13.597	0.192194	True	True	0.5900,0.4100	0.0870,0.0870	Sepharad_TarIbe	0.59	0.087	Knaan_ErfEU	0.41	0.087						
+modern_4sphere	2way_Sepharad_Moroccans	all	Western_Ashkenazi	Sepharad_TarIbe,Moroccans	2	12	10.0	33.612	0.000214831	False	False	1.0560,-0.0560	0.0200,0.0200	Sepharad_TarIbe	1.056	0.02	Moroccans	-0.056	0.02						
+modern_4sphere	2way_Tsarfat4I14852_Knaan	all	Western_Ashkenazi	Tsarfat_4_I14852,Knaan_ErfEU	2	12	10.0	22.64	0.0121549	True	True	0.6490,0.3510	0.1460,0.1460	Tsarfat_4_I14852	0.649	0.146	Knaan_ErfEU	0.351	0.146						
+modern_4sphere	2way_Tsarfat4ROQ_Ashkenaz	all	Western_Ashkenazi	Tsarfat_4_ROQ,Ashkenaz_ErfME	2	12	10.0	5.633	0.845102	False	False	16.7540,-15.7540	221.7720,221.7720	Tsarfat_4_ROQ	16.754	221.772	Ashkenaz_ErfME	-15.754	221.772						
+modern_4sphere	2way_Tsarfat4ROQ_Knaan	all	Western_Ashkenazi	Tsarfat_4_ROQ,Knaan_ErfEU	2	12	10.0	17.67	0.0607847	True	True	0.6760,0.3240	0.1570,0.1570	Tsarfat_4_ROQ	0.676	0.157	Knaan_ErfEU	0.324	0.157						
+modern_4sphere	2way_Tsarfat4ROQ_Sepharad	all	Western_Ashkenazi	Tsarfat_4_ROQ,Sepharad_TarIbe	2	12	10.0	8.447	0.585271	False	False	5.9690,-4.9690	145.3430,145.3430	Tsarfat_4_ROQ	5.969	145.343	Sepharad_TarIbe	-4.969	145.343						
+modern_4sphere	3way_Tsarfat4ROQ_Ashkenaz_Knaan	all	Western_Ashkenazi	Tsarfat_4_ROQ,Ashkenaz_ErfME,Knaan_ErfEU	3	12	9.0	4.863	0.846047	False	False	-2.9870,3.3110,0.6770	161.3620,151.6640,13.0140	Tsarfat_4_ROQ	-2.987	161.362	Ashkenaz_ErfME	3.311	151.664	Knaan_ErfEU	0.677	13.014			
+modern_4sphere	1way_Ashkenaz_ErfME	tv	Western_Ashkenazi	Ashkenaz_ErfME	1	12				True	True	0.0000	0.0000	Ashkenaz_ErfME	0.0	0.0									
+modern_4sphere	1way_Knaan_ErfEU	tv	Western_Ashkenazi	Knaan_ErfEU	1	12				True	True	0.0000	0.0000	Knaan_ErfEU	0.0	0.0									
+modern_4sphere	1way_Sepharad_TarIbe	tv	Western_Ashkenazi	Sepharad_TarIbe	1	12				True	True	0.0000	0.0000	Sepharad_TarIbe	0.0	0.0									
+modern_4sphere	1way_Tsarfat4_I14852	tv	Western_Ashkenazi	Tsarfat_4_I14852	1	12				True	True	0.0000	0.0000	Tsarfat_4_I14852	0.0	0.0									
+modern_4sphere	1way_Tsarfat4_ROQ	tv	Western_Ashkenazi	Tsarfat_4_ROQ	1	12				True	True	0.0000	0.0000	Tsarfat_4_ROQ	0.0	0.0									
+modern_4sphere	2way_Ashkenaz_Knaan	tv	Western_Ashkenazi	Ashkenaz_ErfME,Knaan_ErfEU	2	12	10.0	9.251	0.508454	True	True	0.2140,0.7860	2.4730,2.4730	Ashkenaz_ErfME	0.214	2.473	Knaan_ErfEU	0.786	2.473						
+modern_4sphere	2way_Sepharad_Knaan	tv	Western_Ashkenazi	Sepharad_TarIbe,Knaan_ErfEU	2	12	10.0	8.655	0.565082	True	True	0.2530,0.7470	1.0270,1.0270	Sepharad_TarIbe	0.253	1.027	Knaan_ErfEU	0.747	1.027						
+modern_4sphere	2way_Sepharad_Moroccans	tv	Western_Ashkenazi	Sepharad_TarIbe,Moroccans	2	12	10.0	12.832	0.233195	False	True	1.0500,-0.0500	0.0360,0.0360	Sepharad_TarIbe	1.05	0.036	Moroccans	-0.05	0.036						
+modern_4sphere	2way_Tsarfat4I14852_Knaan	tv	Western_Ashkenazi	Tsarfat_4_I14852,Knaan_ErfEU	2	12	10.0	9.762	0.461637	True	True	0.1740,0.8260	6.3910,6.3910	Tsarfat_4_I14852	0.174	6.391	Knaan_ErfEU	0.826	6.391						
+modern_4sphere	2way_Tsarfat4ROQ_Ashkenaz	tv	Western_Ashkenazi	Tsarfat_4_ROQ,Ashkenaz_ErfME	2	12	10.0	2.656	0.988398	False	False	5.4780,-4.4780	1499.3500,1499.3500	Tsarfat_4_ROQ	5.478	1499.35	Ashkenaz_ErfME	-4.478	1499.35						
+modern_4sphere	2way_Tsarfat4ROQ_Knaan	tv	Western_Ashkenazi	Tsarfat_4_ROQ,Knaan_ErfEU	2	12	10.0	8.759	0.555104	True	True	0.2600,0.7400	7.7380,7.7380	Tsarfat_4_ROQ	0.26	7.738	Knaan_ErfEU	0.74	7.738						
+modern_4sphere	2way_Tsarfat4ROQ_Sepharad	tv	Western_Ashkenazi	Tsarfat_4_ROQ,Sepharad_TarIbe	2	12	10.0	12.037	0.282571	False	False	5.6060,-4.6060	33.3920,33.3920	Tsarfat_4_ROQ	5.606	33.392	Sepharad_TarIbe	-4.606	33.392						
+modern_4sphere	3way_Tsarfat4ROQ_Ashkenaz_Knaan	tv	Western_Ashkenazi	Tsarfat_4_ROQ,Ashkenaz_ErfME,Knaan_ErfEU	3	12	9.0	2.785	0.972199	False	False	10.0280,-8.3820,-0.6460	1143.9890,801.3380,342.9490	Tsarfat_4_ROQ	10.028	1143.989	Ashkenaz_ErfME	-8.382	801.338	Knaan_ErfEU	-0.646	342.949			

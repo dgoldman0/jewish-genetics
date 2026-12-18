@@ -1,0 +1,39 @@
+sample_id	site	sphere	sub_stratum	sex	mtdna	ydna_terminal	ydna_macro	independent_maternal_lineage	source	is_K1a1b1a	is_AJ_big4_mt
+SB604.SG	Norwich_1190	Tsarfat	Norwich_1190	M	J1c5c1	J1a2a1a2d2b2 (J-P58)	J1	True	Brace2022;AADR_v66p1	False	False
+SB605.SG	Norwich_1190	Tsarfat	Norwich_1190	F	H5c2	NA	NA	True	Brace2022;AADR_v66p1 (rep of sisters SB605/606/671)	False	False
+SB676.SG	Norwich_1190	Tsarfat	Norwich_1190	M	H3w	E1b1b1b2a1b1a (E-M34)	E1b1b	True	Brace2022;AADR_v66p1	False	False
+SB696.SG	Norwich_1190	Tsarfat	Norwich_1190	M	U6a1b1b	T1a1a1b2b1 (T-Y125274)	T1a	True	Brace2022;AADR_v66p1	False	False
+ROQ1	Tarrega_1348	Tsarfat	Tarrega_West	M	L2a1c+16129	G2a2b2a1a1c1a2 (G-L140)	G2a	True	PallaresVina2026	False	False
+ROQ4	Tarrega_1348	Tsarfat	Tarrega_West	M	M1a1b1c	E1b1b1b2a1a (E-M34)	E1b1b	True	PallaresVina2026	False	False
+ROQ5	Tarrega_1348	Tsarfat	Tarrega_West	F	L2a1c+16129	NA	NA	False	PallaresVina2026 (shares L2a1c+16129 with ROQ1)	False	False
+ROQ7	Tarrega_1348	Tsarfat	Tarrega_West	M	R0a4	E2 (34 derived SNPs; PV2026 E2a)	E2	True	PallaresVina2026;Study5_chrY	False	False
+I14852.AG.TW	Erfurt_14c	Tsarfat	Erfurt_I14852	F	H6a1a1a	NA	NA	True	Waldman2022;AADR_v66p1	False	False
+I13861.AG	Erfurt_14c	Ashkenaz_ErfME	Erfurt_ME_core	F	K1a1b1a	NA	NA	True	Waldman2022;AADR_v66p1	True	True
+I13863.AG.TW	Erfurt_14c	Ashkenaz_ErfME	Erfurt_ME_core	F	K1a9	NA	NA	True	Waldman2022;AADR_v66p1	False	True
+I13864.AG	Erfurt_14c	Ashkenaz_ErfME	Erfurt_ME_core	M	H3p	J2a1a1a2b2a2b3a2 (J-Y15223)	J2a	True	Waldman2022;AADR_v66p1	False	False
+I13865.AG	Erfurt_14c	Ashkenaz_ErfME	Erfurt_ME_core	M	L2a1l2a	R1b1a1b1b (R-Y19847/Z2103)	R1b-Z2103	True	Waldman2022;AADR_v66p1	False	False
+I13867.AG	Erfurt_14c	Ashkenaz_ErfME	Erfurt_ME_core	F	K1a1b1a	NA	NA	True	Waldman2022;AADR_v66p1	True	True
+I13870.AG	Erfurt_14c	Ashkenaz_ErfME	Erfurt_ME_core	M	K1a1b1a	J2a1a1a2b2a1a1a3b (J-L556)	J2a	True	Waldman2022;AADR_v66p1	True	True
+I14736.AG	Erfurt_14c	Ashkenaz_ErfME	Erfurt_ME_core	F	K1a1b1a	NA	NA	True	Waldman2022;AADR_v66p1	True	True
+I14737.AG	Erfurt_14c	Ashkenaz_ErfME	Erfurt_ME_core	F	N1b1b1	NA	NA	True	Waldman2022;AADR_v66p1	False	True
+I14739.AG	Erfurt_14c	Ashkenaz_ErfME	Erfurt_ME_core	F	H5c2	NA	NA	True	Waldman2022;AADR_v66p1	False	False
+I14741.AG.TW	Erfurt_14c	Ashkenaz_ErfME	Erfurt_ME_core	F	K1a1b1a	NA	NA	True	Waldman2022;AADR_v66p1	True	True
+I14851.AG	Erfurt_14c	Ashkenaz_ErfME	Erfurt_ME_core	F	K1a1b1a	NA	NA	True	Waldman2022;AADR_v66p1	True	True
+I14903.AG	Erfurt_14c	Ashkenaz_ErfME	Erfurt_ME_core	F	K1a1b1a	NA	NA	True	Waldman2022;AADR_v66p1	True	True
+I13862.AG	Erfurt_14c	Knaan_ErfEU	Erfurt_EU	M	K1a1b1a	T1a1a1b2b2b1a1a (T-Y105938)	T1a	True	Waldman2022;AADR_v66p1	True	True
+I13866.AG	Erfurt_14c	Knaan_ErfEU	Erfurt_EU	M	K1a1b1a	J1a2a1a2d2b (J-ZS2622)	J1	True	Waldman2022;AADR_v66p1	True	True
+I13868.AG	Erfurt_14c	Knaan_ErfEU	Erfurt_EU	M	H1as2	R1b1a1b1a1a2b3a (R-L4)	R1b-L51	True	Waldman2022;AADR_v66p1	False	False
+I13869.AG	Erfurt_14c	Knaan_ErfEU	Erfurt_EU	F	H11b1	NA	NA	True	Waldman2022;AADR_v66p1 (daughter of I14904; diff mtDNA)	False	False
+I14738.AG	Erfurt_14c	Knaan_ErfEU	Erfurt_EU	F	U3a1a	NA	NA	True	Waldman2022;AADR_v66p1	False	False
+I14740.AG	Erfurt_14c	Knaan_ErfEU	Erfurt_EU	F	N9a3	NA	NA	True	Waldman2022;AADR_v66p1	False	False
+I14847.AG	Erfurt_14c	Knaan_ErfEU	Erfurt_EU	M	H1aj1a	E1b1b1b2a1a6d2 (E-Y133118)	E1b1b	True	Waldman2022;AADR_v66p1	False	False
+I14850.AG	Erfurt_14c	Knaan_ErfEU	Erfurt_EU	F	U1b1	NA	NA	True	Waldman2022;AADR_v66p1 (mother of I14853 & I14898)	False	False
+I14853.AG	Erfurt_14c	Knaan_ErfEU	Erfurt_EU	M	U1b1	R1b1a1b1b (R-FGC14608/Z2103)	R1b-Z2103	False	Waldman2022;AADR_v66p1 (son of I14850)	False	False
+I14897.AG.TW	Erfurt_14c	Knaan_ErfEU	Erfurt_EU	F	J1c1	NA	NA	True	Waldman2022;AADR_v66p1	False	False
+I14904.AG	Erfurt_14c	Knaan_ErfEU	Erfurt_EU	M	T1a1b	R1b1a1b1b (R-Y35893/Z2103)	R1b-Z2103	True	Waldman2022;AADR_v66p1	False	False
+ROQ2	Tarrega_1348	Sepharad_TarIbe	Tarrega_Iberian_highcov	M	U4a2	J2a2a	J2a	True	PallaresVina2026	False	False
+ROQ3	Tarrega_1348	Sepharad_TarIbe	Tarrega_Iberian_highcov	F	J1c1f	NA	NA	True	PallaresVina2026	False	False
+ROQ13	Tarrega_1348	Sepharad_TarIbe	Tarrega_Iberian_highcov	F	H1bo	NA	NA	True	PallaresVina2026	False	False
+ROQ10	Tarrega_1348	Sepharad_TarIbe_lowcov	Tarrega_Iberian_lowcov	F	H1bo	NA	NA	False	PallaresVina2026 (lowcov; shares H1bo with ROQ13)	False	False
+ROQ11	Tarrega_1348	Sepharad_TarIbe_lowcov	Tarrega_Iberian_lowcov	F	H20a1a	NA	NA	True	PallaresVina2026 (lowcov)	False	False
+ROQ12	Tarrega_1348	Sepharad_TarIbe_lowcov	Tarrega_Iberian_lowcov	F	K1a1b1a	NA	NA	True	PallaresVina2026 (lowcov; FS 164)	True	True

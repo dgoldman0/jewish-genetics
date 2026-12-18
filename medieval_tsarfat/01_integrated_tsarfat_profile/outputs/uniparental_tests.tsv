@@ -1,0 +1,18 @@
+test_type	group1	group2	n1	k1_K1a1b1a	k1_AJ_big4	n_distinct_mtdna	shannon_H	effective_lineages_expH	simpson_unbiased_h	n_males	ydna_macros	fisher_p_two_sided	odds_ratio
+sphere_diversity	Tsarfat_all9		9	0	0	8.0	2.0432	7.72	0.9722	6.0	E1b1b,E1b1b,E2,G2a,J1,T1a		
+sphere_diversity	Tsarfat_indep_mat8		8	0	0	8.0	2.0794	8.0	1.0	6.0	E1b1b,E1b1b,E2,G2a,J1,T1a		
+sphere_diversity	Tsarfat_14c_5		5	0	0	4.0	1.3322	3.79	0.9	3.0	E1b1b,E2,G2a		
+sphere_diversity	Ashkenaz_ErfME_12		12	7	9	6.0	1.3498	3.86	0.6818	3.0	J2a,J2a,R1b-Z2103		
+sphere_diversity	Knaan_ErfEU_all11		11	2	2	9.0	2.1458	8.55	0.9636	6.0	E1b1b,J1,R1b-L51,R1b-Z2103,R1b-Z2103,T1a		
+sphere_diversity	Knaan_ErfEU_indep10		10	2	2	9.0	2.164	8.71	0.9778	5.0	E1b1b,J1,R1b-L51,R1b-Z2103,T1a		
+sphere_diversity	Sepharad_highcov3		3	0	0	3.0	1.0986	3.0	1.0	1.0	J2a		
+sphere_diversity	Sepharad_all6		6	1	1	5.0	1.5607	4.76	0.9333	1.0	J2a		
+K1a1b1a_Tsarfat9_vs_Ashkenaz12	Tsarfat_all9 (0/9)	Ashkenaz_ErfME_12 (7/12)	9	0	7							0.00712074	0.0
+K1a1b1a_TsarfatIndep8_vs_Ashkenaz12	Tsarfat_indep_mat8 (0/8)	Ashkenaz_ErfME_12 (7/12)	8	0	7							0.0146543	0.0
+K1a1b1a_Tsarfat14c5_vs_Ashkenaz12	Tsarfat_14c_5 (0/5)	Ashkenaz_ErfME_12 (7/12)	5	0	7							0.0441176	0.0
+K1a1b1a_Knaan10_vs_Ashkenaz12	Knaan_ErfEU_indep10 (2/10)	Ashkenaz_ErfME_12 (7/12)	10	2	7							0.0990712	0.1786
+AJ_Big4_Tsarfat9_vs_Ashkenaz12	Tsarfat_all9 (0/9)	Ashkenaz_ErfME_12 (9/12)	9	0	9							0.00111931	0.0
+AJ_Big4_TsarfatIndep8_vs_Ashkenaz12	Tsarfat_indep_mat8 (0/8)	Ashkenaz_ErfME_12 (9/12)	8	0	9							0.00138128	0.0
+AJ_Big4_Tsarfat14c5_vs_Ashkenaz12	Tsarfat_14c_5 (0/5)	Ashkenaz_ErfME_12 (9/12)	5	0	9							0.00904977	0.0
+AJ_Big4_Knaan10_vs_Ashkenaz12	Knaan_ErfEU_indep10 (2/10)	Ashkenaz_ErfME_12 (9/12)	10	2	9							0.0299731	0.0833
+AJ_Big4_SepharadAll6_vs_Ashkenaz12	Sepharad_all6 (1/6)	Ashkenaz_ErfME_12 (9/12)	6	1	9							0.0429864	0.0667
