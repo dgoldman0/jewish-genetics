@@ -1,4 +1,4 @@
-"""File checks and numerical utilities shared by the five public studies."""
+"""File checks and numerical utilities for the public founder population studies."""
 import csv
 from hashlib import sha256
 from pathlib import Path

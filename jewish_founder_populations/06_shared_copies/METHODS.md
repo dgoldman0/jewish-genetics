@@ -6,13 +6,14 @@ The [design](DESIGN.md) fixes the two intervals, the alternative sharing arrange
 
 Use Python 3 with NumPy, pysam and Matplotlib, plus Java for [Beagle 5.5, 27Feb25.75f](https://faculty.washington.edu/browning/beagle/beagle.html). Place the [program archive](https://faculty.washington.edu/browning/beagle/beagle.27Feb25.75f.jar) and the [1000 Genomes population labels](https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/release/20130502/integrated_call_samples_v3.20130502.ALL.panel) under `work/`. The remaining large inputs come from the [public diploid reconstructions](../../tarrega_erfurt_kinship/03_diploid_imputation_ancibd/README.md) and the [public array alignment](../../medieval_jewish_diaspora/04_sepharad_segments/README.md). Reuse the matching versions of those files from the manifest.
 
-Run the following commands in this study directory. The first three require the staged source arrays. The final two can run from the compact results.
+Run the following commands in this study directory. The first four require the staged source arrays. The final two can run from the compact results.
 
 ```sh
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
 python3 prepare.py
 python3 phase.py
 python3 score.py
+python3 conditional.py
 python3 analyze.py
 python3 verify.py
 ```
@@ -39,4 +40,6 @@ The program keeps the two marker files under `work/`. Their names and checksums 
 | `erfurt`, `gp`, `observed` | The estimated medieval copies, posterior probability of the estimated genotype and directly observed AADR allele when available. |
 | `italian_1`, `ashkenazi_1`, `triple_1` and repeats | Statistical copy estimates for the first run and the three selected alleles in participant order. Low-confidence calls remain visible for inspection. Scores use the specified masks. |
 
-The files describe individual marker positions. Unmeasured bases, ambiguous sites and long-range phase remain uncertain. Each local verifier replays the chosen assignments against the marker files when present. Without them it checks the compact counts, score differences, simulation totals and decisions.
+The [conditional tables](outputs/conditional_files.tsv) contain a separate reconstruction under the assumption that the three genotypes share one allele at each position. The column `common_if_shared` is populated only when exactly one allele is possible and the medieval genotype posterior reaches 0.90. The three remaining alleles then follow by subtraction. Positions ambiguous under the three genotypes stay unresolved even when the modern phase runs suggest a particular allele. The field `tv` identifies transversions. A directly observed medieval allele can derive from the other chromosome.
+
+The files describe individual marker positions. Unmeasured bases, ambiguous sites and long-range phase remain uncertain. The verifier replays the chosen assignments and conditional sequences against the marker files when present. Without them it checks the compact counts, score differences, simulation totals and decisions.

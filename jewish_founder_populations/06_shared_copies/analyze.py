@@ -87,9 +87,45 @@ def figure(tables):
     l.figure.legend(loc='lower center',ncol=2,frameon=False)
     finish(HERE)
 
+def diagnostic_figure():
+    from charts import panels,TEAL,STEEL,COPPER,plt
+    import numpy as np
+    left,right=panels('Compatible alleles and changes in chromosome labels',
+                      'Conflicts at additional positions','Minimum label changes across the span',
+                      'Markers outside the two earlier grids are used at left. The full interval enters the comparison at right.')
+    peers=read(OUT/'substitutions.tsv')
+    switches=read(OUT/'switches.tsv')
+    for i,c in enumerate(('5','15')):
+        for a in (left,right):
+            a.set_yticks([1,0],['Chromosome 5','Chromosome 15'])
+            a.set_ylim(-.5,1.5)
+        sub=[v for v in peers if v['chrom']==c and v['grid']=='new' and v['cutoff']=='0.9']
+        rates=sorted(100*int(v['conflict'])/int(v['markers']) for v in sub if v['focal']=='False')
+        focal,=[100*int(v['conflict'])/int(v['markers']) for v in sub if v['focal']=='True']
+        left.scatter(rates,1-i+np.array([-.12,0,.12,-.12,0,.12,-.12,0,.12,-.12,0]),s=33,
+                     color=STEEL,label='Other Erfurt samples' if not i else None)
+        left.scatter([focal],[1-i],marker='D',color=TEAL,s=48,label='Selected burial' if not i else None)
+        for j in range(1,4):
+            data=[int(v['changes']) for v in switches if v['chrom']==c and int(v['run'])==j]
+            lo,mid,hi=np.quantile(data[1:],[.05,.5,.95])
+            y=1-i+(2-j)*.18
+            right.plot([lo,hi],[y,y],color=STEEL,lw=1.6)
+            right.scatter(mid,y,marker='|',color=STEEL,s=90,label='Controls, median and central 90%' if not i and j==1 else None)
+            right.scatter(data[0],y,marker='D',color=COPPER,s=30,label='Observed trio' if not i and j==1 else None)
+    left.set_xlabel('Incompatible genotypes (%)',labelpad=8)
+    left.set_xlim(-1,22)
+    right.set_xlim(0,37)
+    right.set_xlabel('Changes required in each of three runs',labelpad=8)
+    left.figure.subplots_adjust(bottom=.265)
+    left.figure.legend(loc='lower center',ncol=4,frameon=False,fontsize=9)
+    for ext in ('pdf','png'):
+        plt.savefig(HERE/'figures'/('compatibility.'+ext),dpi=145,metadata={'CreationDate':None} if ext=='pdf' else {})
+    plt.close()
+
 if __name__=='__main__':
     t=calculate()
     e=Evidence(HERE)
     for k,v in t.items():
         e.save(k,v)
     figure(t)
+    diagnostic_figure()
