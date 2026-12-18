@@ -1,0 +1,5 @@
+# Exploratory check of the shared Han comparison
+
+The [primary results](outputs/paired.tsv) favor the European mixture in absolute prediction error on both marker sets, with a reversal between chromosome halves. Both expanded models pass the primary residual limits. Each geographic contrast uses Han as its second population. A single error relative to Han can change all seven predictions together.
+
+Keep the registered results and weights. For each model, subtract the mean of the seven signed geographic residuals from each entry before computing root mean square error. On the identical sites used here this cancels Han algebraically from the evaluation contrasts. Han remains in the six training contrasts. Report the common offset, the fraction of mean squared error due to that offset, the remaining error and the paired difference with a refit for every block deletion. Do this for both training choices and marker sets in the main comparison. A change in direction would indicate dependence on the shared offset. The calculation tests the shape of the predictions and cannot independently establish a transmission route.
