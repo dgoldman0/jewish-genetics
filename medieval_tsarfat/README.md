@@ -20,5 +20,6 @@ All analyses treat this combined cohort as a **triangulated peripheral proxy for
 ## Study Modules
 
 1. **[`01_integrated_tsarfat_profile/`](01_integrated_tsarfat_profile/README.md)** *(complete, verified)* — Integrated *Tsarfat* homogeneity (`qpWave`), kinship-pruned $F_{\mathrm{ST}}$, `Behar 2013` modern Jewish 4-sphere $f_4$ and `qpAdm`, unbiased genome-wide Ashkenazi founder-drift enrichment (`TSI+Med` and pure `MedJew` baselines), `INFO >= 0.40` functional/lactase/pigmentation/plague/founder allele audit, `chr1–22` `272`-AJ IBD landscape, `1000G RAF`-matched non-PAR `chrX`/autosome audit, unified `hapROH` `MLE_ROH_Ne` (including `ROQ1`), and 4-sphere uniparental repertoire.
+2. **`02_diaspora_ibd_and_european_source/`** *(planned; see [`PLAN.md`](PLAN.md#5-planned-next-module-study-2-02_diaspora_ibd_and_european_source))* — Regional modern Jewish diploid IBD (`Behar 2013` `GSE51601`), empirical Western-vs.-Eastern Ashkenazi cline IBD stratification (`272` Gladstein–Hammer controls + optional open `GEO` `GSE23636`), and ancient European admixture-source localization (`AADR v66.p1` medieval France, Italy, Catalonia, and Germany).
 
 See [`PLAN.md`](PLAN.md) for pre-registered hypotheses, identifiability bounds, and validation gates.
