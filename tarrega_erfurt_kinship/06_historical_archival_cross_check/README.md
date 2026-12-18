@@ -2,7 +2,7 @@
 
 ## Summary
 
-Studies 1–5 established that `ROQ7` (July 1348 CE Tàrrega mass grave) and `I14852` (Grave 41, Erfurt Ackerhof Jewish cemetery) form a close paternal-line biological relative pair (`1,183.0 cM` diploid `IBD1`, `IBD2 = 0`, `chrX = 0`), that both stand as western outliers inside their respective cemeteries, and that both—together with `ROQ7`'s companions in `Tarrega_West`—connect directly to 1190 CE Anglo-Norman Norwich (`58.01 cM` mean `ancIBD` for `I14852`; `27.48 cM` for `Tarrega_West` vs. `5.84 cM` for `Tarrega_Iberian`). Study 6 audits those genetic findings against primary documentary rosters, institutional charters, mass-grave stratigraphy, radiocarbon determinations, and dental bioapatite quality-control spectra across all three sites, keeping documentary history strictly separate from uninscribed skeletal identities.
+The man buried in a July 1348 mass grave at Tàrrega (ROQ7) and the woman buried in grave 41 at Erfurt (I14852) share 1,183 centimorgans (cM) of autosomal DNA. The [pedigree analysis](../03_diploid_imputation_ancibd/README.md) favors third-degree kinship among the paternal relationships tested and leaves second degree possible. In the [comparison with Norwich](../05_norwich_network_dates_diaspora/outputs/strata_6x6_ancibd_matrix.tsv), I14852 averages 58.01 cM per pair, the western Tàrrega trio (ROQ4, ROQ5 and ROQ7) 27.48 cM and the Iberian trio (ROQ2, ROQ3 and ROQ13) 5.84 cM. The burial analysis also includes ROQ1 among the four western individuals. We compare these findings with the documentary and archaeological records of all three communities. The surviving records leave the individuals’ names unknown.
 
 Four empirical results emerge from the primary-source audit:
 
@@ -131,7 +131,7 @@ python3 verify.py
 ```
 
 Tracked outputs:
-- `outputs/inputs.tsv` — SHA-256 provenance manifest of all 9 primary public sources and repository inputs.
+- `outputs/inputs.tsv` — SHA-256 provenance manifest of the public sources and repository inputs.
 - `outputs/tarrega_archival_families.tsv` — Complete `70`-family `List no. 1` + marriage-linked `de Narbona` catalog (`1280–1361`).
 - `outputs/tarrega_onomastic_summary.tsv` & `outputs/tarrega_archival_tests.tsv` — Onomastic shift (`p = 0.00924`) and `Appendix IV` survival tests (`p = 0.03990`).
 - `outputs/tarrega_mass_grave_stratification.tsv` & `outputs/tarrega_spatial_tests.tsv` — `ROQ1–ROQ16` grave/UE integration and `FS 164` Fisher exact tests.

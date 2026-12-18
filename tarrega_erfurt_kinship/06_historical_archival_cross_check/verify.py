@@ -60,7 +60,7 @@ def main() -> None:
 
     # 2. Provenance manifest SHA-256 verification (for all tracked repo files + local work files if present)
     df_in = pd.read_csv(OUT_DIR / "inputs.tsv", sep="\t")
-    check(len(df_in) == 9, f"inputs.tsv has 9 audited sources (got {len(df_in)})")
+    check(len(df_in) == 11, f"inputs.tsv has 11 audited sources (got {len(df_in)})")
     check(df_in["sha256"].str.match(r"^[0-9a-f]{64}$").all(), "All SHA-256 digests are valid 64-hex strings")
     for _, row in df_in.iterrows():
         src = str(row["public_source_or_repo_path"])
@@ -137,6 +137,9 @@ def main() -> None:
     check(abs(float(i4852["d13C_enamel_vpdb"]) - (-13.96)) < 1e-6, "I14852 d13C == -13.96 per mil VPDB")
     check(i4852["ftir_qc_status"] == "FLAG_AMIDE_I_II_DENTIN_ADMIXTURE", "I14852 explicitly flagged for FTIR Amide I/II dentin admixture")
     check(abs(float(i4852["mean_ancibd_norwich3_cm"]) - 58.01) < 0.02, "I14852 mean Norwich-3 ancIBD == 58.01 cM (exact Study 5 match)")
+    evidence = pd.read_csv(OUT_DIR / "cross_site_historical_concordance.tsv", sep="\t").set_index("time_window")["genetic_evidence_studies_1_to_5"]
+    check(all(x in evidence["1066-1190 CE"] for x in ("27.48 cM for ROQ4/ROQ5/ROQ7", "5.84 cM for ROQ2/ROQ3/ROQ13", "0.941", "0.651")),
+          "Norwich comparison uses the original trios and the R22 results on both marker sets")
 
     eu = iso[iso["subgroup"] == "Erfurt-EU"]["d18O_enamel_vpdb"]
     me_core = iso[(iso["subgroup"] == "Erfurt-ME") & (iso.index != "I14852")]["d18O_enamel_vpdb"]

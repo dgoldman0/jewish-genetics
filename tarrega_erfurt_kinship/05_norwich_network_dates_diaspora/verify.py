@@ -78,8 +78,21 @@ def suite_3_3site_network_and_identity():
     tw_nor = get_m("Tarrega_West", "Norwich_1190")
     ti_nor = get_m("Tarrega_Iberian", "Norwich_1190")
     me_nor = get_m("Erfurt_ME_core", "Norwich_1190")
-    assert i52_nor > 50.0 and tw_nor > 25.0 and ti_nor < 8.0 and (tw_nor / ti_nor) > 4.0 and me_nor > 28.0
-    print(f"[PASS] Suite 3: 3-site diploid ancIBD (I14852×Norwich={i52_nor:.1f} cM, TarWest×Norwich={tw_nor:.1f} vs TarIbe={ti_nor:.1f} cM).")
+    pairs = pd.read_csv(OUT / "ancibd_3site_pair_summary.tsv", sep="\t")
+    lengths = {frozenset((r.iid1, r.iid2)): r.sum_ibd1_ge8 for r in pairs.itertuples()}
+    assert len(lengths) == len(pairs)
+    west = ["ROQ4", "ROQ5", "ROQ7"]
+    iberia = ["ROQ2", "ROQ3", "ROQ13"]
+    norwich = ["SB605.SG", "SB676.SG", "SB696.SG"]
+    def mean_cm(group1, group2):
+        values = [lengths[frozenset((i, j))] for i in group1 for j in group2]
+        return round(sum(values) / len(values), 2)
+    assert i52_nor == mean_cm(["I14852.AG.TW"], norwich) == 58.01 and me_nor > 28
+    assert tw_nor == mean_cm(west, norwich) == 27.48
+    assert ti_nor == mean_cm(iberia, norwich) == 5.84
+    assert get_m("Tarrega_West", "Tarrega_Iberian") == mean_cm(west, iberia) == 3.51
+    assert mean_cm(west + ["ROQ1"], norwich) == 22.32
+    print("[PASS] Suite 3: Norwich means from individual pairs, including both western samples and the separate within-Tàrrega comparison.")
 
 
 def suite_4_modern_aj_and_behar():

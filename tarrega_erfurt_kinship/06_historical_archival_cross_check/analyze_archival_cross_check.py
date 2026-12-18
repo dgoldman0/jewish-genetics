@@ -134,6 +134,20 @@ def build_inputs_manifest() -> pd.DataFrame:
             "tarrega_erfurt_kinship/01_within_cohort_standing/outputs/f4_ancient_axes.tsv",
         ),
         (
+            "study3_pedigrees",
+            "03_diploid_imputation_ancibd/outputs/roq7_i14852_pedigree_posterior.tsv",
+            TRACK_DIR / "03_diploid_imputation_ancibd/outputs/roq7_i14852_pedigree_posterior.tsv",
+            "Study 3 paternal pedigree simulations for ROQ7 and I14852",
+            "tarrega_erfurt_kinship/03_diploid_imputation_ancibd/outputs/roq7_i14852_pedigree_posterior.tsv",
+        ),
+        (
+            "study5_norwich_qpwave",
+            "05_norwich_network_dates_diaspora/outputs/norwich_clean_qpwave_qpadm.tsv",
+            TRACK_DIR / "05_norwich_network_dates_diaspora/outputs/norwich_clean_qpwave_qpadm.tsv",
+            "Study 5 Norwich allele-frequency comparisons on all markers and transversions",
+            "tarrega_erfurt_kinship/05_norwich_network_dates_diaspora/outputs/norwich_clean_qpwave_qpadm.tsv",
+        ),
+        (
             "study4_tarrega_all11",
             "04_medieval_jewish_strata/outputs/tarrega_all11_classification.tsv",
             TRACK_DIR / "04_medieval_jewish_strata/outputs/tarrega_all11_classification.tsv",
@@ -824,14 +838,20 @@ def analyze_erfurt() -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]:
 # 5. Cross-Site Historical-Genetic Concordance Matrix
 # ---------------------------------------------------------------------------
 def build_concordance() -> pd.DataFrame:
+    study5 = TRACK_DIR / "05_norwich_network_dates_diaspora/outputs"
+    fits = pd.read_csv(study5 / "norwich_clean_qpwave_qpadm.tsv", sep="\t")
+    p = fits.loc[(fits.tool == "qpWave") & (fits.model == "R22_highres") &
+                 (fits.target == "Norwich_clean") & (fits.other_or_sources == "Tarrega_West")
+                 ].set_index("snp_mode")["p_value"]
     rows = [
         (
             "1066-1190 CE",
             "Norwich (England)",
             "Rouen/Normandy Jewish settlers invited post-1066; French-speaking Tsarfat Jewry (e.g. Jurnet & Isaac of Norwich); February 1190 massacre; 1290 expulsion back to France",
             "Chapelfield well shaft (1161-1216 calCE 95.4% combined 14C); 3 distinct unrelated diploid lineages after removing SB605/SB606/SB671 archive duplication",
-            "I14852 shares 58.0 cM mean ancIBD with Norwich (3.3x her Erfurt-ME mean); Tarrega_West shares 27.5 cM (4.7x Tarrega_Iberian 5.8 cM); qpWave p=0.453 clean Norwich == Tarrega_West",
-            "Anchors the shared ROQ7/I14852 source population directly to northern-French-descended Tsarfat Jewry; individual victims remain anonymous",
+            "Mean shared length per pair with Norwich at 8 cM or longer was 58.01 cM for I14852, 27.48 cM for ROQ4/ROQ5/ROQ7 and 5.84 cM for ROQ2/ROQ3/ROQ13. "
+            f"Norwich and the western trio fit a shared ancestry stream in qpWave (R22_highres, p={p['all']:.3f} on all markers and {p['tv']:.3f} on transversions).",
+            "Sharing links the burials to Anglo-Norman Jewry. The individuals' birthplaces remain unknown.",
         ),
         (
             "1278-1305 CE",
@@ -846,7 +866,7 @@ def build_concordance() -> pd.DataFrame:
             "France -> Catalonia & Rhineland/Thuringia",
             "May 9, 1306: Tarrega separates from Lleida. July 22, 1306: Philip IV expels Jews of France. March 19, 1307: Tarrega petitions Bishop of Vic for a new synagogue in another part of town + a second cemetery; Barcelona establishes Sinagoga dels Francesos (Scola Gallorum)",
             "Post-1306 Tarrega surname count triples (39 new families 1308-1347 vs 13 pre-1306); Erfurt pre-1349 Treasure contains 3,141 French silver gros tournois coins",
-            "42-year span from 1306 to July 1348 fits 1-2 generations separating ROQ7 and I14852 (1,183 cM, paternal 2nd/3rd-degree); bilateral Franco-Ashkenazi ancestry in ROQ7",
+            "ROQ7 and I14852 share 1,183 cM. Among paternal pedigrees the simulations favor third-degree kinship and leave second degree possible. Their degree of relatedness cannot date a migration.",
             "Chronological coincidence and institutional expansion align with 1306 dispersal; Tarrega's March 1307 petition does not explicitly name French refugees",
         ),
         (

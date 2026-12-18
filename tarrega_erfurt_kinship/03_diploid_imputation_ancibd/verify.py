@@ -123,11 +123,17 @@ def suite5_uhmm_raw_p0_and_pedigree_posterior():
 
     # Sex-specific Bayesian pedigree posterior
     post = load_tsv("roq7_i14852_pedigree_posterior.tsv")
-    p3_1d = sum(float(r["post_1d_sum"]) for r in post if r["pedigree_class"].startswith("3rd_"))
-    p3_4d = sum(float(r["post_4d_full"]) for r in post if r["pedigree_class"].startswith("3rd_"))
-    p4_4d = sum(float(r["post_4d_full"]) for r in post if r["pedigree_class"].startswith("4th_"))
-    assert p3_1d > 0.88 and p3_4d > 0.95 and p4_4d == 0.0
-    print(f"PASS Suite 5: uHMM (1,183.0 cM, 6-grid stable), raw AADR p0 ({p_miss:.4f} vs {p_out:.4f}), and sex-specific pedigree posterior (P3rd={p3_4d:.3f}) verified.")
+    assert float(f_tw["ibd1_ge8_cm"]) == 1183.0
+    # Stored probabilities use equal weights per pedigree. The synthesis gives
+    # each degree equal weight, averaging over 3, 5 and 1 pedigrees respectively.
+    for column, expected in (("post_1d_sum", 0.896), ("post_2d_sum_n", 0.933), ("post_4d_full", 0.962)):
+        groups = [[float(r[column]) for r in post if r["pedigree_class"].startswith(d)]
+                  for d in ("2nd_", "3rd_", "4th_")]
+        assert [len(g) for g in groups] == [3, 5, 1] and len(post) == 9
+        assert abs(sum(map(sum, groups)) - 1) < 0.0005
+        means = [sum(g) / len(g) for g in groups]
+        assert abs(means[1] / sum(means) - expected) < 0.0006 and means[2] == 0
+    print(f"PASS Suite 5: uHMM (1,183.0 cM, 6-grid stable), raw AADR p0 ({p_miss:.4f} vs {p_out:.4f}), and equal-degree pedigree posteriors verified.")
 
 
 def suite6_parental_deconvolution_h1_over_h2b():
