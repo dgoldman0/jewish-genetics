@@ -1,0 +1,7 @@
+# Eastern European connections after medieval settlement
+
+Long matches with present-day eastern Europeans could reflect contact with locally established communities, earlier shared ancestry already represented at Erfurt, or ancestry in the comparison samples. Ask whether recent sharing follows the same distribution as the medieval affinity. A lack of association has historical meaning only if a known difference can be recovered.
+
+Compare living western and eastern Ashkenazim with the Behar Lithuanian and Belarusian samples. Use French and Italian controls, and within-Ashkenazi matches as a positive control. Apply identical thresholds to all pairs. Report zeros, regional differences, contact concentrated in a few individuals, and sensitivity to marker frequencies and segment length. Compare each person's regional sharing to their sharing with the more eastern European group at Erfurt relative to the core on separate chromosomes. Keep both modern groups in the analysis. Validate medieval comparisons with observed alleles and check relatives, assay and transversions.
+
+Register the exact contrasts and power experiment before scoring. Require evidence for geographic specificity, persistence under individual omissions and at least 80% sensitivity under an explicit later-contact scenario before interpreting a negative result. Test equivalence of competing histories when date and direction are unobserved. A modern association alone cannot date or orient gene flow.
