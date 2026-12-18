@@ -2,6 +2,13 @@
 
 Seven people buried at Tàrrega in July 1348 allow a comparison within one community. Did the differences among them persist in the DNA shared with Jews living in different parts of the Mediterranean? At Erfurt the distinction between two groups raises a separate question. How much of their difference can we account for with ancestry related to medieval eastern Europeans?
 
+## Research queue
+
+1. **Finish the Eastern Eurasian inquiry first.** Building on the [earlier Erfurt comparison](03_eastern_affinity/README.md), assess how far the evidence distinguishes ancestry transmitted through eastern Europeans from a separate contribution to Ashkenazi Jews.
+2. **Immediately afterward, test for later contact between Italian and Ashkenazi Jews.** Could older common ancestry alone account for the sharing suggested by the [Tàrrega and Erfurt comparison](04_sepharad_segments/README.md)? Compare the lengths of DNA segments shared by descent between living Italian and Ashkenazi Jews with the corresponding distributions for Moroccan and Turkish Jews paired with the same Ashkenazi sample.
+
+The Italian–Ashkenazi comparison is queued. Before scoring, register the detection limits and how to test for an excess of long segments. The preliminary comparison using existing public genotypes has an estimated cost of 2–5 minutes of GEEKOM time. Estimate simulation costs separately. Model both histories with the Ashkenazi founder bottleneck and check whether the available samples can distinguish them before interpreting an excess or its absence.
+
 ## Evidence at registration
 
 The discovery record is commit `ddbdfc788f4acbf2a5ef8f1207edba42a9ed9fe8`. The Tàrrega classifications, individual segment calls, Moroccan contrast and its sensitivity to ROQ5, published lineage assignments, Erfurt mixture fits and conditional dates have already been examined. The two studies below specify follow-up tests on those data. Neither provides independent replication. Preserve the discovery estimates, including failed checks. Record any change to these tests before scoring it.
