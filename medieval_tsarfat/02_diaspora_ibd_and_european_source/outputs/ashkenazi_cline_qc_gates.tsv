@@ -1,0 +1,19 @@
+gate	value	note
+aj272_khazar3_snps	148364	Unambiguous SNPs for AJ272 out-of-sample ancestry axis
+aj272_khazar3_af_r	0.975766	Gate 2B-1 AJ272 vs khazar3_AJ AF reconciliation
+aj272_ibd_ld_snps	126842	Aligned LD-pruned SNPs for AJ272 Cotterman HMM
+aj272_split_chr_r_all	0.52882 (p=5.327e-21)	Gate 2B-2 AJ272 (all) odd-vs-even alpha_slav
+aj272_split_chr_r_core	0.15107 (p=1.312e-02)	Gate 2B-2 AJ272 (outlier-filtered core) odd-vs-even alpha_slav
+aj272_outliers_filtered	3/272	>3.5 MAD on alpha_lev or alpha_slav
+gse23636_x_aj272_snps	62460	Gate 2B-4 hg18->GRCh37 rsID overlap with AJ272
+gse23636_x_aj272_af_r	0.997005	Gate 2B-4 GSE23636 vs AJ272 AF reconciliation
+gse23636_dedup_vs_aj272	dup=0;rel12=0;rel3=0;excl=0	All-pairs GRM kinship phi>=0.0884 vs AJ272
+gse23636_dedup_within	dup=0;rel12=0;excl=0	Within-GSE23636 kinship phi>=0.0884
+gse23636_retained_unrel	471/471	Independent GSE23636 controls retained
+gse23636_khazar3_snps	71223	Unambiguous SNPs for GSE23636 ancestry axis
+gse23636_ibd_ld_snps	73685	LD-pruned SNPs for GSE23636 Cotterman HMM
+gse23636_split_chr_r_all	0.02876 (p=5.336e-01)	Gate 2B-2 GSE23636_unrel (all) odd-vs-even alpha_slav
+gse23636_split_chr_r_core	-0.00439 (p=9.246e-01)	Gate 2B-2 GSE23636_unrel (core) odd-vs-even alpha_slav
+gse23636_outliers_filtered	4/471	>3.5 MAD on alpha_lev or alpha_slav
+pooled_dedup_core_n	736	Deduplicated core pooled Ashkenazi controls
+pooled_split_chr_r_core	0.03420 (p=3.542e-01)	Gate 2B-2 Pooled core odd-vs-even z_alpha_slav

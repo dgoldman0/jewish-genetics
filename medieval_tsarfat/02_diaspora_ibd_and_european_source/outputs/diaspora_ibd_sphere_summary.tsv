@@ -1,0 +1,253 @@
+af_mode	medieval_sphere	n_medieval	target_group	category	n_modern	n_pairs	mean_cm_ge8	se_ind_cm_ge8	frac_pairs_ge8	n_segs_ge8	n_mod_with_ge8	mean_cm_ge12	n_segs_ge12	mean_cm_ge6	frac_pairs_ge6	max_seg_cm	mw_p_vs_all_ctrl_ge8	mw_p_vs_eu_ctrl_ge8
+target_eb	Tsarfat_4_ROQ	4	CTRL_Lebanese_Syrian	Control_Levant	24	96	0.0	0.0	0.0	0	0	0.0	0	0.2083	0.0208	7.004		
+target_eb	Tsarfat_4_ROQ	4	Iran_Kurd_Jew	Jewish_Mizrahi	19	76	0.3104	0.2133	0.0263	2	2	0.0	0	0.3104	0.0263	11.984	0.12399659411967923	0.2854597914352125
+target_eb	Tsarfat_4_ROQ	4	Iraq_Jew	Jewish_Mizrahi	10	40	0.0	0.0	0.0	0	0	0.0	0	0.1727	0.025	6.908	0.7560525261961393	0.8072524125756195
+target_eb	Tsarfat_4_ROQ	4	CTRL_Spaniards	Control_Europe	12	48	0.2534	0.2534	0.0208	1	1	0.2534	1	0.4095	0.0417	12.163		
+target_eb	Tsarfat_4_ROQ	4	Turkish_Sephardic	Jewish_Med_Seph	10	40	1.8191	0.5354	0.175	7	6	0.4041	1	3.2078	0.325	16.164	5.890346120956581e-11	4.86544389646065e-07
+target_eb	Tsarfat_4_ROQ	4	CTRL_Lithuanian_Belo	Control_Europe	19	76	0.0	0.0	0.0	0	0	0.0	0	0.2805	0.0395	7.334		
+target_eb	Tsarfat_4_ROQ	4	Eastern_Ashkenazi	Jewish_Ashk_East	9	36	2.4612	0.7763	0.2222	9	6	0.4409	1	4.6034	0.3611	15.871	2.094435399844587e-12	4.913816093720166e-08
+target_eb	Tsarfat_4_ROQ	4	Romanian_Jew	Jewish_Ashk_East	3	12	0.948	0.948	0.0833	1	1	0.0	0	3.7268	0.3333	11.376	0.012268437556970206	0.050576737080810334
+target_eb	Tsarfat_4_ROQ	4	Caucasus_CA_Syria_Jew	Jewish_Mizrahi	16	64	0.0	0.0	0.0	0	0	0.0	0	0.4495	0.0625	7.823	0.808625139957535	0.8622236403085571
+target_eb	Tsarfat_4_ROQ	4	Morocco_Jew	Jewish_Maghreb	15	60	1.2014	0.5131	0.1	7	5	0.2041	1	2.1108	0.1833	12.248	9.918494363678707e-06	0.0008770220703758728
+target_eb	Tsarfat_4_ROQ	4	Western_Ashkenazi	Jewish_Ashk_West	9	36	1.4438	0.747	0.1111	5	3	0.6705	2	3.1633	0.2778	12.077	0.00011690229602289526	0.0029312070625334284
+target_eb	Tsarfat_4_ROQ	4	Balkan_Sephardic	Jewish_Med_Seph	9	36	0.8012	0.4014	0.0833	3	3	0.0	0	1.5316	0.1389	10.16	0.00026805903430220817	0.006334117171509603
+target_eb	Tsarfat_4_ROQ	4	Yemen_Jew	Jewish_Mizrahi	15	60	0.0	0.0	0.0	0	0	0.0	0	0.2493	0.0333	7.581	0.8011239196540146	0.8546534565076875
+target_eb	Tsarfat_4_ROQ	4	CTRL_Moroccans	Control_NorthAfrica	10	40	0.0	0.0	0.0	0	0	0.0	0	0.3614	0.05	7.738		
+target_eb	Tsarfat_4_ROQ	4	CTRL_Italian_South	Control_Europe	24	96	0.305	0.1702	0.0312	3	3	0.0	0	0.305	0.0312	11.649		
+target_eb	Tsarfat_4_ROQ	4	Maghreb_Other_Jew	Jewish_Maghreb	17	68	0.9355	0.4521	0.0735	5	4	0.6301	3	1.9534	0.1912	16.265	0.0007670921828892692	0.012266965921458853
+target_eb	Tsarfat_4_ROQ	4	Italy_Jew	Jewish_Med_Seph	10	40	1.2546	0.703	0.1	5	3	0.3493	1	3.4025	0.35	13.971	0.0003932291781229017	0.0069963222407990544
+target_eb	Tsarfat_4_ROQ	4	France_Jew	Jewish_Ashk_West	6	24	3.3918	1.6468	0.2917	9	4	0.5091	1	5.901	0.5	12.218	8.838729807114815e-10	1.7665247453770294e-06
+target_eb	Tsarfat_4_ROQ	4	CTRL_Druze	Control_Levant	42	168	0.0586	0.0586	0.006	1	1	0.0	0	0.2602	0.0357	9.839		
+target_eb	Tsarfat_4_ROQ	4	CTRL_French	Control_Europe	27	108	0.2925	0.2151	0.0278	3	2	0.0	0	0.6045	0.0741	11.772		
+target_eb	Tsarfat_4_ROQ	4	CTRL_Italian_NorthCent	Control_Europe	19	76	0.1511	0.1511	0.0132	1	1	0.0	0	0.2373	0.0263	11.482		
+target_eb	Tsarfat_4_I14852	4	CTRL_Lebanese_Syrian	Control_Levant	24	96	0.0	0.0	0.0	0	0	0.0	0	0.2083	0.0208	7.004		
+target_eb	Tsarfat_4_I14852	4	Iran_Kurd_Jew	Jewish_Mizrahi	19	76	0.3104	0.2133	0.0263	2	2	0.0	0	0.3104	0.0263	11.984	0.06733056004223302	0.12086927143131704
+target_eb	Tsarfat_4_I14852	4	Iraq_Jew	Jewish_Mizrahi	10	40	0.0	0.0	0.0	0	0	0.0	0	0.3239	0.05	6.908	0.7257278584936973	0.7434094067242766
+target_eb	Tsarfat_4_I14852	4	CTRL_Spaniards	Control_Europe	12	48	0.2534	0.2534	0.0208	1	1	0.2534	1	0.4095	0.0417	12.163		
+target_eb	Tsarfat_4_I14852	4	Turkish_Sephardic	Jewish_Med_Seph	10	40	1.8191	0.5354	0.175	7	6	0.4041	1	3.1862	0.325	16.164	6.054650897278146e-13	2.995531351580487e-09
+target_eb	Tsarfat_4_I14852	4	CTRL_Lithuanian_Belo	Control_Europe	19	76	0.0	0.0	0.0	0	0	0.0	0	0.2703	0.0395	7.334		
+target_eb	Tsarfat_4_I14852	4	Eastern_Ashkenazi	Jewish_Ashk_East	9	36	2.0308	0.7231	0.1944	8	6	0.0	0	3.7362	0.3056	11.455	4.332674773772118e-14	4.2848523723902335e-10
+target_eb	Tsarfat_4_I14852	4	Romanian_Jew	Jewish_Ashk_East	3	12	0.0	0.0	0.0	0	0	0.0	0	3.9491	0.3333	7.944	0.6335804849633423	0.6476130022531827
+target_eb	Tsarfat_4_I14852	4	Caucasus_CA_Syria_Jew	Jewish_Mizrahi	16	64	0.0	0.0	0.0	0	0	0.0	0	0.4239	0.0625	7.823	0.774542951106396	0.7935995023373912
+target_eb	Tsarfat_4_I14852	4	Morocco_Jew	Jewish_Maghreb	15	60	1.2259	0.4571	0.1	7	6	0.2041	1	2.4567	0.2167	12.248	1.0725999526472532e-08	2.618226287338331e-06
+target_eb	Tsarfat_4_I14852	4	Western_Ashkenazi	Jewish_Ashk_West	9	36	3.3414	1.1611	0.2222	11	7	1.5032	4	5.634	0.4444	15.391	4.467024240144061e-18	9.704288861263447e-13
+target_eb	Tsarfat_4_I14852	4	Balkan_Sephardic	Jewish_Med_Seph	9	36	0.5096	0.3396	0.0556	2	2	0.0	0	1.2547	0.1111	10.16	0.004082543977198638	0.013797320184606677
+target_eb	Tsarfat_4_I14852	4	Yemen_Jew	Jewish_Mizrahi	15	60	0.0	0.0	0.0	0	0	0.0	0	0.123	0.0167	7.378	0.7674590131539065	0.7863647015222062
+target_eb	Tsarfat_4_I14852	4	CTRL_Moroccans	Control_NorthAfrica	10	40	0.0	0.0	0.0	0	0	0.0	0	0.3614	0.05	7.738		
+target_eb	Tsarfat_4_I14852	4	CTRL_Italian_South	Control_Europe	24	96	0.2084	0.1462	0.0208	2	2	0.0	0	0.2084	0.0208	11.649		
+target_eb	Tsarfat_4_I14852	4	Maghreb_Other_Jew	Jewish_Maghreb	17	68	1.1005	0.4608	0.0882	6	5	0.6301	3	1.932	0.1765	16.265	3.7423303449292033e-06	0.00012447803486579503
+target_eb	Tsarfat_4_I14852	4	Italy_Jew	Jewish_Med_Seph	10	40	2.597	1.8648	0.125	8	4	1.4506	3	5.4695	0.4	31.191	3.6733431512802186e-07	1.8656375016004465e-05
+target_eb	Tsarfat_4_I14852	4	France_Jew	Jewish_Ashk_West	6	24	4.1074	2.139	0.25	10	3	1.0648	2	6.2678	0.5	13.338	4.832005160590431e-08	2.692432596720726e-06
+target_eb	Tsarfat_4_I14852	4	CTRL_Druze	Control_Levant	42	168	0.1092	0.0765	0.0119	2	2	0.0	0	0.2678	0.0357	9.839		
+target_eb	Tsarfat_4_I14852	4	CTRL_French	Control_Europe	27	108	0.1961	0.1961	0.0185	2	1	0.0	0	0.5081	0.0648	11.772		
+target_eb	Tsarfat_4_I14852	4	CTRL_Italian_NorthCent	Control_Europe	19	76	0.0	0.0	0.0	0	0	0.0	0	0.0	0.0	0.0		
+target_eb	Tsarfat_5	5	CTRL_Lebanese_Syrian	Control_Levant	24	120	0.0	0.0	0.0	0	0	0.0	0	0.1666	0.0167	7.004		
+target_eb	Tsarfat_5	5	Iran_Kurd_Jew	Jewish_Mizrahi	19	95	0.2483	0.1707	0.0211	2	2	0.0	0	0.2483	0.0211	11.984	0.1553761045916024	0.2854597914352125
+target_eb	Tsarfat_5	5	Iraq_Jew	Jewish_Mizrahi	10	50	0.0	0.0	0.0	0	0	0.0	0	0.2591	0.04	6.908	0.7693555468249365	0.8072524125756195
+target_eb	Tsarfat_5	5	CTRL_Spaniards	Control_Europe	12	60	0.2027	0.2027	0.0167	1	1	0.2027	1	0.3276	0.0333	12.163		
+target_eb	Tsarfat_5	5	Turkish_Sephardic	Jewish_Med_Seph	10	50	1.4553	0.4283	0.14	7	6	0.3233	1	2.831	0.3	16.164	2.5615684600069863e-10	4.86544389646065e-07
+target_eb	Tsarfat_5	5	CTRL_Lithuanian_Belo	Control_Europe	19	95	0.0	0.0	0.0	0	0	0.0	0	0.2894	0.0421	7.334		
+target_eb	Tsarfat_5	5	Eastern_Ashkenazi	Jewish_Ashk_East	9	45	2.6322	0.8303	0.2444	12	7	0.3527	1	5.4294	0.4	15.871	1.1310452487360978e-14	5.89057545236784e-10
+target_eb	Tsarfat_5	5	Romanian_Jew	Jewish_Ashk_East	3	15	0.7584	0.7584	0.0667	1	1	0.0	0	4.3859	0.3333	11.376	0.01738119133461156	0.050576737080810334
+target_eb	Tsarfat_5	5	Caucasus_CA_Syria_Jew	Jewish_Mizrahi	16	80	0.0	0.0	0.0	0	0	0.0	0	0.4347	0.0625	7.823	0.8231470578564164	0.8622236403085571
+target_eb	Tsarfat_5	5	Morocco_Jew	Jewish_Maghreb	15	75	1.0949	0.4099	0.0933	8	6	0.1633	1	2.0794	0.1867	12.248	6.295912961044342e-07	8.638096867747788e-05
+target_eb	Tsarfat_5	5	Western_Ashkenazi	Jewish_Ashk_West	9	45	2.9411	0.9336	0.2	12	7	1.4706	5	5.2517	0.4222	15.391	5.00277784913761e-15	2.5657728955956575e-10
+target_eb	Tsarfat_5	5	Balkan_Sephardic	Jewish_Med_Seph	9	45	0.8229	0.3272	0.0889	4	4	0.0	0	1.7225	0.1556	10.16	6.348834681033411e-06	0.0003721814784233508
+target_eb	Tsarfat_5	5	Yemen_Jew	Jewish_Mizrahi	15	75	0.0	0.0	0.0	0	0	0.0	0	0.1995	0.0267	7.581	0.8155370076960666	0.8546534565076875
+target_eb	Tsarfat_5	5	CTRL_Moroccans	Control_NorthAfrica	10	50	0.0	0.0	0.0	0	0	0.0	0	0.2891	0.04	7.738		
+target_eb	Tsarfat_5	5	CTRL_Italian_South	Control_Europe	24	120	0.244	0.1361	0.025	3	3	0.0	0	0.244	0.025	11.649		
+target_eb	Tsarfat_5	5	Maghreb_Other_Jew	Jewish_Maghreb	17	85	0.8804	0.3686	0.0706	6	5	0.5041	3	1.8567	0.1882	16.265	7.832395317032849e-05	0.0019085124123264022
+target_eb	Tsarfat_5	5	Italy_Jew	Jewish_Med_Seph	10	50	2.242	1.4994	0.12	9	4	1.1605	3	4.829	0.38	31.191	1.173456009871195e-05	0.00043832630808708753
+target_eb	Tsarfat_5	5	France_Jew	Jewish_Ashk_West	6	30	4.7732	2.0587	0.3	15	4	0.8519	2	7.6559	0.5667	13.338	1.779388643345348e-09	7.288522997370699e-07
+target_eb	Tsarfat_5	5	CTRL_Druze	Control_Levant	42	210	0.0873	0.0612	0.0095	2	2	0.0	0	0.2487	0.0333	9.839		
+target_eb	Tsarfat_5	5	CTRL_French	Control_Europe	27	135	0.234	0.1721	0.0222	3	2	0.0	0	0.4836	0.0593	11.772		
+target_eb	Tsarfat_5	5	CTRL_Italian_NorthCent	Control_Europe	19	95	0.1209	0.1209	0.0105	1	1	0.0	0	0.1898	0.0211	11.482		
+target_eb	Ashkenaz_ErfME	12	CTRL_Lebanese_Syrian	Control_Levant	24	288	0.0283	0.0283	0.0035	1	1	0.0	0	0.2716	0.0347	8.162		
+target_eb	Ashkenaz_ErfME	12	Iran_Kurd_Jew	Jewish_Mizrahi	19	228	0.0387	0.0387	0.0044	1	1	0.0	0	0.0955	0.0132	8.82	0.5650859376605171	0.6530396827086737
+target_eb	Ashkenaz_ErfME	12	Iraq_Jew	Jewish_Mizrahi	10	120	0.3032	0.1562	0.025	3	3	0.2178	2	0.535	0.0583	14.054	0.0021019739742487533	0.009537346140599477
+target_eb	Ashkenaz_ErfME	12	CTRL_Spaniards	Control_Europe	12	144	0.0	0.0	0.0	0	0	0.0	0	0.0897	0.0139	6.697		
+target_eb	Ashkenaz_ErfME	12	Turkish_Sephardic	Jewish_Med_Seph	10	120	1.361	0.3111	0.1167	14	8	0.634	5	3.2418	0.3417	22.301	3.2422184065925863e-15	3.20402047177447e-11
+target_eb	Ashkenaz_ErfME	12	CTRL_Lithuanian_Belo	Control_Europe	19	228	0.1296	0.0723	0.0132	3	3	0.0557	1	0.2877	0.0307	12.703		
+target_eb	Ashkenaz_ErfME	12	Eastern_Ashkenazi	Jewish_Ashk_East	9	108	11.0741	1.1451	0.6204	108	9	4.1625	30	19.2701	0.8611	21.59	2.8480744114279034e-21	1.7608565385840314e-15
+target_eb	Ashkenaz_ErfME	12	Romanian_Jew	Jewish_Ashk_East	3	36	10.6418	4.3891	0.6111	34	3	4.4568	11	15.0864	0.8056	20.52	9.073948307045929e-11	1.9672483107538695e-08
+target_eb	Ashkenaz_ErfME	12	Caucasus_CA_Syria_Jew	Jewish_Mizrahi	16	192	0.316	0.2329	0.026	6	2	0.0668	1	0.669	0.0573	12.825	0.14714162570845774	0.2383419960448952
+target_eb	Ashkenaz_ErfME	12	Morocco_Jew	Jewish_Maghreb	15	180	0.0498	0.0498	0.0056	1	1	0.0	0	0.7047	0.0944	8.959	0.47241309314045227	0.5634168285768488
+target_eb	Ashkenaz_ErfME	12	Western_Ashkenazi	Jewish_Ashk_West	9	108	13.6	1.5452	0.6667	138	9	4.1707	29	22.789	0.8611	33.973	2.8480744114279034e-21	1.7608565385840314e-15
+target_eb	Ashkenaz_ErfME	12	Balkan_Sephardic	Jewish_Med_Seph	9	108	4.4415	1.1957	0.3056	41	8	2.1476	15	7.4071	0.5	21.837	2.1367758119209437e-17	1.0030390886835585e-12
+target_eb	Ashkenaz_ErfME	12	Yemen_Jew	Jewish_Mizrahi	15	180	0.0	0.0	0.0	0	0	0.0	0	0.1447	0.0222	7.365	0.8406801044917596	0.8714353283249707
+target_eb	Ashkenaz_ErfME	12	CTRL_Moroccans	Control_NorthAfrica	10	120	0.0	0.0	0.0	0	0	0.0	0	0.0625	0.0083	7.502		
+target_eb	Ashkenaz_ErfME	12	CTRL_Italian_South	Control_Europe	24	288	0.0285	0.0285	0.0035	1	1	0.0	0	0.2324	0.0347	8.2		
+target_eb	Ashkenaz_ErfME	12	Maghreb_Other_Jew	Jewish_Maghreb	17	204	0.9753	0.4893	0.0833	20	8	0.1315	2	1.7919	0.1471	14.815	1.353827056617391e-08	2.8192958672309577e-06
+target_eb	Ashkenaz_ErfME	12	Italy_Jew	Jewish_Med_Seph	10	120	4.651	1.3137	0.3167	53	9	0.9712	7	8.8493	0.575	25.612	1.6061068662963828e-18	1.8709369573542527e-13
+target_eb	Ashkenaz_ErfME	12	France_Jew	Jewish_Ashk_West	6	72	18.7823	2.4745	0.7639	127	6	6.3088	31	29.6183	0.9444	25.602	7.58533385951918e-17	1.3782943714433888e-12
+target_eb	Ashkenaz_ErfME	12	CTRL_Druze	Control_Levant	42	504	0.0681	0.0506	0.006	3	2	0.0	0	0.1898	0.0238	11.635		
+target_eb	Ashkenaz_ErfME	12	CTRL_French	Control_Europe	27	324	0.1646	0.0924	0.0154	6	4	0.0	0	0.4359	0.0525	9.474		
+target_eb	Ashkenaz_ErfME	12	CTRL_Italian_NorthCent	Control_Europe	19	228	0.0	0.0	0.0	0	0	0.0	0	0.1841	0.0263	7.612		
+target_eb	Knaan_ErfEU	11	CTRL_Lebanese_Syrian	Control_Levant	24	264	0.0305	0.0305	0.0038	1	1	0.0	0	0.0808	0.0114	8.062		
+target_eb	Knaan_ErfEU	11	Iran_Kurd_Jew	Jewish_Mizrahi	19	209	0.0	0.0	0.0	0	0	0.0	0	0.0332	0.0048	6.939	0.7727571548936387	0.7796017148859582
+target_eb	Knaan_ErfEU	11	Iraq_Jew	Jewish_Mizrahi	10	110	0.2232	0.1538	0.0182	2	2	0.1378	1	0.3609	0.0364	15.156	0.002531653208520001	0.00658548833701734
+target_eb	Knaan_ErfEU	11	CTRL_Spaniards	Control_Europe	12	132	0.0	0.0	0.0	0	0	0.0	0	0.0	0.0	0.0		
+target_eb	Knaan_ErfEU	11	Turkish_Sephardic	Jewish_Med_Seph	10	110	0.5788	0.1788	0.0545	6	6	0.1683	1	1.3167	0.1636	18.509	4.8852155844318646e-14	3.0013940591589165e-10
+target_eb	Knaan_ErfEU	11	CTRL_Lithuanian_Belo	Control_Europe	19	209	0.0873	0.0601	0.0096	2	2	0.0	0	0.2414	0.0335	9.62		
+target_eb	Knaan_ErfEU	11	Eastern_Ashkenazi	Jewish_Ashk_East	9	99	3.8717	0.8798	0.303	39	9	0.6677	5	8.6569	0.6566	14.963	3.414358672931152e-28	7.289803572327296e-20
+target_eb	Knaan_ErfEU	11	Romanian_Jew	Jewish_Ashk_East	3	33	3.6632	0.9857	0.2727	11	3	1.5774	4	6.1522	0.4545	13.324	5.532903999353688e-17	1.9763987869149824e-13
+target_eb	Knaan_ErfEU	11	Caucasus_CA_Syria_Jew	Jewish_Mizrahi	16	176	0.2003	0.1186	0.0227	4	3	0.0	0	0.3471	0.0455	10.022	0.0012452398980672807	0.004598362093885007
+target_eb	Knaan_ErfEU	11	Morocco_Jew	Jewish_Maghreb	15	165	0.1566	0.1153	0.0182	3	2	0.0	0	0.3368	0.0424	8.975	0.019153464035380246	0.0340884180728459
+target_eb	Knaan_ErfEU	11	Western_Ashkenazi	Jewish_Ashk_West	9	99	2.3998	0.5233	0.2121	23	9	0.4766	3	4.6003	0.4242	17.574	2.511913566820513e-28	6.05651755667895e-20
+target_eb	Knaan_ErfEU	11	Balkan_Sephardic	Jewish_Med_Seph	9	99	2.8539	0.7659	0.202	25	8	1.1515	8	4.0131	0.303	18.602	2.176012886287997e-24	1.862221957280691e-17
+target_eb	Knaan_ErfEU	11	Yemen_Jew	Jewish_Mizrahi	15	165	0.0	0.0	0.0	0	0	0.0	0	0.0	0.0	0.0	0.7474756329416411	0.7543574050263204
+target_eb	Knaan_ErfEU	11	CTRL_Moroccans	Control_NorthAfrica	10	110	0.0	0.0	0.0	0	0	0.0	0	0.0596	0.0091	6.556		
+target_eb	Knaan_ErfEU	11	CTRL_Italian_South	Control_Europe	24	264	0.0	0.0	0.0	0	0	0.0	0	0.0745	0.0114	6.923		
+target_eb	Knaan_ErfEU	11	Maghreb_Other_Jew	Jewish_Maghreb	17	187	0.3284	0.2595	0.0214	6	2	0.0752	1	0.8701	0.0749	14.062	0.02585322750438633	0.04338510033366094
+target_eb	Knaan_ErfEU	11	Italy_Jew	Jewish_Med_Seph	10	110	1.2698	0.3986	0.1273	14	7	0.1399	1	2.6817	0.2455	15.392	7.191278382840486e-18	6.114369189373119e-13
+target_eb	Knaan_ErfEU	11	France_Jew	Jewish_Ashk_West	6	66	1.8198	0.6153	0.1818	12	5	0.1863	1	3.8516	0.4242	12.293	1.34078806723508e-18	6.391532854236037e-14
+target_eb	Knaan_ErfEU	11	CTRL_Druze	Control_Levant	42	462	0.0204	0.0204	0.0022	1	1	0.0	0	0.064	0.0087	9.409		
+target_eb	Knaan_ErfEU	11	CTRL_French	Control_Europe	27	297	0.0359	0.0359	0.0034	1	1	0.0	0	0.1071	0.0135	10.66		
+target_eb	Knaan_ErfEU	11	CTRL_Italian_NorthCent	Control_Europe	19	209	0.0	0.0	0.0	0	0	0.0	0	0.0368	0.0048	7.685		
+target_eb	Sepharad_TarIbe	3	CTRL_Lebanese_Syrian	Control_Levant	24	72	0.0	0.0	0.0	0	0	0.0	0	0.0	0.0	0.0		
+target_eb	Sepharad_TarIbe	3	Iran_Kurd_Jew	Jewish_Mizrahi	19	57	0.0	0.0	0.0	0	0	0.0	0	0.0	0.0	0.0	0.7191774901296233	0.7796017148859582
+target_eb	Sepharad_TarIbe	3	Iraq_Jew	Jewish_Mizrahi	10	30	0.0	0.0	0.0	0	0	0.0	0	0.0	0.0	0.0	0.6655673458884871	0.7150838676565364
+target_eb	Sepharad_TarIbe	3	CTRL_Spaniards	Control_Europe	12	36	0.2494	0.2494	0.0278	1	1	0.0	0	0.2494	0.0278	8.979		
+target_eb	Sepharad_TarIbe	3	Turkish_Sephardic	Jewish_Med_Seph	10	30	1.4708	0.7838	0.1333	4	3	0.4281	1	2.4131	0.2333	12.844	2.7774692682454573e-07	0.00011090420536958338
+target_eb	Sepharad_TarIbe	3	CTRL_Lithuanian_Belo	Control_Europe	19	57	0.1453	0.1453	0.0175	1	1	0.0	0	0.1453	0.0175	8.284		
+target_eb	Sepharad_TarIbe	3	Eastern_Ashkenazi	Jewish_Ashk_East	9	27	0.3357	0.3357	0.037	1	1	0.0	0	0.5923	0.0741	9.063	0.027450572872435016	0.10065686872539353
+target_eb	Sepharad_TarIbe	3	Romanian_Jew	Jewish_Ashk_East	3	9	0.0	0.0	0.0	0	0	0.0	0	0.0	0.0	0.0	0.5994600226086815	0.6311514014650126
+target_eb	Sepharad_TarIbe	3	Caucasus_CA_Syria_Jew	Jewish_Mizrahi	16	48	0.0	0.0	0.0	0	0	0.0	0	0.0	0.0	0.0	0.7034592501935004	0.7610919662266051
+target_eb	Sepharad_TarIbe	3	Morocco_Jew	Jewish_Maghreb	15	45	0.6209	0.3341	0.0667	3	3	0.0	0	1.3761	0.1778	10.634	4.186156838541959e-05	0.0024886916698026755
+target_eb	Sepharad_TarIbe	3	Western_Ashkenazi	Jewish_Ashk_West	9	27	1.1437	0.5803	0.1111	3	3	0.4513	1	2.8815	0.2593	12.185	6.937756984852812e-08	5.2335795142578556e-05
+target_eb	Sepharad_TarIbe	3	Balkan_Sephardic	Jewish_Med_Seph	9	27	1.6889	1.0055	0.1481	5	3	0.0	0	2.5087	0.2222	10.219	6.195745637481489e-08	4.668394781813535e-05
+target_eb	Sepharad_TarIbe	3	Yemen_Jew	Jewish_Mizrahi	15	45	0.0	0.0	0.0	0	0	0.0	0	0.0	0.0	0.0	0.6978145616678082	0.7543574050263204
+target_eb	Sepharad_TarIbe	3	CTRL_Moroccans	Control_NorthAfrica	10	30	0.0	0.0	0.0	0	0	0.0	0	0.2105	0.0333	6.316		
+target_eb	Sepharad_TarIbe	3	CTRL_Italian_South	Control_Europe	24	72	0.1217	0.1217	0.0139	1	1	0.0	0	0.2136	0.0278	8.765		
+target_eb	Sepharad_TarIbe	3	Maghreb_Other_Jew	Jewish_Maghreb	17	51	0.8577	0.4088	0.0784	4	4	0.3223	1	1.4069	0.1373	16.439	1.928170727402208e-06	0.000431392547804187
+target_eb	Sepharad_TarIbe	3	Italy_Jew	Jewish_Med_Seph	10	30	2.2226	1.3688	0.1667	6	3	1.0239	2	2.4762	0.2	18.388	2.7774692682454573e-07	0.00011090420536958338
+target_eb	Sepharad_TarIbe	3	France_Jew	Jewish_Ashk_West	6	18	0.7473	0.7473	0.0556	1	1	0.7473	1	1.4431	0.1667	13.451	0.006375796250077521	0.039972156592287936
+target_eb	Sepharad_TarIbe	3	CTRL_Druze	Control_Levant	42	126	0.0	0.0	0.0	0	0	0.0	0	0.0	0.0	0.0		
+target_eb	Sepharad_TarIbe	3	CTRL_French	Control_Europe	27	81	0.0	0.0	0.0	0	0	0.0	0	0.0808	0.0123	6.544		
+target_eb	Sepharad_TarIbe	3	CTRL_Italian_NorthCent	Control_Europe	19	57	0.0	0.0	0.0	0	0	0.0	0	0.1386	0.0175	7.902		
+pooled_weur_jew	Tsarfat_4_ROQ	4	CTRL_Lebanese_Syrian	Control_Levant	24	96	0.0	0.0	0.0	0	0	0.0	0	0.1373	0.0208	7.123		
+pooled_weur_jew	Tsarfat_4_ROQ	4	Iran_Kurd_Jew	Jewish_Mizrahi	19	76	0.3104	0.2133	0.0263	2	2	0.1587	1	0.3897	0.0395	12.059	0.28979645712502866	0.5385244901006988
+pooled_weur_jew	Tsarfat_4_ROQ	4	Iraq_Jew	Jewish_Mizrahi	10	40	0.0	0.0	0.0	0	0	0.0	0	0.1727	0.025	6.908	0.8138346766189875	0.8761676390187465
+pooled_weur_jew	Tsarfat_4_ROQ	4	CTRL_Spaniards	Control_Europe	12	48	0.4461	0.3028	0.0417	2	2	0.0	0	0.8698	0.1042	11.85		
+pooled_weur_jew	Tsarfat_4_ROQ	4	Turkish_Sephardic	Jewish_Med_Seph	10	40	2.3228	0.4489	0.225	9	8	0.4041	1	3.6929	0.35	16.164	7.665830631390303e-13	5.465483162517183e-08
+pooled_weur_jew	Tsarfat_4_ROQ	4	CTRL_Lithuanian_Belo	Control_Europe	19	76	0.0	0.0	0.0	0	0	0.0	0	0.3766	0.0526	7.706		
+pooled_weur_jew	Tsarfat_4_ROQ	4	Eastern_Ashkenazi	Jewish_Ashk_East	9	36	3.7839	0.8433	0.3056	14	9	0.487	1	6.2665	0.4444	17.532	4.065475853631242e-17	1.236619855322507e-10
+pooled_weur_jew	Tsarfat_4_ROQ	4	Romanian_Jew	Jewish_Ashk_East	3	12	1.0824	1.0824	0.0833	1	1	1.0824	1	5.2407	0.5	12.989	0.037494045251207385	0.10552072062165208
+pooled_weur_jew	Tsarfat_4_ROQ	4	Caucasus_CA_Syria_Jew	Jewish_Mizrahi	16	64	0.1264	0.1264	0.0156	1	1	0.0	0	0.6755	0.0938	8.089	0.592445191578852	0.7751933769766761
+pooled_weur_jew	Tsarfat_4_ROQ	4	Morocco_Jew	Jewish_Maghreb	15	60	1.3572	0.513	0.1167	8	6	0.2041	1	2.5881	0.2333	12.248	2.424835439560012e-05	0.0025477062164264174
+pooled_weur_jew	Tsarfat_4_ROQ	4	Western_Ashkenazi	Jewish_Ashk_West	9	36	2.1715	0.9415	0.1944	8	4	0.6769	2	4.2367	0.3611	12.309	4.605876956464377e-05	0.0022787992603251184
+pooled_weur_jew	Tsarfat_4_ROQ	4	Balkan_Sephardic	Jewish_Med_Seph	9	36	0.845	0.4234	0.0833	3	3	0.0	0	1.7771	0.1389	10.566	0.003450990055330134	0.03809039672778071
+pooled_weur_jew	Tsarfat_4_ROQ	4	Yemen_Jew	Jewish_Mizrahi	15	60	0.1402	0.1402	0.0167	1	1	0.0	0	0.485	0.0667	8.41	0.5681908958263752	0.7552405818564101
+pooled_weur_jew	Tsarfat_4_ROQ	4	CTRL_Moroccans	Control_NorthAfrica	10	40	0.0	0.0	0.0	0	0	0.0	0	0.3716	0.05	7.946		
+pooled_weur_jew	Tsarfat_4_ROQ	4	CTRL_Italian_South	Control_Europe	24	96	0.3209	0.1802	0.0312	3	3	0.1335	1	0.3961	0.0417	12.82		
+pooled_weur_jew	Tsarfat_4_ROQ	4	Maghreb_Other_Jew	Jewish_Maghreb	17	68	1.3192	0.4874	0.1029	8	6	0.6202	3	2.2044	0.1912	16.189	7.072505027918404e-05	0.004457018648042457
+pooled_weur_jew	Tsarfat_4_ROQ	4	Italy_Jew	Jewish_Med_Seph	10	40	1.5832	0.6322	0.125	6	5	0.3568	1	4.4013	0.425	14.271	4.225695814396135e-06	0.00071499599469586
+pooled_weur_jew	Tsarfat_4_ROQ	4	France_Jew	Jewish_Ashk_West	6	24	4.9654	1.3176	0.375	12	6	1.1942	2	7.3043	0.5833	14.54	2.3153662747639583e-14	2.1693273551938513e-09
+pooled_weur_jew	Tsarfat_4_ROQ	4	CTRL_Druze	Control_Levant	42	168	0.0581	0.0581	0.006	1	1	0.0	0	0.4665	0.0655	9.763		
+pooled_weur_jew	Tsarfat_4_ROQ	4	CTRL_French	Control_Europe	27	108	0.3729	0.2262	0.037	4	3	0.0	0	0.8746	0.1019	11.692		
+pooled_weur_jew	Tsarfat_4_ROQ	4	CTRL_Italian_NorthCent	Control_Europe	19	76	0.5449	0.25	0.0526	4	4	0.0	0	0.8164	0.0921	11.6		
+pooled_weur_jew	Tsarfat_4_I14852	4	CTRL_Lebanese_Syrian	Control_Levant	24	96	0.0	0.0	0.0	0	0	0.0	0	0.1373	0.0208	7.123		
+pooled_weur_jew	Tsarfat_4_I14852	4	Iran_Kurd_Jew	Jewish_Mizrahi	19	76	0.3104	0.2133	0.0263	2	2	0.1587	1	0.3897	0.0395	12.059	0.1878198121593625	0.34000869363938635
+pooled_weur_jew	Tsarfat_4_I14852	4	Iraq_Jew	Jewish_Mizrahi	10	40	0.0	0.0	0.0	0	0	0.0	0	0.3478	0.05	7.005	0.7816672283500896	0.8239118254373199
+pooled_weur_jew	Tsarfat_4_I14852	4	CTRL_Spaniards	Control_Europe	12	48	0.4461	0.3028	0.0417	2	2	0.0	0	0.8698	0.1042	11.85		
+pooled_weur_jew	Tsarfat_4_I14852	4	Turkish_Sephardic	Jewish_Med_Seph	10	40	2.0981	0.5058	0.2	8	7	0.4041	1	3.5003	0.35	16.164	1.6985102609571742e-12	1.9592008686391372e-08
+pooled_weur_jew	Tsarfat_4_I14852	4	CTRL_Lithuanian_Belo	Control_Europe	19	76	0.0	0.0	0.0	0	0	0.0	0	0.3584	0.0526	7.706		
+pooled_weur_jew	Tsarfat_4_I14852	4	Eastern_Ashkenazi	Jewish_Ashk_East	9	36	2.8368	0.7765	0.25	11	7	0.0	0	5.1356	0.4167	11.555	1.187574925217125e-13	3.4123500296500948e-09
+pooled_weur_jew	Tsarfat_4_I14852	4	Romanian_Jew	Jewish_Ashk_East	3	12	0.7243	0.7243	0.0833	1	1	0.0	0	4.8769	0.4167	8.692	0.02800741596657585	0.07582746216968957
+pooled_weur_jew	Tsarfat_4_I14852	4	Caucasus_CA_Syria_Jew	Jewish_Mizrahi	16	64	0.1264	0.1264	0.0156	1	1	0.0	0	0.5428	0.0781	8.089	0.48608132171284657	0.6213558605670085
+pooled_weur_jew	Tsarfat_4_I14852	4	Morocco_Jew	Jewish_Maghreb	15	60	1.3802	0.4551	0.1167	8	7	0.2041	1	2.9365	0.2667	12.248	4.110432469553607e-08	1.8887210266663843e-05
+pooled_weur_jew	Tsarfat_4_I14852	4	Western_Ashkenazi	Jewish_Ashk_West	9	36	3.6591	1.1815	0.25	12	7	1.5251	4	6.6881	0.5	15.391	3.421940020840487e-14	1.0094628316001157e-09
+pooled_weur_jew	Tsarfat_4_I14852	4	Balkan_Sephardic	Jewish_Med_Seph	9	36	0.5227	0.3485	0.0556	2	2	0.0	0	1.6783	0.1389	10.461	0.028693679755200513	0.09291446385822205
+pooled_weur_jew	Tsarfat_4_I14852	4	Yemen_Jew	Jewish_Mizrahi	15	60	0.1402	0.1402	0.0167	1	1	0.0	0	0.3638	0.05	8.41	0.46171217515425544	0.5980587459915605
+pooled_weur_jew	Tsarfat_4_I14852	4	CTRL_Moroccans	Control_NorthAfrica	10	40	0.0	0.0	0.0	0	0	0.0	0	0.3716	0.05	7.946		
+pooled_weur_jew	Tsarfat_4_I14852	4	CTRL_Italian_South	Control_Europe	24	96	0.2235	0.1577	0.0208	2	2	0.1335	1	0.2235	0.0208	12.82		
+pooled_weur_jew	Tsarfat_4_I14852	4	Maghreb_Other_Jew	Jewish_Maghreb	17	68	1.3477	0.4917	0.1029	8	6	0.6202	3	2.3315	0.2059	16.189	5.8165665858555665e-06	0.00038442133114440337
+pooled_weur_jew	Tsarfat_4_I14852	4	Italy_Jew	Jewish_Med_Seph	10	40	3.0515	2.0506	0.15	10	5	1.4589	3	6.5908	0.475	31.068	2.9004998101615436e-07	4.975553988894494e-05
+pooled_weur_jew	Tsarfat_4_I14852	4	France_Jew	Jewish_Ashk_West	6	24	6.1229	2.2846	0.375	14	5	2.3057	4	8.6196	0.5833	14.54	1.1288956464421836e-12	5.885901911276473e-09
+pooled_weur_jew	Tsarfat_4_I14852	4	CTRL_Druze	Control_Levant	42	168	0.1087	0.0761	0.0119	2	2	0.0	0	0.4323	0.0595	9.763		
+pooled_weur_jew	Tsarfat_4_I14852	4	CTRL_French	Control_Europe	27	108	0.2769	0.2097	0.0278	3	2	0.0	0	0.6556	0.0741	11.692		
+pooled_weur_jew	Tsarfat_4_I14852	4	CTRL_Italian_NorthCent	Control_Europe	19	76	0.2663	0.1836	0.0263	2	2	0.0	0	0.4468	0.0526	10.891		
+pooled_weur_jew	Tsarfat_5	5	CTRL_Lebanese_Syrian	Control_Levant	24	120	0.0	0.0	0.0	0	0	0.0	0	0.1098	0.0167	7.123		
+pooled_weur_jew	Tsarfat_5	5	Iran_Kurd_Jew	Jewish_Mizrahi	19	95	0.2483	0.1707	0.0211	2	2	0.1269	1	0.3117	0.0316	12.059	0.3221816159422703	0.5385244901006988
+pooled_weur_jew	Tsarfat_5	5	Iraq_Jew	Jewish_Mizrahi	10	50	0.0	0.0	0.0	0	0	0.0	0	0.2783	0.04	7.005	0.8232507981519309	0.8761676390187465
+pooled_weur_jew	Tsarfat_5	5	CTRL_Spaniards	Control_Europe	12	60	0.3569	0.2423	0.0333	2	2	0.0	0	0.6959	0.0833	11.85		
+pooled_weur_jew	Tsarfat_5	5	Turkish_Sephardic	Jewish_Med_Seph	10	50	1.8583	0.3591	0.18	9	8	0.3233	1	3.3723	0.34	16.164	2.30096101156691e-12	5.465483162517183e-08
+pooled_weur_jew	Tsarfat_5	5	CTRL_Lithuanian_Belo	Control_Europe	19	95	0.0	0.0	0.0	0	0	0.0	0	0.3654	0.0526	7.706		
+pooled_weur_jew	Tsarfat_5	5	Eastern_Ashkenazi	Jewish_Ashk_East	9	45	4.0858	1.0171	0.3333	19	9	0.3896	1	7.2972	0.4889	17.532	2.192328640775075e-17	1.4990215422134235e-11
+pooled_weur_jew	Tsarfat_5	5	Romanian_Jew	Jewish_Ashk_East	3	15	1.4454	1.4454	0.1333	2	1	0.8659	1	5.7479	0.4667	12.989	0.04225692211304776	0.09948182478346251
+pooled_weur_jew	Tsarfat_5	5	Caucasus_CA_Syria_Jew	Jewish_Mizrahi	16	80	0.1011	0.1011	0.0125	1	1	0.0	0	0.6294	0.0875	8.089	0.6225108648430403	0.7751933769766761
+pooled_weur_jew	Tsarfat_5	5	Morocco_Jew	Jewish_Maghreb	15	75	1.2195	0.4069	0.1067	9	7	0.1633	1	2.4646	0.2267	12.248	1.7794959633205746e-06	0.0003579825757608103
+pooled_weur_jew	Tsarfat_5	5	Western_Ashkenazi	Jewish_Ashk_West	9	45	3.5632	1.0907	0.2667	15	7	1.4881	5	6.4451	0.4889	15.391	5.1031592180069555e-12	3.378542995257831e-08
+pooled_weur_jew	Tsarfat_5	5	Balkan_Sephardic	Jewish_Med_Seph	9	45	0.8617	0.3432	0.0889	4	4	0.0	0	2.2237	0.1778	10.566	0.00020586238390313908	0.005924481259470716
+pooled_weur_jew	Tsarfat_5	5	Yemen_Jew	Jewish_Mizrahi	15	75	0.1121	0.1121	0.0133	1	1	0.0	0	0.388	0.0533	8.41	0.5985454814578197	0.7552405818564101
+pooled_weur_jew	Tsarfat_5	5	CTRL_Moroccans	Control_NorthAfrica	10	50	0.0	0.0	0.0	0	0	0.0	0	0.2973	0.04	7.946		
+pooled_weur_jew	Tsarfat_5	5	CTRL_Italian_South	Control_Europe	24	120	0.2567	0.1442	0.025	3	3	0.1068	1	0.3169	0.0333	12.82		
+pooled_weur_jew	Tsarfat_5	5	Maghreb_Other_Jew	Jewish_Maghreb	17	85	1.1854	0.3896	0.0941	9	7	0.4961	3	2.2169	0.2	16.189	6.4927347966046605e-06	0.0007220040960259725
+pooled_weur_jew	Tsarfat_5	5	Italy_Jew	Jewish_Med_Seph	10	50	2.6658	1.6186	0.14	11	6	1.1671	3	5.7834	0.44	31.068	1.1247255790438523e-07	4.975882543143045e-05
+pooled_weur_jew	Tsarfat_5	5	France_Jew	Jewish_Ashk_West	6	30	7.0829	1.8117	0.4333	21	6	1.8445	4	9.8464	0.6333	14.54	1.6141986253160488e-14	3.5989774441379504e-10
+pooled_weur_jew	Tsarfat_5	5	CTRL_Druze	Control_Levant	42	210	0.087	0.0609	0.0095	2	2	0.0	0	0.4137	0.0571	9.763		
+pooled_weur_jew	Tsarfat_5	5	CTRL_French	Control_Europe	27	135	0.2984	0.181	0.0296	4	3	0.0	0	0.6997	0.0815	11.692		
+pooled_weur_jew	Tsarfat_5	5	CTRL_Italian_NorthCent	Control_Europe	19	95	0.4359	0.2	0.0421	4	4	0.0	0	0.6531	0.0737	11.6		
+pooled_weur_jew	Ashkenaz_ErfME	12	CTRL_Lebanese_Syrian	Control_Levant	24	288	0.0327	0.0327	0.0035	1	1	0.0	0	0.312	0.0382	9.421		
+pooled_weur_jew	Ashkenaz_ErfME	12	Iran_Kurd_Jew	Jewish_Mizrahi	19	228	0.039	0.039	0.0044	1	1	0.0	0	0.0663	0.0088	8.891	0.7768390168834601	0.8067838364658869
+pooled_weur_jew	Ashkenaz_ErfME	12	Iraq_Jew	Jewish_Mizrahi	10	120	0.4689	0.16	0.0417	5	5	0.2211	2	0.7023	0.075	14.169	7.942076773220543e-05	0.0003998695961437788
+pooled_weur_jew	Ashkenaz_ErfME	12	CTRL_Spaniards	Control_Europe	12	144	0.0	0.0	0.0	0	0	0.0	0	0.2303	0.0347	7.656		
+pooled_weur_jew	Ashkenaz_ErfME	12	Turkish_Sephardic	Jewish_Med_Seph	10	120	1.8588	0.319	0.15	20	9	0.7531	6	3.9058	0.3917	22.638	7.012889995879291e-14	3.373831511437502e-11
+pooled_weur_jew	Ashkenaz_ErfME	12	CTRL_Lithuanian_Belo	Control_Europe	19	228	0.1663	0.078	0.0175	4	4	0.0566	1	0.375	0.0439	12.911		
+pooled_weur_jew	Ashkenaz_ErfME	12	Eastern_Ashkenazi	Jewish_Ashk_East	9	108	13.2915	1.157	0.6852	132	9	4.5042	32	23.8858	0.9259	21.581	2.317510806696647e-16	2.616499758250406e-13
+pooled_weur_jew	Ashkenaz_ErfME	12	Romanian_Jew	Jewish_Ashk_East	3	36	13.1245	5.2904	0.6389	41	3	6.5486	16	21.7421	0.9444	20.767	9.719447020222819e-08	7.943047591928394e-07
+pooled_weur_jew	Ashkenaz_ErfME	12	Caucasus_CA_Syria_Jew	Jewish_Mizrahi	16	192	0.3091	0.1882	0.0312	6	3	0.0668	1	0.8226	0.0781	12.825	0.14199107548612155	0.19105542264720837
+pooled_weur_jew	Ashkenaz_ErfME	12	Morocco_Jew	Jewish_Maghreb	15	180	0.1436	0.0768	0.0167	3	3	0.0	0	0.9043	0.1222	9.075	0.16789808578999604	0.22301661244997856
+pooled_weur_jew	Ashkenaz_ErfME	12	Western_Ashkenazi	Jewish_Ashk_West	9	108	17.3213	1.9185	0.7315	175	9	5.2183	36	30.2751	0.9352	33.973	2.317510806696647e-16	2.616499758250406e-13
+pooled_weur_jew	Ashkenaz_ErfME	12	Balkan_Sephardic	Jewish_Med_Seph	9	108	5.2439	1.3106	0.3519	48	8	2.4705	17	8.7798	0.5556	22.254	2.7884020419882995e-13	6.405438086708596e-11
+pooled_weur_jew	Ashkenaz_ErfME	12	Yemen_Jew	Jewish_Mizrahi	15	180	0.0	0.0	0.0	0	0	0.0	0	0.1896	0.0278	7.642	0.9091555063629794	0.9205568013021244
+pooled_weur_jew	Ashkenaz_ErfME	12	CTRL_Moroccans	Control_NorthAfrica	10	120	0.0	0.0	0.0	0	0	0.0	0	0.0662	0.0083	7.941		
+pooled_weur_jew	Ashkenaz_ErfME	12	CTRL_Italian_South	Control_Europe	24	288	0.0569	0.0394	0.0069	2	2	0.0	0	0.3369	0.0486	8.316		
+pooled_weur_jew	Ashkenaz_ErfME	12	Maghreb_Other_Jew	Jewish_Maghreb	17	204	1.0409	0.5114	0.0735	21	8	0.1913	3	1.9034	0.152	14.815	5.5041557504802215e-06	6.450701999955874e-05
+pooled_weur_jew	Ashkenaz_ErfME	12	Italy_Jew	Jewish_Med_Seph	10	120	5.5493	1.49	0.35	63	10	1.4057	11	11.943	0.7	25.695	1.740433527581994e-16	3.047710644075312e-13
+pooled_weur_jew	Ashkenaz_ErfME	12	France_Jew	Jewish_Ashk_West	6	72	24.2866	2.3746	0.875	162	6	8.0384	39	38.7846	0.9861	26.195	1.658438063567432e-12	1.624947671737704e-10
+pooled_weur_jew	Ashkenaz_ErfME	12	CTRL_Druze	Control_Levant	42	504	0.1396	0.0586	0.0139	7	6	0.0241	1	0.2459	0.0298	12.137		
+pooled_weur_jew	Ashkenaz_ErfME	12	CTRL_French	Control_Europe	27	324	0.2274	0.1059	0.0216	8	5	0.0	0	0.5633	0.0679	10.211		
+pooled_weur_jew	Ashkenaz_ErfME	12	CTRL_Italian_NorthCent	Control_Europe	19	228	0.0437	0.0437	0.0044	1	1	0.0	0	0.2937	0.0395	9.963		
+pooled_weur_jew	Knaan_ErfEU	11	CTRL_Lebanese_Syrian	Control_Levant	24	264	0.0694	0.0484	0.0076	2	2	0.0	0	0.1196	0.0152	10.266		
+pooled_weur_jew	Knaan_ErfEU	11	Iran_Kurd_Jew	Jewish_Mizrahi	19	209	0.0	0.0	0.0	0	0	0.0	0	0.0624	0.0096	7.029	0.7939013196798479	0.7796017148859582
+pooled_weur_jew	Knaan_ErfEU	11	Iraq_Jew	Jewish_Mizrahi	10	110	0.2626	0.1754	0.0182	2	2	0.2626	2	0.5169	0.0545	15.222	0.004973334331436887	0.00658548833701734
+pooled_weur_jew	Knaan_ErfEU	11	CTRL_Spaniards	Control_Europe	12	132	0.0	0.0	0.0	0	0	0.0	0	0.107	0.0152	7.763		
+pooled_weur_jew	Knaan_ErfEU	11	Turkish_Sephardic	Jewish_Med_Seph	10	110	0.6956	0.2118	0.0636	7	6	0.2837	2	1.698	0.1909	19.094	3.6204858823730464e-13	1.7214908730415795e-10
+pooled_weur_jew	Knaan_ErfEU	11	CTRL_Lithuanian_Belo	Control_Europe	19	209	0.1282	0.0944	0.0144	3	2	0.0	0	0.5379	0.0718	9.62		
+pooled_weur_jew	Knaan_ErfEU	11	Eastern_Ashkenazi	Jewish_Ashk_East	9	99	4.702	0.9541	0.3434	47	9	0.679	5	10.3612	0.697	15.783	7.889817252786826e-27	4.1835848489874445e-20
+pooled_weur_jew	Knaan_ErfEU	11	Romanian_Jew	Jewish_Ashk_East	3	33	4.6621	1.4083	0.3636	14	3	2.0644	5	8.9364	0.6364	14.943	2.24248683423444e-15	1.9763987869149824e-13
+pooled_weur_jew	Knaan_ErfEU	11	Caucasus_CA_Syria_Jew	Jewish_Mizrahi	16	176	0.2004	0.1195	0.0227	4	3	0.0	0	0.3856	0.0511	10.2	0.0028628744592942767	0.004598362093885007
+pooled_weur_jew	Knaan_ErfEU	11	Morocco_Jew	Jewish_Maghreb	15	165	0.213	0.1232	0.0242	4	3	0.0	0	0.4254	0.0545	8.989	0.0016769213806745724	0.003033139181111944
+pooled_weur_jew	Knaan_ErfEU	11	Western_Ashkenazi	Jewish_Ashk_West	9	99	2.6935	0.4916	0.2424	26	9	0.4806	3	5.1039	0.4646	17.86	9.115738584455105e-27	6.060397332248388e-20
+pooled_weur_jew	Knaan_ErfEU	11	Balkan_Sephardic	Jewish_Med_Seph	9	99	3.1828	0.7892	0.2222	27	8	1.3709	9	4.4727	0.3333	20.244	8.25966785887482e-23	2.2264043191561158e-17
+pooled_weur_jew	Knaan_ErfEU	11	Yemen_Jew	Jewish_Mizrahi	15	165	0.0503	0.0503	0.0061	1	1	0.0	0	0.0885	0.0121	8.292	0.26567794005883505	0.24928470498875943
+pooled_weur_jew	Knaan_ErfEU	11	CTRL_Moroccans	Control_NorthAfrica	10	110	0.0	0.0	0.0	0	0	0.0	0	0.0596	0.0091	6.556		
+pooled_weur_jew	Knaan_ErfEU	11	CTRL_Italian_South	Control_Europe	24	264	0.0	0.0	0.0	0	0	0.0	0	0.1008	0.0152	7.502		
+pooled_weur_jew	Knaan_ErfEU	11	Maghreb_Other_Jew	Jewish_Maghreb	17	187	0.3978	0.2775	0.0267	7	3	0.0775	1	1.0034	0.0856	14.485	0.0032886266510508614	0.005284813123251107
+pooled_weur_jew	Knaan_ErfEU	11	Italy_Jew	Jewish_Med_Seph	10	110	1.3073	0.362	0.1273	14	7	0.1393	1	2.8751	0.2727	15.325	1.0196678762183593e-16	5.260990636303467e-13
+pooled_weur_jew	Knaan_ErfEU	11	France_Jew	Jewish_Ashk_West	6	66	2.375	0.6628	0.2273	15	5	0.3914	2	4.3562	0.4394	12.986	3.9795951031752697e-17	6.391532854236037e-14
+pooled_weur_jew	Knaan_ErfEU	11	CTRL_Druze	Control_Levant	42	462	0.0177	0.0177	0.0022	1	1	0.0	0	0.0323	0.0043	8.181		
+pooled_weur_jew	Knaan_ErfEU	11	CTRL_French	Control_Europe	27	297	0.0359	0.0359	0.0034	1	1	0.0	0	0.1654	0.0236	10.66		
+pooled_weur_jew	Knaan_ErfEU	11	CTRL_Italian_NorthCent	Control_Europe	19	209	0.0	0.0	0.0	0	0	0.0	0	0.037	0.0048	7.741		
+pooled_weur_jew	Sepharad_TarIbe	3	CTRL_Lebanese_Syrian	Control_Levant	24	72	0.0	0.0	0.0	0	0	0.0	0	0.0939	0.0139	6.759		
+pooled_weur_jew	Sepharad_TarIbe	3	Iran_Kurd_Jew	Jewish_Mizrahi	19	57	0.0	0.0	0.0	0	0	0.0	0	0.11	0.0175	6.272	0.7482566927195985	0.8132669124238519
+pooled_weur_jew	Sepharad_TarIbe	3	Iraq_Jew	Jewish_Mizrahi	10	30	0.0	0.0	0.0	0	0	0.0	0	0.2117	0.0333	6.351	0.6883607288823391	0.7434094067242766
+pooled_weur_jew	Sepharad_TarIbe	3	CTRL_Spaniards	Control_Europe	12	36	0.2534	0.2534	0.0278	1	1	0.0	0	0.2534	0.0278	9.124		
+pooled_weur_jew	Sepharad_TarIbe	3	Turkish_Sephardic	Jewish_Med_Seph	10	30	1.4731	0.7863	0.1333	4	3	0.4281	1	2.4364	0.2333	12.844	2.2876871498571296e-06	0.00040546680018824926
+pooled_weur_jew	Sepharad_TarIbe	3	CTRL_Lithuanian_Belo	Control_Europe	19	57	0.1536	0.1536	0.0175	1	1	0.0	0	0.2895	0.0351	8.754		
+pooled_weur_jew	Sepharad_TarIbe	3	Eastern_Ashkenazi	Jewish_Ashk_East	9	27	0.3391	0.3391	0.037	1	1	0.0	0	0.8397	0.1111	9.157	0.05144095062257772	0.1521324139689212
+pooled_weur_jew	Sepharad_TarIbe	3	Romanian_Jew	Jewish_Ashk_East	3	9	0.0	0.0	0.0	0	0	0.0	0	0.6829	0.1111	6.146	0.6119662407834772	0.6476130022531827
+pooled_weur_jew	Sepharad_TarIbe	3	Caucasus_CA_Syria_Jew	Jewish_Mizrahi	16	48	0.0	0.0	0.0	0	0	0.0	0	0.0	0.0	0.0	0.7308870737367814	0.7935995023373912
+pooled_weur_jew	Sepharad_TarIbe	3	Morocco_Jew	Jewish_Maghreb	15	45	0.6218	0.335	0.0667	3	3	0.0	0	1.3939	0.1778	10.765	0.00020615512426415414	0.007100963429327163
+pooled_weur_jew	Sepharad_TarIbe	3	Western_Ashkenazi	Jewish_Ashk_West	9	27	1.2209	0.6202	0.1111	3	3	0.4542	1	3.3094	0.2593	12.264	6.767900049586691e-07	0.00020693171122167226
+pooled_weur_jew	Sepharad_TarIbe	3	Balkan_Sephardic	Jewish_Med_Seph	9	27	2.0433	1.1561	0.1852	6	3	0.0	0	2.5829	0.2222	10.336	7.453779256175512e-07	0.00022803993829205194
+pooled_weur_jew	Sepharad_TarIbe	3	Yemen_Jew	Jewish_Mizrahi	15	45	0.0	0.0	0.0	0	0	0.0	0	0.0	0.0	0.0	0.7246090992620248	0.7863647015222062
+pooled_weur_jew	Sepharad_TarIbe	3	CTRL_Moroccans	Control_NorthAfrica	10	30	0.0	0.0	0.0	0	0	0.0	0	0.2034	0.0333	6.102		
+pooled_weur_jew	Sepharad_TarIbe	3	CTRL_Italian_South	Control_Europe	24	72	0.2321	0.1606	0.0278	2	2	0.0	0	0.324	0.0417	8.625		
+pooled_weur_jew	Sepharad_TarIbe	3	Maghreb_Other_Jew	Jewish_Maghreb	17	51	1.0332	0.4259	0.098	5	5	0.3264	1	1.4366	0.1373	16.645	1.9355262953247508e-07	0.00013282524150277979
+pooled_weur_jew	Sepharad_TarIbe	3	Italy_Jew	Jewish_Med_Seph	10	30	2.2522	1.3829	0.1667	6	3	1.0422	2	2.9095	0.2667	18.936	2.4961462902576565e-06	0.0004427430246388335
+pooled_weur_jew	Sepharad_TarIbe	3	France_Jew	Jewish_Ashk_West	6	18	0.7534	0.7534	0.0556	1	1	0.7534	1	2.2049	0.2778	13.562	0.01521450438354743	0.06929994742889947
+pooled_weur_jew	Sepharad_TarIbe	3	CTRL_Druze	Control_Levant	42	126	0.0	0.0	0.0	0	0	0.0	0	0.058	0.0079	7.304		
+pooled_weur_jew	Sepharad_TarIbe	3	CTRL_French	Control_Europe	27	81	0.0	0.0	0.0	0	0	0.0	0	0.1549	0.0247	6.544		
+pooled_weur_jew	Sepharad_TarIbe	3	CTRL_Italian_NorthCent	Control_Europe	19	57	0.0	0.0	0.0	0	0	0.0	0	0.0	0.0	0.0		

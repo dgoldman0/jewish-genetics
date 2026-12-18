@@ -4,9 +4,9 @@ AADR_v66p1_erfurt_norwich_50_aut_npz	PRJEB53475 (Waldman et al. 2022) + PRJEB552
 AADR_v66p1_public_comparators_subset	AADR v66.p1 public ancient arrays only (anc_geno, anc_ids, chrom, bp37, cm, ix, is_tv)	41215814	9fed68dccce505a63545a2b73f4ae47dcc22104c185804abf40a7e9aed54c5dd
 GladsteinHammer_AJ272_public_subset	Gladstein & Hammer (2019) 272 public Ashkenazi controls only (gh_geno, t1_idx, ld_mask)	20713516	e1f587f752b05d6f80f84b810d58e43f57daa11f98fe9109794a7b28220800a6
 AADR_v66p1_2M_snp_manifest	AADR v66.p1 2M SNP alleles (v66.p1_2M_compatibility.aadr.patch.PUB.snp)	78342453	8ded7425997160914c2f9b6e31350a6c1d9a6b9467daaca06fb66043f9a406d0
-Behar2013_khazar3_plink_bed	Behar et al. (2013) GSE51601 / khazar3 modern Jewish & West Eurasian panel (.bed)	120278715	25cd5e2f24d297565b22a26a84dabdfa4863688564885f925133e4cfd74ab6e0
-Behar2013_khazar3_plink_bim	Behar et al. (2013) GSE51601 / khazar3 modern Jewish & West Eurasian panel (.bim)	7522220	14db779480560d75806d38fea3be0bdae9d2f8be4bc4ba8fec3b7a6b9e23fe27
-Behar2013_khazar3_plink_fam	Behar et al. (2013) GSE51601 / khazar3 modern Jewish & West Eurasian panel (.fam)	51650	6843a2933eab2bda057c8df642df31c3668eb6c7be2d7cbcfbbb4953654c9c26
+Behar2013_khazar3_plink_bed	Behar et al. (2013) Estonian Biocentre khazar3 modern Jewish & West Eurasian panel (.bed)	120278715	25cd5e2f24d297565b22a26a84dabdfa4863688564885f925133e4cfd74ab6e0
+Behar2013_khazar3_plink_bim	Behar et al. (2013) Estonian Biocentre khazar3 modern Jewish & West Eurasian panel (.bim)	7522220	14db779480560d75806d38fea3be0bdae9d2f8be4bc4ba8fec3b7a6b9e23fe27
+Behar2013_khazar3_plink_fam	Behar et al. (2013) Estonian Biocentre khazar3 modern Jewish & West Eurasian panel (.fam)	51650	6843a2933eab2bda057c8df642df31c3668eb6c7be2d7cbcfbbb4953654c9c26
 Behar2013_public_sample_map	Behar et al. (2013) public population assignments	157790	19430902015b9ffc741cab13e58f5c1dff7661b0390c515f7953aaa16f22bb5b
 te32_GLIMPSE2_chrX_bcf	Study 3 GLIMPSE2 diploid/hemizygous chrX imputation (PRJEB107193 + PRJEB53475 on 1000G Phase 3)	154927056	ede1716d93f408d64b8afe84f5da5ccf7dff667bc2960d7d8b6f39e05d6ee390
 te32_GLIMPSE2_chr22_h5	Study 3 ancIBD/GLIMPSE2 autosomal HDF5 (representative chr22; chr1-22 used)	1766043	c0747aa548f5b3c19aee6ddf4c28c0e6585810bc0c80c236205f8a213aa9439f

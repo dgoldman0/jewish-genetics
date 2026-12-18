@@ -1,0 +1,456 @@
+aadr_row_idx	genetic_id	sex	study2_group	aadr_orig_group	snps_1240k	assessment	locality	date_bp
+21	CL102.AG	F	Italy_Piedmont_Lomb1_AG	Italy_Piedmont_North_EarlyMedieval_Lombards-1	423599	Pass	"""Collegno (Piedmont, Turin)"""	1350
+24	CL145.AG	M	Italy_Piedmont_Lomb1_AG	Italy_Piedmont_North_EarlyMedieval_Lombards-1	838147	Pass	"""Collegno (Piedmont, Turin)"""	1350
+25	CL146.AG	M	Italy_Piedmont_Lomb1_AG	Italy_Piedmont_North_EarlyMedieval_Lombards-1	849289	Pass	"""Collegno (Piedmont, Turin)"""	1350
+26	CL151.AG	F	Italy_Piedmont_Lomb1_AG	Italy_Piedmont_North_EarlyMedieval_Lombards-1	744519	Pass	"""Collegno (Piedmont, Turin)"""	1350
+27	CL23.AG	M	Italy_Piedmont_Lomb2_AG	Italy_Piedmont_North_EarlyMedieval_Lombards-2	865420	Pass	"""Collegno (Piedmont, Turin)"""	1350
+31	CL36.AG	F	Italy_Piedmont_Lomb2_AG	Italy_Piedmont_North_EarlyMedieval_Lombards-2	696293	Pass	"""Collegno (Piedmont, Turin)"""	1350
+33	CL47.AG	F	Italy_Piedmont_Lomb2_AG	Italy_Piedmont_North_EarlyMedieval_Lombards-2	794036	Pass	"""Collegno (Piedmont, Turin)"""	1350
+36	CL57.AG	M	Italy_Piedmont_Lomb2_AG	Italy_Piedmont_North_EarlyMedieval_Lombards-2	792075	Pass	"""Collegno (Piedmont, Turin)"""	1350
+37	CL63.AG	M	Italy_Piedmont_Lomb2_AG	Italy_Piedmont_North_EarlyMedieval_Lombards-2	856827	Pass	"""Collegno (Piedmont, Turin)"""	1350
+38	CL83.AG	F	Italy_Piedmont_Lomb1_AG	Italy_Piedmont_North_EarlyMedieval_Lombards-1	716339	Pass	"""Collegno (Piedmont, Turin)"""	1350
+39	CL84.AG	M	Italy_Piedmont_Lomb1_AG	Italy_Piedmont_North_EarlyMedieval_Lombards-1	823647	Pass	"""Collegno (Piedmont, Turin)"""	1350
+40	CL87.AG	F	Italy_Piedmont_Lomb1_AG	Italy_Piedmont_North_EarlyMedieval_Lombards-1	879568	Pass	"""Collegno (Piedmont, Turin)"""	1350
+41	CL92.AG	M	Italy_Piedmont_Lomb1_AG	Italy_Piedmont_North_EarlyMedieval_Lombards-1	763872	Pass	"""Collegno (Piedmont, Turin)"""	1350
+42	CL93.AG	M	Italy_Piedmont_Lomb1_AG	Italy_Piedmont_North_EarlyMedieval_Lombards-1	795244	Pass	"""Collegno (Piedmont, Turin)"""	1350
+43	CL94.AG	M	Italy_Piedmont_Lomb2_AG	Italy_Piedmont_North_EarlyMedieval_Lombards-2	878236	Pass	"""Collegno (Piedmont, Turin)"""	1350
+347	I3575.AG	M	Spain_Andalusia_LA_AG	Spain_LateAntiquity	289469	Pass	"""El Castillón (Andalusia, Granada, Montefrío)"""	1450
+348	I3576.AG	M	Spain_Andalusia_LA_AG	Spain_LateAntiquity	820481	Pass	"""El Castillón (Andalusia, Granada, Montefrío)"""	1468
+352	I3581.AG	F	Spain_Andalusia_LA_AG	Spain_LateAntiquity	500645	Pass	"""El Castillón (Andalusia, Granada, Montefrío)"""	1450
+353	I3582.AG	M	Spain_Andalusia_LA_AG	Spain_LateAntiquity	337512	Pass	"""El Castillón (Andalusia, Granada, Montefrío)"""	1450
+417	I3965.AG	M	Israel_MLBA_AG	Israel_MLBA	686072	Pass	"""Hazor (Northern District, Yizre'el)"""	3650
+418	I3966.AG	M	Israel_MLBA_AG	Israel_MLBA	723569	Pass	"""Hazor (Northern District, Yizre'el)"""	3650
+676	I0245.AG	M	Russia_Samara_Yamnaya	Russia_Samara_EBA_Yamnaya	893518	Pass	"""Grachevka-2 (Samara Oblast, Krasnoyarsky District, Grachevka Village)"""	4693
+714	I0723.AG	M	Turkey_N	Turkey_N	706507	Pass	"""Menteşe (Marmara, Bursa, Yenişehir)"""	7870
+718	I0854.AG	F	Turkey_N	Turkey_N	776402	Pass	"""Barcın-Höyük (Bursa, Yenişehir)"""	8104
+782	I10092.AG	F	Israel_MLBA_AG	Israel_MLBA	465832	Pass	Tel Megiddo (Jezreel Valley)	3750
+783	I10093.AG	M	Israel_MLBA_AG	Israel_MLBA	671043	Pass	Tel Megiddo (Jezreel Valley)	3750
+785	I10097.AG	F	Israel_MLBA_AG	Israel_MLBA	463549	Pass	Tel Megiddo (Jezreel Valley)	3500
+786	I10099.AG	F	Israel_MLBA_AG	Israel_MLBA	536779	Pass	Tel Megiddo (Jezreel Valley)	3500
+818	I10268.AG	M	Israel_MLBA_AG	Israel_MLBA	449373	Pass	Tel Megiddo (Jezreel Valley)	3853
+941	I1579.AG	F	Turkey_N	Turkey_N	1010165	Pass	"""Barcın-Höyük (Bursa, Yenişehir)"""	8072
+942	I1580.AG	F	Turkey_N	Turkey_N	984129	Pass	"""Barcın-Höyük (Bursa, Yenişehir)"""	8205
+943	I1581.AG	F	Turkey_N	Turkey_N	903988	Pass	"""Barcın-Höyük (Bursa, Yenişehir)"""	8252
+944	I1583.AG	M	Turkey_N	Turkey_N	1013428	Pass	"""Barcın-Höyük (Bursa, Yenişehir)"""	8273
+945	I1585.AG	F	Turkey_N	Turkey_N	1020464	Pass	"""Barcın-Höyük (Bursa, Yenişehir)"""	8021
+988	I1947.AG	M	Iran_GanjDareh_N	Iran_GanjDareh_N	926654	Pass	"""Ganj Dareh (Hamadan Province, Tuyserkan)"""	9992
+992	I1954.AG	M	Iran_GanjDareh_N	Iran_GanjDareh_N	929338	Pass	"""Ganj Dareh (Hamadan Province, Tuyserkan)"""	10162
+1771	I6727.AG	M	Russia_Samara_Yamnaya	Russia_Samara_EBA_Yamnaya	856435	Pass	"""Nizhnaya-Orlyanka-1 (Samara Oblast, Sergiyevsky District, Nizhnaya-Orlyanka Village)"""	4518
+1772	I6728.AG	M	Russia_Samara_Yamnaya	Russia_Samara_EBA_Yamnaya	834789	Pass	"""Nizhnaya-Orlyanka-1 (Samara Oblast, Sergiyevsky District, Nizhnaya-Orlyanka Village)"""	4924
+1773	I6731.AG	M	Russia_Samara_Yamnaya	Russia_Samara_EBA_Yamnaya	857731	Pass	"""Leschevo (Samara Oblast, Neftegorsky District)"""	4932
+1980	I7265.AG	M	Italy_Sicily_ImpRom_AG	Italy_Sicily_ImperialRoman_Sicilia	447721	Pass	"""Lilybaeum-Via De Gasperi (Sicily, Trapani, Marsala)"""	1732
+2029	I7479.AG	F	Russia_Samara_Yamnaya	Russia_Samara_EBA_Yamnaya	854716	Pass	"""Grachevka-1 (Samara Oblast, Krasnoyarsky District, Grachevka Village)"""	4775
+2037	I7490.AG	F	Russia_Samara_Yamnaya	Russia_Samara_EBA_Yamnaya	835591	Pass	"""Grachevka-2 (Samara Oblast, Krasnoyarsky District, Grachevka Village)"""	4984
+2107	I7677.AG	M	Russia_Samara_Yamnaya	Russia_Samara_EBA_Yamnaya	834779	Pass	"""Poplavskoe-1 (Samara Oblast, Kinel District)"""	4844
+2273	I8291.AG	M	Russia_Samara_Yamnaya	Russia_Samara_EBA_Yamnaya	853324	Pass	"""Ekaterinovskiy-Mys (Samara Oblast, Bezenchuksky District, Ekaterinovka Village)"""	4653
+2490	I0707.AG	F	Turkey_N	Turkey_N	998116	Pass	"""Barcın-Höyük (Bursa, Yenişehir)"""	8096
+2491	I0708.AG	M	Turkey_N	Turkey_N	970418	Pass	"""Barcın-Höyük (Bursa, Yenişehir)"""	8101
+2492	I0709.AG	M	Turkey_N	Turkey_N	976430	Pass	"""Barcın-Höyük (Bursa, Yenişehir)"""	8085
+2497	I0736.AG	F	Turkey_N	Turkey_N	811066	Pass	"""Barcın-Höyük (Bursa, Yenişehir)"""	8300
+2499	I0744.AG	M	Turkey_N	Turkey_N	881105	Pass	"""Barcın-Höyük (Bursa, Yenişehir)"""	8270
+2500	I0745.AG	M	Turkey_N	Turkey_N	985211	Pass	"""Barcın-Höyük (Bursa, Yenişehir)"""	8243
+2501	I0746.AG	M	Turkey_N	Turkey_N	992070	Pass	"""Barcın-Höyük (Bursa, Yenişehir)"""	7928
+2577	I1096.AG	M	Turkey_N	Turkey_N	759421	Pass	"""Barcın-Höyük (Bursa, Yenişehir)"""	8300
+2578	I1097.AG	M	Turkey_N	Turkey_N	756707	Pass	"""Barcın-Höyük (Bursa, Yenişehir)"""	8282
+2579	I1098.AG	F	Turkey_N	Turkey_N	796036	Pass	"""Barcın-Höyük (Bursa, Yenişehir)"""	8282
+2580	I1099.AG	M	Turkey_N	Turkey_N	553192	Pass	"""Barcın-Höyük (Bursa, Yenişehir)"""	8300
+2582	I1101.AG	M	Turkey_N	Turkey_N	668962	Pass	"""Barcın-Höyük (Bursa, Yenişehir)"""	8300
+2584	I1103.AG	M	Turkey_N	Turkey_N	614980	Pass	"""Barcın-Höyük (Bursa, Yenişehir)"""	8300
+2624	I1290.AG	F	Iran_GanjDareh_N	Iran_GanjDareh_N	855842	Pass	"""Ganj Dareh (Hamadan Province, Tuyserkan)"""	9806
+2718	ADN001.AG	M	Germany_Saxon_AG	Germany_Anderten_Medieval_Saxon	789988	Pass	"""Anderten (Niedersachsen, Hannover, Hannover Region)"""	1150
+2719	ADN002.AG	M	Germany_Saxon_AG	Germany_Anderten_Medieval_Saxon	775260	Pass	"""Anderten (Niedersachsen, Hannover, Hannover Region)"""	1150
+2720	ADN003.AG	F	Germany_Saxon_AG	Germany_Anderten_Medieval_Saxon	774515	Pass	"""Anderten (Niedersachsen, Hannover, Hannover Region)"""	1150
+2722	ADN005.AG	M	Germany_Saxon_AG	Germany_Anderten_Medieval_Saxon	839190	Pass	"""Anderten (Niedersachsen, Hannover, Hannover Region)"""	1150
+2723	ADN006.AG	F	Germany_Saxon_AG	Germany_Anderten_Medieval_Saxon	847620	Pass	"""Anderten (Niedersachsen, Hannover, Hannover Region)"""	1150
+2724	ADN007.AG	M	Germany_Saxon_AG	Germany_Anderten_Medieval_Saxon	821444	Pass	"""Anderten (Niedersachsen, Hannover, Hannover Region)"""	1150
+2725	ADN008.AG	M	Germany_Saxon_AG	Germany_Anderten_Medieval_Saxon	860609	Pass	"""Anderten (Niedersachsen, Hannover, Hannover Region)"""	1150
+2726	ADN011.AG	F	Germany_Saxon_AG	Germany_Anderten_Medieval_Saxon	767626	Pass	"""Anderten (Niedersachsen, Hannover, Hannover Region)"""	1150
+2729	ADN014.AG	M	Germany_Saxon_AG	Germany_Anderten_Medieval_Saxon	825300	Pass	"""Anderten (Niedersachsen, Hannover, Hannover Region)"""	1150
+2730	ADN015.AG	F	Germany_Saxon_AG	Germany_Anderten_Medieval_Saxon	868223	Pass	"""Anderten (Niedersachsen, Hannover, Hannover Region)"""	1150
+2731	DRU001.AG	F	Germany_Saxon_AG	Germany_Drantum_Medieval_Saxon	630153	Pass	"""Drantum (Niedersachsen, Weser-Ems, Cloppenburg)"""	1200
+2736	DRU006.AG	F	Germany_Saxon_AG	Germany_Drantum_Medieval_Saxon	797949	Pass	"""Drantum (Niedersachsen, Weser-Ems, Cloppenburg)"""	1200
+2742	DRU013.AG	F	Germany_Saxon_AG	Germany_Drantum_Medieval_Saxon	735721	Pass	"""Drantum (Niedersachsen, Weser-Ems, Cloppenburg)"""	1200
+2744	DRU015.AG	F	Germany_Saxon_AG	Germany_Drantum_Medieval_Saxon	676350	Pass	"""Drantum (Niedersachsen, Weser-Ems, Cloppenburg)"""	1200
+2745	DRU016.AG	F	Germany_Saxon_AG	Germany_Drantum_Medieval_Saxon	673266	Pass	"""Drantum (Niedersachsen, Weser-Ems, Cloppenburg)"""	1200
+2746	DRU017.AG	F	Germany_Saxon_AG	Germany_Drantum_Medieval_Saxon	791393	Pass	"""Drantum (Niedersachsen, Weser-Ems, Cloppenburg)"""	1200
+2747	DRU018.AG	F	Germany_Saxon_AG	Germany_Drantum_Medieval_Saxon	791567	Pass	"""Drantum (Niedersachsen, Weser-Ems, Cloppenburg)"""	1200
+2774	IND001.AG	M	Germany_Rhineland_AltInden_AG	Germany_AltInden_EarlyMedieval	517969	Pass	"""Alt-Inden (Nordrhein-Westfalen, Köln, Düren)"""	1350
+2775	IND002.AG	M	Germany_Rhineland_AltInden_AG	Germany_AltInden_EarlyMedieval	953310	Pass	"""Alt-Inden (Nordrhein-Westfalen, Köln, Düren)"""	1350
+2777	IND004.AG	F	Germany_Rhineland_AltInden_AG	Germany_AltInden_EarlyMedieval	574145	Pass	"""Alt-Inden (Nordrhein-Westfalen, Köln, Düren)"""	1350
+2778	IND005.AG	M	Germany_Rhineland_AltInden_AG	Germany_AltInden_EarlyMedieval	811577	Pass	"""Alt-Inden (Nordrhein-Westfalen, Köln, Düren)"""	1350
+2780	IND007.AG	M	Germany_Rhineland_AltInden_AG	Germany_AltInden_EarlyMedieval	823357	Pass	"""Alt-Inden (Nordrhein-Westfalen, Köln, Düren)"""	1350
+2781	IND008.AG	M	Germany_Rhineland_AltInden_AG	Germany_AltInden_EarlyMedieval	682581	Pass	"""Alt-Inden (Nordrhein-Westfalen, Köln, Düren)"""	1350
+2783	IND010.AG	M	Germany_Rhineland_AltInden_AG	Germany_AltInden_EarlyMedieval	673641	Pass	"""Alt-Inden (Nordrhein-Westfalen, Köln, Düren)"""	1350
+2785	IND012.AG	M	Germany_Rhineland_AltInden_AG	Germany_AltInden_EarlyMedieval	869482	Pass	"""Alt-Inden (Nordrhein-Westfalen, Köln, Düren)"""	1350
+2786	IND013.AG	M	Germany_Rhineland_AltInden_AG	Germany_AltInden_EarlyMedieval	856033	Pass	"""Alt-Inden (Nordrhein-Westfalen, Köln, Düren)"""	1350
+2787	IND014.AG	M	Germany_Rhineland_AltInden_AG	Germany_AltInden_EarlyMedieval	604646	Pass	"""Alt-Inden (Nordrhein-Westfalen, Köln, Düren)"""	1350
+2847	LAK001.AG	M	England_Saxon_AG	England_Saxon	879453	Pass	"""Lakenheath (England, Suffolk)"""	1200
+2848	LAK002.AG	M	England_Saxon_AG	England_Saxon	899872	Pass	"""Lakenheath (England, Suffolk)"""	1200
+2851	LAK005.AG	F	England_Saxon_AG	England_Saxon	794362	Pass	"""Lakenheath (England, Suffolk)"""	1200
+2853	LAK007.AG	M	England_Saxon_AG	England_Saxon	887872	Pass	"""Lakenheath (England, Suffolk)"""	1200
+2855	LAK009.AG	M	England_Saxon_AG	England_Saxon	835711	Pass	"""Lakenheath (England, Suffolk)"""	1200
+2856	LAK010.AG	M	England_Saxon_AG	England_Saxon	791706	Pass	"""Lakenheath (England, Suffolk)"""	1200
+2857	LAK011.AG	F	England_Saxon_AG	England_Saxon	868128	Pass	"""Lakenheath (England, Suffolk)"""	1200
+2858	LAK012.AG	F	England_Saxon_AG	England_Saxon	881475	Pass	"""Lakenheath (England, Suffolk)"""	1200
+2861	LAK015.AG	M	England_Saxon_AG	England_Saxon	878450	Pass	"""Lakenheath (England, Suffolk)"""	1200
+2893	HAD011.AG	M	England_Saxon_AG	England_Saxon	862622	Pass	"""Hatherdene (England, Cambridgeshire)"""	1200
+2894	HAD012.AG	F	England_Saxon_AG	England_Saxon	898577	Pass	"""Hatherdene (England, Cambridgeshire)"""	1200
+2895	HAD014.AG	F	England_Saxon_AG	England_Saxon	910205	Pass	"""Hatherdene (England, Cambridgeshire)"""	1200
+2897	HAD017.AG	M	England_Saxon_AG	England_Saxon	872431	Pass	"""Hatherdene (England, Cambridgeshire)"""	1200
+2902	OAI008.AG	M	England_Saxon_AG	England_Saxon	888633	Pass	"""Oakington (England, South Cambridgeshire)"""	1200
+2903	OAI009.AG	M	England_Saxon_AG	England_Saxon	856938	Pass	"""Oakington (England, South Cambridgeshire)"""	1200
+2904	OAI010.AG	F	England_Saxon_AG	England_Saxon	819608	Pass	"""Oakington (England, South Cambridgeshire)"""	1200
+2905	OAI012.AG	M	England_Saxon_AG	England_Saxon	836184	Pass	"""Oakington (England, South Cambridgeshire)"""	1200
+2906	OAI013.AG	M	England_Saxon_AG	England_Saxon	837892	Pass	"""Oakington (England, South Cambridgeshire)"""	1200
+2907	OAI015.AG	F	England_Saxon_AG	England_Saxon	791199	Pass	"""Oakington (England, South Cambridgeshire)"""	1200
+2944	R107.SG	M	Italy_Lazio_LA_SG	Italy_Lazio_LateAntiquity_Roman	951911	Pass	"""Crypta Balbi (Lazio, Rome)"""	1450
+2954	R117.SG	M	Italy_Lazio_LA_SG	Italy_Lazio_LateAntiquity_Roman	786798	Pass	"""San Ercolano (Lazio, Rome)"""	1450
+2955	R118.SG	M	Italy_Lazio_LA_SG	Italy_Lazio_LateAntiquity_Roman	627160	Pass	"""San Ercolano (Lazio, Rome)"""	1450
+2959	R121.SG	F	Italy_Lazio_LA_SG	Italy_Lazio_LateAntiquity_Roman	599523	Pass	"""San Ercolano (Lazio, Rome)"""	1450
+2963	R122.SG	F	Italy_Lazio_LA_SG	Italy_Lazio_LateAntiquity_Roman	934661	Pass	"""San Ercolano (Lazio, Rome)"""	1450
+2967	R1283.SG	M	Italy_Lazio_Med_SG	Italy_Lazio_Medieval_EarlyModern	828994	Pass	"""Palazzo della Cancelleria (Lazio, Rome, Campo Marzio)"""	1095
+2968	R1285.SG	M	Italy_Lazio_Med_SG	Italy_Lazio_Medieval_EarlyModern	804594	Pass	"""Palazzo della Cancelleria (Lazio, Rome, Campo Marzio)"""	935
+2970	R1287.SG	M	Italy_Lazio_Med_SG	Italy_Lazio_Medieval_EarlyModern	857494	Pass	"""Palazzo della Cancelleria (Lazio, Rome, Campo Marzio)"""	525
+2974	R1290.SG	F	Italy_Lazio_Med_SG	Italy_Lazio_Medieval_EarlyModern	840521	Pass	"""Palazzo della Cancelleria (Lazio, Rome, Campo Marzio)"""	602
+2975	R130.SG	M	Italy_Lazio_LA_SG	Italy_Lazio_LateAntiquity_Roman	929844	Pass	"""Marcellino & Pietro (Lazio, Rome)"""	1550
+2978	R133.SG	F	Italy_Lazio_LA_SG	Italy_Lazio_LateAntiquity_Roman	976814	Pass	"""Marcellino & Pietro (Lazio, Rome)"""	1550
+2979	R134.SG	F	Italy_Lazio_LA_SG	Italy_Lazio_LateAntiquity_Roman	862599	Pass	"""Marcellino & Pietro (Lazio, Rome)"""	1550
+2980	R136.SG	M	Italy_Lazio_LA_SG	Italy_Lazio_LateAntiquity_Roman	1023870	Pass	"""Marcellino & Pietro (Lazio, Rome)"""	1550
+2981	R137.SG	F	Italy_Lazio_LA_SG	Italy_Lazio_LateAntiquity_Roman	913445	Pass	"""Marcellino & Pietro (Lazio, Rome)"""	1550
+3004	R30.SG	M	Italy_Lazio_LA_SG	Italy_Lazio_LateAntiquity_Roman	940820	Pass	"""Mausoleo di Augusto (Lazio, Rome)"""	1450
+3006	R32.SG	M	Italy_Lazio_LA_SG	Italy_Lazio_LateAntiquity_Roman	648444	Pass	"""Mausoleo di Augusto (Lazio, Rome)"""	1450
+3008	R34.SG	M	Italy_Lazio_LA_SG	Italy_Lazio_LateAntiquity_Roman	845735	Pass	"""Mausoleo di Augusto (Lazio, Rome)"""	1450
+3009	R35.SG	F	Italy_Lazio_LA_SG	Italy_Lazio_LateAntiquity_Roman	613836	Pass	"""Celio (Lazio, Rome)"""	1450
+3010	R36.SG	M	Italy_Lazio_LA_SG	Italy_Lazio_LateAntiquity_Roman	896362	Pass	"""Celio (Lazio, Rome)"""	1450
+3031	R52.SG	M	Italy_Lazio_Med_SG	Italy_Lazio_Medieval_EarlyModern	651472	Pass	"""Villa Magna (Lazio, Rome)"""	600
+3032	R53.SG	M	Italy_Lazio_Med_SG	Italy_Lazio_Medieval_EarlyModern	907096	Pass	"""Villa Magna (Lazio, Rome)"""	600
+3035	R56.SG	F	Italy_Lazio_Med_SG	Italy_Lazio_Medieval_EarlyModern	753634	Pass	"""Villa Magna (Lazio, Rome)"""	600
+3036	R57.SG	F	Italy_Lazio_Med_SG	Italy_Lazio_Medieval_EarlyModern	867096	Pass	"""Villa Magna (Lazio, Rome)"""	600
+3037	R58.SG	M	Italy_Lazio_Med_SG	Italy_Lazio_Medieval_EarlyModern	967597	Pass	"""Villa Magna (Lazio, Rome)"""	850
+3038	R59.SG	M	Italy_Lazio_Med_SG	Italy_Lazio_Medieval_EarlyModern	936741	Pass	"""Villa Magna (Lazio, Rome)"""	1045
+3044	R64.SG	M	Italy_Lazio_Med_SG	Italy_Lazio_Medieval_EarlyModern	1035882	Pass	"""Villa Magna (Lazio, Rome)"""	840
+3045	R65.SG	F	Italy_Lazio_Med_SG	Italy_Lazio_Medieval_EarlyModern	1043504	Pass	"""Villa Magna (Lazio, Rome)"""	850
+3066	R969.SG	M	Italy_Lazio_Med_SG	Italy_Lazio_Medieval_EarlyModern	1081831	Pass	"""Tivoli Palazzo Cianti (Lazio, Rome)"""	300
+3068	R973.SG	F	Italy_Lazio_Med_SG	Italy_Lazio_Medieval_EarlyModern	839656	Pass	"""Tivoli Palazzo Cianti (Lazio, Rome)"""	300
+3139	R11552.SG	M	France_GrandEst_LA_SG	France_GrandEst_LateAntiquity_ImperialRoman_Roman	687987	Pass	"""Pons Saravi-Marxberg (Grand Est Region, Moselle Department, Sarrebourg Arrondissement)"""	1675
+3140	R11554.SG	F	France_GrandEst_LA_SG	France_GrandEst_LateAntiquity_ImperialRoman_Roman	731091	Pass	"""Pons Saravi-Marxberg (Grand Est Region, Moselle Department, Sarrebourg Arrondissement)"""	1675
+3142	R11557.SG	M	France_GrandEst_LA_SG	France_GrandEst_LateAntiquity_ImperialRoman_Roman	827718	Pass	"""Pons Saravi-Marxberg (Grand Est Region, Moselle Department, Sarrebourg Arrondissement)"""	1587
+3145	R11560.SG	M	France_GrandEst_LA_SG	France_GrandEst_LateAntiquity_ImperialRoman_Roman	649726	Pass	"""Pons Saravi-Marxberg (Grand Est Region, Moselle Department, Sarrebourg Arrondissement)"""	1598
+3146	R11561.SG	M	France_GrandEst_LA_SG	France_GrandEst_LateAntiquity_ImperialRoman_Roman	750502	Pass	"""Pons Saravi-Marxberg (Grand Est Region, Moselle Department, Sarrebourg Arrondissement)"""	1675
+3191	R2055.SG	M	France_GrandEst_LA_SG	France_GrandEst_LateAntiquity_Roman	670241	Pass	"""Lunette (Grand Est Region, Moselle Department, Metz Arrondissement)"""	1461
+3192	R2057.SG	F	France_GrandEst_LA_SG	France_GrandEst_LateAntiquity_Roman	520805	Pass	"""Sablon (Grand Est Region, Moselle Department, Metz Arrondissement)"""	1502
+3193	R2058.SG	F	France_GrandEst_LA_SG	France_GrandEst_LateAntiquity_Roman	521497	Pass	"""Sablon (Grand Est Region, Moselle Department, Metz Arrondissement)"""	1475
+3564	SB605.SG	F	Norwich_1190	England_Medieval	981263	Pass	"""Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)"""	750
+3567	SB676.SG	M	Norwich_1190	England_Medieval	963547	Pass	"""Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)"""	750
+3568	SB696.SG	M	Norwich_1190	England_Medieval	219725	Questionable	"""Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)"""	750
+4030	ETR007.AG	F	Italy_Tuscany_EarlyMed_AG	Italy_Tuscany_EarlyMedieval	550896	Pass	"""Chiusi (Tuscany, Siena)"""	1088
+4031	ETR010.AG	F	Italy_Tuscany_EarlyMed_AG	Italy_Tuscany_EarlyMedieval	671931	Pass	"""Chiusi (Tuscany, Siena)"""	1000
+4033	ETR013.AG	F	Italy_Tuscany_EarlyMed_AG	Italy_Tuscany_EarlyMedieval	654048	Pass	"""Chiusi (Tuscany, Siena)"""	982
+4034	ETR014.AG	M	Italy_Tuscany_EarlyMed_AG	Italy_Tuscany_EarlyMedieval	357737	Pass	"""Chiusi (Tuscany, Siena)"""	944
+4039	POP001.AG	M	Italy_Tuscany_EarlyMed_AG	Italy_Tuscany_EarlyMedieval	812865	Pass	"""Poggio Pelliccia (Tuscany, Grosseto)"""	1089
+4044	TAQ003.AG	F	Italy_Lazio_EarlyMed_AG	Italy_Lazio_EarlyMedieval	722142	Pass	"""Tarquinia (Lazio, Viterbo)"""	1109
+4050	TAQ009.AG	M	Italy_Lazio_EarlyMed_AG	Italy_Lazio_EarlyMedieval	856712	Pass	"""Tarquinia (Lazio, Viterbo)"""	972
+4052	TAQ011.AG	F	Italy_Lazio_EarlyMed_AG	Italy_Lazio_EarlyMedieval	774087	Pass	"""Tarquinia (Lazio, Viterbo)"""	991
+4062	TAQ022.AG	F	Italy_Lazio_EarlyMed_AG	Italy_Lazio_EarlyMedieval	614036	Pass	"""Tarquinia (Lazio, Viterbo)"""	859
+4067	VEN005.AG	F	Italy_Basilicata_LA_AG	Italy_Basilicata_LateAntiquity_Roman	220321	Pass	"""Venosa (Basilicata, Potenza)"""	1250
+4073	VEN013.AG	M	Italy_Basilicata_LA_AG	Italy_Basilicata_LateAntiquity_Roman	554539	Pass	"""Venosa (Basilicata, Potenza)"""	1250
+4075	VEN015.AG	F	Italy_Basilicata_LA_AG	Italy_Basilicata_LateAntiquity_Roman	867610	Pass	"""Venosa (Basilicata, Potenza)"""	1250
+4076	VEN016.AG	F	Italy_Basilicata_LA_AG	Italy_Basilicata_LateAntiquity_Roman	418919	Pass	"""Venosa (Basilicata, Potenza)"""	1250
+4182	IAM.4.plus.5.WGC.SG	M	Morocco_EN	Morocco_EN	630372	Pass	"""Ifri n’Amr o’Moussa (Oued Beth Basin, Zemmour Plateau, near Khemisset)"""	7063
+4307	gun005.SG	F	Canary_Guanche	Canary_Guanche	379128	Pass	"""Gran Canaria (Canary Islands, Canarias, Palmas, Las)"""	992
+4308	gun008.SG	F	Canary_Guanche	Canary_Guanche	280485	Pass	"""Gran Canaria (Canary Islands, Canarias, Palmas, Las)"""	1014
+4309	gun011.SG	M	Canary_Guanche	Canary_Guanche	1111861	Pass	"""Tenerife (Canary Islands, Canarias, Santa Cruz de Tenerife)"""	1137
+4340	QED-2.SG	M	Lebanon_Roman	Lebanon_LateAntiquity_ImperialRoman_Roman	869766	Pass	"""Qornet ed-Deir (Keserwan-Jbeil, Kesrouan)"""	1610
+4342	QED-7.SG	F	Lebanon_Roman	Lebanon_LateAntiquity_ImperialRoman_Roman	924091	Pass	"""Qornet ed-Deir (Keserwan-Jbeil, Kesrouan)"""	1627
+4354	SFI-15.SG	M	Lebanon_Roman	Lebanon_ImperialRoman	899330	Pass	Beirut	2027
+4356	SFI-24.SG	F	Lebanon_Roman	Lebanon_ImperialRoman	1095613	Pass	Beirut	1946
+4357	SFI-33.SG	F	Lebanon_Roman	Lebanon_ImperialRoman	1089492	Pass	Beirut	1804
+5237	TAF012.AG	F	Morocco_Iberomaurusian	Morocco_Iberomaurusian	297180	Pass	"""Taforalt Cave (Oriental, Cercle d'Aklim, Tafoughalt, Lotissement Riyad Al Istiyaf)"""	14455
+6095	UzOO77.AG	F	Russia_Karelia_HG	Russia_Karelia_Mesolithic	534413	Pass	"""Yuzhny Oleniy Ostrov (Karelia Republic of, Medvezhyegorsky District, Velikaya Guba Village)"""	7200
+6410	UOO037.AG	F	Russia_Karelia_HG	Russia_Karelia_Mesolithic	754924	Pass	"""Yuzhny Oleniy Ostrov (Karelia Republic of, Medvezhyegorsky District, Velikaya Guba Village)"""	8125
+6411	UOO047.AG	F	Russia_Karelia_HG	Russia_Karelia_Mesolithic	484571	Pass	"""Yuzhny Oleniy Ostrov (Karelia Republic of, Medvezhyegorsky District, Velikaya Guba Village)"""	8220
+6412	UOO053.AG	M	Russia_Karelia_HG	Russia_Karelia_Mesolithic	345773	Pass	"""Yuzhny Oleniy Ostrov (Karelia Republic of, Medvezhyegorsky District, Velikaya Guba Village)"""	8125
+7077	STR220c.SG	F	Germany_Bavaria_EarlyMed_SG	Germany_Straubing_EarlyMedieval	468714	Pass	"""Straubing (Bayern, Niederbayern, Straubing-Kreisfreie Stadt)"""	1450
+7084	STR316b.SG	M	Germany_Bavaria_EarlyMed_SG	Germany_Straubing_EarlyMedieval	192811	Pass	"""Straubing (Bayern, Niederbayern, Straubing-Kreisfreie Stadt)"""	1450
+7086	STR355c.SG	F	Germany_Bavaria_EarlyMed_SG	Germany_Straubing_EarlyMedieval	548465	Pass	"""Straubing (Bayern, Niederbayern, Straubing-Kreisfreie Stadt)"""	1425
+7089	STR480.SG	F	Germany_Bavaria_EarlyMed_SG	Germany_Straubing_EarlyMedieval	185937	Pass	"""Straubing (Bayern, Niederbayern, Straubing-Kreisfreie Stadt)"""	1425
+7090	STR486.SG	M	Germany_Bavaria_EarlyMed_SG	Germany_Straubing_EarlyMedieval	334096	Pass	"""Straubing (Bayern, Niederbayern, Straubing-Kreisfreie Stadt)"""	1450
+7688	KK1.SG	M	Georgia_Kotias	Georgia_KotiasKlde_Mesolithic	1149077	Pass	"""Kotias Klde (Imereti, Raion Chiatura, Chiatura)"""	9678
+7856	I10768.AG	M	Israel_MLBA_AG	Israel_MLBA	369955	Pass	Tel Megiddo (Jezreel Valley)	3500
+7857	I10769.AG	M	Israel_MLBA_AG	Israel_MLBA	719479	Pass	Tel Megiddo (Jezreel Valley)	3450
+7858	I10770.AG	M	Israel_MLBA_AG	Israel_MLBA	725695	Pass	Tel Megiddo (Jezreel Valley)	3450
+7859	I10771.AG	F	Israel_MLBA_AG	Israel_MLBA	468101	Pass	Tel Megiddo (Jezreel Valley)	3550
+7861	I10852.AG	F	Spain_Medieval_AG	Spain_Medieval	314156	Pass	"""Sant Juilà de Ramis (Catalonia, Girona)"""	908
+7862	I10853.AG	M	Spain_Medieval_AG	Spain_Medieval	255611	Pass	"""Sant Juilà de Ramis (Catalonia, Girona)"""	876
+7871	I10892.AG	F	Spain_Medieval_AG	Spain_Medieval	561028	Pass	"""Sant Juilà de Ramis (Catalonia, Girona)"""	950
+7872	I10895.AG	M	Spain_Medieval_AG	Spain_Medieval	632392	Pass	"""Sant Juilà de Ramis (Catalonia, Girona)"""	1038
+8038	I11838.AG	M	Russia_Samara_Yamnaya	Russia_Samara_EBA_Yamnaya	799197	Pass	"""Krasnosamarskoe-4 (Samara Oblast, Kinel District, Krasnosamarskoe Village)"""	4602
+8039	I11840.AG	M	Russia_Samara_Yamnaya	Russia_Samara_EBA_Yamnaya	766691	Pass	"""Kutuluk (Samara Oblast, Kinel District)"""	4848
+8069	I12031.AG	M	Spain_Catalonia_LA_AG	Spain_LateAntiquity	566323	Pass	"""Pla de l'Horta (Catalonia, Girona, Sarrià de Ter)"""	1392
+8070	I12032.AG	M	Spain_Catalonia_LA_AG	Spain_LateAntiquity	218633	Pass	"""Pla de l'Horta (Catalonia, Girona, Sarrià de Ter)"""	1392
+8072	I12034.AG	F	Spain_Catalonia_LA_AG	Spain_LateAntiquity	517786	Pass	"""Pla de l'Horta (Catalonia, Girona, Sarrià de Ter)"""	1392
+8100	I12162.AG	M	Spain_Catalonia_LA_AG	Spain_LateAntiquity	442489	Pass	"""Pla de l'Horta (Catalonia, Girona, Sarrià de Ter)"""	1392
+8101	I12163.AG	F	Spain_Catalonia_LA_AG	Spain_LateAntiquity	427579	Pass	"""Pla de l'Horta (Catalonia, Girona, Sarrià de Ter)"""	1392
+8243	I12664.AG	F	Italy_Sicily_ImpRom_AG	Italy_Sicily_ImperialRoman_Sicilia	869029	Pass	"""Birgi (Sicily, Trapani, Marsala)"""	1838
+8317	I12849.AG	F	Italy_Sicily_ImpRom_AG	Italy_Sicily_ImperialRoman_Sicilia	794158	Pass	"""Lilybaeum-Tribunale (Sicily, Trapani, Marsala)"""	1790
+8487	I13623.AG	M	France_SouthEast_IA2_AG	France_SouthEast_IA2	277633	Pass	"""Roquepertuse (Provence-Alpes-Côte d'Azur Region, Bouches-du-Rhône Department, Aix-en-Provence Arrondissement, Velaux)"""	2250
+8571	I13861.AG	F	Ashkenaz_ErfME	Germany_Medieval_Jewish-lowEastEU	334479	Pass	"""Erfurt (Thuringia, Erfurt, Ackerhof)"""	625
+8572	I13862.AG	M	Knaan_ErfEU	Germany_Medieval_Jewish-highEastEU	830991	Pass	"""Erfurt (Thuringia, Erfurt, Ackerhof)"""	625
+8574	I13864.AG	M	Ashkenaz_ErfME	Germany_Medieval_Jewish-lowEastEU	686443	Pass	"""Erfurt (Thuringia, Erfurt, Ackerhof)"""	625
+8575	I13865.AG	M	Ashkenaz_ErfME	Germany_Medieval_Jewish-lowEastEU	559266	Pass	"""Erfurt (Thuringia, Erfurt, Ackerhof)"""	625
+8576	I13866.AG	M	Knaan_ErfEU	Germany_Medieval_Jewish-highEastEU	654373	Pass	"""Erfurt (Thuringia, Erfurt, Ackerhof)"""	625
+8577	I13867.AG	F	Ashkenaz_ErfME	Germany_Medieval_Jewish-lowEastEU	787220	Pass	"""Erfurt (Thuringia, Erfurt, Ackerhof)"""	625
+8578	I13868.AG	M	Knaan_ErfEU	Germany_Medieval_Jewish-highEastEU	624874	Pass	"""Erfurt (Thuringia, Erfurt, Ackerhof)"""	625
+8579	I13869.AG	F	Knaan_ErfEU	Germany_Medieval_Jewish-highEastEU	613387	Pass	"""Erfurt (Thuringia, Erfurt, Ackerhof)"""	659
+8580	I13870.AG	M	Ashkenaz_ErfME	Germany_Medieval_Jewish-lowEastEU	373700	Pass	"""Erfurt (Thuringia, Erfurt, Ackerhof)"""	625
+8803	I14736.AG	F	Ashkenaz_ErfME	Germany_Medieval_Jewish-lowEastEU	681508	Pass	"""Erfurt (Thuringia, Erfurt, Ackerhof)"""	625
+8804	I14737.AG	F	Ashkenaz_ErfME	Germany_Medieval_Jewish-lowEastEU	391553	Pass	"""Erfurt (Thuringia, Erfurt, Ackerhof)"""	604
+8805	I14738.AG	F	Knaan_ErfEU	Germany_Medieval_Jewish-highEastEU	819665	Pass	"""Erfurt (Thuringia, Erfurt, Ackerhof)"""	625
+8806	I14739.AG	F	Ashkenaz_ErfME	Germany_Medieval_Jewish-lowEastEU	330347	Pass	"""Erfurt (Thuringia, Erfurt, Ackerhof)"""	625
+8807	I14740.AG	F	Knaan_ErfEU	Germany_Medieval_Jewish-highEastEU	829254	Pass	"""Erfurt (Thuringia, Erfurt, Ackerhof)"""	603
+8873	I14847.AG	M	Knaan_ErfEU	Germany_Medieval_Jewish-highEastEU	839550	Pass	"""Erfurt (Thuringia, Erfurt, Ackerhof)"""	625
+8876	I14850.AG	F	Knaan_ErfEU	Germany_Medieval_Jewish-highEastEU	556228	Pass	"""Erfurt (Thuringia, Erfurt, Ackerhof)"""	604
+8877	I14851.AG	F	Ashkenaz_ErfME	Germany_Medieval_Jewish-lowEastEU	430901	Pass	"""Erfurt (Thuringia, Erfurt, Ackerhof)"""	604
+8879	I14853.AG	M	Knaan_ErfEU	Germany_Medieval_Jewish-highEastEU	523679	Pass	"""Erfurt (Thuringia, Erfurt, Ackerhof)"""	606
+8907	I14903.AG	F	Ashkenaz_ErfME	Germany_Medieval_Jewish-lowEastEU	609029	Pass	"""Erfurt (Thuringia, Erfurt, Ackerhof)"""	625
+8908	I14904.AG	M	Knaan_ErfEU	Germany_Medieval_Jewish-highEastEU	712802	Pass	"""Erfurt (Thuringia, Erfurt, Ackerhof)"""	606
+9914	I19356.AG	M	France_GrandEst_IA2_AG	France_GrandEst_IA2	858010	Pass	"""Chemin de Coupetz (Grand Est Region, Marne Department, Châlons-en-Champagne Arrondissement)"""	2200
+9915	I19357.AG	F	France_GrandEst_IA2_AG	France_GrandEst_IA2	895416	Pass	"""Chemin de Coupetz (Grand Est Region, Marne Department, Châlons-en-Champagne Arrondissement)"""	2200
+9918	I19360.AG	M	France_GrandEst_IA2_AG	France_GrandEst_IA2	788386	Pass	"""Chemin de Coupetz (Grand Est Region, Marne Department, Châlons-en-Champagne Arrondissement)"""	2200
+9920	I19362.AG	F	France_GrandEst_IA2_AG	France_GrandEst_IA2	331000	Pass	"""Chemin de Coupetz (Grand Est Region, Marne Department, Châlons-en-Champagne Arrondissement)"""	2200
+9921	I19363.AG	M	France_GrandEst_IA2_AG	France_GrandEst_IA2	340727	Pass	"""Chemin de Coupetz (Grand Est Region, Marne Department, Châlons-en-Champagne Arrondissement)"""	2200
+10008	I19916.AG	M	France_SouthEast_IA2_AG	France_SouthEast_IA2	789266	Pass	"""Roquepertuse (Provence-Alpes-Côte d'Azur Region, Bouches-du-Rhône Department, Aix-en-Provence Arrondissement, Velaux)"""	2250
+10009	I19917.AG	F	France_SouthEast_IA2_AG	France_SouthEast_IA2	759263	Pass	"""Roquepertuse (Provence-Alpes-Côte d'Azur Region, Bouches-du-Rhône Department, Aix-en-Provence Arrondissement, Velaux)"""	2250
+10010	I19918.AG	F	France_SouthEast_IA2_AG	France_SouthEast_IA2	728925	Pass	"""Roquepertuse (Provence-Alpes-Côte d'Azur Region, Bouches-du-Rhône Department, Aix-en-Provence Arrondissement, Velaux)"""	2250
+10246	I20815.AG	F	France_GrandEst_IA2_AG	France_GrandEst_IA2	430041	Pass	"""Chemin de Coupetz (Grand Est Region, Marne Department, Châlons-en-Champagne Arrondissement)"""	2200
+10248	I20817.AG	M	France_GrandEst_IA2_AG	France_GrandEst_IA2	813364	Pass	"""Chemin de Coupetz (Grand Est Region, Marne Department, Châlons-en-Champagne Arrondissement)"""	2200
+10251	I20827.AG	M	France_GrandEst_IA2_AG	France_GrandEst_IA2	506904	Pass	"""Chemin de Coupetz (Grand Est Region, Marne Department, Châlons-en-Champagne Arrondissement)"""	2200
+10316	I21399.AG	M	France_GrandEst_IA2_AG	France_GrandEst_IA2	720631	Pass	"""Chemin de Coupetz (Grand Est Region, Marne Department, Châlons-en-Champagne Arrondissement)"""	2200
+10319	I21402.AG	M	France_GrandEst_IA2_AG	France_GrandEst_IA2	850697	Pass	"""Chemin de Coupetz (Grand Est Region, Marne Department, Châlons-en-Champagne Arrondissement)"""	2200
+10380	I21931.AG	F	France_GrandEst_IA2_AG	France_GrandEst_IA2	305156	Pass	"""Chemin de Coupetz (Grand Est Region, Marne Department, Châlons-en-Champagne Arrondissement)"""	2200
+10390	I22000.AG	F	Italy_Sicily_ImpRom_AG	Italy_Sicily_ImperialRoman_Sicilia	814747	Pass	"""Lilybaeum-Necropoli Monumentale (Sicily, Trapani, Marsala)"""	1658
+10635	I24554.AG	M	Italy_Sicily_ImpRom_AG	Italy_Sicily_ImperialRoman_Sicilia	776373	Pass	"""Birgi (Sicily, Trapani, Marsala)"""	1998
+10638	I24557.AG	F	Italy_Sicily_ImpRom_AG	Italy_Sicily_ImperialRoman_Sicilia	864418	Pass	"""Birgi (Sicily, Trapani, Marsala)"""	1682
+10639	I24558.AG	F	Italy_Sicily_ImpRom_AG	Italy_Sicily_ImperialRoman_Sicilia	854782	Pass	"""Lilybaeum (Sicily, Trapani, Marsala)"""	1799
+10699	I24680.AG	M	Italy_Sicily_ImpRom_AG	Italy_Sicily_ImperialRoman_Sicilia	668626	Pass	"""Lilybaeum-Necropoli Monumentale (Sicily, Trapani, Marsala)"""	1680
+10727	I25026.AG	M	Russia_Samara_Yamnaya	Russia_Samara_EBA_Yamnaya	831222	Pass	"""Lopatino (Samara Oblast, Krasnoyarsky District, Lopatino Village)"""	5075
+11136	I0438.AG	M	Russia_Samara_Yamnaya	Russia_Samara_EBA_Yamnaya	906917	Pass	"""Luzkhi-1 (Samara Oblast, Krasnoyarsky District, Luzhki Village)"""	4785
+11305	I1687.AG	F	Israel_Natufian	Israel_Natufian	93139	Pass	Raqefet Cave (Haifa District)	13293
+11362	I1945.AG	M	Iran_GanjDareh_N	Iran_GanjDareh_N	254766	Pass	"""Ganj Dareh (Hamadan Province, Tuyserkan)"""	9800
+11640	EAS001.SG	F	England_Saxon_SG	England_Saxon	931482	Pass	"""Eastry (England, Kent)"""	1200
+11644	ELY002.SG	F	England_Saxon_SG	England_Saxon	961444	Pass	"""Ely (England, Cambridgeshire)"""	1200
+11645	ELY003.SG	M	England_Saxon_SG	England_Saxon	516241	Pass	"""Ely (England, Cambridgeshire)"""	1200
+11647	ELY005.SG	M	England_Saxon_SG	England_Saxon	1035298	Pass	"""Ely (England, Cambridgeshire)"""	1200
+11649	HAD001.SG	M	England_Saxon_SG	England_Saxon	1021622	Pass	"""Hatherdene (England, Cambridgeshire)"""	1200
+11650	HAD002.SG	F	England_Saxon_SG	England_Saxon	1000635	Pass	"""Hatherdene (England, Cambridgeshire)"""	1200
+11652	HAD004.SG	F	England_Saxon_SG	England_Saxon	684299	Pass	"""Hatherdene (England, Cambridgeshire)"""	1200
+11653	HAD005.SG	M	England_Saxon_SG	England_Saxon	1020680	Pass	"""Hatherdene (England, Cambridgeshire)"""	1200
+11656	HAD008.SG	F	England_Saxon_SG	England_Saxon	716953	Pass	"""Hatherdene (England, Cambridgeshire)"""	1200
+11657	HAD010.SG	F	England_Saxon_SG	England_Saxon	791764	Pass	"""Hatherdene (England, Cambridgeshire)"""	1200
+11658	HAD013.SG	F	England_Saxon_SG	England_Saxon	770839	Pass	"""Hatherdene (England, Cambridgeshire)"""	1200
+11659	HAD015.SG	M	England_Saxon_SG	England_Saxon	777497	Pass	"""Hatherdene (England, Cambridgeshire)"""	1200
+11660	OAI001.SG	M	England_Saxon_SG	England_Saxon	638802	Pass	"""Oakington (England, South Cambridgeshire)"""	1200
+11662	OAI003.SG	F	England_Saxon_SG	England_Saxon	643195	Pass	"""Oakington (England, South Cambridgeshire)"""	1450
+11663	OAI004.SG	F	England_Saxon_SG	England_Saxon	1072429	Pass	"""Oakington (England, South Cambridgeshire)"""	1450
+11664	OAI005.SG	M	England_Saxon_SG	England_Saxon	1018004	Pass	"""Oakington (England, South Cambridgeshire)"""	1200
+11666	OAI007.SG	F	England_Saxon_SG	England_Saxon	983826	Pass	"""Oakington (England, South Cambridgeshire)"""	1450
+11668	POH002.SG	F	England_Saxon_SG	England_Saxon	533676	Pass	"""Polhill (England, Kent)"""	1200
+11671	SED005.SG	M	England_Saxon_SG	England_Saxon	718216	Pass	"""Sedgeford (England, Norfolk)"""	1200
+11672	SED008.SG	F	England_Saxon_SG	England_Saxon	580804	Pass	"""Sedgeford (England, Norfolk)"""	1200
+11783	Loschbour.DG	M	Luxembourg_Loschbour	Luxembourg_Loschbour_Mesolithic	1139327	Pass	Loschbour (Echternach)	8025
+11835	Ust_Ishim.DG	M	Russia_UstIshim	Russia_UstIshim_IUP	1150195	Pass	"""Ust'-Ishim (Omsk Oblast, Ust-Ishimsky District)"""	44366
+12063	IAM.6.SG	F	Morocco_EN	Morocco_EN	242212	Pass	"""Ifri n’Amr o’Moussa (Oued Beth Basin, Zemmour Plateau, near Khemisset)"""	6802
+12066	ktg005.SG	F	Morocco_EN	Morocco_EN	871991	Pass	"""Kaf Taht el-Ghar (Mediterranean coast, Jebal Gharghez, between Mechrouha and Yarrhite)"""	7368
+12078	I1450.AG	M	Russia_Samara_Yamnaya	Russia_Samara_EBA_Yamnaya	862302	Pass	"""Podlesny-1 (Samara Oblast, Kinel District)"""	5153
+14844	I13863.AG.TW	F	Ashkenaz_ErfME	Germany_Medieval_Jewish-lowEastEU	580020	Pass	"""Erfurt (Thuringia, Erfurt, Ackerhof)"""	625
+14891	I14897.AG.TW	F	Knaan_ErfEU	Germany_Medieval_Jewish-highEastEU	546377	Pass	"""Erfurt (Thuringia, Erfurt, Ackerhof)"""	603
+14946	I14741.AG.TW	F	Ashkenaz_ErfME	Germany_Medieval_Jewish-lowEastEU	616120	Pass	"""Erfurt (Thuringia, Erfurt, Ackerhof)"""	609
+14948	I14852.AG.TW	F	Erfurt_I14852	Germany_Medieval_Jewish-lowEastEU	747038	Pass	"""Erfurt (Thuringia, Erfurt, Ackerhof)"""	625
+15312	NEO281.SG	M	Georgia_Kotias	Georgia_KotiasKlde_Mesolithic	1111547	Pass	"""Kotias Klde (Imereti, Raion Chiatura, Chiatura)"""	9677
+15778	PCA0167.SG	M	Poland_EarlySlav_SG	Poland_EarlySlav	357863	Pass	"""Łęgowo (Greater Poland Province, Wągrowiec)"""	850
+15779	PCA0169.SG	M	Poland_EarlySlav_SG	Poland_EarlySlav	130099	Pass	"""Łęgowo (Greater Poland Province, Wągrowiec)"""	850
+15780	PCA0181.SG	M	Poland_EarlySlav_SG	Poland_EarlySlav	183962	Pass	"""Ląd (Greater Poland Province, Słupca County, Lądek)"""	850
+15781	PCA0182.SG	U	Poland_EarlySlav_SG	Poland_EarlySlav	109080	Pass	"""Ląd (Greater Poland Province, Słupca County, Lądek)"""	850
+15782	PCA0185.SG	U	Poland_EarlySlav_SG	Poland_EarlySlav	116273	Pass	"""Ląd (Greater Poland Province, Słupca County, Lądek)"""	850
+15784	PCA0187.SG	M	Poland_EarlySlav_SG	Poland_EarlySlav	152408	Pass	"""Ląd (Greater Poland Province, Słupca County, Lądek)"""	850
+15785	PCA0189.SG	M	Poland_EarlySlav_SG	Poland_EarlySlav	111460	Pass	"""Ląd (Greater Poland Province, Słupca County, Lądek)"""	850
+15786	PCA0191.SG	M	Poland_EarlySlav_SG	Poland_EarlySlav	124279	Pass	"""Ląd (Greater Poland Province, Słupca County, Lądek)"""	850
+15787	PCA0192.SG	F	Poland_EarlySlav_SG	Poland_EarlySlav	155363	Pass	"""Ląd (Greater Poland Province, Słupca County, Lądek)"""	850
+15788	PCA0193.SG	M	Poland_EarlySlav_SG	Poland_EarlySlav	134190	Pass	"""Ląd (Greater Poland Province, Słupca County, Lądek)"""	850
+15789	PCA0194.SG	F	Poland_EarlySlav_SG	Poland_EarlySlav	462436	Pass	"""Ląd (Greater Poland Province, Słupca County, Lądek)"""	850
+15790	PCA0197.SG	M	Poland_EarlySlav_SG	Poland_EarlySlav	160328	Pass	"""Ląd (Greater Poland Province, Słupca County, Lądek)"""	850
+15791	PCA0198.SG	M	Poland_EarlySlav_SG	Poland_EarlySlav	203327	Pass	"""Ląd (Greater Poland Province, Słupca County, Lądek)"""	779
+15792	PCA0199.SG	U	Poland_EarlySlav_SG	Poland_EarlySlav	148885	Pass	"""Ląd (Greater Poland Province, Słupca County, Lądek)"""	850
+15793	PCA0200.SG	M	Poland_EarlySlav_SG	Poland_EarlySlav	94900	Pass	"""Ląd (Greater Poland Province, Słupca County, Lądek)"""	850
+15794	PCA0201.SG	U	Poland_EarlySlav_SG	Poland_EarlySlav	120544	Pass	"""Ląd (Greater Poland Province, Słupca County, Lądek)"""	850
+15796	PCA0203.SG	M	Poland_EarlySlav_SG	Poland_EarlySlav	134293	Pass	"""Ląd (Greater Poland Province, Słupca County, Lądek)"""	850
+15797	PCA0205.SG	M	Poland_EarlySlav_SG	Poland_EarlySlav	110086	Pass	"""Ląd (Greater Poland Province, Słupca County, Lądek)"""	850
+15798	PCA0206.SG	U	Poland_EarlySlav_SG	Poland_EarlySlav	126884	Pass	"""Ląd (Greater Poland Province, Słupca County, Lądek)"""	850
+15800	PCA0211.SG	M	Poland_EarlySlav_SG	Poland_EarlySlav	127484	Pass	"""Ląd (Greater Poland Province, Słupca County, Lądek)"""	850
+15868	PCA0376.SG	M	Poland_EarlySlav_SG	Poland_EarlyMedieval_Slav	120988	Pass	"""Santok (Lubusz Province, Gorzów Wielkopolski, Santok)"""	850
+15875	PCA0383.SG	M	Poland_EarlySlav_SG	Poland_EarlyMedieval_Slav	96644	Pass	"""Santok (Lubusz Province, Gorzów Wielkopolski, Santok)"""	850
+15883	PCA0391.SG	M	Poland_EarlySlav_SG	Poland_EarlyMedieval_Slav	133938	Pass	"""Santok (Lubusz Province, Gorzów Wielkopolski, Santok)"""	850
+15890	PCA0399.SG	M	Poland_EarlySlav_SG	Poland_EarlyMedieval_Slav	213469	Pass	"""Santok (Lubusz Province, Gorzów Wielkopolski, Santok)"""	850
+15894	PCA0405.SG	F	Poland_EarlySlav_SG	Poland_EarlyMedieval_Slav	86381	Pass	"""Santok (Lubusz Province, Gorzów Wielkopolski, Santok)"""	696
+15897	PCA0408.SG	F	Poland_EarlySlav_SG	Poland_EarlyMedieval_Slav	101972	Pass	"""Santok (Lubusz Province, Gorzów Wielkopolski, Santok)"""	850
+15898	PCA0410.SG	F	Poland_EarlySlav_SG	Poland_EarlyMedieval_Slav	96192	Pass	"""Santok (Lubusz Province, Gorzów Wielkopolski, Santok)"""	850
+15899	PCA0411.SG	F	Poland_EarlySlav_SG	Poland_EarlyMedieval_Slav	126856	Pass	"""Santok (Lubusz Province, Gorzów Wielkopolski, Santok)"""	850
+15911	PCA0425.SG	U	Poland_EarlySlav_SG	Poland_EarlyMedieval_Slav	87901	Pass	"""Santok (Lubusz Province, Gorzów Wielkopolski, Santok)"""	850
+15912	PCA0426.SG	U	Poland_EarlySlav_SG	Poland_EarlyMedieval_Slav	123193	Pass	"""Santok (Lubusz Province, Gorzów Wielkopolski, Santok)"""	850
+15990	I0443.AG	M	Russia_Samara_Yamnaya	Russia_Samara_EBA_Yamnaya	1015389	Pass	"""Lopatino (Samara Oblast, Krasnoyarsky District, Lopatino Village)"""	5084
+16128	UOO012.AG	M	Russia_Karelia_HG	Russia_Karelia_Mesolithic	501878	Pass	"""Yuzhny Oleniy Ostrov (Karelia Republic of, Medvezhyegorsky District, Velikaya Guba Village)"""	8125
+16130	UOO033.AG	M	Russia_Karelia_HG	Russia_Karelia_Mesolithic	862431	Pass	"""Yuzhny Oleniy Ostrov (Karelia Republic of, Medvezhyegorsky District, Velikaya Guba Village)"""	8296
+16131	UOO049.AG	M	Russia_Karelia_HG	Russia_Karelia_Mesolithic	247875	Pass	"""Yuzhny Oleniy Ostrov (Karelia Republic of, Medvezhyegorsky District, Velikaya Guba Village)"""	7977
+16133	UOO052.AG	M	Russia_Karelia_HG	Russia_Karelia_Mesolithic	468502	Pass	"""Yuzhny Oleniy Ostrov (Karelia Republic of, Medvezhyegorsky District, Velikaya Guba Village)"""	8125
+16581	ADN009.AG	M	Germany_Saxon_AG	Germany_Anderten_Medieval_Saxon	938453	Pass	"""Anderten (Niedersachsen, Hannover, Hannover Region)"""	1150
+16613	I1685.AG	M	Israel_Natufian	Israel_Natufian	115355	Pass	Raqefet Cave (Haifa District)	12700
+16644	TAF014.AG	M	Morocco_Iberomaurusian	Morocco_Iberomaurusian	872214	Pass	"""Taforalt Cave (Oriental, Cercle d'Aklim, Tafoughalt, Lotissement Riyad Al Istiyaf)"""	14500
+16647	TAF009.AG	M	Morocco_Iberomaurusian	Morocco_Iberomaurusian	264753	Pass	"""Taforalt Cave (Oriental, Cercle d'Aklim, Tafoughalt, Lotissement Riyad Al Istiyaf)"""	14221
+16676	I0861.AG.BY	M	Israel_Natufian	Israel_Natufian	120724	Pass	Raqefet Cave (Haifa District)	12700
+16715	TAF010_d.AG	M	Morocco_Iberomaurusian	Morocco_Iberomaurusian	410381	Pass	"""Taforalt Cave (Oriental, Cercle d'Aklim, Tafoughalt, Lotissement Riyad Al Istiyaf)"""	14649
+16799	I0231.AG	M	Russia_Samara_Yamnaya	Russia_Samara_EBA_Yamnaya	1105064	Pass	"""Ekaterinovskiy-Mys (Samara Oblast, Bezenchuksky District, Ekaterinovka Village)"""	4844
+17081	Kostenki14_d.AG.BY.AA	M	Russia_Kostenki	Russia_Kostenki_UP	1101846	Pass	"""Kostenki (Voronezh Oblast, Liskinsky District, Starokhvorostanskoye)"""	38052
+17124	UOO023.AG	F	Russia_Karelia_HG	Russia_Karelia_Mesolithic	743752	Pass	"""Yuzhny Oleniy Ostrov (Karelia Republic of, Medvezhyegorsky District, Velikaya Guba Village)"""	8125
+17125	UOO035.056.AG	F	Russia_Karelia_HG	Russia_Karelia_Mesolithic	364890	Pass	"""Yuzhny Oleniy Ostrov (Karelia Republic of, Medvezhyegorsky District, Velikaya Guba Village)"""	8120
+17361	mota.SG	M	Ethiopia_Mota	Ethiopia_MotaCave_4500BP	1149754	MERGE_PASS	Mota Cave (Gamo Highlands)	4470
+18001	ST0027.SG	U	Belgium_HighMed_SG	Belgium_HighMedieval	1149629	Pass	Trudoplein (Sint-Truiden)	928
+18033	ST0083.SG	U	Belgium_EarlyMed_SG	Belgium_EarlyMedieval	774918	Pass	Trudoplein (Sint-Truiden)	1025
+18035	ST0085.SG	U	Belgium_EarlyMed_SG	Belgium_EarlyMedieval	889888	Pass	Trudoplein (Sint-Truiden)	1088
+18045	ST0132.SG	U	Belgium_EarlyMed_SG	Belgium_EarlyMedieval	758499	Pass	Trudoplein (Sint-Truiden)	1072
+18046	ST0136.SG	U	Belgium_EarlyMed_SG	Belgium_EarlyMedieval	729369	Pass	Trudoplein (Sint-Truiden)	1100
+18047	ST0139.SG	U	Belgium_EarlyMed_SG	Belgium_EarlyMedieval	693713	Pass	Trudoplein (Sint-Truiden)	1100
+18098	ST0735.SG	U	Belgium_HighMed_SG	Belgium_HighMedieval_LateMedieval	1114831	Pass	"""Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)"""	606
+18099	ST0769.SG	U	Belgium_HighMed_SG	Belgium_HighMedieval_LateMedieval	1134721	Pass	"""Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)"""	625
+18130	ST1197.SG	U	Belgium_HighMed_SG	Belgium_HighMedieval	1067049	Pass	"""Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)"""	871
+18134	ST1232.SG	U	Belgium_HighMed_SG	Belgium_HighMedieval	1010689	Pass	"""Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)"""	800
+18135	ST1233.SG	U	Belgium_HighMed_SG	Belgium_HighMedieval	1006682	Pass	"""Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)"""	881
+18146	ST1308.SG	U	Belgium_HighMed_SG	Belgium_HighMedieval_LateMedieval	1020977	Pass	"""Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)"""	605
+18158	ST1450.SG	U	Belgium_HighMed_SG	Belgium_HighMedieval_LateMedieval	1070577	Pass	"""Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)"""	605
+18161	ST1516.SG	U	Belgium_HighMed_SG	Belgium_HighMedieval_LateMedieval	1003103	Pass	"""Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)"""	628
+18165	ST1591.SG	U	Belgium_HighMed_SG	Belgium_HighMedieval	1012301	Pass	"""Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)"""	800
+18166	ST1596.SG	U	Belgium_HighMed_SG	Belgium_HighMedieval	996873	Pass	"""Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)"""	800
+18174	ST1688.SG	U	Belgium_HighMed_SG	Belgium_HighMedieval_LateMedieval	1012045	Pass	"""Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)"""	694
+18180	ST1753.SG	U	Belgium_HighMed_SG	Belgium_HighMedieval	945858	Pass	"""Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)"""	800
+18189	ST1801.SG	U	Belgium_HighMed_SG	Belgium_HighMedieval	964767	Pass	"""Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)"""	800
+18200	ST1913.SG	U	Belgium_HighMed_SG	Belgium_HighMedieval	1077806	Pass	"""Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)"""	868
+18213	ST2025.SG	U	Belgium_HighMed_SG	Belgium_HighMedieval	994081	Pass	"""Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)"""	800
+18217	ST2057.SG	U	Belgium_HighMed_SG	Belgium_HighMedieval	968018	Pass	"""Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)"""	800
+18231	ST2142.SG	U	Belgium_HighMed_SG	Belgium_HighMedieval	1080585	Pass	"""Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)"""	849
+18254	ST2327.SG	U	Belgium_HighMed_SG	Belgium_HighMedieval	967325	Pass	"""Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)"""	864
+18261	ST2363.SG	U	Belgium_HighMed_SG	Belgium_HighMedieval	980090	Pass	"""Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)"""	800
+18303	ST2954.SG	U	Belgium_EarlyMed_SG	Belgium_EarlyMedieval	950924	Pass	"""Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)"""	1100
+18307	ST2978.SG	U	Belgium_EarlyMed_SG	Belgium_EarlyMedieval	799396	Pass	"""Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)"""	1100
+18308	ST2981.SG	U	Belgium_EarlyMed_SG	Belgium_EarlyMedieval	851581	Pass	"""Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)"""	1100
+18310	ST2985.SG	U	Belgium_EarlyMed_SG	Belgium_EarlyMedieval	890218	Pass	"""Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)"""	1100
+18311	ST2988.SG	U	Belgium_EarlyMed_SG	Belgium_EarlyMedieval	738897	Pass	"""Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)"""	1100
+18312	ST2992.SG	U	Belgium_EarlyMed_SG	Belgium_EarlyMedieval	737601	Pass	"""Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)"""	1100
+18318	ST3009.SG	U	Belgium_EarlyMed_SG	Belgium_EarlyMedieval	826954	Pass	"""Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)"""	1133
+18595	STR162.AG	F	Belgium_Medieval_AG	Belgium_HighMedieval_LateMedieval	849101	Pass	"""St Rombout's (Vlaams Gewest, Antwerpen, Malines, Mechelen)"""	700
+18596	STR164.AG	M	Belgium_Medieval_AG	Belgium_HighMedieval_LateMedieval	664427	Pass	"""St Rombout's (Vlaams Gewest, Antwerpen, Malines, Mechelen)"""	700
+18598	STR168.AG	F	Belgium_Medieval_AG	Belgium_HighMedieval_LateMedieval	885821	Pass	"""St Rombout's (Vlaams Gewest, Antwerpen, Malines, Mechelen)"""	668
+18599	STR170.AG	F	Belgium_Medieval_AG	Belgium_HighMedieval_LateMedieval	611987	Pass	"""St Rombout's (Vlaams Gewest, Antwerpen, Malines, Mechelen)"""	612
+18602	STR176.AG	M	Belgium_Medieval_AG	Belgium_HighMedieval	758192	Pass	"""St Rombout's (Vlaams Gewest, Antwerpen, Malines, Mechelen)"""	753
+18603	STR178.AG	F	Belgium_Medieval_AG	Belgium_HighMedieval_LateMedieval	794688	Pass	"""St Rombout's (Vlaams Gewest, Antwerpen, Malines, Mechelen)"""	700
+18604	STR182.AG	M	Belgium_Medieval_AG	Belgium_HighMedieval	870896	Pass	"""St Rombout's (Vlaams Gewest, Antwerpen, Malines, Mechelen)"""	732
+18605	STR185.AG	F	Belgium_Medieval_AG	Belgium_HighMedieval	625305	Pass	"""St Rombout's (Vlaams Gewest, Antwerpen, Malines, Mechelen)"""	923
+18606	STR191.AG	F	Belgium_Medieval_AG	Belgium_HighMedieval	628346	Pass	"""St Rombout's (Vlaams Gewest, Antwerpen, Malines, Mechelen)"""	751
+18607	STR192.AG	F	Belgium_Medieval_AG	Belgium_HighMedieval_LateMedieval	918387	Pass	"""St Rombout's (Vlaams Gewest, Antwerpen, Malines, Mechelen)"""	700
+18608	STR196.AG	M	Belgium_Medieval_AG	Belgium_HighMedieval_LateMedieval	680701	Pass	"""St Rombout's (Vlaams Gewest, Antwerpen, Malines, Mechelen)"""	700
+18609	STR197.AG	F	Belgium_Medieval_AG	Belgium_HighMedieval_LateMedieval	694406	Pass	"""St Rombout's (Vlaams Gewest, Antwerpen, Malines, Mechelen)"""	700
+18611	STR204.AG	F	Belgium_Medieval_AG	Belgium_HighMedieval_LateMedieval	820988	Pass	"""St Rombout's (Vlaams Gewest, Antwerpen, Malines, Mechelen)"""	700
+18612	STR205.AG	M	Belgium_Medieval_AG	Belgium_HighMedieval_LateMedieval	775781	Pass	"""St Rombout's (Vlaams Gewest, Antwerpen, Malines, Mechelen)"""	700
+18613	STR210.AG	F	Belgium_Medieval_AG	Belgium_HighMedieval_LateMedieval	820193	Pass	"""St Rombout's (Vlaams Gewest, Antwerpen, Malines, Mechelen)"""	700
+18614	STR216.AG	F	Belgium_Medieval_AG	Belgium_HighMedieval_LateMedieval	947116	Pass	"""St Rombout's (Vlaams Gewest, Antwerpen, Malines, Mechelen)"""	700
+18615	STR221.AG	F	Belgium_Medieval_AG	Belgium_HighMedieval_LateMedieval	818449	Pass	"""St Rombout's (Vlaams Gewest, Antwerpen, Malines, Mechelen)"""	700
+18616	STR222.AG	M	Belgium_Medieval_AG	Belgium_HighMedieval_LateMedieval	932879	Pass	"""St Rombout's (Vlaams Gewest, Antwerpen, Malines, Mechelen)"""	700
+18617	STR225.AG	F	Belgium_Medieval_AG	Belgium_HighMedieval	778723	Pass	"""St Rombout's (Vlaams Gewest, Antwerpen, Malines, Mechelen)"""	711
+18621	STR234.AG	M	Belgium_Medieval_AG	Belgium_HighMedieval_LateMedieval	732607	Pass	"""St Rombout's (Vlaams Gewest, Antwerpen, Malines, Mechelen)"""	700
+18732	OAI011.AG	F	England_Saxon_AG	England_Saxon	908207	Pass	"""Oakington (England, South Cambridgeshire)"""	1200
+19693	ldo037.SG	M	Spain_LA_Christian_SG	Spain_LateAntiquity_Christian	1048497	Pass	"""Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)"""	1200
+19694	ldo038.SG	F	Spain_LA_Christian_SG	Spain_LateAntiquity_Christian	949009	Pass	"""Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)"""	1200
+19695	ldo039.SG	M	Spain_LA_Christian_SG	Spain_LateAntiquity_Christian	1122310	Pass	"""Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)"""	1200
+19696	ldo040.SG	M	Spain_LA_Christian_SG	Spain_LateAntiquity_Christian	569528	Pass	"""Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)"""	1200
+19699	ldo043.SG	M	Spain_LA_Christian_SG	Spain_LateAntiquity_Christian	575893	Pass	"""Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)"""	1200
+19700	ldo044.SG	F	Spain_LA_Christian_SG	Spain_LateAntiquity_Christian	886440	Pass	"""Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)"""	1200
+19702	ldo048.SG	M	Spain_LA_Christian_SG	Spain_LateAntiquity_Christian	1017503	Pass	"""Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)"""	1200
+19703	ldo049.SG	M	Spain_LA_Christian_SG	Spain_LateAntiquity_Christian	823764	Pass	"""Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)"""	1200
+19704	ldo050.SG	M	Spain_LA_Christian_SG	Spain_LateAntiquity_Christian	970645	Pass	"""Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)"""	1200
+19706	ldo054.SG	F	Spain_LA_Christian_SG	Spain_LateAntiquity_Christian	1091424	Pass	"""Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)"""	1200
+19707	ldo055.SG	M	Spain_LA_Christian_SG	Spain_LateAntiquity_Christian	833915	Pass	"""Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)"""	1200
+19708	ldo057.SG	M	Spain_LA_Christian_SG	Spain_LateAntiquity_Christian	798386	Pass	"""Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)"""	1200
+19711	ldo060.SG	M	Spain_LA_Christian_SG	Spain_LateAntiquity_Christian	904283	Pass	"""Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)"""	1200
+19713	ldo062.SG	M	Spain_LA_Christian_SG	Spain_LateAntiquity_Christian	1010185	Pass	"""Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)"""	1200
+19714	ldo066.SG	M	Spain_LA_Christian_SG	Spain_LateAntiquity_Christian	644330	Pass	"""Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)"""	1200
+19715	ldo160.SG	M	Spain_LA_Christian_SG	Spain_LateAntiquity_Christian	691875	Pass	"""Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)"""	1200
+19719	ldo254.SG	F	Spain_LA_Christian_SG	Spain_LateAntiquity_Christian	812323	Pass	"""Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)"""	1200
+19720	ldo257.SG	F	Spain_LA_Christian_SG	Spain_LateAntiquity_Christian	610138	Pass	"""Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)"""	1200
+19721	ldo263.SG	M	Spain_LA_Christian_SG	Spain_LateAntiquity_Christian	1065158	Pass	"""Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)"""	1200
+19722	ldo264.SG	F	Spain_LA_Christian_SG	Spain_LateAntiquity_Christian	881664	Pass	"""Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)"""	1200
+19987	KOS002.SG	M	Belgium_EarlyMed_SG	Belgium_EarlyMedieval	788874	Pass	Koksijde (Abbey of Saint Idesbald)	1250
+19990	KOS006.SG	M	Belgium_EarlyMed_SG	Belgium_EarlyMedieval	1145771	Pass	Koksijde (Abbey of Saint Idesbald)	1250
+19992	KOS008C.SG	F	Belgium_EarlyMed_SG	Belgium_EarlyMedieval	872430	Pass	Koksijde (Abbey of Saint Idesbald)	1250
+19993	KOS009.SG	M	Belgium_EarlyMed_SG	Belgium_EarlyMedieval	787056	Pass	Koksijde (Abbey of Saint Idesbald)	1250
+20000	KOS017.SG	M	Belgium_EarlyMed_SG	Belgium_EarlyMedieval	966529	Pass	Koksijde (Abbey of Saint Idesbald)	1250
+20005	KOS028.SG	M	Belgium_EarlyMed_SG	Belgium_EarlyMedieval	1149619	Pass	Koksijde (Abbey of Saint Idesbald)	1250
+20006	KOS032.SG	M	Belgium_EarlyMed_SG	Belgium_EarlyMedieval	929932	Pass	Koksijde (Abbey of Saint Idesbald)	1250
+20008	KOS034.SG	F	Belgium_EarlyMed_SG	Belgium_EarlyMedieval	982577	Pass	Koksijde (Abbey of Saint Idesbald)	1250
+21514	B_Han-3.DG	M	Han	Han	1118654	PROVISIONAL_PASS	"""China, modern, 1"""	0
+21516	B_Karitiana-3.DG	M	Karitiana	Karitiana	1119018	PROVISIONAL_PASS	"""Brazil, modern, 2"""	0
+21518	B_Mbuti-4.DG	M	Mbuti	Mbuti	1111710	PROVISIONAL_PASS	"""Congo, modern"""	0
+21522	B_Yoruba-3.DG	M	Yoruba	Yoruba	1118761	PROVISIONAL_PASS	"""Nigeria, modern 11"""	0
+21604	S_Han-1.DG	F	Han	Han	1119545	PROVISIONAL_PASS	"""China, modern, 1"""	0
+21605	S_Han-2.DG	M	Han	Han	1117128	PROVISIONAL_PASS	"""China, modern, 1"""	0
+21639	S_Karitiana-1.DG	M	Karitiana	Karitiana	1118490	PROVISIONAL_PASS	"""Brazil, modern, 2"""	0
+21640	S_Karitiana-2.DG	F	Karitiana	Karitiana	1117546	PROVISIONAL_PASS	"""Brazil, modern, 2"""	0
+21678	S_Mbuti-1.DG	M	Mbuti	Mbuti	1113571	PROVISIONAL_PASS	"""Congo, modern"""	0
+21679	S_Mbuti-2.DG	F	Mbuti	Mbuti	1118300	PROVISIONAL_PASS	"""Congo, modern"""	0
+21680	S_Mbuti-3.DG	M	Mbuti	Mbuti	1116564	PROVISIONAL_PASS	"""Congo, modern"""	0
+21708	S_Papuan-10.DG	M	Papuan	Papuan	1118955	PROVISIONAL_PASS	"""Iatmul and Kwoma societies (New Guinea, Middle Sepik River Region)"""	0
+21709	S_Papuan-11.DG	M	Papuan	Papuan	1118110	PROVISIONAL_PASS	"""Iatmul and Kwoma societies (New Guinea, Middle Sepik River Region)"""	0
+21711	S_Papuan-13.DG	F	Papuan	Papuan	1118089	PROVISIONAL_PASS	"""Iatmul and Kwoma societies (New Guinea, Middle Sepik River Region)"""	0
+21712	S_Papuan-14.DG	F	Papuan	Papuan	1118823	PROVISIONAL_PASS	"""Iatmul and Kwoma societies (New Guinea, Middle Sepik River Region)"""	0
+21714	S_Papuan-2.DG	M	Papuan	Papuan	1118158	PROVISIONAL_PASS	"""Iatmul and Kwoma societies (New Guinea, Middle Sepik River Region)"""	0
+21715	S_Papuan-3.DG	M	Papuan	Papuan	1118510	PROVISIONAL_PASS	"""Iatmul and Kwoma societies (New Guinea, Middle Sepik River Region)"""	0
+21716	S_Papuan-4.DG	M	Papuan	Papuan	1118633	PROVISIONAL_PASS	"""Iatmul and Kwoma societies (New Guinea, Middle Sepik River Region)"""	0
+21717	S_Papuan-5.DG	M	Papuan	Papuan	1119621	PROVISIONAL_PASS	"""Iatmul and Kwoma societies (New Guinea, Middle Sepik River Region)"""	0
+21718	S_Papuan-6.DG	M	Papuan	Papuan	1118542	PROVISIONAL_PASS	"""Iatmul and Kwoma societies (New Guinea, Middle Sepik River Region)"""	0
+21719	S_Papuan-7.DG	M	Papuan	Papuan	1119624	PROVISIONAL_PASS	"""Iatmul and Kwoma societies (New Guinea, Middle Sepik River Region)"""	0
+21720	S_Papuan-8.DG	M	Papuan	Papuan	1118670	PROVISIONAL_PASS	"""Iatmul and Kwoma societies (New Guinea, Middle Sepik River Region)"""	0
+21721	S_Papuan-9.DG	M	Papuan	Papuan	1118992	PROVISIONAL_PASS	"""Iatmul and Kwoma societies (New Guinea, Middle Sepik River Region)"""	0
+21786	S_Yoruba-1.DG	F	Yoruba	Yoruba	1118926	PROVISIONAL_PASS	"""Nigeria, modern 11"""	0
+21787	S_Yoruba-2.DG	M	Yoruba	Yoruba	1118358	PROVISIONAL_PASS	"""Nigeria, modern 11"""	0
+21983	HGDP00456.DG	M	Mbuti	Mbuti	1049351	PROVISIONAL_PASS	"""Congo, modern"""	0
+21989	HGDP00462.DG	M	Mbuti	Mbuti	1062572	PROVISIONAL_PASS	"""Congo, modern"""	0
+21990	HGDP00463.DG	M	Mbuti	Mbuti	1061907	PROVISIONAL_PASS	"""Congo, modern"""	0
+21993	HGDP00467.DG	M	Mbuti	Mbuti	1061597	PROVISIONAL_PASS	"""Congo, modern"""	0
+22002	HGDP00478.DG	M	Mbuti	Mbuti	1062505	PROVISIONAL_PASS	"""Congo, modern"""	0
+22240	HGDP00774.DG	M	Han	Han	1063156	PROVISIONAL_PASS	"""China, modern, 1"""	0
+22247	HGDP00781.DG	F	Han	Han	1062793	PROVISIONAL_PASS	"""China, modern, 1"""	0
+22276	HGDP00815.DG	M	Han	Han	1062761	PROVISIONAL_PASS	"""China, modern, 1"""	0
+22279	HGDP00819.DG	M	Han	Han	1063349	PROVISIONAL_PASS	"""China, modern, 1"""	0
+22282	HGDP00822.DG	M	Han	Han	1065206	PROVISIONAL_PASS	"""China, modern, 1"""	0
+22359	HGDP00930.DG	M	Yoruba	Yoruba	1061804	PROVISIONAL_PASS	"""Nigeria, modern 11"""	0
+22362	HGDP00933.DG	F	Yoruba	Yoruba	1062326	PROVISIONAL_PASS	"""Nigeria, modern 11"""	0
+22363	HGDP00934.DG	F	Yoruba	Yoruba	1062420	PROVISIONAL_PASS	"""Nigeria, modern 11"""	0
+22364	HGDP00935.DG	F	Yoruba	Yoruba	1062473	PROVISIONAL_PASS	"""Nigeria, modern 11"""	0
+22366	HGDP00937.DG	M	Yoruba	Yoruba	1061738	PROVISIONAL_PASS	"""Nigeria, modern 11"""	0
+22368	HGDP00939.DG	F	Yoruba	Yoruba	1061452	PROVISIONAL_PASS	"""Nigeria, modern 11"""	0
+22369	HGDP00940.DG	M	Yoruba	Yoruba	1061110	PROVISIONAL_PASS	"""Nigeria, modern 11"""	0
+22370	HGDP00941.DG	M	Yoruba	Yoruba	1061662	PROVISIONAL_PASS	"""Nigeria, modern 11"""	0
+22373	HGDP00944.DG	M	Yoruba	Yoruba	1061346	PROVISIONAL_PASS	"""Nigeria, modern 11"""	0
+22408	HGDP00984.DG	M	Mbuti	Mbuti	1062406	PROVISIONAL_PASS	"""Congo, modern"""	0
+22416	HGDP00995.DG	F	Karitiana	Karitiana	1064520	PROVISIONAL_PASS	"""Brazil, modern, 2"""	0
+22417	HGDP00998.DG	M	Karitiana	Karitiana	1050655	PROVISIONAL_PASS	"""Brazil, modern, 2"""	0
+22418	HGDP00999.DG	F	Karitiana	Karitiana	1062460	PROVISIONAL_PASS	"""Brazil, modern, 2"""	0
+22419	HGDP01001.DG	F	Karitiana	Karitiana	1061293	PROVISIONAL_PASS	"""Brazil, modern, 2"""	0
+22420	HGDP01009.DG	M	Karitiana	Karitiana	1062968	PROVISIONAL_PASS	"""Brazil, modern, 2"""	0
+22421	HGDP01010.DG	U	Karitiana	Karitiana	1063841	PROVISIONAL_PASS	"""Brazil, modern, 2"""	0
+22423	HGDP01013.DG	M	Karitiana	Karitiana	1063248	PROVISIONAL_PASS	"""Brazil, modern, 2"""	0
+22424	HGDP01014.DG	U	Karitiana	Karitiana	1063132	PROVISIONAL_PASS	"""Brazil, modern, 2"""	0
+22427	HGDP01019.DG	M	Karitiana	Karitiana	1063512	PROVISIONAL_PASS	"""Brazil, modern, 2"""	0
+22471	HGDP01081.DG	M	Mbuti	Mbuti	1060493	PROVISIONAL_PASS	"""Congo, modern"""	0
+22605	HGDP01288.DG	M	Han	Han	1062816	PROVISIONAL_PASS	"""China, modern, 1"""	0
+22608	HGDP01291.DG	F	Han	Han	1063453	PROVISIONAL_PASS	"""China, modern, 1"""	0
+22611	HGDP01294.DG	M	Han	Han	1063513	PROVISIONAL_PASS	"""China, modern, 1"""	0
+22612	HGDP01295.DG	M	Han	Han	1062723	PROVISIONAL_PASS	"""China, modern, 1"""	0
+22988	I1072.AG	M	Israel_Natufian	Israel_Natufian	583516	PROVISIONAL_PASS	Raqefet Cave (Haifa District)	12700

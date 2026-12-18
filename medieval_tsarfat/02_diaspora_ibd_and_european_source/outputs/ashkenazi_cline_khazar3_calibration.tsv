@@ -1,0 +1,6 @@
+panel	group	n	alpha_slav_mean	alpha_slav_sd	alpha_lev_mean	alpha_lev_sd	f4_slav_mean
+khazar3_calib_on_AJ272_snps	France_Jew	6	0.0667	0.0193	0.4197	0.0229	-0.000142
+khazar3_calib_on_AJ272_snps	Western_Ashkenazi	9	0.149	0.1267	0.3664	0.1125	0.000112
+khazar3_calib_on_AJ272_snps	Eastern_Ashkenazi	9	0.1776	0.0706	0.4155	0.054	0.000201
+khazar3_calib_on_AJ272_snps	Italy_Jew	10	0.0207	0.0559	0.3995	0.0489	-0.000284
+khazar3_calib_on_AJ272_snps	Turkish_Sephardic	10	0.0196	0.0281	0.4518	0.0375	-0.000288

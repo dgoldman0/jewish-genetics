@@ -1,0 +1,14 @@
+gate	value	note
+n_khazar3_total_snps	270898	Total SNPs in Behar 2013 khazar3 BIM
+n_unambig_overlap_ancibd_h5	262385	Unambiguous strand-reconciled overlap with ancibd_h5
+n_ld_pruned_snps	94891	Gate 2A-1: PLINK --indep-pairwise 50 5 0.2 markers
+af_reconciliation_r_all31	0.968645	Gate 2A-2: r(all31 medieval diploid AF, khazar3_325 AF); zero |diff|>0.55
+af_reconciliation_r_aj	0.911606	Gate 2A-2: r(Ashkenaz_ErfME n=12 AF, khazar3_AJ n=27 AF)
+c_vs_py_hmm_max_abs_diff	4.354e-16	Exact C vs Python forward-backward posterior agreement
+replicate_I14852_TW_vs_AG_ge8_segs	23_vs_20_overlap_9	I14852.AG.TW vs I14852.AG Jewish >=8 cM replication
+fpr_target_eb_Control_Europe_ge8	mean_cm=0.0736;segs=24/3131;ge12=2;ge6_mean=0.2060	Gate 2A-3 negative-control FPR (target_eb, Control_Europe, 3131 pairs)
+fpr_target_eb_Control_Levant_ge8	mean_cm=0.0383;segs=8/2046;ge12=0;ge6_mean=0.1452	Gate 2A-3 negative-control FPR (target_eb, Control_Levant, 2046 pairs)
+fpr_target_eb_Control_NorthAfrica_ge8	mean_cm=0.0000;segs=0/310;ge12=0;ge6_mean=0.1124	Gate 2A-3 negative-control FPR (target_eb, Control_NorthAfrica, 310 pairs)
+fpr_pooled_weur_jew_Control_Europe_ge8	mean_cm=0.1098;segs=36/3131;ge12=2;ge6_mean=0.3218	Gate 2A-3 negative-control FPR (pooled_weur_jew, Control_Europe, 3131 pairs)
+fpr_pooled_weur_jew_Control_Levant_ge8	mean_cm=0.0609;segs=13/2046;ge12=1;ge6_mean=0.1830	Gate 2A-3 negative-control FPR (pooled_weur_jew, Control_Levant, 2046 pairs)
+fpr_pooled_weur_jew_Control_NorthAfrica_ge8	mean_cm=0.0000;segs=0/310;ge12=0;ge6_mean=0.1144	Gate 2A-3 negative-control FPR (pooled_weur_jew, Control_NorthAfrica, 310 pairs)
