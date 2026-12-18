@@ -1,0 +1,5 @@
+# Do previously matched intervals account for the Italian result?
+
+The [discovery numbers](../04_sepharad_segments/README.md) and the new totals are known. Eight of ten Italian Jewish participants share a qualifying segment with a living Ashkenazi participant. The Italian mean exceeds the Moroccan and Turkish means after individual omissions. Both studies reuse people from the same array. This exploratory check addresses repeated use of the same regions.
+
+Use the shared public row indices. Count how many people in each sample have at least one match with each of the Erfurt core, the seven Tàrrega individuals and the eighteen Ashkenazi participants. For each new pair discard a whole interval if any part overlaps a previously reported interval involving either living participant on that chromosome, using inclusive GRCh37 coordinates. Apply the exclusion separately for Erfurt, for Tàrrega and for both sites together. Compare mean retained length over the original pairs, including zeros. This asymmetric loss of sequence is a stress test. Physical overlap alone cannot identify a common ancestral copy. Disjoint positions still come from the same participants.
