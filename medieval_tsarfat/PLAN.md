@@ -51,3 +51,7 @@ Study 1 (`01_integrated_tsarfat_profile/`, complete and verified) supports singl
 ### Compute & Storage Budget (Study 2)
 - **On-disk core (`2A`, `2B` on `AJ272`, `2C` from local `2M.geno.zst`):** Zero internet downloads (`0 B`), `< 2 GB` temporary workspace on `geekom`, `< 15 minutes` total wall-clock at `nice -n 15` (`<= 14` threads).
 - **Optional `GSE23636` expansion (`2B`):** Pre-called PLINK files only (`~211 MB` total, excluding `15 GB` `RAW.tar`), remapped from `hg18` via `rsID` and deduplicated against `AJ272` via pairwise IBS.
+
+## 6. Study 3. Demographic separation
+
+The [registered design](03_demographic_separation/DESIGN.md) tests the two-stage bottleneck interpretation proposed in Study 1. It specifies the comparison of observed alleles across the full ancient marker grid, the checks on recent relatedness and the conditions under which segment lengths could identify an age of separation. Registration preceded these comparisons. The [results](03_demographic_separation/README.md) support stronger recent sharing within the Erfurt core. The [frequency and timing criteria](03_demographic_separation/outputs/decisions.tsv) remain unmet. The proposed sequence of bottlenecks remains a hypothesis.

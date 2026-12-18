@@ -1,0 +1,16 @@
+test	measure	observed	criterion	passed
+frequency	primary_transversions	119857	>=20000	True
+frequency	all_z	7.0389334818917595	>=3	True
+frequency	all_minimum_Fst	0.006500732232348517	>0	True
+frequency	tv_z	1.659280833488033	>=2	False
+frequency	tv_minimum_Fst	0.0006763395375480345	>0	True
+segments	minimum_EE_minus_WE_cm_at_8	38.779219166666664	>0	True
+segments	minimum_EE_minus_WE_cm_at_12	17.85916277777778	>0	True
+segments	all_largest_mismatch_contrast	-0.029694135128587568	<0	True
+segments	tv_largest_mismatch_contrast	-0.017489218542662166	<0	True
+timing	minimum_recovery	0.0	>=0.8	False
+timing	different_preferred_classes	3	1	False
+timing	support_span_in_generations	50	<=10	False
+conclusion	consistent_segment_excess	True	all segment checks	True
+conclusion	frequency_difference	False	all frequency checks	False
+conclusion	age_class	False	all checks	False

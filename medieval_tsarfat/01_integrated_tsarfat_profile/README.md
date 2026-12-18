@@ -184,6 +184,8 @@ Exact two-sided Fisher tests contrasting *Tsarfat* against Rhineland *Ashkenaz* 
 
 Combined with `H_X/H_A` preservation in *Tsarfat* (`0.995–1.020`) versus `chrX` depletion in `Ashkenaz_ErfME` (`0.936`, $Z = -2.99$) and wider autosomal `hapROH` $N_e$ (`2,200–2,348` vs. `951`), these data favor a **two-stage demographic formation of Western European Jewry**: a shared, wider-$N_e$ Western Jewish continuum spanning northern France, Anglo-Norman England, and western Germany (carrying deep Levantine–Mediterranean ancestry and early shared founder haplotypes including `H5c2`, `chr1:145–170 cM`, and Norwich `APC I1307K`), followed by an intense, maternally narrowed secondary bottleneck inside Rhineland *Ashkenaz* (`Erfurt_ME_core`) that amplified `K1a1b1a`/`K1a9`/`N1b1b1` to `75%`, depressed `chrX` diversity, and pushed genome-wide Ashkenazi founder-drift alleles past `100%` of modern Ashkenazi frequencies prior to later admixture with Slavic-bearing `Knaan` (`Erfurt_EU`).
 
+**Subsequent test of this interpretation.** The [demographic comparison in Study 3](../03_demographic_separation/README.md) found a persistent excess of shared segments within the Erfurt core. On the expanded set of 119,857 transversions, the allele-frequency estimate for the primary comparison fell short of the registered threshold. Several histories of separation and contact fit the segment lengths. The two-stage sequence proposed here remains a hypothesis.
+
 ---
 
 ## Reproducibility and Tracked Artifacts
