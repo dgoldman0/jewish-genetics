@@ -1,0 +1,15 @@
+id	person	group	year_ce	grave	assay	ct_first_pct	sites	transversions
+ROQ1	ROQ1	Tarrega_West	1348	164	merged_geno	11.02	344940	63651
+ROQ4	ROQ4	Tarrega_West	1348	164	merged_geno	7.36	1028957	189417
+ROQ5	ROQ5	Tarrega_West	1348	164	merged_geno	7.81	515182	95318
+ROQ7	ROQ7	Tarrega_West	1348	164	merged_geno	7.07	411160	76561
+ROQ2	ROQ2	Tarrega_Iberian	1348	166	merged_geno	7.75	1011267	186427
+ROQ3	ROQ3	Tarrega_Iberian	1348	164	merged_geno	10.35	873593	161965
+ROQ13	ROQ13	Tarrega_Iberian	1348	54	merged_geno	14.01	663725	122773
+ROQ1_capture	ROQ1	Tarrega_West_capture	1348	164	cap_geno	11.02	344617	63598
+ROQ4_capture	ROQ4	Tarrega_West_capture	1348	164	cap_geno	7.36	1022981	188364
+ROQ5_capture	ROQ5	Tarrega_West_capture	1348	164	cap_geno	7.81	514415	95185
+ROQ7_capture	ROQ7	Tarrega_West_capture	1348	164	cap_geno	7.07	410450	76434
+ROQ2_capture	ROQ2	Tarrega_Iberian_capture	1348	166	cap_geno	7.75	1004341	185238
+ROQ3_capture	ROQ3	Tarrega_Iberian_capture	1348	164	cap_geno	10.35	866927	160723
+ROQ13_capture	ROQ13	Tarrega_Iberian_capture	1348	54	cap_geno	14.01	662985	122656

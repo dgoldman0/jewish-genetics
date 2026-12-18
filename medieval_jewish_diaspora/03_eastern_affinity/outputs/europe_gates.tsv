@@ -1,0 +1,9 @@
+donor	west_fit	broad	specific	broad_all_checks	specific_all_checks
+Poland	True	False	False	False	False
+Ukraine	False	True	False	True	False
+OldRus	True	False	False	False	False
+Ivanovo	True	False	False	False	False
+Czechia	True	True	False	False	False
+Hungary	True	False	False	False	False
+Estonia	True	False	False	False	False
+Russian	True	False	False	False	False
