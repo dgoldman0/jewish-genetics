@@ -1,0 +1,15 @@
+source	accession	size_bytes	sha256
+medieval_jewish_diaspora/04_sepharad_segments/outputs/people.tsv	Behar et al. 2013, Estonian Biocentre khazar3	19221	e06aff7ed5986fa57216a8fbfca5f5d2493ab0470e5eef96dbedf7613c139a6c
+medieval_jewish_diaspora/04_sepharad_segments/scan.cpp	Diploid likelihood and transition probabilities	4468	def4790688c5d3d219cdd1a17ba4fc1085e19f74e881d6f6e06784399ccecf48
+medieval_tsarfat/02_diaspora_ibd_and_european_source/outputs/ashkenazi_cline_per_individual.tsv	Gladstein and Hammer 2019, Bray et al. 2010, GEO GSE23636, PRJEB107193, PRJEB53475, PRJEB106907	608334	4792fe75f60377c020f161902f353fb84f6c6fce26ca259e930f111620ed5e29
+medieval_tsarfat/02_diaspora_ibd_and_european_source/outputs/inputs.tsv	Gladstein and Hammer 2019, Bray et al. 2010, GEO GSE23636, PRJEB107193, PRJEB53475, PRJEB106907, Behar et al. 2013, Estonian Biocentre khazar3	2645	d669a884f50a0c7ddfd8b47cf6afe416a5e6abc7c658d60de61488b3f21d2606
+medieval_tsarfat/02_diaspora_ibd_and_european_source/work/gse23636/GSE23636_AJ_471_732k.map.gz	Bray et al. 2010, GEO GSE23636	7441268	e537f65f22fad5889b2e3e7d523ac2b15c3d2e678711d7c799ff228f7abd693d
+medieval_tsarfat/02_diaspora_ibd_and_european_source/work/gse23636/GSE23636_AJ_471_732k.ped.gz	Bray et al. 2010, GEO GSE23636	214117681	7af77067fddb07814ac8eff457ccb4b35aeeae50ea7aef4dbccd022ad9392324
+medieval_tsarfat/02_diaspora_ibd_and_european_source/work/gse23636/gse23636.bed	Bray et al. 2010, GEO GSE23636	86401727	f2406c59107811e1d6668cf2b979c071753f4410b809d1a1a5d147a6a5997535
+medieval_tsarfat/02_diaspora_ibd_and_european_source/work/gse23636/gse23636.bim	Bray et al. 2010, GEO GSE23636	25287613	9ff2f3697e5a3ce8245280f192933c1cee9e254a136721b20dd0474b7f101dad
+medieval_tsarfat/02_diaspora_ibd_and_european_source/work/gse23636/gse23636.fam	Bray et al. 2010, GEO GSE23636	8364	58c1f46d9b918f0f46ea5a96a03f1010e6c7da4149cba67b31f249eb7e455b88
+shared_public/khazar3_1-22_maf0.01mind0.035geno0.005.bed	Behar et al. 2013, Estonian Biocentre khazar3	120278715	25cd5e2f24d297565b22a26a84dabdfa4863688564885f925133e4cfd74ab6e0
+shared_public/khazar3_1-22_maf0.01mind0.035geno0.005.bim	Behar et al. 2013, Estonian Biocentre khazar3	7522220	14db779480560d75806d38fea3be0bdae9d2f8be4bc4ba8fec3b7a6b9e23fe27
+shared_public/khazar3_1-22_maf0.01mind0.035geno0.005.fam	Behar et al. 2013, Estonian Biocentre khazar3	51650	6843a2933eab2bda057c8df642df31c3668eb6c7be2d7cbcfbbb4953654c9c26
+shared_public/v66.p1_2M_compatibility.aadr.patch.PUB.snp	AADR v66.p1 GRCh37, doi:10.7910/DVN/FFIDCW	78342453	8ded7425997160914c2f9b6e31350a6c1d9a6b9467daaca06fb66043f9a406d0
+tools/mamba_bio/bin/plink	PLINK 1.9	2248448	375958e16ef34a83e55a82569c7469cd8e2b3458cc584ef9c9206c0ccbd17da7
