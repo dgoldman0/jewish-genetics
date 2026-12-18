@@ -1,0 +1,20 @@
+source	accession	size_bytes	sha256
+medieval_jewish_diaspora/01_sepharad_diaspora/outputs/burials.tsv	PRJEB107193, PRJEB53475, PRJEB106907	561	bcdaf279bcdcf9787414a7be7bd1f15f83a2955c9d84459ed7b725672da82327
+medieval_jewish_diaspora/03_eastern_affinity/outputs/aadr.tsv	AADR v66.p1 GRCh37, doi:10.7910/DVN/FFIDCW	136154	98323d2a5950c3d396873c91566f5db6241e526fcd24e761764962465a62bf53
+medieval_jewish_diaspora/03_eastern_affinity/outputs/inputs.tsv	AADR v66.p1 GRCh37, doi:10.7910/DVN/FFIDCW, PRJEB107193, PRJEB53475, PRJEB106907, Behar et al. 2013, Estonian Biocentre khazar3	2255	afcd5689022a0d0f699265e7f90137370e144d809587068a72c3059627ce1b1f
+medieval_jewish_diaspora/03_eastern_affinity/outputs/tarrega.tsv	PRJEB107193, PRJEB53475, PRJEB106907	1066	ec094b502d213a89c058abbb3a3b3681575a36b846cdfddf628c337745f8f450
+medieval_jewish_diaspora/03_eastern_affinity/work/aadr.npy	AADR v66.p1 GRCh37, doi:10.7910/DVN/FFIDCW, PRJEB107193, PRJEB53475, PRJEB106907	654984744	74478c5b365b469e50e00728cb613a8f1abc09f6d8b38672778ee0c4573527bf
+medieval_jewish_diaspora/03_eastern_affinity/work/grid.npz	AADR v66.p1 GRCh37, doi:10.7910/DVN/FFIDCW, Behar et al. 2013, Estonian Biocentre khazar3	11548700	cafe0a3af229ebbe7f90d69c418da759721054f5d7f9baff7b4f0e88af52ac87
+medieval_jewish_diaspora/03_eastern_affinity/work/tarrega.npy	PRJEB107193, PRJEB53475, PRJEB106907	16031220	12d9eb14899ae7ffa82800638b059fa716b3e61acb501758d348ca72ace7c488
+medieval_jewish_diaspora/04_sepharad_segments/outputs/burials.tsv	PRJEB107193, PRJEB53475, PRJEB106907	759	df52c88bb856b3a7ad228c199926ed9333bc219dcca844bd7a639c36bb6c2912
+medieval_jewish_diaspora/04_sepharad_segments/outputs/erfurt.tsv	PRJEB107193, PRJEB53475, PRJEB106907, Behar et al. 2013, Estonian Biocentre khazar3	23119	d34b4b3fb968371f6391d550310a1005a8ccdd7785af6564402e3086c1136f00
+medieval_jewish_diaspora/04_sepharad_segments/outputs/people.tsv	Behar et al. 2013, Estonian Biocentre khazar3	19221	e06aff7ed5986fa57216a8fbfca5f5d2493ab0470e5eef96dbedf7613c139a6c
+medieval_jewish_diaspora/04_sepharad_segments/outputs/replay.tsv	PRJEB107193, PRJEB53475, PRJEB106907, Behar et al. 2013, Estonian Biocentre khazar3	3942	88f7243261bf24630d3b3a9dd0558e27ab47704eff13ec841fbc07053f86702b
+medieval_jewish_diaspora/04_sepharad_segments/work/discovery.npz	Behar et al. 2013, Estonian Biocentre khazar3	49724338	e83cc40578bb9ad032b641c9e7ca02cdd263b7efa23f70ecde640827216d2893
+medieval_jewish_diaspora/04_sepharad_segments/work/observed.npz	Behar et al. 2013, Estonian Biocentre khazar3, PRJEB107193, PRJEB53475, PRJEB106907	33775935	1f9f2fe8817360707903dabf2404567552fcaecb41862ecbe2e10b9e22a3fc60
+medieval_jewish_diaspora/06_italian_ashkenazi/outputs/search_inputs.tsv	Behar et al. 2013, Estonian Biocentre khazar3	1857	28305327e0d3c5d91c103f10b98c91c030adef8d148aebc8b4a6615cf5468769
+medieval_jewish_diaspora/06_italian_ashkenazi/outputs/segments.tsv	Behar et al. 2013, Estonian Biocentre khazar3	28507	40168f459d493b695cefbe2bb1fcd19aca1bfd71b81bd34ec5faf893544b52e0
+medieval_tsarfat/02_diaspora_ibd_and_european_source/outputs/diaspora_ibd_top_tracts.tsv	PRJEB107193, PRJEB53475, PRJEB106907, Behar et al. 2013, Estonian Biocentre khazar3	110866	40564015f51469097f8f4a7feb8da8a7a04c15d49443abda6f2be4397d3eb03c
+medieval_tsarfat/02_diaspora_ibd_and_european_source/work/eig_mod2c/mod2c_all.snp	AADR v66.p1 GRCh37, doi:10.7910/DVN/FFIDCW	38531953	f871b5af69bce7b8037ea51ad9652fd909b9802a361fdc049fbfa3207e6766f3
+medieval_tsarfat/03_demographic_separation/outputs/map_inputs.tsv	AADR v66.p1 GRCh37, doi:10.7910/DVN/FFIDCW	559	b337cf7ed7175300dd89af9d5e295e9e2ec87ce3a3bd4ae173508aaceb6bbb9e
+shared_public/khazar3_1-22_maf0.01mind0.035geno0.005.fam	Behar et al. 2013, Estonian Biocentre khazar3	51650	6843a2933eab2bda057c8df642df31c3668eb6c7be2d7cbcfbbb4953654c9c26
