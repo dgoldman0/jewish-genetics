@@ -33,6 +33,7 @@ def measure():
     def label(r):
         return r['group'] if r['panel'] in ('Europe',ASH,'Levant') else r['panel']
     labels=np.array(list(map(label,book)))
+    partners=[]
     def support(r,pair,capture=False):
         k=r['person']
         z=int(r['chrom'])*10**9
@@ -50,6 +51,17 @@ def measure():
             delta.append((x*.5-f)*(y.astype(float)-1))
         u=np.mean(delta,axis=0)
         mask=valid&tv[sl]
+        if len(pair)==2 and r['site']=='Erfurt' and r['overlap']>=4:
+            segment=modern[r['segment']]
+            if segment['method']=='pool' and segment['panel'] in CROSS:
+                x,z=g[pair,sl]
+                both=(x<3)&(z<3)
+                opposite=both&(((x==0)&(z==2))|((x==2)&(z==0)))
+                partners.append(dict(segment=r['segment'],person=k,left=pair[0],right=pair[1],
+                                modern_n=both.sum(),opposite=opposite.sum(),modern_tv=(both&tv[sl]).sum(),
+                                opposite_tv=(opposite&tv[sl]).sum(),n=valid.sum(),tv_n=mask.sum(),
+                                left_sum=delta[0][valid].sum(),right_sum=delta[1][valid].sum(),
+                                left_tv=delta[0][mask].sum(),right_tv=delta[1][mask].sum()))
         return dict(n=valid.sum(),adv=u[valid].sum(),tv_n=mask.sum(),tv_adv=u[mask].sum())
     for r in ancient:
         r.update(support(r,[r['index']]))
@@ -60,6 +72,7 @@ def measure():
             pair=[r['profile_a'],r['profile_b']]
             for assay in (['merged','capture'] if r['person'] in TAR else [q[r['person']]['assay']]):
                 triples.append(dict(**r,assay=assay,**support(r,pair,assay=='capture')))
+    e.save('partners',partners)
     e.save('roster',q.values())
     e.save('medieval',ancient)
     e.save('modern',modern)

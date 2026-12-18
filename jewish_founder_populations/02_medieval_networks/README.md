@@ -18,6 +18,12 @@ The [three intervals](outputs/observed.tsv) persisted at 6 cM and with alternati
 
 The [within-Ashkenazi comparison](outputs/counts.tsv) yielded 11 of 99 segments at Erfurt, against a mean of 0.30. The other cross-community panels had 18 Turkish and three Moroccan matches. None qualified. At Tàrrega even the shuffled profiles offered no qualifying intersection, including after each relative omission. This comparison has no resolution for a deficit at Tàrrega.
 
+## How independent are the three matches?
+
+An [exploratory check of the partners](outputs/partners.tsv) found three Italian and two Ashkenazi participants. The same Ashkenazi participant occurs in the matches on chromosomes 3 and 5. At most two of the three comparisons can be made without reusing a person. [Omitting that participant](outputs/omissions.tsv) left the chromosome 15 match alone, compared with a mean of 0.024 matches after reassignment. Each of the other four omissions left two matches. This follow-up uses a separate random draw for its null distribution.
+
+Both partners in each pair contributed positively to observed allele agreement, including on transversions. Across the common span on chromosome 3 the modern pair carried opposite homozygous genotypes at three of 345 additional jointly typed markers. All three were transitions. An uninterrupted shared copy across that span would require an explanation such as error or mutation. The corresponding counts were zero of 174 on chromosome 5 and zero of 284 on chromosome 15. Chromosomes 5 and 15 therefore supply two candidates with distinct participants and no observed incompatibilities at the additional markers.
+
 ## What could still differ
 
 The [diploid examples](outputs/phase_examples.tsv) show that three people heterozygous at the same markers could carry identical copies or six different copies. More markers and long-range sequence phase could test whether all three people inherited one stretch in common. The current observations leave the ancestral source, the timing of common descent and any direction of migration open.

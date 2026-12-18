@@ -1,5 +1,6 @@
 """Compare three-way overlap counts with whole-profile permutations."""
 import numpy as np
+from itertools import combinations
 from links import HERE,intersections
 from medieval import CORE,CROSS,ASH
 from public import MED,read,at_least,Evidence
@@ -14,6 +15,38 @@ def phase_examples():
             dosage=''.join(str(int(a)+int(b)) for a,b in zip(u,v))
             out.append(dict(case=label,person=i+1,first=u,second=v,dosage=dosage,common=len(set.intersection(*copies))))
     return out
+
+def omissions(modern,candidates,book):
+    observed=read(OUT/'partners.tsv')
+    individuals=sorted({int(r[k]) for r in observed for k in ('left','right')})
+    result=[]
+    for omit in [None]+individuals:
+        rng=np.random.default_rng(66111)
+        perm=np.tile(np.arange(len(book),dtype='i2'),(10000,1))
+        for label in CROSS+['Western_Ashkenazi','Eastern_Ashkenazi']:
+            idx=[i for i,r in enumerate(book) if i!=omit and label in (r['panel'],r['group'])]
+            perm[1:,idx]=rng.permuted(perm[1:,idx],axis=1)
+        hits={}
+        pairs=set()
+        keep=[]
+        for h in candidates:
+            key=h['segment']
+            r=modern[key]
+            i,j=int(r['left']),int(r['right'])
+            if (r['method']!='pool' or r['panel'] not in CROSS or h['site']!='Erfurt'
+                    or h['overlap']<4 or omit in (i,j,h['profile_a'],h['profile_b'])):
+                continue
+            valid=(perm[:,i]==h['profile_a'])&(perm[:,j]==h['profile_b'])
+            hits[key]=hits.get(key,False)|valid
+            if valid[0]:
+                pairs.add((i,j))
+                keep.append({i,j,h['person']})
+        totals=sum(hits.values(),start=np.zeros(10000,int))
+        disjoint=max(k for k in range(len(keep)+1)
+                     if any(len(set().union(*s))==3*k for s in combinations(keep,k)))
+        result.append(dict(omit='none' if omit is None else omit,count=totals[0],pairs=len(pairs),
+                           disjoint=disjoint,expected=totals[1:].mean(),p=at_least(totals[1:],totals[0])))
+    return result
 
 def calculate():
     modern=read(OUT/'modern.tsv')
@@ -82,7 +115,8 @@ def calculate():
                        min(x['advantage'],x['tv_advantage'])>0 for x in checks))
         decisions.append(dict(site=site,count_pass=count_pass,observed_pass=observed_pass,
                               network=count_pass and observed_pass,copy_identified=False))
-    return dict(intersections=candidates,counts=counts,support=support,decisions=decisions,phase_examples=phase_examples())
+    return dict(intersections=candidates,counts=counts,support=support,decisions=decisions,phase_examples=phase_examples(),
+                omissions=omissions(modern,candidates,book))
 
 def figure(rows):
     from charts import panels,bars,finish,TEAL,STEEL
