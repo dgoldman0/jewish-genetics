@@ -4,8 +4,9 @@ Seven people buried at Tàrrega in July 1348 allow a comparison within one commu
 
 ## Research queue
 
-1. **Finish the Eastern Eurasian inquiry first.** Building on the [earlier Erfurt comparison](03_eastern_affinity/README.md), assess how far the evidence distinguishes ancestry transmitted through eastern Europeans from a separate contribution to Ashkenazi Jews.
-2. **Immediately afterward, test for later contact between Italian and Ashkenazi Jews.** Could older common ancestry alone account for the sharing suggested by the [Tàrrega and Erfurt comparison](04_sepharad_segments/README.md)? Compare the lengths of DNA segments shared by descent between living Italian and Ashkenazi Jews with the corresponding distributions for Moroccan and Turkish Jews paired with the same Ashkenazi sample.
+The [Eastern Eurasian inquiry](05_eastern_routes/README.md) is complete for the available samples. Medieval Poland and Shekshovo together can account for the eastern affinity at Erfurt. A separate contribution remains possible.
+
+**Next, test for later contact between Italian and Ashkenazi Jews.** Could older common ancestry alone account for the sharing suggested by the [Tàrrega and Erfurt comparison](04_sepharad_segments/README.md)? Compare the lengths of DNA segments shared by descent between living Italian and Ashkenazi Jews with the corresponding distributions for Moroccan and Turkish Jews paired with the same Ashkenazi sample.
 
 The Italian–Ashkenazi comparison is queued. Before scoring, register the detection limits and how to test for an excess of long segments. The preliminary comparison using existing public genotypes has an estimated cost of 2–5 minutes of GEEKOM time. Estimate simulation costs separately. Model both histories with the Ashkenazi founder bottleneck and check whether the available samples can distinguish them before interpreting an excess or its absence.
 
