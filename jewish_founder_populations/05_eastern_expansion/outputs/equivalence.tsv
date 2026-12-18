@@ -1,0 +1,10 @@
+history	direction_from	contact_generations	settlement_generations	total_meioses	min_cm	survival
+before	west	16	10	40	8	0.0407622039784
+before	west	16	10	40	12	0.00822974704902
+before	west	16	10	40	16	0.00166155727317
+after	west	5	10	40	8	0.0407622039784
+after	west	5	10	40	12	0.00822974704902
+after	west	5	10	40	16	0.00166155727317
+reverse	east	5	10	40	8	0.0407622039784
+reverse	east	5	10	40	12	0.00822974704902
+reverse	east	5	10	40	16	0.00166155727317

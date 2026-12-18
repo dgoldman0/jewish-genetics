@@ -1,0 +1,5 @@
+method	minimum	pairs	segments	cm_per_pair
+pool	8	153	99	6.59696078431
+pool	12	153	16	1.48213071895
+regularized	8	153	81	5.23514379085
+regularized	12	153	9	0.841986928105
