@@ -1,0 +1,3 @@
+test_id	group_a	a_pos	a_neg	a_pct	group_b	b_pos	b_neg	b_pct	odds_ratio	fisher_one_sided_p	fisher_two_sided_p	interpretation
+tarrega_pre1306_vs_post1306_romance_transpyrenean	post_1306_pre_1348 (1308-1347)	19	20	48.7	pre_1306 (1280-1305)	1	12	7.7	11.4	0.00766	0.00924	Significant post-1306 surge in Catalan-Occitan Romance & explicit trans-Pyrenean names after Tarrega separated from Lleida (May 1306) and France expelled its Jews (July 1306)
+tarrega_app4_survival_early_1280_1330_vs_late_1331_1347	earlier_established_1280_1330	31	20	60.8	late_arriving_1331_1347	7	15	31.8	3.321	0.02139	0.0399	Earlier-established families show higher documented post-1348 survival (60.8% vs 31.8%), reflecting both multi-town refuge networks and archival visibility bias

@@ -1,0 +1,34 @@
+sample_id	grave	tooth_fdi	snps_autosomal	sex	estimated_age	subgroup	within_erfurt_family	mtdna	ydna	c14_calibrated	c14_raw_bp	unm_csi_id	enamel_weight_mg	d13C_enamel_vpdb	d18O_enamel_vpdb	d18O_dw_chenery2012_vsmow	ftir_qc_status	mean_ancibd_norwich3_cm	aj272_matched_n_ge8	aj272_cm_per_ind_ge8	bioarchaeological_notes	d18O_z_vs_19_clean	d13C_z_vs_19_clean
+I13861	25	23	325256	F	25-35	Erfurt-ME	No	K1a1b1a	-			3178	5.5	-13.11	-5.35	-8.26	PASS_CLEAN_ENAMEL_FTIR	16.78	178.0	11.943		-0.78	-0.11
+I13862	43	28	821634	M	30-45	Erfurt-EU	No	K1a1b1a	T1a1a			3179	5.0	-13.22	-4.72	-7.22	PASS_CLEAN_ENAMEL_FTIR	2.86	87.0	3.651		-0.04	-0.44
+I13863	21	28	263504	F	18-25	Erfurt-ME	No	K1a9	-			3180	5.1	-13.79	-4.41	-6.72	PASS_CLEAN_ENAMEL_FTIR	22.37	225.0	18.969		0.32	-2.16
+I13864	36	23	674768	M	35-50	Erfurt-ME	No	H3p	J2a1a1a2b2(xJ2a1a1a2b2a1)			3181	5.0	-12.9	-5.3	-8.17	ISOTOPE_NO_FTIR_CURVE_SHOWN	40.37	183.0	11.617		-0.72	0.52
+I13865	44	23	548027	M	18-25	Erfurt-ME	No	L2a1l2a	R1b1a1b1b			3182	5.1	-13.62	-6.49	-10.13	PASS_CLEAN_ENAMEL_FTIR	29.98	183.0	12.962		-2.1	-1.65
+I13866	46	17	642570	M	18-25	Erfurt-EU	No	K1a1b1a	J1a			3183	4.6	-12.98	-4.35	-6.62	ISOTOPE_NO_FTIR_CURVE_SHOWN	3.52	89.0	4.434		0.39	0.28
+I13867	45	36	777554	F	50+	Erfurt-ME	No	K1a1b1a	-			3184	3.8	-12.67	-4.55	-6.95	ISOTOPE_NO_FTIR_CURVE_SHOWN	48.25	190.0	12.069		0.16	1.21
+I13868	7	13	614252	M	30-40	Erfurt-EU	No	H1as2	R1b1a1b1a1a2b3a			3185	5.0	-12.87	-4.61	-7.04	PASS_CLEAN_ENAMEL_FTIR	3.87	79.0	4.107		0.09	0.61
+I13869	48	26	600750	F	40-55	Erfurt-EU	B: Daughter of I14904	H11b1	-	1266-1298 calCE (XAD amino acids, PSUAMS-9126); 1278-1380 calCE (>30kDa gelatin, PSUAMS-10329)	725±20 BP; 685±15 BP	3186	5.9	-13.3	-3.86	-5.81	PASS_CLEAN_ENAMEL_FTIR	0.0	100.0	4.888	Daughter in Family B; XAD 14C 1266-1298 calCE vs gelatin 1278-1380 calCE	0.96	-0.68
+I13870	5	33	363232	M	45-60	Erfurt-ME	No	K1a1b1a	J2a1a1a2b2a			3187	5.0	-13.0	-5.74	-8.9	ISOTOPE_NO_FTIR_CURVE_SHOWN	27.25	206.0	15.505		-1.23	0.22
+I14736	68	43	681500	F	-	Erfurt-ME	No	K1a1b1a	-			3188	6.3	-13.2	-5.59	-8.65	PASS_CLEAN_ENAMEL_FTIR	58.76	137.0	8.197		-1.06	-0.38
+I14737	57	21	383429	F	8-11	Erfurt-ME	No	N1b1b1	-	1296-1394 calCE (>30kDa gelatin, PSUAMS-7669)	635±15 BP						NO_ISOTOPE_TESTED	24.13	158.0	9.56			
+I14738	70/71	28	819651	F	-	Erfurt-EU	No	U3a1a	-			3189	5.7	-13.13	-3.68	-5.52	PASS_CLEAN_ENAMEL_FTIR	0.0	116.0	6.235		1.17	-0.17
+I14739	60	Molar	326400	F	40-60	Erfurt-ME	No	H5c2	-			3190	5.9	-13.45	-4.93	-7.57	PASS_CLEAN_ENAMEL_FTIR	26.03	228.0	19.408		-0.29	-1.14
+I14740	59	43	829090	F	35-50	Erfurt-EU	No	N9a3	-	1304-1398 calCE (XAD amino acids, PSUAMS-9123)	610±15 BP	3191	5.1	-12.91	-3.05	-4.49	ISOTOPE_NO_FTIR_CURVE_SHOWN	3.72	94.0	5.083		1.9	0.49
+I14741	13/133-140  (Grave marked as possible stray find)	38	123772	F	16-20	Erfurt-ME	No	K1a1b1a	-	1285-1389 calCE (>30kDa gelatin, PSUAMS-7670)	660±15 BP						NO_ISOTOPE_TESTED	35.83	222.0	17.072			
+I14846	16	36	58050	M	11-13	-	No	K1a1b1a	J(xJ2b)								NO_ISOTOPE_TESTED						
+I14847	17	13	842066	M	40-50	Erfurt-EU	No	H1aj1a	E1b1b1b2(xE1b1b1b2b)			3192	5.9	-12.63	-5.0	-7.68	PASS_CLEAN_ENAMEL_FTIR	11.24	107.0	5.279		-0.37	1.34
+I14848	54	11	13330	M	8-11	-	Second-degree relative of I14855	K1a9	-								NO_ISOTOPE_TESTED						
+I14849	24	11	14322	F	6-9	-	No	H1c1	-								NO_ISOTOPE_TESTED						
+I14850	19	44	562061	F	40-50	Erfurt-EU	A: Mother of I14853 and I14898	U1b1	-	1297-1395 calCE (XAD amino acids, PSUAMS-9124)	630±15 BP	3193	6.4	-12.54	-3.75	-5.63	PASS_CLEAN_ENAMEL_FTIR	12.47	77.0	3.453	Only burial oriented opposite city wall; jewelry parallels 1349 Weissenfels treasure; Mother in Family A	1.09	1.61
+I14851	20	36	435908	F	12-15	Erfurt-ME	No	K1a1b1a	-	1301-1397 calCE (>30kDa gelatin, PSUAMS-7675)	620±15 BP						NO_ISOTOPE_TESTED	5.52	187.0	12.247			
+I14852	41	-	250663	F	60+	Erfurt-ME	No	H6a1a1a	-			3194	3.8	-13.96	-9.13	-14.45	FLAG_AMIDE_I_II_DENTIN_ADMIXTURE	58.01	115.0	5.839	Oldest assigned age (60+); unique mtDNA H6a1a1a; Tooth ID unrecorded ('-'); min enamel weight 3.8 mg; FTIR shows strong Amide I (~1645 cm-1) and Amide II (~1545 cm-1) collagen peaks + broadened V3(PO4) and reduced splitting -> precludes geographic interpretation of d18O=-9.13	-5.18	-2.67
+I14853	50	46	519269	M	14-17	Erfurt-EU	A: Son of I14850 and brother of I14898	U1b1	R1b1a1b1b	1288-1389 calCE (>30kDa gelatin, PSUAMS-7676)	655±15 BP	3195	5.3	-13.29	-4.08	-6.17	PASS_CLEAN_ENAMEL_FTIR	55.28	89.0	3.735		0.7	-0.65
+I14854	32	43	15175	F	6-10	-	Second-degree relative of I14855	U5a1a2a	-								NO_ISOTOPE_TESTED						
+I14855	31	46	38091	M	7-9	-	Second-degree relative of I14854 and I14848	U5a1a2a	-								NO_ISOTOPE_TESTED						
+I14897	33	45	228926	F	14-16	Erfurt-EU	No	J1c1	-	1295-1394 calCE (>30kDa gelatin, PSUAMS-7677)	640±15 BP						NO_ISOTOPE_TESTED	18.45	112.0	5.194			
+I14898	51	21	112858	F	10-13	Erfurt-EU	A: Daughter of I14850 and sister of I14853	U1b1	-	1282-1389 calCE (XAD amino acids, PSUAMS-9125)	665±20 BP						NO_ISOTOPE_TESTED						
+I14899	52	36	18874	M	7-8	-	No	K1a1b1a	-								NO_ISOTOPE_TESTED						
+I14900	8	46	10827	M	4-6	-	No	U5a2b2a	-								NO_ISOTOPE_TESTED						
+I14901	9	26	64795	F	4-6	-	No	HV1b2	-								NO_ISOTOPE_TESTED						
+I14903	47	15	598350	F	35-50	Erfurt-ME	No	K1a1b1a	-			3196	5.1	-13.07	-5.56	-8.6	PASS_CLEAN_ENAMEL_FTIR	39.4	236.0	23.421		-1.02	0.01
+I14904	53	23	701282	M	40-60	Erfurt-EU	B: Father of I13869	T1a1b	R1b1a1b1b	1288-1389 calCE (XAD amino acids, PSUAMS-9127); 1297-1395 calCE (>30kDa gelatin, PSUAMS-10333)	655±15 BP; 630±15 BP	3197	5.9	-12.71	-3.96	-5.98	PASS_CLEAN_ENAMEL_FTIR	0.0	97.0	4.496	Violently killed (multiple sharp-force blows to head); buried clothed with buckles; Father in Family B	0.84	1.09

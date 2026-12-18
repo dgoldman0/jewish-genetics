@@ -1,0 +1,5 @@
+test_subset	description	n_total	fs164_west	fs164_non_west	other_graves_west	other_graves_non_west	fs164_west_pct	other_west_pct	odds_ratio	fisher_one_sided_p	fisher_two_sided_p
+all_11_sequenced_burials	All 11 sequenced Les Roquetes burials (FS 164 vs FS 54/162/163/166 + UF2)	11	4	2	0	5	66.7	0.0	inf	0.04545	0.06061
+all_10_mass_grave_burials	All 10 mass-grave burials (FS 164 vs FS 54/162/163/166)	10	4	2	0	4	66.7	0.0	inf	0.07143	0.07619
+high_med_cov_7_burials_ge300k	7 high/medium-coverage burials (>=300k SNPs; diploid-imputed set)	7	4	1	0	2	80.0	0.0	inf	0.14286	0.14286
+core_6_burials_ge400k	Core 6 highest-coverage burials (>=400k SNPs: ROQ4,5,7 vs ROQ2,3,13)	6	3	1	0	2	75.0	0.0	inf	0.2	0.4

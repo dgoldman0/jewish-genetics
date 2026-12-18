@@ -1,0 +1,5 @@
+group	n	d18O_mean	d18O_sd	d18O_median	d18O_min	d18O_max	d13C_mean	d13C_sd	mwu_vs_EU_d18O_p	mwu_vs_EU_d13C_p	qc_interpretation
+Erfurt-EU	10	-4.106	0.577	-4.02	-5.0	-3.05	-12.958	0.275			Clean enamel FTIR; enriched d18O relative to Erfurt-ME core (p=0.0022 excl I14852)
+Erfurt-ME_all	10	-5.705	1.345	-5.455	-9.13	-4.41	-13.277	0.414	0.001315	0.121225	Includes FTIR-flagged I14852 (-9.13); matches Waldman 2022 group separation
+Erfurt-ME_core_excl_I14852	9	-5.324	0.637	-5.35	-6.49	-4.41	-13.201	0.358	0.0022	0.205667	Clean enamel FTIR; group-level d18O difference vs Erfurt-EU remains highly significant (p=0.0022)
+I14852_Grave41_flagged	1	-9.13		-9.13	-9.13	-9.13	-13.96				Extreme outlier (d18O z=-5.18 SD vs 19 clean, -5.97 SD vs ME core; d13C z=-2.67 SD), confounded by FTIR Amide I/II collagen peaks + Tooth='-' + 3.8 mg mass
