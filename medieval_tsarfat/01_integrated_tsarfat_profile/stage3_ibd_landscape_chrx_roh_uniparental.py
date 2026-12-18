@@ -27,7 +27,6 @@ import time
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
-import h5py
 import numpy as np
 import pandas as pd
 from scipy.stats import fisher_exact, pearsonr, spearmanr
@@ -218,6 +217,8 @@ def _score_one_medieval(args):
 
 
 def run_part3a_chr_ibd_landscape():
+    import h5py
+
     print("\n=== PART 3A: Chromosome-by-Chromosome 272-AJ IBD Landscape ===", flush=True)
     t0 = time.time()
     # Load strictly public arrays from tier2_matched.npz & tier1_full.npz
@@ -824,10 +825,10 @@ def run_part3d_uniparental():
         ("SB605.SG", "Norwich_1190", "Tsarfat", "Norwich_1190", "F", "H5c2", "NA", "NA", True, "Brace2022;AADR_v66p1 (rep of sisters SB605/606/671)"),
         ("SB676.SG", "Norwich_1190", "Tsarfat", "Norwich_1190", "M", "H3w", "E1b1b1b2a1b1a (E-M34)", "E1b1b", True, "Brace2022;AADR_v66p1"),
         ("SB696.SG", "Norwich_1190", "Tsarfat", "Norwich_1190", "M", "U6a1b1b", "T1a1a1b2b1 (T-Y125274)", "T1a", True, "Brace2022;AADR_v66p1"),
-        ("ROQ1", "Tarrega_1348", "Tsarfat", "Tarrega_West", "M", "L2a1c+16129", "G2a2b2a1a1c1a2 (G-L140)", "G2a", True, "PallaresVina2026"),
-        ("ROQ4", "Tarrega_1348", "Tsarfat", "Tarrega_West", "M", "M1a1b1c", "E1b1b1b2a1a (E-M34)", "E1b1b", True, "PallaresVina2026"),
+        ("ROQ1", "Tarrega_1348", "Tsarfat", "Tarrega_West", "M", "L2a1c+16129", "J2a2a1~* (J-Y31564)", "J2a", True, "PallaresVina2026"),
+        ("ROQ4", "Tarrega_1348", "Tsarfat", "Tarrega_West", "M", "M1a1b1c", "G1a1a1b2b (G-PH1944)", "G1a", True, "PallaresVina2026"),
         ("ROQ5", "Tarrega_1348", "Tsarfat", "Tarrega_West", "F", "L2a1c+16129", "NA", "NA", False, "PallaresVina2026 (shares L2a1c+16129 with ROQ1)"),
-        ("ROQ7", "Tarrega_1348", "Tsarfat", "Tarrega_West", "M", "R0a4", "E2 (34 derived SNPs; PV2026 E2a)", "E2", True, "PallaresVina2026;Study5_chrY"),
+        ("ROQ7", "Tarrega_1348", "Tsarfat", "Tarrega_West", "M", "R0a4", "E2a~* (E-Y231455, published), E2 (read audit)", "E2", True, "PallaresVina2026;Study5_chrY"),
         ("I14852.AG.TW", "Erfurt_14c", "Tsarfat", "Erfurt_I14852", "F", "H6a1a1a", "NA", "NA", True, "Waldman2022;AADR_v66p1"),
         # --- RHINELAND ASHKENAZ (Erfurt_ME_core, n=12) ---
         ("I13861.AG", "Erfurt_14c", "Ashkenaz_ErfME", "Erfurt_ME_core", "F", "K1a1b1a", "NA", "NA", True, "Waldman2022;AADR_v66p1"),
@@ -855,7 +856,7 @@ def run_part3d_uniparental():
         ("I14897.AG.TW", "Erfurt_14c", "Knaan_ErfEU", "Erfurt_EU", "F", "J1c1", "NA", "NA", True, "Waldman2022;AADR_v66p1"),
         ("I14904.AG", "Erfurt_14c", "Knaan_ErfEU", "Erfurt_EU", "M", "T1a1b", "R1b1a1b1b (R-Y35893/Z2103)", "R1b-Z2103", True, "Waldman2022;AADR_v66p1"),
         # --- SEPHARAD (Tarrega_Iberian: 3 high-cov primary + 3 low-cov flagged) ---
-        ("ROQ2", "Tarrega_1348", "Sepharad_TarIbe", "Tarrega_Iberian_highcov", "M", "U4a2", "J2a2a", "J2a", True, "PallaresVina2026"),
+        ("ROQ2", "Tarrega_1348", "Sepharad_TarIbe", "Tarrega_Iberian_highcov", "M", "U4a2", "E1b1b1a1a1c1b1a1a~ (E-CTS9507)", "E1b1b", True, "PallaresVina2026"),
         ("ROQ3", "Tarrega_1348", "Sepharad_TarIbe", "Tarrega_Iberian_highcov", "F", "J1c1f", "NA", "NA", True, "PallaresVina2026"),
         ("ROQ13", "Tarrega_1348", "Sepharad_TarIbe", "Tarrega_Iberian_highcov", "F", "H1bo", "NA", "NA", True, "PallaresVina2026"),
         ("ROQ10", "Tarrega_1348", "Sepharad_TarIbe_lowcov", "Tarrega_Iberian_lowcov", "F", "H1bo", "NA", "NA", False, "PallaresVina2026 (lowcov; shares H1bo with ROQ13)"),
@@ -946,7 +947,7 @@ def run_part3d_uniparental():
         })
 
     df_tests = pd.DataFrame(test_rows)
-    df_tests.to_csv(OUT / "uniparental_tests.tsv", sep="\t", index=False)
+    df_tests.to_csv(OUT / "uniparental_tests.tsv", sep="\t", index=False, na_rep="NA")
     print("  Uniparental diversity & exact Fisher tests:")
     print(df_tests[["test_type", "group1", "group2", "n_distinct_mtdna", "effective_lineages_expH", "fisher_p_two_sided"]].to_string(index=False))
 

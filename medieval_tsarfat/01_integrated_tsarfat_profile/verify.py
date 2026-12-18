@@ -151,6 +151,16 @@ def main() -> None:
     # Independently recompute exact uniparental Fisher tests from raw catalog
     df_u = pd.read_csv(OUT / "uniparental_4sphere_repertoire.tsv", sep="\t")
     df_ut = pd.read_csv(OUT / "uniparental_tests.tsv", sep="\t").set_index("test_type")
+    y = df_u.loc[(df_u.site == "Tarrega_1348") & (df_u.sex == "M")].set_index("sample_id")
+    published = {"ROQ1": ("J2a", "J-Y31564"), "ROQ2": ("E1b1b", "E-CTS9507"),
+                 "ROQ4": ("G1a", "G-PH1944"), "ROQ7": ("E2", "E-Y231455")}
+    check(set(y.index) == set(published) and all(y.loc[i, "ydna_macro"] == macro
+          and marker in y.loc[i, "ydna_terminal"] for i, (macro, marker) in published.items()),
+          "Tàrrega paternal lineages match the published Table 3 markers")
+    for row in df_ut.loc[["sphere_diversity"]].itertuples():
+        if row.group1 == "Tsarfat_all9":
+            check(row.ydna_macros == ",".join(sorted(df_u.loc[(df_u.sphere == "Tsarfat") &
+                  (df_u.sex == "M"), "ydna_macro"])), "Six paternal lineages match the catalog")
     u_ts = df_u[df_u["sphere"] == "Tsarfat"]
     u_as = df_u[df_u["sphere"] == "Ashkenaz_ErfME"]
     _, p_k1a = stats.fisher_exact([[int(u_ts["is_K1a1b1a"].sum()), len(u_ts) - int(u_ts["is_K1a1b1a"].sum())],

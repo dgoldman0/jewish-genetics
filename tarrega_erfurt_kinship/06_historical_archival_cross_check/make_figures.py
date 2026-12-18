@@ -140,13 +140,13 @@ def make_fig1() -> None:
         rid = row["roq_id"]
         xp, yp = row["xpos"], row["f4_ErfME_over_EU_z"]
         if rid == "ROQ7":
-            ax2.text(xp, yp + 0.25, "ROQ7 (M)\nE2a | R0a4\n2nd-deg I14852", ha="center", va="bottom", fontsize=7.6, fontweight="bold", color="#922B21")
+            ax2.text(xp - 0.34, yp + 0.32, "ROQ7 (M)\nE2 | R0a4\n2nd-deg I14852", ha="center", va="bottom", fontsize=7.6, fontweight="bold", color="#922B21")
         elif rid == "ROQ4":
-            ax2.text(xp + 0.12, yp + 0.25, "ROQ4 (M)\nM1a1b1c", ha="center", va="bottom", fontsize=7.6, fontweight="bold", color="#922B21")
+            ax2.text(xp + 0.32, yp + 0.29, "ROQ4 (M)\nM1a1b1c", ha="center", va="bottom", fontsize=7.6, fontweight="bold", color="#922B21")
         elif rid == "ROQ1":
             ax2.text(xp, yp + 0.28, "ROQ1 (M)\nL2a1c+16129‡", ha="center", va="bottom", fontsize=7.5, color="#922B21")
         elif rid == "ROQ5":
-            ax2.text(xp, yp - 0.34, "ROQ5 (F)\nL2a1c+16129‡", ha="center", va="top", fontsize=7.5, color="#922B21")
+            ax2.text(xp, yp - 0.48, "ROQ5 (F)\nL2a1c+16129‡", ha="center", va="top", fontsize=7.5, color="#922B21")
         elif rid == "ROQ3":
             ax2.text(xp, yp - 0.33, "ROQ3 (F)\nJ1c1f", ha="center", va="top", fontsize=7.5, color="#1F4E68")
         elif rid == "ROQ12":
@@ -154,13 +154,13 @@ def make_fig1() -> None:
         elif rid == "ROQ13":
             ax2.text(xp, yp - 0.32, "ROQ13 (F)\nH1bo†\n222 cM ROQ2", ha="center", va="top", fontsize=7.3, color="#1F4E68")
         elif rid == "ROQ10":
-            ax2.text(xp, yp + 0.28, "ROQ10 (F)\nH1bo†\n(low cov)", ha="center", va="bottom", fontsize=7.3, color="#4A6B82")
+            ax2.text(xp, yp + 0.30, "ROQ10 (F)\nH1bo†\n(low cov)", ha="center", va="bottom", fontsize=7.3, color="#4A6B82")
         elif rid == "ROQ11":
             ax2.text(xp, yp + 0.28, "ROQ11 (F)\nH20a1a\n(low cov)", ha="center", va="bottom", fontsize=7.3, color="#4A6B82")
         elif rid == "ROQ2":
-            ax2.text(xp, yp - 0.32, "ROQ2 (M)\nU4a2 | J2a2a\n222 cM ROQ13", ha="center", va="top", fontsize=7.3, color="#1F4E68")
+            ax2.text(xp, yp - 0.32, "ROQ2 (M)\nU4a2 | E1b1b\n222 cM ROQ13", ha="center", va="top", fontsize=7.3, color="#1F4E68")
         elif rid == "ROQ15":
-            ax2.text(xp, yp + 0.30, "ROQ15 (F)\nU5a2b\n(indiv. grave)", ha="center", va="bottom", fontsize=7.3, color="#555555")
+            ax2.text(xp, yp + 0.76, "ROQ15 (F)\nU5a2b\n(indiv. grave)", ha="center", va="bottom", fontsize=7.3, color="#555555")
 
     ax2.text(2.5, 7.05, "Mass Grave FS 164 (n = 6)\n4 / 6 Tarrega_West (adjacent UE 1210–1222)", ha="center", va="top", fontsize=8.8, fontweight="bold", color="#922B21")
     ax2.text(xs_right.mean(), 7.05, "All Other Graves (n = 5)\n0 / 5 Tarrega_West", ha="center", va="top", fontsize=8.8, fontweight="bold", color="#1F4E68")

@@ -436,13 +436,10 @@ def analyze_tarrega_mass_graves() -> tuple[pd.DataFrame, pd.DataFrame]:
     s10 = sheets["Table S10 - Y-chr haplogroups"]
 
     mt_map = {r[0].replace(" ", ""): r[4].strip() for r in s6[2:] if len(r) >= 5}
-    y_map = {}
-    for r in s10[2:]:
-        if len(r) >= 3:
-            k = r[0].replace(" ", "").replace("R", "")
-            # handle ROQ 4R -> ROQ4
-            k = re.sub(r"^ROQ_?(\d+).*$", r"ROQ\1", r[0].strip())
-            y_map[k] = r[1].strip() if len(r) > 1 else ""
+    # Published Yleaf calls, including the unresolved downstream branches in Table S10.
+    y_map = {r[0].strip().replace(" ", ""): r[1].strip() for r in s10[2:] if len(r) >= 2 and r[0].strip()}
+    if set(y_map) != {"ROQ1", "ROQ2", "ROQ4", "ROQ7"} or not all(y_map.values()):
+        raise ValueError("Unexpected male samples or missing Y assignments in Table S10")
 
     # Read Study 1 f4, Study 4 all-11 classification, Study 5 3-site ancIBD & AJ272
     df1 = pd.read_csv(TRACK_DIR / "01_within_cohort_standing/outputs/f4_ancient_axes.tsv", sep="\t")
@@ -490,9 +487,6 @@ def analyze_tarrega_mass_graves() -> tuple[pd.DataFrame, pd.DataFrame]:
         "ROQ15": "Individual_grave_lowcov",
     }
 
-    # Exact Study 3/5 verified Y-DNA calls for males
-    y_verified = {"ROQ1": "G2a2b2a1a1c1a2 (G-L140/Z30735)", "ROQ2": "J2a2a", "ROQ4": "E1b1b1b2a1a", "ROQ7": "E2a (E-M41)"}
-
     rows = []
     for r in s1[3:]:
         if not r or not r[0].startswith("ROQ"):
@@ -536,7 +530,7 @@ def analyze_tarrega_mass_graves() -> tuple[pd.DataFrame, pd.DataFrame]:
                 "genetic_stratum": stratum_map.get(roq, "unsequenced_or_contaminated"),
                 "is_tarrega_west": stratum_map.get(roq) == "Tarrega_West",
                 "mtdna_haplogroup": mt_map.get(roq, ""),
-                "ydna_haplogroup": y_verified.get(roq, y_map.get(roq, "")),
+                "ydna_haplogroup": y_map.get(roq, ""),
                 "f4_ErfME_over_EU_z": f4_me_z,
                 "f4_ErfME_over_EU_tvz": f4_me_tvz,
                 "f4_TarWest_vs_TarIbe_LOO_z": loo_w_z,

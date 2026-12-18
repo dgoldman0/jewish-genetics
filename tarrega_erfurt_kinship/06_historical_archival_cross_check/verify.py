@@ -114,6 +114,10 @@ def main() -> None:
     df_st = pd.read_csv(OUT_DIR / "tarrega_spatial_tests.tsv", sep="\t").set_index("test_subset")
     seq = df_mg[df_mg["sequenced_clean"]]
     check(len(seq) == 11, f"11 clean sequenced Tarrega burials (got {len(seq)})")
+    published = {"ROQ1": "J-Y31564*(xJ-Y33857)", "ROQ2": "E-CTS9507",
+                 "ROQ4": "G-PH1944*(xG-Y286694,G-Y107250)", "ROQ7": "E-Y231455"}
+    check(df_mg.set_index("roq_id")["ydna_haplogroup"].dropna().to_dict() == published,
+          "The four male Y assignments retain the calls and exclusions from Table S10")
     west = seq[seq["is_tarrega_west"]]
     check(len(west) == 4 and west["in_fs164"].all(), "All 4 Tarrega_West burials (ROQ1,4,5,7) lie inside FS 164")
     _, p_fs_one = stats.fisher_exact([[4, 2], [0, 5]], alternative="greater")

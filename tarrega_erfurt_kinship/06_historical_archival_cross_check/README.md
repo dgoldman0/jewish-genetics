@@ -47,16 +47,18 @@ Joining Pallarés-Viña et al. (2026, Table S1/S3/S4/S6/S10) and Colet et al. (2
 | Sample | Grave (`FS`) | Unit (`UE`) | Sex | Element | SNPs (`2M`) | Genetic Stratum | mtDNA | Y-DNA | `f4` `ErfME/EU` Z | Mean Norwich `ancIBD` (cM) | `AJ272` Matches (`>=8 cM`) |
 |---|---|---:|---|---|---:|---|---|---|---:|---:|---:|
 | `ROQ3` | **FS 164** | 1204 | F | Tooth 38 | 873,593 | `Tarrega_Iberian` | `J1c1f` | — | +1.71 | 7.94 | 14 |
-| `ROQ1` | **FS 164** | 1210 | M | Tooth 17 | 344,940 | **`Tarrega_West`** | `L2a1c+16129` | `G2a2b2a1a1c1a2` | +3.43 | 6.84 | 38 |
+| `ROQ1` | **FS 164** | 1210 | M | Tooth 17 | 344,940 | **`Tarrega_West`** | `L2a1c+16129` | `J-Y31564` | +3.43 | 6.84 | 38 |
 | `ROQ12` | **FS 164** | 1213 | F | Anvil + rib | 103,268 | `Iberian`-leaning (low cov) | `K1a1b1a` | — | +0.09 | — | — |
-| `ROQ7` | **FS 164** | 1218 | M | Rib fragment | 411,160 | **`Tarrega_West`** | `R0a4` | `E2a` (`E-M41`) | +5.11 | 59.94 | 97 |
-| `ROQ4` | **FS 164** | 1220 | M | Tooth 38 | 1,028,957 | **`Tarrega_West`** | `M1a1b1c` | `E1b1b1b2a1a` | +4.65 | 18.14 | 51 |
+| `ROQ7` | **FS 164** | 1218 | M | Rib fragment | 411,160 | **`Tarrega_West`** | `R0a4` | `E-Y231455` | +5.11 | 59.94 | 97 |
+| `ROQ4` | **FS 164** | 1220 | M | Tooth 38 | 1,028,957 | **`Tarrega_West`** | `M1a1b1c` | `G-PH1944` | +4.65 | 18.14 | 51 |
 | `ROQ5` | **FS 164** | 1222 | F | Rib fragment | 515,182 | **`Tarrega_West`** | `L2a1c+16129` | — | +2.27 | 4.38 | 15 |
 | `ROQ13` | FS 54 | 1053 | F | Tooth 36 | 663,725 | `Tarrega_Iberian` | `H1bo` | — | +1.08 | 2.77 | 17 |
 | `ROQ10` | FS 162 | 1165 | F | Tooth 75 | 76,676 | `Iberian`-leaning (low cov) | `H1bo` | — | +0.83 | — | — |
 | `ROQ11` | FS 163 | 1185 | F | Tooth 74 | 210,440 | `Iberian`-leaning (low cov) | `H20a1a` | — | +3.22 | — | — |
-| `ROQ2` | FS 166 | 1206 | M | Tooth 33 | 1,011,267 | `Tarrega_Iberian` | `U4a2` | `J2a2a` | +1.36 | 6.80 | 26 |
+| `ROQ2` | FS 166 | 1206 | M | Tooth 33 | 1,011,267 | `Tarrega_Iberian` | `U4a2` | `E-CTS9507` | +1.36 | 6.80 | 26 |
 | `ROQ15` | Indiv. `UF2` | 1009 | F | Petrous | 111,302 | Indiv. grave (low cov) | `U5a2b` | — | +1.34 | — | — |
+
+The Y column gives the marker names reported in [Pallarés-Viña et al., Table 3 and Table S10](https://www.mdpi.com/2073-4425/17/3/358). The data table retains the exclusions in Table S10. The independent read audit resolves ROQ7 to E2. The finer assignment E-Y231455 comes from the published analysis.
 
 - **`FS 164` enrichment tests (`outputs/tarrega_spatial_tests.tsv`):** Across all `11` sequenced burials, `Tarrega_West` comprises `4/6` (`66.7%`) in `FS 164` versus `0/5` (`0.0%`) in all other graves (`one-sided Fisher p = 0.04545`, `two-sided p = 0.06061`). Restricting to the `10` mass-grave burials gives `4/6` vs. `0/4` (`one-sided p = 0.07143`, `two-sided p = 0.07619`); restricting to the `7` diploid-imputed burials (`>= 300k` SNPs) gives `4/5` vs. `0/2` (`p = 0.14286`).
 - **Co-buried maternal and autosomal links:** Inside `FS 164`, `ROQ7` (`UE 1218`), `ROQ4` (`UE 1220`), and `ROQ5` (`UE 1222`) occupy consecutive excavation units, and `ROQ1` (`UE 1210`) shares the rare mtDNA lineage `L2a1c+16129` with `ROQ5` (`UE 1222`) without close autosomal IBD. Outside `FS 164`, `ROQ13` (`FS 54`, primary burial with pine cover) shares mtDNA `H1bo` with `ROQ10` (`FS 162`) and shares `222.5 cM` (~3rd/4th-degree kinship) with `ROQ2` (`FS 166`). Because `FS 164` also includes `Tarrega_Iberian` `ROQ3` (`UE 1204`) and `ROQ12` (`UE 1213`), this distribution supports localized street- or household-level body recovery into `FS 164` over formal pit segregation, explaining why `Tarrega_West` represents `4/7` of sequenced high-coverage burials even if French-origin households formed a smaller minority of Tàrrega's full `~73`-family population.
