@@ -1,0 +1,3 @@
+test	requirement	observed	passed
+Erfurt_ME_vs_Ashkenazi_r	>0.96	0.911606	False
+control_segments_ge12	0	2	False

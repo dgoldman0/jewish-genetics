@@ -1,0 +1,3 @@
+med_id	med_sphere	target_group	category	mod_iid	mod_fine_pop	ch	start_cm	end_cm	start_bp	end_bp	len_cm	n_snps	mean_post
+I13865.AG	Ashkenaz_ErfME	CTRL_Lithuanian_Belo	Control_Europe	lithuania8	Lithuanians	16	117.827	130.53	84754964	88162610	12.703	298	0.9841
+ROQ1	Tsarfat	CTRL_Spaniards	Control_Europe	Spain12	Spaniards	15	121.431	133.594	94931418	99307950	12.163	262	0.9472

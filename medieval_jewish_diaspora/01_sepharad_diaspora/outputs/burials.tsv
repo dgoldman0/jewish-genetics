@@ -1,0 +1,8 @@
+person	group	grave	year_ce	sites	coverage	first_base_ct_pct	published_y	broad_y	derived_positions	transversion_positions
+ROQ1	western	164	1348	344940	0.0341	11.02	J-Y31564*(xJ-Y33857)	J	32	16
+ROQ4	western	164	1348	1028957	0.4892	7.36	G-PH1944*(xG-Y286694,G-Y107250)	G	151	59
+ROQ5	western	164	1348	515182	0.0526	7.81	NA	NA	NA	NA
+ROQ7	western	164	1348	411160	0.0366	7.07	E-Y231455	E2	31	10
+ROQ2	Iberian	166	1348	1011267	0.3516	7.75	E-CTS9507	E1b1b1	39	12
+ROQ3	Iberian	164	1348	873593	0.2097	10.35	NA	NA	NA	NA
+ROQ13	Iberian	54	1348	663725	0.0786	14.01	NA	NA	NA	NA

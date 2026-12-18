@@ -1,0 +1,13 @@
+min_cm	statistic	observed_cm	at_least_as_extreme	assignments
+8	Morocco_Jew	0.5805278	29	35
+8	Maghreb_Other_Jew	0.0777941	31	35
+8	Italy_Jew	-0.9679667	11	35
+8	Balkan_Sephardic	-0.8876574	9	35
+8	Turkish_Sephardic	0.3482417	26	35
+8	range_cm	1.5484944	29	35
+12	Morocco_Jew	0.2041333	35	35
+12	Maghreb_Other_Jew	0.3078137	25	35
+12	Italy_Jew	-0.674625	13	35
+12	Balkan_Sephardic	0.0	35	35
+12	Turkish_Sephardic	-0.0240333	35	35
+12	range_cm	0.9824387	20	35

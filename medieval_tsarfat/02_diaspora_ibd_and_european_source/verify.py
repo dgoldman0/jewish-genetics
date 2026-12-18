@@ -89,7 +89,14 @@ def main() -> None:
     fpr_eu = float(re.search(r"mean_cm=([0-9.]+)", str(df_qc2a.loc["fpr_target_eb_Control_Europe_ge8", "value"])).group(1))
     fpr_lv = float(re.search(r"mean_cm=([0-9.]+)", str(df_qc2a.loc["fpr_target_eb_Control_Levant_ge8", "value"])).group(1))
     check(fpr_eu < 0.15 and fpr_lv < 0.10,
-          f"Gate 2A-3 negative-control FPR well below bound (Europe={fpr_eu:.4f}, Levant={fpr_lv:.4f} cM/pair)")
+          f"Gate 2A-3 control means below bound (Europe={fpr_eu:.4f}, Levant={fpr_lv:.4f} cM/pair)")
+
+    r = float(df_qc2a.loc["af_reconciliation_r_aj", "value"])
+    tracts = pd.read_csv(OUT / "diaspora_ibd_top_tracts.tsv", sep="\t")
+    long_controls = tracts[tracts.category.str.startswith("Control") & (tracts.len_cm >= 12)]
+    check(abs(r - 0.911606) < 1e-6 and len(long_controls) == 2,
+          "Reproduced the two documented calibration shortfalls")
+    print(f"  [LIMIT] Ashkenazi r={r:.6f} (required >0.96), {len(long_controls)} long controls (required 0).")
 
     # 4. Module 2B: AJ272 + GSE23636 dedup, calibration, split-chr, and cross-chr gates
     df_ind = pd.read_csv(OUT / "ashkenazi_cline_per_individual.tsv", sep="\t")
@@ -146,7 +153,7 @@ def main() -> None:
                 leaks.append(f"{fp.name}:overstated({m.group(0)})")
     check(len(leaks) == 0, f"Public-data boundary & prose calibration clean across {len(tracked)-1} files ({leaks})")
 
-    print("\nALL 6 MEDIEVAL TSARFAT STUDY 02 VERIFICATION SUITES PASSED CLEANLY.")
+    print("\nSix reproducibility suites passed. Module 2A remains exploratory.")
 
 
 if __name__ == "__main__":
