@@ -1,6 +1,6 @@
 # Tàrrega and the Jewish communities of the Mediterranean
 
-One person buried at Tàrrega, ROQ5, accounts for five of the seven long DNA segments shared between the western group and the Moroccan Jewish sample. She was buried in grave 164 with three other members of that group and two people assigned to the Iberian group. The Moroccan comparison changes direction when we leave her out. In Italy and Bulgaria, a single person in each modern sample has a comparable influence.
+One person buried at Tàrrega, ROQ5, accounts for five of the seven long DNA segments shared between the western group and the Moroccan Jewish sample. She was buried in grave 164 with three other members of that group and two people assigned to the Iberian group. The Moroccan comparison changes direction when we leave her out. The Italian and European Sephardic samples each include one person with a comparable influence.
 
 **Both Tàrrega groups share candidate segments with all five Jewish panels. None of the regional preferences survives the full set of checks.** The seven people buried in July 1348 give us evidence about individuals in one Catalan community. The data leave open which families moved to North Africa or the eastern Mediterranean, and when.
 
@@ -13,8 +13,10 @@ We compared ROQ1, ROQ4, ROQ5 and ROQ7 with ROQ2, ROQ3 and ROQ13. The labels *wes
 | Moroccan | 15 | 1.20 | 0.62 | +0.58 | +0.20 |
 | Algerian, Libyan and Tunisian | 17 | 0.94 | 0.86 | +0.08 | +0.31 |
 | Italian | 10 | 1.25 | 2.22 | −0.97 | −0.67 |
-| Bulgarian Sephardic | 9 | 0.80 | 1.69 | −0.89 | 0.00 |
+| European Sephardic | 9 | 0.80 | 1.69 | −0.89 | 0.00 |
 | Turkish Sephardic | 10 | 1.82 | 1.47 | +0.35 | −0.02 |
+
+The original European Sephardic panel contains eight records coded for Bulgaria and a ninth with the code `bel`. Its [public sample record](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM536655) gives Europe as the region. The table and figure retain all nine people. The [follow-up study](../04_sepharad_segments/README.md) uses the eight Bulgarian-coded samples for geographic comparisons and checks the candidate segments against observed DNA.
 
 ![Differences in mean segment length at the 8 cM threshold, with each person or chromosome omitted in turn](figures/sharing.png)
 
@@ -22,7 +24,7 @@ The diamonds give the full comparisons. Dots on opposite sides of zero show wher
 
 **Morocco.** Five of 15 people share at least one qualifying segment with the four western individuals, and three of 15 with the three Iberian individuals. The earlier count of six includes a fifth medieval person, I14852, buried at Erfurt. Removing ROQ5 reduces the western mean from 1.20 to 0.43 cM per pair. The Iberian mean remains 0.62. Removing either member of the related pair ROQ2 and ROQ13 leaves the original direction intact. Removing both ROQ5 and ROQ1, who share a mitochondrial lineage, leaves a difference of just +0.025 cM per pair.
 
-**Italy and Bulgaria.** The excess on the Iberian side survives every individual medieval omission at 8 cM. In the Italian panel one modern person accounts for four of six Iberian segments. Removing that person moves the difference from −0.97 to +0.15 cM per pair. In the Bulgarian panel one person accounts for three of five Iberian segments. The difference moves from −0.89 to +0.11. In the remaining Maghrebi panel the small excess changes sign under each class of omission. The Turkish comparison changes sign at 12 cM.
+**Italy and the European Sephardic sample.** The excess on the Iberian side survives every individual medieval omission at 8 cM. In the Italian panel one modern person accounts for four of six Iberian segments. Removing that person moves the difference from −0.97 to +0.15 cM per pair. In the European Sephardic panel one person accounts for three of five Iberian segments. The difference moves from −0.89 to +0.11. In the remaining Maghrebi panel the small excess changes sign under each class of omission. The Turkish comparison changes sign at 12 cM.
 
 **Regional variation.** We assigned four of the seven people to the western group in all 35 possible ways, preserving each person's data across the five panels. At 8 cM the observed differences span 1.55 cM per pair. Of the 35 assignments, 29 give at least that much regional variation. At 12 cM the count is 20 of 35. Kinship, differential coverage and the prior selection of groups make these descriptive comparisons. The present results leave ample room for the regional histories documented in [North African Jewish populations](https://pubmed.ncbi.nlm.nih.gov/22869716/) and [Bulgarian and Turkish Sephardim](https://www.nature.com/articles/s41431-019-0542-y).
 

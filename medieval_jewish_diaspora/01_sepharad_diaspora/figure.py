@@ -11,7 +11,7 @@ figdir.mkdir(exist_ok=True)
 plt.rcParams.update({"pdf.fonttype": 42, "font.size": 10, "text.color": "#203549"})
 omissions = read(out / "omissions.tsv")
 ref = {r["panel"]: float(r["delta_cm"]) for r in read(out / "contrasts.tsv") if r["min_cm"] == "8"}
-labels = ["Moroccan", "Other Maghrebi", "Italian", "Bulgarian", "Turkish"]
+labels = ["Moroccan", "Other Maghrebi", "Italian", "European Sephardic", "Turkish"]
 fig, ax = plt.subplots(figsize=(9.5, 5.25))
 fig.subplots_adjust(left=.205, right=.96, bottom=.23, top=.789)
 fig.text(.046, .927, "Tàrrega and five Jewish communities around the Mediterranean",

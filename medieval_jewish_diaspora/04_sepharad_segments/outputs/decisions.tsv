@@ -1,0 +1,16 @@
+sample	panel	tail_1cm	tail_2cm	continuity	agreement	site_count	spread	omissions	robust
+Town	Morocco	0.0025	0.0025	True	True	True	True	True	True
+Town	Other_Maghreb	0.0025	0.0025	True	True	True	True	True	True
+Town	Italy	0.0025	0.0025	True	True	True	True	True	True
+Town	Bulgaria	0.0025	0.0025	True	True	True	True	True	True
+Town	Turkey	0.0025	0.0025	True	True	True	True	True	True
+Iberian	Morocco	0.0025	0.0025	True	True	True	True	True	True
+Iberian	Other_Maghreb	0.0025	0.0025	True	True	True	True	True	True
+Iberian	Italy	0.0025	0.0025	True	True	True	True	True	True
+Iberian	Bulgaria	0.0025	0.0025	True	True	True	True	True	True
+Iberian	Turkey	0.0025	0.0025	True	True	True	True	True	True
+Western	Morocco	0.0025	0.0025	True	True	True	True	True	True
+Western	Other_Maghreb	0.0025	0.0025	True	True	True	True	True	True
+Western	Italy	0.0025	0.0025	True	True	True	True	True	True
+Western	Bulgaria	0.005	0.005	True	True	True	True	False	False
+Western	Turkey	0.0025	0.0025	True	True	True	True	True	True

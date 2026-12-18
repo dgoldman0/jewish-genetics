@@ -2,7 +2,7 @@
 
 This study evaluates three pre-registered questions extending Study 1 ([`01_integrated_tsarfat_profile/`](../01_integrated_tsarfat_profile/README.md)) across strictly public datasets recorded with SHA-256 checksums in [`outputs/inputs.tsv`](outputs/inputs.tsv):
 
-1. **Module 2A (`Behar et al. 2013` `khazar3`):** LD-pruned diploid Cotterman IBD (`>= 8 cM` primary, `>= 6 cM` secondary) between all `31` primary `te32` imputed medieval Jewish genomes and `146` living Jewish individuals (`13` regional panels) plus `179` non-Jewish European, Levantine, and North African negative controls (`94,891` independent markers).
+1. **Module 2A (`Behar et al. 2013` `khazar3`):** LD-pruned diploid Cotterman IBD (`>= 8 cM` primary, `>= 6 cM` secondary) between all `31` primary `te32` imputed medieval Jewish genomes and `148` living Jewish individuals (`13` regional panels) plus `177` non-Jewish European, Levantine, and North African negative controls (`94,891` markers after pruning).
 2. **Module 2B (`Gladstein–Hammer` `AJ272` + `GEO` `GSE23636`):** Out-of-sample three-way Slavic-vs.-Mediterranean ancestry stratification, odd-vs.-even split-chromosome reproducibility, and cross-chromosome diploid IBD association across `743` unrelated living Ashkenazi Jewish controls (`272` Gladstein–Hammer + `471` `Bray et al. 2010` Affymetrix 6.0 controls, zero cross-cohort duplicates or relatives).
 3. **Module 2C (`AADR v66.p1` `2M`):** Technology-matched capture (`.AG`) and shotgun (`.SG`) ancient European regional localization across `455` extracted public genomes (`1,145,078` SNPs; `209,767` transversions) via unconfounded cross-sphere `f4` statistics and `627` official `ADMIXTOOLS 8.0.2` competitive rotating `qpAdm` runs (including an explicit `30`-model `inbreed: YES` vs. `inbreed: NO` sensitivity audit).
 
@@ -22,8 +22,10 @@ Pre-registered hypotheses, validation gates, and identifiability bounds appear i
 
 ![Regional modern Jewish diaspora diploid IBD across medieval European Jewish spheres](figures/fig1_diaspora_diploid_ibd.png)
 
+The [archived group sizes](outputs/diaspora_ibd_sphere_summary.tsv) and the [reconstructed sample list](../../medieval_jewish_diaspora/04_sepharad_segments/outputs/people.tsv) agree on 148 Jewish participants in 13 panels and 177 controls in eight panels. These are the counts used in the analysis. The original design gave preliminary counts of 146 and 125, and the earlier report divided the 325 people into 146 and 179. The [follow-up study of Tàrrega](../../medieval_jewish_diaspora/04_sepharad_segments/README.md) checks the archived matches against DNA markers excluded from the original search.
+
 ### 1.1 Validation Gates (`outputs/diaspora_ibd_qc_gates.tsv`)
-- **Gate 2A-1 (Genetic map & LD pruning):** Interpolating `GRCh37` genetic positions (`cM`) from `ancibd_h5` onto `262,385` strand-reconciled `khazar3 ∩ ancibd_h5` SNPs and pruning via `plink --indep-pairwise 50 5 0.2` yielded **`94,891`** independent markers.
+- **Gate 2A-1 (Genetic map & LD pruning):** Interpolating `GRCh37` genetic positions (`cM`) from `ancibd_h5` onto `262,385` strand-reconciled `khazar3 ∩ ancibd_h5` SNPs and pruning via `plink --indep-pairwise 50 5 0.2` yielded **`94,891`** markers.
 - **Gate 2A-2.** The specified allele-frequency correlation between Erfurt-ME and the modern Ashkenazi comparison panel was 0.911606, below the required 0.96. The pooled comparison across all 31 medieval and 325 modern genomes gave 0.968645. The two implementations agreed to 4.35 × 10⁻¹⁶.
 - **Gate 2A-3.** Mean lengths met the control limit. Two European segments exceeded the 12 cM ceiling, including one in the prespecified Spanish panel. The results below give observed control sharing.
   - `Control_Europe` (`3,131` pairs across French, North/Central Italian, South Italian/Sicilian, Spaniards, Lithuanian/Belorussian): **`0.0736 cM/pair`** (`24 segments in 3,131` pairs, `2 >= 12 cM`).
@@ -46,12 +48,12 @@ Pre-registered hypotheses, validation gates, and identifiability bounds appear i
 | **`Maghreb_Other_Jew`** (`17`)* | `0.98` | `0.33` | `0.94` | `0.88` | `0.86` | — |
 | `Iraq` / `Iran_Kurd` / `Cauc._CA_Syr.` (`45`) | `0.04–0.32` | `0.00–0.22` | `0.00–0.31` | `0.00–0.25` | `0.00` | — |
 | `Yemen_Jew` (`15`) | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` | — |
-| Non-Jewish Controls (`179`) | `0.00–0.16` | `0.00–0.09` | `0.00–0.31` | `0.00–0.24` | `0.00–0.25` | — |
+| Non-Jewish Controls (`177`) | `0.00–0.16` | `0.00–0.09` | `0.00–0.31` | `0.00–0.24` | `0.00–0.25` | — |
 
 *\*Individual audit notes (`outputs/diaspora_ibd_top_tracts.tsv`):*
 - **`France_Jew`:** Uniform across all `6 / 6` individuals (`148.2–313.7 cM` total with `Ashkenaz_ErfME`, `4 / 6` with `Tsarfat` up to `61.6 cM`).
 - **`Italy_Jew`:** `9 / 10` share `>= 8 cM` with `Ashkenaz_ErfME` (`8.5–130.5 cM`) and `4 / 10` with `Tsarfat`, led by `ItalyJew3` (`31.19 cM` on `chr20` with `I14852.AG.TW`, `795` SNPs, `mean_post = 0.9955`; `18.39 cM` with `ROQ13`; `13.97 cM` with `ROQ4`; `12.86 cM` with `I14852`), reflecting documented late-medieval Franco-German Jewish migration into northern Italy alongside older Italki–Sephardic links.
-- **`Balkan_Sephardic` vs. `Turkish_Sephardic`:** `8 / 9` Bulgarian Sephardic individuals carry substantial `Ashkenaz_ErfME` (`12.3–111.2 cM`) and `Knaan_ErfEU` (`11.1–75.8 cM`) sharing (aligning with pre-1492 Hungarian/Bavarian Ashkenazi lineages integrated into Bulgarian Jewry), whereas all `10 / 10` `Turkish_Sephardic` individuals show lower Ashkenazi/Knaan sharing with `Tsarfat_4_ROQ` (`1.82 cM/pair`, including `16.16 cM` `ROQ1 × sephardic8tur`) and `Sepharad_TarIbe` (`1.47 cM/pair`, including `12.84 cM` `ROQ2 × sephardic5tur`) exceeding `Ashkenaz_ErfME`.
+- **European and Turkish Sephardic samples.** The original `Balkan_Sephardic` category includes eight [Bulgarian-coded participants and one further European record](../../medieval_jewish_diaspora/04_sepharad_segments/outputs/labels.tsv). All eight Bulgarian-coded participants have candidate segments with both Erfurt groups, totaling 12.3–111.2 cM per person with the core and 11.1–75.8 cM with the eastern European group. The ninth participant has no qualifying segments. Among the ten Turkish participants, mean sharing with the four western Tàrrega individuals (1.82 cM per pair) and the Iberian trio (1.47 cM per pair) exceeds the mean with the Erfurt core (1.36 cM per pair). These comparisons leave the dates and routes of transmission open.
 - **Moroccan and other Maghrebi Jewish samples.** Six of 15 Moroccan participants share a candidate segment with the five-person composite and five with the Tàrrega quartet alone. ROQ5 contributes five of the seven segments in the latter comparison. Three Moroccan participants share segments with the Iberian group. The Algerian, Libyan and Tunisian panel includes 14–16 cM segments involving ROQ3, ROQ4 and ROQ5. The data leave the dates and routes of migration open.
 
 ---

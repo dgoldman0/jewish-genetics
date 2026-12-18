@@ -1,0 +1,6 @@
+panel	adjusted	omissions	threshold	models	kin_and_assay	relative_sharing	all_z	tv_z	raw_agreement	genome_wide
+Morocco	0.01325	True	True	True	True	True	3.6480021921002828	0.9719097044893612	False	False
+Other_Maghreb	1	True	True	True	True	False	2.089869371212653	1.7901013374816128	False	False
+Italy	0.04875	True	True	True	True	True	-4.805971218514542	-1.5159230309067067	False	False
+Bulgaria	0.36075	True	True	True	True	False	-2.3705606944569064	-1.5385821308196845	False	False
+Turkey	1	False	True	False	False	False	0.10701037575244092	-0.5285906102618435	False	False
