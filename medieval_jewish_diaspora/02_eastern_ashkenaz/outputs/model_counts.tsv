@@ -1,0 +1,9 @@
+target	uses_han	designs	all_passes	tv_passes	both_pass
+Erfurt_EU	False	43	0	0	0
+Erfurt_EU	True	10	1	4	1
+Erfurt_ME_core	False	43	2	1	1
+Erfurt_ME_core	True	10	0	0	0
+Erfurt_EU_AG_3	False	31	0	0	0
+Erfurt_EU_AG_3	True	6	0	0	0
+Erfurt_EU_SG_3	False	31	0	0	0
+Erfurt_EU_SG_3	True	6	0	0	0

@@ -29,7 +29,7 @@ Pre-registered hypotheses, validation gates, and identifiability bounds appear i
   - `Control_Europe` (`3,131` pairs across French, North/Central Italian, South Italian/Sicilian, Spaniards, Lithuanian/Belorussian): **`0.0736 cM/pair`** (`24 segments in 3,131` pairs, `2 >= 12 cM`).
   - `Control_Levant` (`2,046` pairs across Lebanese, Syrians, and `42` bottlenecked Druze): **`0.0383 cM/pair`** (`8/2,046` pairs, `0 >= 12 cM`).
   - `Control_NorthAfrica` (`310` pairs across Moroccans): **`0.0000 cM/pair`** (`0/310`).
-- **Internal biological positive controls:** In `Morocco_Jew_14`, the Erfurt mother–son parent–offspring pair `I13869.AG` and `I14904.AG` independently recovered the identical `8.9 cM` tract on `chr1: 126.7–135.8 cM` (`253` SNPs, `mean_post = 0.990–0.993`). In `ItalyJew3`, `I14852.AG.TW` (`12.86 cM`, `436` SNPs) and `ROQ4` (`9.91 cM`, `370` SNPs) independently shared the same `chr11: 101.1–114.7 cM` *Tsarfat* haplotype.
+- **Internal biological positive controls:** In `Morocco_Jew_14`, the Erfurt father and daughter I14904 and I13869 both shared the identical `8.9 cM` tract on `chr1: 126.7–135.8 cM` (`253` SNPs, `mean_post = 0.990–0.993`). In `ItalyJew3`, `I14852.AG.TW` (`12.86 cM`, `436` SNPs) and `ROQ4` (`9.91 cM`, `370` SNPs) independently shared the same `chr11: 101.1–114.7 cM` *Tsarfat* haplotype.
 
 ### 1.2 Four-Sphere Regional Diaspora Sharing (`outputs/diaspora_ibd_sphere_summary.tsv`, `target_eb`, `>= 8 cM`)
 

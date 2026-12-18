@@ -1,0 +1,14 @@
+source	accession	size_bytes	sha256
+medieval_tsarfat/02_diaspora_ibd_and_european_source/outputs/aadr_europe_source_roster.tsv	AADR v66.p1 2M, GRCh37	59620	90747a2f85b19c4aa8f920a6244bb66fceb4f358f0c6947a926d2d0419ab1207
+medieval_tsarfat/02_diaspora_ibd_and_european_source/outputs/inputs.tsv	AADR v66.p1 2M, GRCh37	2645	d669a884f50a0c7ddfd8b47cf6afe416a5e6abc7c658d60de61488b3f21d2606
+tarrega_erfurt_kinship/06_historical_archival_cross_check/outputs/inputs.tsv	10.1016/j.cell.2022.11.002 Data S1 and S2 checksums	2959	3a264ffaed8d055effbc3e4667ae1bd2047b1acb067754d61f63b2d2efbeb3bd
+tarrega_erfurt_kinship/04_medieval_jewish_strata/outputs/aadr_source_roster.tsv	AADR v66.p1 2M, GRCh37	32828	54e9265d02f69fbddad3342eacfe824be32d451ed22fe4e0eb17c966105db7ed
+tarrega_erfurt_kinship/04_medieval_jewish_strata/outputs/qpadm_models.tsv	AADR v66.p1 2M, GRCh37 | ADMIXTOOLS 8.0.2	331065	a79a768359acb27cf34ae9637177a3a3bd4e1cdbbbc4d6f3305206fe388473a8
+tarrega_erfurt_kinship/06_historical_archival_cross_check/outputs/erfurt_bioarchaeology_isotopes.tsv	10.1016/j.cell.2022.11.002 Data S2	5659	1f1f47f81e4b5c23fe67602d6cdba6d0ce6c2e143f11e7425ec5e03cdd194ab7
+tarrega_erfurt_kinship/05_norwich_network_dates_diaspora/outputs/dates_v4010_results.tsv	AADR v66.p1 2M, GRCh37 | DATES v4010	9673	7f6709c50dd2997088a850493ad94c75b39b639e2a1e9c38357c9fa35e2f3752
+2M_snp_manifest	AADR v66.p1 2M, GRCh37	78342453	8ded7425997160914c2f9b6e31350a6c1d9a6b9467daaca06fb66043f9a406d0
+2M_ind	AADR v66.p1 2M, GRCh37	1017856	90f4afa19115bcbacc65ad5c4cf149a80cf8b9cd7d622cf0591da64ff0e3fe8b
+1240K_anno	AADR v66.p1 2M, GRCh37	13443726	4a8e15d0b8d5a8bd6c929ccab7ff83a17091dc91b5e0d8015d9896dd9a5f7f7a
+13059_2023_3013_MOESM2_ESM.xlsx	10.1186/s13059-023-03013-9 S1	630556	f281d680c8ac54afe7cacaba3a1969150e474ba226b65a129949ce2d41a11e9d
+115 public rows in roster order, uint8/3 missing	AADR v66.p1 2M, GRCh37	131683970	929328a973480af588bcf748c4bd4a0f5306331c99ccd8cf647740da0ecde175
+autosomal index, chr, Morgans, bp, transversion	AADR v66.p1 2M, GRCh37	20611404	869cd22a953be9a1576cedf5c48152b9316a32eb10d55fc539bcde0cdb428dba

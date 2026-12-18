@@ -1,12 +1,12 @@
 # Tàrrega and the Jewish communities of the Mediterranean
 
-Five of the seven long DNA segments linking the western group at Tàrrega to Moroccan Jews come from one woman, ROQ5. She was buried in grave 164 with three other members of that group and two people assigned to the Iberian group. The Moroccan comparison changes direction when we leave her out. In Italy and Bulgaria, a single person in each modern sample has a comparable influence.
+One person buried at Tàrrega, ROQ5, accounts for five of the seven long DNA segments shared between the western group and the Moroccan Jewish sample. She was buried in grave 164 with three other members of that group and two people assigned to the Iberian group. The Moroccan comparison changes direction when we leave her out. In Italy and Bulgaria, a single person in each modern sample has a comparable influence.
 
 **Both Tàrrega groups share candidate segments with all five Jewish panels. None of the regional preferences survives the full set of checks.** The seven people buried in July 1348 give us evidence about individuals in one Catalan community. The data leave open which families moved to North Africa or the eastern Mediterranean, and when.
 
 ## How much does one person change the result?
 
-We compared ROQ1, ROQ4, ROQ5 and ROQ7 with ROQ2, ROQ3 and ROQ13. The labels *western* and *Iberian* describe earlier genetic comparisons within Tàrrega. They leave birthplace open. Each entry below gives the mean length of segments inferred to be identical by descent per medieval–modern pair, in centimorgans (cM). The difference subtracts the Iberian mean from the western mean. Every person contributes to the denominator, including those with no detected segment.
+We compared ROQ1, ROQ4, ROQ5 and ROQ7 with ROQ2, ROQ3 and ROQ13. The labels *western* and *Iberian* describe earlier genetic comparisons within Tàrrega. They leave birthplace open. Each entry below gives the mean total length of segments inferred to be identical by descent per medieval–modern pair, in centimorgans (cM). The difference subtracts the Iberian mean from the western mean. Every person contributes to the denominator, including those with no detected segment.
 
 | Modern Jewish sample | People | Western, ≥8 cM | Iberian, ≥8 cM | Difference, ≥8 cM | Difference, ≥12 cM |
 |---|---:|---:|---:|---:|---:|

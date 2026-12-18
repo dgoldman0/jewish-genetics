@@ -311,7 +311,7 @@ def make_fig3():
         ("DATES: Erfurt-ME Med./NAf (Moz–Fr)", dt.loc["ErfME_MozDG_vs_FrDG", "est_year_ce"], dt.loc["ErfME_MozDG_vs_FrDG", "ci95_lo_ce"], dt.loc["ErfME_MozDG_vs_FrDG", "ci95_hi_ce"], "#1b4f72", "s"),
         ("DATES: Tàrrega Med./NAf (Moz–Spa)", dt.loc["TarPool_MozDG_vs_SpaDG", "est_year_ce"], dt.loc["TarPool_MozDG_vs_SpaDG", "ci95_lo_ce"], dt.loc["TarPool_MozDG_vs_SpaDG", "ci95_hi_ce"], "#7f8c8d", "s"),
         ("DATES: Norwich 1190 Med./NAf (Moz–Fr)", dt.loc["NorClean_MozDG_vs_FrDG", "est_year_ce"], dt.loc["NorClean_MozDG_vs_FrDG", "ci95_lo_ce"], dt.loc["NorClean_MozDG_vs_FrDG", "ci95_hi_ce"], "#d35400", "s"),
-        ("DATES: Erfurt-EU East Asian (Han–Fr)", dt.loc["ErfEU_Han_vs_FrenchDG", "est_year_ce"], dt.loc["ErfEU_Han_vs_FrenchDG", "ci95_lo_ce"], dt.loc["ErfEU_Han_vs_FrenchDG", "ci95_hi_ce"], "#8e44ad", "D"),
+        ("DATES: Erfurt-EU (Han–French)", dt.loc["ErfEU_Han_vs_FrenchDG", "est_year_ce"], dt.loc["ErfEU_Han_vs_FrenchDG", "ci95_lo_ce"], dt.loc["ErfEU_Han_vs_FrenchDG", "ci95_hi_ce"], "#8e44ad", "D"),
         ("DATES: Erfurt-EU Slavic (PolSlav–ErfME)", dt.loc["ErfEU_Slav_vs_ErfME", "est_year_ce"], dt.loc["ErfEU_Slav_vs_ErfME", "ci95_lo_ce"], dt.loc["ErfEU_Slav_vs_ErfME", "ci95_hi_ce"], "#2980b9", "D"),
     ]
     # Add IBD coalescence dates (mean + 95% bootstrap CI converted to CE)
@@ -343,9 +343,9 @@ def make_fig3():
     ax1.set_yticks(y)
     ax1.set_yticklabels([t[0] for t in timeline], fontsize=7.9)
     ax1.invert_yaxis()
-    ax1.set_xlim(-1600, 1680)
-    ax1.set_xlabel("Calendar year (BCE / CE; 28 yrs/gen, 95% CI)")
-    ax1.set_title("A. Multi-Epoch Admixture (DATES v4010) & IBD Coalescence Timeline")
+    ax1.set_xlim(-1600, 1820)
+    ax1.set_xlabel("Calendar year (BCE / CE, 28 years per generation, 95% CI)")
+    ax1.set_title("A. Conditional DATES fits and IBD coalescence")
     ax1.spines["top"].set_visible(False)
     ax1.spines["right"].set_visible(False)
     ax1.grid(axis="x", alpha=0.22, ls=":")
@@ -354,7 +354,7 @@ def make_fig3():
     # Panel B (bottom-left): DATES v4010 LD-decay curves (observed + exponential fits)
     ax2 = fig.add_subplot(gs[1, 0])
     curve_specs = [
-        ("ErfEU_Han_vs_FrenchDG", "Erfurt-EU East Asian (26.4 gen, NRMSD=0.21)", "#8e44ad"),
+        ("ErfEU_Han_vs_FrenchDG", "Erfurt-EU Han–French (26.4 gen, NRMSD=0.21)", "#8e44ad"),
         ("ErfEU_Slav_vs_ErfME", "Erfurt-EU Slavic (11.1 gen, NRMSD=0.54)", "#2980b9"),
         ("ErfME_MozDG_vs_FrDG", "Erfurt-ME Med./NAf (60.9 gen, NRMSD=0.32)", "#1b4f72"),
     ]
@@ -410,14 +410,14 @@ def make_fig3():
 
     # Annotate key informative segments clearly without collision
     ann_specs = [
-        ("I13870.AG", 3, (-8, 12), "right"),
+        ("I13870.AG", 3, (10, 13), "center"),
         ("I13870.AG", 4, (-10, 8), "right"),
         ("I13865.AG", 16, (6, -12), "left"),
-        ("I14850.AG", 16, (2, 11), "center"),
+        ("I14850.AG", 16, (12, 6), "left"),
         ("I14737.AG", 17, (8, 3), "left"),
         ("I14739.AG", 14, (8, -6), "left"),
         ("SB676.SG", 12, (10, -2), "left"),
-        ("SB696.SG", 16, (8, 2), "left"),
+        ("SB696.SG", 16, (18, -11), "left"),
     ]
     for pr, ch_n, offs, ha_v in ann_specs:
         m = t_ov[(t_ov["peer"] == pr) & (t_ov["ch"] == ch_n)]

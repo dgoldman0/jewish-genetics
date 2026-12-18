@@ -1,0 +1,4 @@
+run_id	source1	source2	mean_gen	se_gen	est_year_ce	ci95_lo_ce	ci95_hi_ce
+ErfEU_Han_vs_ErfME	Erfurt_ME_core	Han	24.01	10.19	678.0	118.0	1237.0
+ErfEU_Han_vs_ItaMed	Italy_Medieval	Han	18.92	11.99	820.0	162.0	1478.0
+ErfEU_Han_vs_FrenchDG	French_DG	Han	26.36	8.9	612.0	123.0	1100.0

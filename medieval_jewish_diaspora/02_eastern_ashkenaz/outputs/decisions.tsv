@@ -1,0 +1,9 @@
+reference	mode	z	threshold	positive_all_variants	min_z	min_variant	min_weight	passed
+Mbuti	all	6.2067533	3	True	4.1967891	omit_I14904.AG_I14850.AG	0.4	True
+Mbuti	tv	3.2039085	2	True	1.8992452	omit_I14738.AG	0.4	True
+Karitiana	all	0.6672718	3	False	-1.0331126	omit_I14736.AG	0.2	False
+Karitiana	tv	-0.1564354	2	False	-1.7133308	swap_three_SG	0.2	False
+Papuan	all	2.1354784	3	True	1.3877813	omit_I14738.AG	0.4	False
+Papuan	tv	2.2716556	2	True	1.2927727	omit_I14738.AG	0.4	True
+Yoruba	all	6.6160937	0	True	4.5895709	omit_I14904.AG_I14850.AG	0.4	True
+Yoruba	tv	3.2984558	0	True	1.7858884	omit_I14738.AG	0.4	True

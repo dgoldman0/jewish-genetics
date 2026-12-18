@@ -270,8 +270,8 @@ def make_fig2():
     ax1.set_yticklabels(y_labels, fontsize=8.5)
     ax1.set_xlim(0, 124)
     ax1.set_xticks([0, 20, 40, 60, 80, 100])
-    ax1.set_xlabel("ADMIXTOOLS 8.0.2 qpAdm Ancestry Proportion (%)")
-    ax1.set_title("A. Official qpAdm Ancestry Proportions (Pool vs. Split)", pad=10)
+    ax1.set_xlabel("Estimated source weight (%)")
+    ax1.set_title("A. qpAdm source weights by group", pad=10)
 
     leg_handles = [
         mpatches.Patch(color=c_lev, label="Levantine (Lebanon_Roman)"),
@@ -279,7 +279,7 @@ def make_fig2():
         mpatches.Patch(color=c_ita, label="Italian (Italy_Medieval)"),
         mpatches.Patch(color=c_gua, label="North African (Guanche)"),
         mpatches.Patch(color=c_sla, label="Slavic (Poland_EarlySlav)"),
-        mpatches.Patch(color=c_han, label="East Asian (Han)"),
+        mpatches.Patch(color=c_han, label="Han reference"),
         mpatches.Patch(facecolor="#dddddd", edgecolor="#222222", hatch="///", label="Pooled cohort"),
     ]
     ax1.legend(handles=leg_handles, loc="upper center", bbox_to_anchor=(0.48, -0.13), ncol=3, frameon=False, fontsize=7.9)

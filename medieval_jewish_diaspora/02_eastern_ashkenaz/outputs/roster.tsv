@@ -1,0 +1,116 @@
+genetic_id	group	row_index	person	sex	dated	aadr_date	assay	assessment	warnings	damage	mt_match	angsd_x	hapcon_x	source_sex	source_mt_contamination	restricted_poland	source	sites
+B_Han-3.DG	Han	21514	HGDP00775	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	PrüferPääboNature2013	1113638
+B_Karitiana-3.DG	Karitiana	21516	HGDP01015	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	PrüferPääboNature2013	1114004
+B_Mbuti-4.DG	Mbuti	21518	HGDP00982	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	PrüferPääboNature2013	1106601
+B_Yoruba-3.DG	Yoruba	21522	HGDP00936	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	PrüferPääboNature2013	1113840
+HGDP00456.DG	Mbuti	21983	HGDP00456	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	Byrska-BishopZodyCell2022	1078418
+HGDP00462.DG	Mbuti	21989	HGDP00462	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	Byrska-BishopZodyCell2022	1093462
+HGDP00463.DG	Mbuti	21990	HGDP00463	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	Byrska-BishopZodyCell2022	1092660
+HGDP00467.DG	Mbuti	21993	HGDP00467	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	Byrska-BishopZodyCell2022	1092345
+HGDP00478.DG	Mbuti	22002	HGDP00478	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	Byrska-BishopZodyCell2022	1093351
+HGDP00774.DG	Han	22240	HGDP00774	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	Byrska-BishopZodyCell2022	1094986
+HGDP00781.DG	Han	22247	HGDP00781	F	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	n/a (female)	n/a (female)	NA	NA	NA	Byrska-BishopZodyCell2022	1094568
+HGDP00815.DG	Han	22276	HGDP00815	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	Byrska-BishopZodyCell2022	1094439
+HGDP00819.DG	Han	22279	HGDP00819	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	Byrska-BishopZodyCell2022	1095007
+HGDP00822.DG	Han	22282	HGDP00822	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	Byrska-BishopZodyCell2022	1096646
+HGDP00930.DG	Yoruba	22359	HGDP00930	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	Byrska-BishopZodyCell2022	1093882
+HGDP00933.DG	Yoruba	22362	HGDP00933	F	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	n/a (female)	n/a (female)	NA	NA	NA	Byrska-BishopZodyCell2022	1093085
+HGDP00934.DG	Yoruba	22363	HGDP00934	F	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	n/a (female)	n/a (female)	NA	NA	NA	Byrska-BishopZodyCell2022	1093231
+HGDP00935.DG	Yoruba	22364	HGDP00935	F	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	n/a (female)	n/a (female)	NA	NA	NA	Byrska-BishopZodyCell2022	1093379
+HGDP00937.DG	Yoruba	22366	HGDP00937	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	Byrska-BishopZodyCell2022	1092421
+HGDP00939.DG	Yoruba	22368	HGDP00939	F	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	n/a (female)	n/a (female)	NA	NA	NA	Byrska-BishopZodyCell2022	1092129
+HGDP00940.DG	Yoruba	22369	HGDP00940	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	Byrska-BishopZodyCell2022	1091728
+HGDP00941.DG	Yoruba	22370	HGDP00941	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	Byrska-BishopZodyCell2022	1092310
+HGDP00944.DG	Yoruba	22373	HGDP00944	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	Byrska-BishopZodyCell2022	1092204
+HGDP00984.DG	Mbuti	22408	HGDP00984	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	Byrska-BishopZodyCell2022	1093215
+HGDP00995.DG	Karitiana	22416	HGDP00995	F	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	n/a (female)	n/a (female)	NA	NA	NA	Byrska-BishopZodyCell2022	1095882
+HGDP00998.DG	Karitiana	22417	HGDP00998	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	Byrska-BishopZodyCell2022	1079492
+HGDP00999.DG	Karitiana	22418	HGDP00999	F	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	n/a (female)	n/a (female)	NA	NA	NA	Byrska-BishopZodyCell2022	1093645
+HGDP01001.DG	Karitiana	22419	HGDP01001	F	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	n/a (female)	n/a (female)	NA	NA	NA	Byrska-BishopZodyCell2022	1092822
+HGDP01009.DG	Karitiana	22420	HGDP01009	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	BergströmTyler-SmithScience2020	1093915
+HGDP01010.DG	Karitiana	22421	HGDP01010	U	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	Byrska-BishopZodyCell2022	1095120
+HGDP01013.DG	Karitiana	22423	HGDP01013	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	Byrska-BishopZodyCell2022	1094236
+HGDP01014.DG	Karitiana	22424	HGDP01014	U	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	Byrska-BishopZodyCell2022	1094699
+HGDP01019.DG	Karitiana	22427	HGDP01019	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	Byrska-BishopZodyCell2022	1094941
+HGDP01081.DG	Mbuti	22471	HGDP01081	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	Byrska-BishopZodyCell2022	1092828
+HGDP01288.DG	Han	22605	HGDP01288	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	Byrska-BishopZodyCell2022	1094542
+HGDP01291.DG	Han	22608	HGDP01291	F	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	n/a (female)	n/a (female)	NA	NA	NA	Byrska-BishopZodyCell2022	1094960
+HGDP01294.DG	Han	22611	HGDP01294	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	Byrska-BishopZodyCell2022	1095010
+HGDP01295.DG	Han	22612	HGDP01295	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	Byrska-BishopZodyCell2022	1094437
+I13861.AG	Ashkenaz_ErfME	8571	I13861	F	1250-1400 CE	1250-1400 CE	1240k	Pass	..	0.058	[0.990,0.999]	n/a (female)	n/a (female)	NA	NA	NA	WaldmanReichCell2022	290228
+I13862.AG	Knaan_ErfEU	8572	I13862	M	1250-1400 CE	1250-1400 CE	1240k	Pass	damage.ds.half=0.029	0.029	[0.971,0.987]	[0.001,0.005]	[0,0.002]	NA	NA	NA	WaldmanReichCell2022	765976
+I13863.AG.TW	Ashkenaz_ErfME	14844	I13863	F	1250-1400 CE	1250-1400 CE	1240k,Twist1.4M	Pass	damage.ds.half=0.025	0.025	[0.979,0.994]	n/a (female)	n/a (female)	NA	NA	NA	AkbariReichNature2026	540278
+I13864.AG	Ashkenaz_ErfME	8574	I13864	M	1250-1400 CE	1250-1400 CE	1240k	Pass	..	0.037	[0.986,0.998]	[0,0]	[0,0.002]	NA	NA	NA	WaldmanReichCell2022	619591
+I13865.AG	Ashkenaz_ErfME	8575	I13865	M	1250-1400 CE	1250-1400 CE	1240k	Pass	damage.ds.half=0.027	0.027	[0.996,1.000]	[0,0.009]	[0,0.004]	NA	NA	NA	WaldmanReichCell2022	497723
+I13866.AG	Knaan_ErfEU	8576	I13866	M	1250-1400 CE	1250-1400 CE	1240k	Pass	..	0.032	[0.989,0.999]	[0,0.003]	[0,0.003]	NA	NA	NA	WaldmanReichCell2022	585397
+I13867.AG	Ashkenaz_ErfME	8577	I13867	F	1250-1400 CE	1250-1400 CE	1240k	Pass	..	0.049	[0.984,0.996]	n/a (female)	n/a (female)	NA	NA	NA	WaldmanReichCell2022	716953
+I13868.AG	Knaan_ErfEU	8578	I13868	M	1250-1400 CE	1250-1400 CE	1240k	Pass	..	0.035	[0.991,1.000]	[0,0.008]	[0.001,0.005]	NA	NA	NA	WaldmanReichCell2022	555044
+I13869.AG	Knaan_ErfEU	8579	I13869	F	1276-1377 calCE	1276-1377 calCE	1240k	Pass	..	0.061	[0.986,0.998]	n/a (female)	n/a (female)	NA	NA	NA	WaldmanReichCell2022	538308
+I13870.AG	Ashkenaz_ErfME	8580	I13870	M	1250-1400 CE	1250-1400 CE	1240k	Pass	..	0.07	[0.974,0.990]	[0,0]	[0,0.003]	NA	NA	NA	WaldmanReichCell2022	327176
+I14736.AG	Ashkenaz_ErfME	8803	I14736	F	1250-1400 CE	1250-1400 CE	1240k	Pass	damage.ss.USER=0.045	0.045	[0.971,0.989]	n/a (female)	n/a (female)	NA	NA	NA	WaldmanReichCell2022	602152
+I14737.AG	Ashkenaz_ErfME	8804	I14737	F	1296-1394 calCE	1296-1394 calCE	1240k	Pass	damage.ss.USER=0.044	0.044	[0.996,1.000]	n/a (female)	n/a (female)	NA	NA	NA	WaldmanReichCell2022	334512
+I14738.AG	Knaan_ErfEU	8805	I14738	F	1250-1400 CE	1250-1400 CE	1240k	Pass	damage.ss.USER=0.034	0.034	[0.995,1.000]	n/a (female)	n/a (female)	NA	NA	NA	WaldmanReichCell2022	739540
+I14738.SG	paired_SG	17475	I14738	F	1250-1400 CE	1250-1400 CE	Shotgun	Pass	..	..	..	n/a (female)	n/a (female)	NA	NA	NA	AkbariReichNature2026	1108937
+I14739.AG	Ashkenaz_ErfME	8806	I14739	F	1250-1400 CE	1250-1400 CE	1240k	Pass	damage.ss.USER=0.043	0.043	[0.990,0.999]	n/a (female)	n/a (female)	NA	NA	NA	WaldmanReichCell2022	282900
+I14740.AG	Knaan_ErfEU	8807	I14740	F	1304-1398 calCE	1304-1398 calCE	1240k	Pass	damage.ss.USER=0.036	0.036	[0.982,0.996]	n/a (female)	n/a (female)	NA	NA	NA	WaldmanReichCell2022	749098
+I14740.SG	paired_SG	17476	I14740	F	1304-1398 calCE	1304-1398 calCE	Shotgun	Pass	..	..	..	n/a (female)	n/a (female)	NA	NA	NA	AkbariReichNature2026	1075764
+I14741.AG.TW	Ashkenaz_ErfME	14946	I14741	F	1285-1389 calCE	1285-1389 calCE	1240k,Twist1.4M	Pass	..	0.064	[0.973,0.989]	n/a (female)	n/a (female)	NA	NA	NA	AkbariReichNature2026	574755
+I14847.AG	Knaan_ErfEU	8873	I14847	M	1250-1400 CE	1250-1400 CE	1240k	Pass	damage.ss.USER=0.029	0.029	[0.966,0.986]	[0.003,0.007]	[0.004,0.008]	NA	NA	NA	WaldmanReichCell2022	763343
+I14847.SG	paired_SG	17482	I14847	M	1250-1400 CE	1250-1400 CE	Shotgun	Pass	..	..	..	..	[0.004,0.006]	NA	NA	NA	AkbariReichNature2026	1109398
+I14850.AG	Knaan_ErfEU	8876	I14850	F	1297-1395 calCE	1297-1395 calCE	1240k	Pass	damage.ss.USER=0.032	0.032	[0.970,0.987]	n/a (female)	n/a (female)	NA	NA	NA	WaldmanReichCell2022	487376
+I14851.AG	Ashkenaz_ErfME	8877	I14851	F	1301-1397 calCE	1301-1397 calCE	1240k	Pass	damage.ss.USER=0.032	0.032	[0.989,0.998]	n/a (female)	n/a (female)	NA	NA	NA	WaldmanReichCell2022	370467
+I14853.AG	Knaan_ErfEU	8879	I14853	M	1288-1389 calCE	1288-1389 calCE	1240k	Pass	damage.ss.USER=0.05	0.05	[0.980,0.993]	[0,0.005]	[0,0.001]	NA	NA	NA	WaldmanReichCell2022	450506
+I14897.AG.TW	Knaan_ErfEU	14891	I14897	F	1295-1394 calCE	1295-1394 calCE	1240k,Twist1.4M	Pass	..	0.04	[0.987,0.997]	n/a (female)	n/a (female)	NA	NA	NA	AkbariReichNature2026	513650
+I14903.AG	Ashkenaz_ErfME	8907	I14903	F	1250-1400 CE	1250-1400 CE	1240k	Pass	..	0.045	[0.986,0.997]	n/a (female)	n/a (female)	NA	NA	NA	WaldmanReichCell2022	538045
+I14904.AG	Knaan_ErfEU	8908	I14904	M	1296-1390 calCE	1296-1390 calCE	1240k	Pass	..	0.03	[0.994,1.000]	[0,0.002]	[0,0.002]	NA	NA	NA	WaldmanReichCell2022	640756
+PCA0167.SG	Poland_EarlySlav_SG	15778	PCA0167	M	1000AD-1200AD	1000-1200 CE	Shotgun	Pass	..	0.243	..	[0.008,0.04]	..	male	0.01	True	StolarekFiglerowiczGenomeBiol	366806
+PCA0169.SG	Poland_EarlySlav_SG	15779	PCA0169	M	1000AD-1200AD	1000-1200 CE	Shotgun	Pass	..	0.174	..	[0,0.006]	..	male	0.01	True	StolarekFiglerowiczGenomeBiol	130804
+PCA0181.SG	Poland_EarlySlav_SG	15780	PCA0181	M	1000AD-1200AD	1000-1200 CE	Shotgun	Pass	..	0.244	..	[0,0.06]	..	-	0.01	False	StolarekFiglerowiczGenomeBiol	184161
+PCA0182.SG	Poland_EarlySlav_SG	15781	PCA0182	U	1000AD-1200AD	1000-1200 CE	Shotgun	Pass	..	0.129	..	n/a (unknown sex)	n/a (unknown sex)	spurious	0.09	False	StolarekFiglerowiczGenomeBiol	109418
+PCA0185.SG	Poland_EarlySlav_SG	15782	PCA0185	U	1000AD-1200AD	1000-1200 CE	Shotgun	Pass	..	0.25	..	n/a (unknown sex)	n/a (unknown sex)	spurious	0.01	False	StolarekFiglerowiczGenomeBiol	114153
+PCA0187.SG	Poland_EarlySlav_SG	15784	PCA0187	M	1000AD-1200AD	1000-1200 CE	Shotgun	Pass	..	0.136	..	[0.002,0.018]	..	male	0.14	False	StolarekFiglerowiczGenomeBiol	151959
+PCA0189.SG	Poland_EarlySlav_SG	15785	PCA0189	M	1000AD-1200AD	1000-1200 CE	Shotgun	Pass	..	0.086	..	[0,0.004]	..	male	0.0	True	StolarekFiglerowiczGenomeBiol	111204
+PCA0191.SG	Poland_EarlySlav_SG	15786	PCA0191	M	1000AD-1200AD	1000-1200 CE	Shotgun	Pass	..	0.185	..	[0,0.012]	..	male	0.34	False	StolarekFiglerowiczGenomeBiol	125817
+PCA0192.SG	Poland_EarlySlav_SG	15787	PCA0192	F	1000AD-1200AD	1000-1200 CE	Shotgun	Pass	..	0.083	..	n/a (female)	n/a (female)	female	0.01	True	StolarekFiglerowiczGenomeBiol	156027
+PCA0193.SG	Poland_EarlySlav_SG	15788	PCA0193	M	1000AD-1200AD	1000-1200 CE	Shotgun	Pass	..	0.137	..	[0,0.011]	..	male	0.18	False	StolarekFiglerowiczGenomeBiol	141101
+PCA0194.SG	Poland_EarlySlav_SG	15789	PCA0194	F	1000AD-1200AD	1000-1200 CE	Shotgun	Pass	..	0.155	..	n/a (female)	n/a (female)	female	0.01	True	StolarekFiglerowiczGenomeBiol	461078
+PCA0197.SG	Poland_EarlySlav_SG	15790	PCA0197	M	1000AD-1200AD	1000-1200 CE	Shotgun	Pass	..	0.128	..	[0,0.008]	..	male	0.01	True	StolarekFiglerowiczGenomeBiol	161417
+PCA0198.SG	Poland_EarlySlav_SG	15791	PCA0198	M	1117-1225 AD (72.2%)	1117-1225 calCE	Shotgun	Pass	..	0.074	..	[0.003,0.032]	..	male	0.01	True	StolarekFiglerowiczGenomeBiol	202730
+PCA0199.SG	Poland_EarlySlav_SG	15792	PCA0199	U	1000AD-1200AD	1000-1200 CE	Shotgun	Pass	..	0.12	..	n/a (unknown sex)	n/a (unknown sex)	spurious	0.01	False	StolarekFiglerowiczGenomeBiol	147204
+PCA0200.SG	Poland_EarlySlav_SG	15793	PCA0200	M	1000AD-1200AD	1000-1200 CE	Shotgun	Pass	..	0.213	..	[0,0.01]	..	male	0.02	True	StolarekFiglerowiczGenomeBiol	95570
+PCA0201.SG	Poland_EarlySlav_SG	15794	PCA0201	U	1000AD-1200AD	1000-1200 CE	Shotgun	Pass	..	0.051	..	n/a (unknown sex)	n/a (unknown sex)	spurious	NA	False	StolarekFiglerowiczGenomeBiol	121413
+PCA0203.SG	Poland_EarlySlav_SG	15796	PCA0203	M	1000AD-1200AD	1000-1200 CE	Shotgun	Pass	..	0.149	..	[0,0]	..	male	0.01	True	StolarekFiglerowiczGenomeBiol	135835
+PCA0205.SG	Poland_EarlySlav_SG	15797	PCA0205	M	1000AD-1200AD	1000-1200 CE	Shotgun	Pass	..	0.096	..	[0,0.002]	..	male	NA	False	StolarekFiglerowiczGenomeBiol	112374
+PCA0206.SG	Poland_EarlySlav_SG	15798	PCA0206	U	1000AD-1200AD	1000-1200 CE	Shotgun	Pass	..	0.129	..	n/a (unknown sex)	n/a (unknown sex)	spurious	0.13	False	StolarekFiglerowiczGenomeBiol	128148
+PCA0211.SG	Poland_EarlySlav_SG	15800	PCA0211	M	1000AD-1200AD	1000-1200 CE	Shotgun	Pass	..	0.122	..	[0,0.014]	..	male	0.02	True	StolarekFiglerowiczGenomeBiol	127288
+PCA0376.SG	Poland_EarlySlav_SG	15868	PCA0376	M	1000AD-1200AD	1000-1200 CE	Shotgun	Pass	..	0.107	..	[0,0.004]	..	male	0.0	True	StolarekFiglerowiczGenomeBiol	120773
+PCA0383.SG	Poland_EarlySlav_SG	15875	PCA0383	M	1000AD-1200AD	1000-1200 CE	Shotgun	Pass	..	0.132	..	..	..	male	0.01	True	StolarekFiglerowiczGenomeBiol	95582
+PCA0391.SG	Poland_EarlySlav_SG	15883	PCA0391	M	1000AD-1200AD	1000-1200 CE	Shotgun	Pass	..	0.178	..	[0,0.08]	..	male	0.01	True	StolarekFiglerowiczGenomeBiol	134180
+PCA0399.SG	Poland_EarlySlav_SG	15890	PCA0399	M	1000AD-1200AD	1000-1200 CE	Shotgun	Pass	..	0.222	..	[0,0.043]	..	male	0.01	True	StolarekFiglerowiczGenomeBiol	213335
+PCA0405.SG	Poland_EarlySlav_SG	15894	PCA0405	F	1222-1287 AD (95.4%)	1222-1287 calCE	Shotgun	Pass	..	0.13	..	n/a (female)	n/a (female)	female	0.01	True	StolarekFiglerowiczGenomeBiol	86081
+PCA0408.SG	Poland_EarlySlav_SG	15897	PCA0408	F	1000AD-1200AD	1000-1200 CE	Shotgun	Pass	..	0.175	..	n/a (female)	n/a (female)	female	0.01	True	StolarekFiglerowiczGenomeBiol	101552
+PCA0410.SG	Poland_EarlySlav_SG	15898	PCA0410	F	1000AD-1200AD	1000-1200 CE	Shotgun	Pass	..	0.196	..	n/a (female)	n/a (female)	female	0.6	False	StolarekFiglerowiczGenomeBiol	95741
+PCA0411.SG	Poland_EarlySlav_SG	15899	PCA0411	F	1000AD-1200AD	1000-1200 CE	Shotgun	Pass	..	0.089	..	n/a (female)	n/a (female)	female	0.01	True	StolarekFiglerowiczGenomeBiol	125515
+PCA0425.SG	Poland_EarlySlav_SG	15911	PCA0425	U	1000AD-1200AD	1000-1200 CE	Shotgun	Pass	..	0.191	..	n/a (unknown sex)	n/a (unknown sex)	NA	0.53	False	StolarekFiglerowiczGenomeBiol	86835
+PCA0426.SG	Poland_EarlySlav_SG	15912	PCA0426	U	1028-1184 AD (95.4%)	1000-1200 BCE	Shotgun	Pass	..	0.142	..	n/a (unknown sex)	n/a (unknown sex)	spurious	NA	False	StolarekFiglerowiczGenomeBiol	124520
+S_Han-1.DG	Han	21604	HGDP00783	F	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	n/a (female)	n/a (female)	NA	NA	NA	MallickReichNature2016	1114744
+S_Han-2.DG	Han	21605	HGDP00785	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	MallickReichNature2016	1112401
+S_Karitiana-1.DG	Karitiana	21639	HGDP01012	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	MallickReichNature2016	1113880
+S_Karitiana-2.DG	Karitiana	21640	HGDP01018	F	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	n/a (female)	n/a (female)	NA	NA	NA	MallickReichNature2016	1113011
+S_Mbuti-1.DG	Mbuti	21678	HGDP00474	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	MallickReichNature2016	1109258
+S_Mbuti-2.DG	Mbuti	21679	HGDP00476	F	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	n/a (female)	n/a (female)	NA	NA	NA	MallickReichNature2016	1113758
+S_Mbuti-3.DG	Mbuti	21680	HGDP00449	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	MallickReichNature2016	1112050
+S_Papuan-10.DG	Papuan	21708	HGDP00553	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	MallickReichNature2016	1114342
+S_Papuan-11.DG	Papuan	21709	HGDP00555	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	MallickReichNature2016	1113372
+S_Papuan-13.DG	Papuan	21711	HGDP00552	F	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	n/a (female)	n/a (female)	NA	NA	NA	MallickReichNature2016	1113490
+S_Papuan-14.DG	Papuan	21712	HGDP00554	F	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	n/a (female)	n/a (female)	NA	NA	NA	MallickReichNature2016	1114210
+S_Papuan-2.DG	Papuan	21714	HGDP00540	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	MallickReichNature2016	1113634
+S_Papuan-3.DG	Papuan	21715	HGDP00541	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	MallickReichNature2016	1113669
+S_Papuan-4.DG	Papuan	21716	HGDP00543	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	MallickReichNature2016	1113883
+S_Papuan-5.DG	Papuan	21717	HGDP00545	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	MallickReichNature2016	1115008
+S_Papuan-6.DG	Papuan	21718	HGDP00547	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	MallickReichNature2016	1114011
+S_Papuan-7.DG	Papuan	21719	HGDP00548	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	MallickReichNature2016	1114988
+S_Papuan-8.DG	Papuan	21720	HGDP00549	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	MallickReichNature2016	1114119
+S_Papuan-9.DG	Papuan	21721	HGDP00542	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	MallickReichNature2016	1114436
+S_Yoruba-1.DG	Yoruba	21786	HGDP00928	F	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	n/a (female)	n/a (female)	NA	NA	NA	MallickReichNature2016	1114449
+S_Yoruba-2.DG	Yoruba	21787	HGDP00932	M	present	present	Shotgun.diploid	PROVISIONAL_PASS	..	..	..	..	..	NA	NA	NA	MallickReichNature2016	1113928
