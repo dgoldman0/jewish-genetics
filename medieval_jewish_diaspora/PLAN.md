@@ -33,3 +33,9 @@ First reconcile the two secondary Y-chromosome tables with the original read evi
 ## Records and resources
 
 Use existing compact public inputs only. Keep the analysis single-threaded and below 2 GB of working memory. Record accessions, hashes, sample exclusions and reproducible checks with each study. Commit results separately with tables, a figure and a standalone verifier. Any larger reconstruction of the published panels or new sequencing analysis requires a separate resource assessment.
+
+### Erfurt metadata review before the new allele-frequency tests
+
+The AADR entry for Santok burial 164 (PCA0426) gives 850 years before present alongside a conflicting BCE label. The [original study](https://doi.org/10.1186/s13059-023-03013-9), supplementary Table S1, reports 1028–1184 CE by radiocarbon dating. Retain the 30-person Polish panel. This date check required the public supplementary spreadsheet. Its assessments of mitochondrial contamination and genetic sex vary among the 30 individuals. Add a sensitivity analysis restricted to records with a reported mitochondrial contamination estimate of at most 5% and a male or female genetic sex call. These criteria measure the effect of restricting the panel. They do not diagnose autosomal contamination.
+
+Use f₄(Erfurt-EU, Erfurt-ME, Poland, Mbuti) as a positive control for relative Polish affinity. Require a common site set across all omissions and replacements, including the substitution of shotgun data for capture data from I14738, I14740 and I14847. Compare the two assays directly on paired calls as a separate diagnostic. Use chromosome-specific 5 cM blocks and the earlier study’s jackknife weighted by the number of sites in each block. Preserve the original decision thresholds. The additional Polish sensitivity must also preserve direction.
