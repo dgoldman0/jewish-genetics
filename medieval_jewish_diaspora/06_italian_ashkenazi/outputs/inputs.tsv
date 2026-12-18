@@ -1,0 +1,26 @@
+source	accession	size_bytes	sha256
+04_sepharad_segments/outputs/people.tsv	Behar et al. 2013 khazar3, Estonian Biocentre	19221	e06aff7ed5986fa57216a8fbfca5f5d2493ab0470e5eef96dbedf7613c139a6c
+04_sepharad_segments/outputs/alignment.tsv	Behar et al. 2013 khazar3, Estonian Biocentre	496	276f21a10e16df7e864bb29c29dd092b7f42165021508c76501c9823525f2e17
+04_sepharad_segments/outputs/search_inputs.tsv	Behar et al. 2013 khazar3, Estonian Biocentre	4194	b27892b0d60daa35f1dca2e8d1813ab7ba8c7188be26e63e35970093f73d0734
+04_sepharad_segments/scan.cpp	Behar et al. 2013 khazar3, Estonian Biocentre	4468	def4790688c5d3d219cdd1a17ba4fc1085e19f74e881d6f6e06784399ccecf48
+khazar3_1-22_maf0.01mind0.035geno0.005.bed	Behar et al. (2013) Estonian Biocentre khazar3 modern Jewish & West Eurasian panel (.bed)	120278715	25cd5e2f24d297565b22a26a84dabdfa4863688564885f925133e4cfd74ab6e0
+khazar3_1-22_maf0.01mind0.035geno0.005.bim	Behar et al. (2013) Estonian Biocentre khazar3 modern Jewish & West Eurasian panel (.bim)	7522220	14db779480560d75806d38fea3be0bdae9d2f8be4bc4ba8fec3b7a6b9e23fe27
+khazar3_1-22_maf0.01mind0.035geno0.005.fam	Behar et al. (2013) Estonian Biocentre khazar3 modern Jewish & West Eurasian panel (.fam)	51650	6843a2933eab2bda057c8df642df31c3668eb6c7be2d7cbcfbbb4953654c9c26
+khazar3_public_samples.tsv	Behar et al. (2013) public population assignments (khazar3)	157790	19430902015b9ffc741cab13e58f5c1dff7661b0390c515f7953aaa16f22bb5b
+04_sepharad_segments/work/discovery.npz	Behar et al. 2013 khazar3, Estonian Biocentre with GRCh37 grid from the archived Tàrrega search	49724338	e83cc40578bb9ad032b641c9e7ca02cdd263b7efa23f70ecde640827216d2893
+04_sepharad_segments/work/observed.npz	Behar et al. 2013 khazar3, Estonian Biocentre with GRCh37 grid from the archived Tàrrega search	33775935	1f9f2fe8817360707903dabf2404567552fcaecb41862ecbe2e10b9e22a3fc60
+03_eastern_affinity/outputs/aadr.tsv	1000 Genomes Project, GRCh37, 20130502, 10.1038/nature15393	136154	98323d2a5950c3d396873c91566f5db6241e526fcd24e761764962465a62bf53
+ALL.chr22.biallelic_snps.bcf	1000 Genomes Project, GRCh37, 20130502, 10.1038/nature15393	125404339	23f83a9b69f292a670dc1241b71a69b02281a8c8f877cd6822fd6b817909fafc
+ALL.chr22.biallelic_snps.bcf.csi	1000 Genomes Project, GRCh37, 20130502, 10.1038/nature15393	24651	048de8f419d3dbddc82433f39f1d61aeffa469833f2b8bc0b3716f94b13139af
+ch22.h5	PRJEB107193, PRJEB53475, PRJEB106907, archived GLIMPSE2 calls	1766043	c0747aa548f5b3c19aee6ddf4c28c0e6585810bc0c80c236205f8a213aa9439f
+ALL.chr12.biallelic_snps.bcf	1000 Genomes Project, GRCh37, 20130502, 10.1038/nature15393	432163733	44166b00f334ff8e5c75c81660e0ec3147265e2d0e5dbb92e2f3ce864cef642a
+ALL.chr12.biallelic_snps.bcf.csi	1000 Genomes Project, GRCh37, 20130502, 10.1038/nature15393	91828	59988d7e4f35103a634c7f817d14ad24483a8bdd1372a404fcdc6aa2be2459ba
+ch12.h5	PRJEB107193, PRJEB53475, PRJEB106907, archived GLIMPSE2 calls	5525110	99a98c61412d22779b2d9e42d44bc4ccc8b2a809dd8b87561f65a07587c28b1b
+ALL.chr6.biallelic_snps.bcf	1000 Genomes Project, GRCh37, 20130502, 10.1038/nature15393	585948924	a92d805f0d928a0f5c4a73a01374394319f2a9f01aa3db685a4d208393eeb079
+ALL.chr6.biallelic_snps.bcf.csi	1000 Genomes Project, GRCh37, 20130502, 10.1038/nature15393	118120	a57243238f6eb12edf676ff8da407ca1f827090e08c521e8ba4fb8431db9096b
+ch6.h5	PRJEB107193, PRJEB53475, PRJEB106907, archived GLIMPSE2 calls	7389144	86e7930933c12e538d2bb95daf67ac7c36ce47e40294cbeaf9a52404aab67ba6
+ALL.chr1.biallelic_snps.bcf	1000 Genomes Project, GRCh37, 20130502, 10.1038/nature15393	708977902	d72596b74df6789f2d30a3879ccb566ffe072c76caffb1ebb836f85925acde5a
+ALL.chr1.biallelic_snps.bcf.csi	1000 Genomes Project, GRCh37, 20130502, 10.1038/nature15393	158194	499f3f9e17390a46e5b7d429f58d7b65f0941c50c52a32b4ab992edb7283cf7c
+ch1.h5	PRJEB107193, PRJEB53475, PRJEB106907, archived GLIMPSE2 calls	9089071	f6d090bf306db18f1f4814351725371824c27e42486c1e52aef1244afee1bb2a
+04_sepharad_segments/outputs/erfurt.tsv	Behar et al. 2013 khazar3, Estonian Biocentre, PRJEB107193, PRJEB53475, PRJEB106907	23119	d34b4b3fb968371f6391d550310a1005a8ccdd7785af6564402e3086c1136f00
+04_sepharad_segments/outputs/replay.tsv	Behar et al. 2013 khazar3, Estonian Biocentre, PRJEB107193, PRJEB53475, PRJEB106907	3942	88f7243261bf24630d3b3a9dd0558e27ab47704eff13ec841fbc07053f86702b

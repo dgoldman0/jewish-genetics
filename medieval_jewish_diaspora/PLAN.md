@@ -2,13 +2,11 @@
 
 Seven people buried at Tàrrega in July 1348 allow a comparison within one community. Did the differences among them persist in the DNA shared with Jews living in different parts of the Mediterranean? At Erfurt the distinction between two groups raises a separate question. How much of their difference can we account for with ancestry related to medieval eastern Europeans?
 
-## Research queue
+## Results of the two follow-up inquiries
 
 The [Eastern Eurasian inquiry](05_eastern_routes/README.md) is complete for the available samples. Medieval Poland and Shekshovo together can account for the eastern affinity at Erfurt. A separate contribution remains possible.
 
-**Next, test for later contact between Italian and Ashkenazi Jews.** Could older common ancestry alone account for the sharing suggested by the [Tàrrega and Erfurt comparison](04_sepharad_segments/README.md)? Compare the lengths of DNA segments shared by descent between living Italian and Ashkenazi Jews with the corresponding distributions for Moroccan and Turkish Jews paired with the same Ashkenazi sample.
-
-The Italian–Ashkenazi comparison is queued. Before scoring, register the detection limits and how to test for an excess of long segments. The preliminary comparison using existing public genotypes has an estimated cost of 2–5 minutes of GEEKOM time. Estimate simulation costs separately. Model both histories with the Ashkenazi founder bottleneck and check whether the available samples can distinguish them before interpreting an excess or its absence.
+The [Italian–Ashkenazi comparison](06_italian_ashkenazi/README.md) is complete. The Italian Jewish sample shared more DNA per pair with living Ashkenazim than either the Moroccan or the Turkish Jewish sample. This difference persists outside previously reported medieval matches. The lengths of the segments leave older common ancestry and later contact difficult to distinguish. The [registered design](06_italian_ashkenazi/DESIGN.md) and [absolute count check](06_italian_ashkenazi/COUNTS.md) separate the two questions.
 
 ## Evidence at registration
 

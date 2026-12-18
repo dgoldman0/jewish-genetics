@@ -1,0 +1,11 @@
+source	accession	size_bytes	sha256
+04_sepharad_segments/outputs/people.tsv	Behar et al. 2013 khazar3, Estonian Biocentre	19221	e06aff7ed5986fa57216a8fbfca5f5d2493ab0470e5eef96dbedf7613c139a6c
+04_sepharad_segments/outputs/alignment.tsv	Behar et al. 2013 khazar3, Estonian Biocentre	496	276f21a10e16df7e864bb29c29dd092b7f42165021508c76501c9823525f2e17
+04_sepharad_segments/outputs/search_inputs.tsv	Behar et al. 2013 khazar3, Estonian Biocentre	4194	b27892b0d60daa35f1dca2e8d1813ab7ba8c7188be26e63e35970093f73d0734
+04_sepharad_segments/scan.cpp	Behar et al. 2013 khazar3, Estonian Biocentre	4468	def4790688c5d3d219cdd1a17ba4fc1085e19f74e881d6f6e06784399ccecf48
+khazar3_1-22_maf0.01mind0.035geno0.005.bed	Behar et al. (2013) Estonian Biocentre khazar3 modern Jewish & West Eurasian panel (.bed)	120278715	25cd5e2f24d297565b22a26a84dabdfa4863688564885f925133e4cfd74ab6e0
+khazar3_1-22_maf0.01mind0.035geno0.005.bim	Behar et al. (2013) Estonian Biocentre khazar3 modern Jewish & West Eurasian panel (.bim)	7522220	14db779480560d75806d38fea3be0bdae9d2f8be4bc4ba8fec3b7a6b9e23fe27
+khazar3_1-22_maf0.01mind0.035geno0.005.fam	Behar et al. (2013) Estonian Biocentre khazar3 modern Jewish & West Eurasian panel (.fam)	51650	6843a2933eab2bda057c8df642df31c3668eb6c7be2d7cbcfbbb4953654c9c26
+khazar3_public_samples.tsv	Behar et al. (2013) public population assignments (khazar3)	157790	19430902015b9ffc741cab13e58f5c1dff7661b0390c515f7953aaa16f22bb5b
+04_sepharad_segments/work/discovery.npz	Behar et al. 2013 khazar3, Estonian Biocentre with GRCh37 grid from the archived Tàrrega search	49724338	e83cc40578bb9ad032b641c9e7ca02cdd263b7efa23f70ecde640827216d2893
+04_sepharad_segments/work/observed.npz	Behar et al. 2013 khazar3, Estonian Biocentre with GRCh37 grid from the archived Tàrrega search	33775935	1f9f2fe8817360707903dabf2404567552fcaecb41862ecbe2e10b9e22a3fc60
