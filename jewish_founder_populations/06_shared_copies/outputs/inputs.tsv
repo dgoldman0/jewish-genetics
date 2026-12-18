@@ -1,0 +1,34 @@
+source	accession	size_bytes	sha256
+jewish_founder_populations/02_medieval_networks/outputs/observed.tsv	PRJEB107193, PRJEB53475, PRJEB106907, Behar et al. 2013, Estonian Biocentre khazar3	2649	132291ad9eb96fe8a0ed540bca7ee9bed7569e959a8c507eb58cbafd8741bd79
+jewish_founder_populations/02_medieval_networks/outputs/partners.tsv	PRJEB107193, PRJEB53475, PRJEB106907, Behar et al. 2013, Estonian Biocentre khazar3	340	0eaad8ca111d95f30dd5b9f4a8fe61af4cc5765c36f6682bbaf7d2bfa9a19aff
+jewish_founder_populations/06_shared_copies/work/beagle.27Feb25.75f.jar	Beagle 5.5, 27Feb25.75f, doi:10.1016/j.ajhg.2021.08.005	316844	7319f4af9638be05c18dcc1bfb8fb41a58a09293507ebf0d54617d0e40df5a70
+jewish_founder_populations/06_shared_copies/work/integrated_call_samples_v3.20130502.ALL.panel	1000 Genomes Project, 20130502, GRCh37	55156	b4023dc6ee2d62ee89c8d4d347db4d348e65518d66d346574cdae7a4bbd76858
+medieval_jewish_diaspora/01_sepharad_diaspora/outputs/burials.tsv	PRJEB107193, PRJEB53475, PRJEB106907	561	bcdaf279bcdcf9787414a7be7bd1f15f83a2955c9d84459ed7b725672da82327
+medieval_jewish_diaspora/03_eastern_affinity/outputs/aadr.tsv	AADR v66.p1 GRCh37, doi:10.7910/DVN/FFIDCW	136154	98323d2a5950c3d396873c91566f5db6241e526fcd24e761764962465a62bf53
+medieval_jewish_diaspora/03_eastern_affinity/outputs/inputs.tsv	AADR v66.p1 GRCh37, doi:10.7910/DVN/FFIDCW, PRJEB107193, PRJEB53475, PRJEB106907, Behar et al. 2013, Estonian Biocentre khazar3	2255	afcd5689022a0d0f699265e7f90137370e144d809587068a72c3059627ce1b1f
+medieval_jewish_diaspora/03_eastern_affinity/work/aadr.npy	AADR v66.p1 GRCh37, doi:10.7910/DVN/FFIDCW, PRJEB107193, PRJEB53475, PRJEB106907	654984744	74478c5b365b469e50e00728cb613a8f1abc09f6d8b38672778ee0c4573527bf
+medieval_jewish_diaspora/03_eastern_affinity/work/grid.npz	AADR v66.p1 GRCh37, doi:10.7910/DVN/FFIDCW, Behar et al. 2013, Estonian Biocentre khazar3	11548700	cafe0a3af229ebbe7f90d69c418da759721054f5d7f9baff7b4f0e88af52ac87
+medieval_jewish_diaspora/04_sepharad_segments/outputs/burials.tsv	PRJEB107193, PRJEB53475, PRJEB106907	759	df52c88bb856b3a7ad228c199926ed9333bc219dcca844bd7a639c36bb6c2912
+medieval_jewish_diaspora/04_sepharad_segments/outputs/people.tsv	Behar et al. 2013, Estonian Biocentre khazar3	19221	e06aff7ed5986fa57216a8fbfca5f5d2493ab0470e5eef96dbedf7613c139a6c
+medieval_jewish_diaspora/04_sepharad_segments/work/discovery.npz	Behar et al. 2013, Estonian Biocentre khazar3	49724338	e83cc40578bb9ad032b641c9e7ca02cdd263b7efa23f70ecde640827216d2893
+medieval_jewish_diaspora/04_sepharad_segments/work/observed.npz	Behar et al. 2013, Estonian Biocentre khazar3, PRJEB107193, PRJEB53475, PRJEB106907	33775935	1f9f2fe8817360707903dabf2404567552fcaecb41862ecbe2e10b9e22a3fc60
+medieval_jewish_diaspora/06_italian_ashkenazi/outputs/search_inputs.tsv	Behar et al. 2013, Estonian Biocentre khazar3	1857	28305327e0d3c5d91c103f10b98c91c030adef8d148aebc8b4a6615cf5468769
+medieval_tsarfat/02_diaspora_ibd_and_european_source/outputs/inputs.tsv	Behar et al. 2013, Estonian Biocentre khazar3, PRJEB107193, PRJEB53475, PRJEB106907	2645	d669a884f50a0c7ddfd8b47cf6afe416a5e6abc7c658d60de61488b3f21d2606
+medieval_tsarfat/02_diaspora_ibd_and_european_source/work/eig_mod2c/mod2c_all.snp	AADR v66.p1 GRCh37, doi:10.7910/DVN/FFIDCW	38531953	f871b5af69bce7b8037ea51ad9652fd909b9802a361fdc049fbfa3207e6766f3
+medieval_tsarfat/03_demographic_separation/outputs/map_inputs.tsv	AADR v66.p1 GRCh37, doi:10.7910/DVN/FFIDCW	559	b337cf7ed7175300dd89af9d5e295e9e2ec87ce3a3bd4ae173508aaceb6bbb9e
+shared_public/khazar3_1-22_maf0.01mind0.035geno0.005.bed	Behar et al. 2013, Estonian Biocentre khazar3	120278715	25cd5e2f24d297565b22a26a84dabdfa4863688564885f925133e4cfd74ab6e0
+shared_public/khazar3_1-22_maf0.01mind0.035geno0.005.bim	Behar et al. 2013, Estonian Biocentre khazar3	7522220	14db779480560d75806d38fea3be0bdae9d2f8be4bc4ba8fec3b7a6b9e23fe27
+shared_public/khazar3_1-22_maf0.01mind0.035geno0.005.fam	Behar et al. 2013, Estonian Biocentre khazar3	51650	6843a2933eab2bda057c8df642df31c3668eb6c7be2d7cbcfbbb4953654c9c26
+shared_public/refs/1000g_phase3_b37/ALL.chr15.biallelic_snps.bcf	1000 Genomes Project, 20130502, GRCh37	267412320	87891e9fff9b4106ef93fc3fdc469412db77f4b2d625b35eda1111380c91d064
+shared_public/refs/1000g_phase3_b37/ALL.chr15.biallelic_snps.bcf.csi	1000 Genomes Project, 20130502, GRCh37	57260	a24f4f25940d5933d292baa13a9fb3131fed13564c83627ace5737be42c46711
+shared_public/refs/1000g_phase3_b37/ALL.chr15.provenance	1000 Genomes Project, 20130502, GRCh37	108	f8e27c6869b5bc53834a0b500baf1e4679a59342b037afe3aa7ab23b9c243d22
+shared_public/refs/1000g_phase3_b37/ALL.chr5.biallelic_snps.bcf	1000 Genomes Project, 20130502, GRCh37	577829804	7840b4848fe20211fc3dc96b40b155a3643d1b5b319b549d8c9e177f2824dd45
+shared_public/refs/1000g_phase3_b37/ALL.chr5.biallelic_snps.bcf.csi	1000 Genomes Project, 20130502, GRCh37	124913	d10bbb791e9a83dd2346c654dc752eff9a122c9cc5813644a3e1448b72be9c2a
+shared_public/refs/1000g_phase3_b37/ALL.chr5.provenance	1000 Genomes Project, 20130502, GRCh37	108	6acf3199d4fceb6255d979f76b760c6369e2e21f09801fa9c6943ab81508c6c6
+shared_public/refs/1000g_phase3_b37/gmaps/chr15.b37.gmap.gz	1000 Genomes Project, 20130502, GRCh37, genetic map	663761	50a2a95d33911ef86f94bd5f203b02197c8aead66b99827e35adc26981403a6a
+shared_public/refs/1000g_phase3_b37/gmaps/chr5.b37.gmap.gz	1000 Genomes Project, 20130502, GRCh37, genetic map	1500494	1f0ca5776ded99dbdf2a32c7f706fd315035bb7c59e50ed1b198243346d17710
+tarrega_erfurt_kinship/03_diploid_imputation_ancibd/outputs/inputs.tsv	1000 Genomes Project, 20130502, GRCh37, PRJEB107193, PRJEB53475, PRJEB106907	12538	a40566f55d89977c9dc2beefad59d7a17907220cabf97a8a01161f08d384e7fc
+tarrega_erfurt_kinship/03_diploid_imputation_ancibd/work/glimpse2/ligated/te32.chr15.bcf	PRJEB107193, PRJEB53475, PRJEB106907, GLIMPSE2	127598500	c693e7ce601bcd1acfb39ec6498d557085d5458e80fa0627842f441f3c3c1d3e
+tarrega_erfurt_kinship/03_diploid_imputation_ancibd/work/glimpse2/ligated/te32.chr15.bcf.csi	PRJEB107193, PRJEB53475, PRJEB106907, GLIMPSE2	54410	640e26d3f1db7870063328edd48acba9742afa6a4b4b9f82362c66003e07a13c
+tarrega_erfurt_kinship/03_diploid_imputation_ancibd/work/glimpse2/ligated/te32.chr5.bcf	PRJEB107193, PRJEB53475, PRJEB106907, GLIMPSE2	266203523	b8f9ff13cc6d7b128f90cd57cf8bb76d96b37258bacefe794021256671e52291
+tarrega_erfurt_kinship/03_diploid_imputation_ancibd/work/glimpse2/ligated/te32.chr5.bcf.csi	PRJEB107193, PRJEB53475, PRJEB106907, GLIMPSE2	118307	6413b80d4f3815b9ed82fb6d8b7e0a6f7a6ab51985642473203a479cdd943413

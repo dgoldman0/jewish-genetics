@@ -1,0 +1,3 @@
+chrom	copies_pass	copies_sensitivity	copies_max_false	copies_calibrated	observed_pass	observed_sensitivity	observed_max_false	observed_calibrated	full_copy_supported
+5	False	0	0	False	False	0.38	0.0866666666667	False	False
+15	False	0	0	False	False	0.4	0	False	False

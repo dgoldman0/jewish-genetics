@@ -1,0 +1,17 @@
+chrom	grid	observations	closest_alternative	margin
+5	earlier	87	unrelated	4.19610585407
+5	earlier_tv	15	triangle	-1.99962601796
+5	all	140	unrelated	6.68355062992
+5	all_tv	25	triangle	-2.78934513411
+5	drop1	72	unrelated	5.81857602354
+5	drop2	64	unrelated	1.78126763646
+5	drop3	70	unrelated	3.53018981285
+5	drop4	55	italian_other	0.0816786044652
+15	earlier	109	unrelated	8.72852111245
+15	earlier_tv	20	ashkenazi_other	-1.55820286006
+15	all	169	unrelated	18.0988415166
+15	all_tv	32	ashkenazi_other	1.94182336748
+15	drop1	89	unrelated	5.70051429879
+15	drop2	96	unrelated	7.64761395895
+15	drop3	69	unrelated	8.82956019445
+15	drop4	73	unrelated	4.00787488517

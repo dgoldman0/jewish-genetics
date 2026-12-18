@@ -1,0 +1,3 @@
+chrom	file	positions	sha256
+5	chr5_reconstruction.tsv	514	33abe3e8a2945852dcca27554a4b4c5fa184f45de7d1799d99a66a1354252bb8
+15	chr15_reconstruction.tsv	783	0cf031ad191d8a4b818a6caa8bac827eb121b214d242a277c4e1df5f00a3e4c7

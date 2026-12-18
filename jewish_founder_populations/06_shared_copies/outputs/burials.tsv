@@ -1,0 +1,3 @@
+id	group	row	date	assay	damage	mt	x	hapcon	kin	warning	sites
+I13864.AG	Erfurt_ME	363	1250-1400 CE	1240k	0.037	[0.986,0.998]	[0,0]	[0,0.002]	False	..	619591
+I13865.AG	Erfurt_ME	364	1250-1400 CE	1240k	0.027	[0.996,1.000]	[0,0.009]	[0,0.004]	False	damage.ds.half=0.027	497723
