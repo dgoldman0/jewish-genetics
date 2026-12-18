@@ -1,0 +1,7 @@
+id	group	date	bp	assay	assessment	damage	mt	x	hapcon	warnings	doi
+IAM.4.plus.5.WGC.SG	Neolithic	5211-5010 calBCE (6160±30 BP, Beta-443599)	7063	Shotgun,WholeGenomeCapture	Pass	..	..	..	[0.001,0.008]	..	https://doi.org/10.1073/pnas.1800851115
+gun005.SG	Guanche	892-1022 calCE (1082±26 BP)	992	Shotgun	Pass	..	..	n/a (female)	n/a (female)	..	https://doi.org/10.1016/j.cub.2017.09.059
+gun008.SG	Guanche	884-994 calCE (1116±26 BP)	1014	Shotgun	Pass	..	..	n/a (female)	n/a (female)	..	https://doi.org/10.1016/j.cub.2017.09.059
+gun011.SG	Guanche	704-887 calCE (1216±27 BP)	1137	Shotgun	Pass	..	..	..	[0.009,0.012]	..	https://doi.org/10.1016/j.cub.2017.09.059
+IAM.6.SG	Neolithic	4937-4786 calBCE (5970±30; Beta-443596)	6802	Shotgun	Pass	..	..	n/a (female)	n/a (female)	..	https://doi.org/10.1038/s41586-023-06166-6
+ktg005.SG	Neolithic	5490-5350calBCE (6461±34; Ua-58118)	7368	Shotgun	Pass	..	..	n/a (female)	n/a (female)	..	https://doi.org/10.1038/s41586-023-06166-6

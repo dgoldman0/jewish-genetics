@@ -1,0 +1,19 @@
+source	accession	size_bytes	sha256
+medieval_jewish_diaspora/01_sepharad_diaspora/outputs/burials.tsv	PRJEB107193, PRJEB53475, PRJEB106907	561	bcdaf279bcdcf9787414a7be7bd1f15f83a2955c9d84459ed7b725672da82327
+medieval_jewish_diaspora/03_eastern_affinity/outputs/aadr.tsv	AADR v66.p1 GRCh37, doi:10.7910/DVN/FFIDCW	136154	98323d2a5950c3d396873c91566f5db6241e526fcd24e761764962465a62bf53
+medieval_jewish_diaspora/03_eastern_affinity/outputs/inputs.tsv	AADR v66.p1 GRCh37, doi:10.7910/DVN/FFIDCW, PRJEB107193, PRJEB53475, PRJEB106907, Behar et al. 2013, Estonian Biocentre khazar3	2255	afcd5689022a0d0f699265e7f90137370e144d809587068a72c3059627ce1b1f
+medieval_jewish_diaspora/03_eastern_affinity/outputs/modern.tsv	Behar et al. 2013, Estonian Biocentre khazar3	10599	ab1ea4cdf3d427539d12c4c6ad41f289b75fe5185a7ae05ddda560ea086959ab
+medieval_jewish_diaspora/03_eastern_affinity/outputs/tarrega.tsv	PRJEB107193, PRJEB53475, PRJEB106907	1066	ec094b502d213a89c058abbb3a3b3681575a36b846cdfddf628c337745f8f450
+medieval_jewish_diaspora/03_eastern_affinity/work/aadr.npy	AADR v66.p1 GRCh37, doi:10.7910/DVN/FFIDCW, PRJEB107193, PRJEB53475, PRJEB106907	654984744	74478c5b365b469e50e00728cb613a8f1abc09f6d8b38672778ee0c4573527bf
+medieval_jewish_diaspora/03_eastern_affinity/work/grid.npz	AADR v66.p1 GRCh37, doi:10.7910/DVN/FFIDCW, Behar et al. 2013, Estonian Biocentre khazar3	11548700	cafe0a3af229ebbe7f90d69c418da759721054f5d7f9baff7b4f0e88af52ac87
+medieval_jewish_diaspora/03_eastern_affinity/work/modern.npy	Behar et al. 2013, Estonian Biocentre khazar3	57454468	e76cc420db2dd750707477935f44a52c7020bdd82543bb8a57a68216bc6dc7cb
+medieval_jewish_diaspora/03_eastern_affinity/work/tarrega.npy	PRJEB107193, PRJEB53475, PRJEB106907	16031220	12d9eb14899ae7ffa82800638b059fa716b3e61acb501758d348ca72ace7c488
+medieval_jewish_diaspora/03_eastern_affinity/work/v66.p1_1240K.aadr.PUB.anno	AADR v66.p1 GRCh37, doi:10.7910/DVN/FFIDCW	13443726	4a8e15d0b8d5a8bd6c929ccab7ff83a17091dc91b5e0d8015d9896dd9a5f7f7a
+medieval_jewish_diaspora/04_sepharad_segments/outputs/burials.tsv	PRJEB107193, PRJEB53475, PRJEB106907	759	df52c88bb856b3a7ad228c199926ed9333bc219dcca844bd7a639c36bb6c2912
+medieval_tsarfat/02_diaspora_ibd_and_european_source/outputs/aadr_europe_source_roster.tsv	AADR v66.p1 GRCh37, doi:10.7910/DVN/FFIDCW	59620	90747a2f85b19c4aa8f920a6244bb66fceb4f358f0c6947a926d2d0419ab1207
+medieval_tsarfat/02_diaspora_ibd_and_european_source/work/eig_mod2c/ind_roq4.ind	AADR v66.p1 GRCh37, doi:10.7910/DVN/FFIDCW, PRJEB107193, PRJEB53475, PRJEB106907	13787	7ac407aea7fc5f10e5d797031574c0e030002c91526bbf959636553c09d57124
+medieval_tsarfat/02_diaspora_ibd_and_european_source/work/eig_mod2c/mod2c_all.eigenstratgeno	AADR v66.p1 GRCh37, doi:10.7910/DVN/FFIDCW, PRJEB107193, PRJEB53475, PRJEB106907	534751426	ff3994597374d7d1748007179343f2a5b2fb23840d13665bc7b3957b97c4e5d7
+medieval_tsarfat/02_diaspora_ibd_and_european_source/work/eig_mod2c/mod2c_all.snp	AADR v66.p1 GRCh37, doi:10.7910/DVN/FFIDCW	38531953	f871b5af69bce7b8037ea51ad9652fd909b9802a361fdc049fbfa3207e6766f3
+medieval_tsarfat/03_demographic_separation/outputs/map_inputs.tsv	AADR v66.p1 GRCh37, doi:10.7910/DVN/FFIDCW	559	b337cf7ed7175300dd89af9d5e295e9e2ec87ce3a3bd4ae173508aaceb6bbb9e
+tarrega_erfurt_kinship/04_medieval_jewish_strata/outputs/qpadm_models.tsv	AADR v66.p1 GRCh37, doi:10.7910/DVN/FFIDCW, PRJEB107193, PRJEB53475, PRJEB106907	331065	a79a768359acb27cf34ae9637177a3a3bd4e1cdbbbc4d6f3305206fe388473a8
+tarrega_erfurt_kinship/05_norwich_network_dates_diaspora/outputs/norwich_clean_qpwave_qpadm.tsv	AADR v66.p1 GRCh37, doi:10.7910/DVN/FFIDCW, PRJEB55223	6233	9652bde8d5e8c22e8aea30d91cddcc7db63acc35ce370950325b473b822a1be1

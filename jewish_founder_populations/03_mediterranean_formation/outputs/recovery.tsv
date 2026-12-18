@@ -1,0 +1,10 @@
+target	background	reps	false_rate	power_10	calibrated
+Core	Spain	500	0	0.01	False
+Core	Sicily	500	0	0	False
+Core	Abruzzo	500	0	0	False
+Iberian	Spain	500	0	0	False
+Iberian	Sicily	500	0	0	False
+Iberian	Abruzzo	500	0	0	False
+Western	Spain	500	0	0	False
+Western	Sicily	500	0	0	False
+Western	Abruzzo	500	0	0	False
