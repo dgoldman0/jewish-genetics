@@ -97,6 +97,14 @@ All Stage 3a metrics are tabulated in [`outputs/stage3a_te32_uhmm_allpairs.tsv`]
 
 ![Stage 3b Direct BAM Damage Stratification, Male chrX Contamination Audit, and ROQ12 Imputation Boundary](figures/fig6_stage3b_bam_damage_and_roq12_audit.png)
 
+### Stage 3c: `ROQ4 × I13862 × I14738` `chr10` `16.4 cM` Single-Copy Haplotype Audit (Zero Downloads)
+
+Following up on the three-way overlap flagged by `modern_placement/06_replay` (`chr10: 79,258,451–92,472,343`, `102.03–118.43 cM`, `16.40 cM`, euchromatic `10q22.3–q23.33`), `stage3c_chr10_trio_haplotype_audit.py` tested whether `ROQ4` (1348 CE `Tarrega_West`, `M`), `I13862.AG` (`Erfurt-EU`, `M`), and `I14738` (`Erfurt-EU`, `F`, both `.AG` capture and `.SG` shotgun) carry **one common ancestral chromosome copy (`H*`)** against all competing models (unrelated, 1-pair-only, 2-pair opposite-copy hubs, and cyclic 3-haplotype pairwise overlap with no common copy):
+
+- **Exact 9-model Mendelian likelihoods ([`outputs/stage3c_chr10_trio_models.tsv`](outputs/stage3c_chr10_trio_models.tsv)):** Inside `chr10: 79.26–92.47 Mb`, all three genomes show **`0 / 4,242` opposite homozygotes (`0 / 832` transversions)** at polymorphic (`MAF >= 0.05`) `GP >= 0.99` sites, contrasted with `1,213 / 11,835` (`10.25%`) genome-wide outside. Crucially, `1,694 / 4,242` sites (`39.9%`: `1,192` two-hom/one-het plus `502` triple-het; `73 / 186` LD-thinned `>= 0.05 cM`) fall in Mendelian classes that carry zero probability under cyclic opposite-copy sharing `(H1,H2)–(H1,H3)–(H2,H3)`. On LD-thinned `>= 0.05 cM` independent sites (`n = 186`), **single-copy sharing `M3` (`LLR = +59.8` vs. unrelated)** strongly outperforms every alternative (`ΔLLR = +33.8` over the best 1-pair model `M1_BC`, `+97.7` over 2-pair opposite-copy hubs, and `+368.3` over cyclic 3-haplotype sharing; full-site `LLR = +1,482.3` all / `+328.1` TV). Across `2 cM` windows, opposite homozygotes drop to `0` across `103.0–117.0 cM` and jump to `55–129` per window immediately flanking `79.3` and `92.5 Mb`.
+- **Imputation-free raw `AADR 2M` & `.SG`/`.AG` replication ([`outputs/stage3c_chr10_trio_raw_and_windows.tsv`](outputs/stage3c_chr10_trio_raw_and_windows.tsv)):** All three pairwise mismatch ratios drop inside `chr10: 79.26–92.47 Mb` across both `I14738` assays (`ROQ4 × I13862.AG`: TV `ratio = 0.728`, $Z = +5.29$; `ROQ4 × I14738.AG`: TV `0.738`, $Z = +7.72$; `ROQ4 × I14738.SG`: TV `0.707`, $Z = +4.19$; `I13862.AG × I14738.AG`: TV `0.769`, $Z = +1.93$; `I13862.AG × I14738.SG`: TV `0.800`, $Z = +2.58$). The raw 3-way disagreement rate $D_3$ hits the exact `0.750` single-copy expectation on transversions across both capture (`0.7380`, $Z = +3.71$, `n = 597`) and shotgun (`0.7531`, $Z = +4.49$, `n = 745`).
+- **Specificity of `H*` ([`outputs/stage3c_chr10_haplotype_carriers.tsv`](outputs/stage3c_chr10_haplotype_carriers.tsv)):** Reconstructing the `3,740` homozygote-pinned alleles of `H*` shows `0 / 3,740` incompatibilities in `ROQ4`, `I13862.AG`, and `I14738.AG`, while all `28` remaining unique `te32` genomes (min `6.41%`, median `10.27%`) and all `17` Stage 4b genomes (min `8.51%`, median `10.25%`) show unrelated background incompatibility. The `16.4 cM` segment aligns with a single shared ancestral haplotype linking `Tarrega_West` directly into `Erfurt-EU` (`highEastEU`).
+
 ---
 
 ## 5. Stage 4b: Roman, Late Antique, & Early Medieval Diploid Imputation & Short-IBD Cross-Era Bridge Test (Completed)
@@ -118,7 +126,7 @@ All Stage 3a metrics are tabulated in [`outputs/stage3a_te32_uhmm_allpairs.tsv`]
 
 ## 6. Reproducibility & Verification
 
-All empirical stages (1–3a, 3b-1, 3b-2, 4a, 4b, 4c) are complete and verified (`verify.py` `8 / 8` suites passing; Stage 3b-3 Norwich `chrX` [`36.6 GB` full BAMs] deferred unless requested, and Stage 5 manuscript synthesis ready whenever initiated). Run the standalone verification suite locally (`< 2 s`):
+All empirical stages (1–3c, 4a–4c) are complete and verified (`verify.py` `9 / 9` suites passing; Stage 3b-3 Norwich `chrX` [`36.6 GB` full BAMs] deferred unless requested, and Stage 5 manuscript synthesis ready whenever initiated). Run the standalone verification suite locally (`< 2 s`):
 
 ```bash
 python3 medieval_jewish_kinship/verify.py

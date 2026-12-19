@@ -261,6 +261,26 @@ def check_stage4b() -> None:
     print("[PASS] Suite 8: Stage 4b 17-genome imputation QC, Hvar pos-ctrl (1,200 cM), density/centromere audit, and cohort null verified.")
 
 
+def check_stage3c() -> None:
+    m3c = pd.read_csv(OUT / "stage3c_chr10_trio_models.tsv", sep="\t")
+    ld = m3c[m3c["subset"] == "IN_WIN_LD005cM"].set_index("model")
+    assert int(ld.loc["M3_Single_Shared_Copy", "opp_hom"]) == 0
+    assert int(ld.loc["M3_Single_Shared_Copy", "forbidden_under_cyclic"]) >= 60
+    assert ld.loc["M3_Single_Shared_Copy", "llr_vs_unrel"] >= 50.0
+    assert ld.loc["M2_Cyclic_NoShared1", "llr_m3_minus_model"] >= 300.0
+    assert ld.loc["M1_BC_I13862_I14738", "llr_m3_minus_model"] >= 25.0
+
+    rw = pd.read_csv(OUT / "stage3c_chr10_trio_raw_and_windows.tsv", sep="\t")
+    d3_sg = rw[(rw["record_type"] == "RAW_AADR_3WAY_D3") & (rw["label"] == "TRIO_SHOTGUN_I14738.SG")].iloc[0]
+    assert 0.65 <= d3_sg["raw_ratio_tv"] <= 0.85 and d3_sg["raw_z_tv"] >= 3.5
+
+    car = pd.read_csv(OUT / "stage3c_chr10_haplotype_carriers.tsv", sep="\t")
+    assert len(car) == 49
+    assert set(car[car["incomp_rate"] == 0.0]["genetic_id"]) == {"ROQ4", "I13862.AG", "I14738.AG"}
+    assert car[car["incomp_rate"] > 0.0]["incomp_rate"].min() >= 0.05
+    print("[PASS] Suite 9: Stage 3c ROQ4×I13862×I14738 chr10 16.4 cM single-copy haplotype audit verified.")
+
+
 def main() -> None:
     check_hygiene()
     check_provenance()
@@ -270,7 +290,8 @@ def main() -> None:
     check_stage4a()
     check_stage3b()
     check_stage4b()
-    print("\nALL 8 VERIFICATION SUITES PASSED.")
+    check_stage3c()
+    print("\nALL 9 VERIFICATION SUITES PASSED.")
 
 
 if __name__ == "__main__":
