@@ -1,0 +1,3 @@
+target	starts	sites	intervals	gain	gain_tv	min_omitted_gain	min_omitted_tv	meets_prediction_rule
+start	6	7	4	0.01945952	0.021338409	0.016207716	0.018794159	1
+opposite	6	6	4	-0.020899884	-0.002779095	-0.025399917	-0.013770005	0

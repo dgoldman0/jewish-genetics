@@ -18,6 +18,13 @@ def same(name, rows):
 
 
 def small_tests():
+    from backward import parse
+    data, _ = inputs(dated=True)
+    require("focal_paths" not in data, "standalone roster")
+    independent = Registry(data, parse(["I33886.TW:12"]))
+    require(len(independent.pairs) == 1341 and independent.chroms["I33886.TW"] == {12}
+            and not independent.paths, "standalone date search")
+    require(len(Registry(data, parse(["I26752.AG"])).pairs) == 1148, "unmasked search")
     panel = {k: {"mean_ce": year} for k, year in zip("ABCD", [500, 500, 800, -100])}
     require(set(opportunities({"A", "B"}, panel)) ==
             {("A", "B"), ("A", "D"), ("B", "D")}, "date ties, earlier targets")
@@ -144,16 +151,29 @@ def check():
 
 
 def replay(cache):
-    from discovery import main
+    from discovery import main, search
     with tempfile.TemporaryDirectory() as d:
         out = Path(d)/"outputs"
         out.mkdir()
-        main(cache, out)
+        panel, sources, calibration = main(cache, out)
         files = {p.name for p in out.glob("*.tsv")}
         require(files == {p.name for p in OUT.glob("*.tsv")} - {"inputs.tsv"}, "output list")
         for name in sorted(files):
             require((out/name).read_bytes() == (OUT/name).read_bytes(), name)
         print("All", len(files), "recomputed tables match byte for byte")
+        # Repeat a subset with no modern paths, using the same public background.
+        name = "I33886.TW"
+        independent = Registry(inputs(dated=True)[0], {name: {12}})
+        subset = Path(d)/"hvar"
+        subset.mkdir()
+        search(independent, panel, sources, calibration, subset)
+        expected = {(r["other"], r["panel"]) for r in read(OUT/"candidates.tsv")
+                    if r["start"] == name and r["support"] == "segment"}
+        recovered = {(r["other"], r["panel"]) for r in read(subset/"audits.tsv")
+                     if r["support"] == "segment"}
+        require(recovered == expected and len(expected) == 4, "standalone discovery")
+        require(len(read(subset/"links.tsv")) == 2, "independent link count")
+        print("Standalone Hvar search recovered both partners with and without chromosome 12")
 
 
 if __name__ == "__main__":

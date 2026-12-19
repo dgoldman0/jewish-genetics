@@ -130,7 +130,7 @@ def discover(reg, panel, files, meta, full, masked, out):
         lib = model.compile_hmm()
         CONTEXT = panel, reg, meta, full, masked, model, lib
         with ProcessPoolExecutor(4, mp_context=get_context("fork")) as pool:
-            for name in ("full", "held"):
+            for name in (("full", "held") if any(reg.chroms.values()) else ("full",)):
                 indices = initial if name == "full" else sorted(reduced)
                 jobs = [(i, name) for i in indices]
                 for n, (i, row, ts) in enumerate(pool.map(fit, jobs, chunksize=4), 1):
@@ -141,26 +141,36 @@ def discover(reg, panel, files, meta, full, masked, out):
                     if n % 400 == 0 or n == len(jobs):
                         print(name, n, "/", len(jobs), round(time.monotonic()-START, 1), flush=True)
         CONTEXT = None
-    save(out, "audits", scored)
-    save(out, "tracts", tracts)
+    save(out, "audits", scored, None if scored else ["start", "other", "panel", "support"])
+    save(out, "tracts", tracts, None if tracts else ["start", "other", "panel", "mode", "chrom"])
     return scored
 
 
-def main(cache, out=OUT):
+def main(cache, out=OUT, starts=None):
     global START
     START = time.monotonic()
     (out.parent / "work").mkdir(exist_ok=True)
-    t, files = inputs(cache)
-    reg = Registry(t)
+    t, files = inputs(cache, dated=starts is not None)
+    reg = Registry(t, starts)
+    require(reg.pairs, "no same-date or earlier comparisons")
     panel = Panel(reg, t, files)
     calibration = calibrate(panel, reg, files, out)
+    search(reg, panel, files, calibration, out)
+    return panel, files, calibration
+
+
+def search(reg, panel, files, calibration, out):
     full, masked = screens(panel, reg, calibration, out)
     meta = metadata(reg)
     print("Global screen complete", round(time.monotonic()-START, 1), flush=True)
     scored = discover(reg, panel, files, meta, full, masked, out)
     print(Counter((r["panel"], r["support"], r["geo"]) for r in scored), flush=True)
-    from prediction import evaluate
-    evaluate(reg, panel, meta, full, masked, scored, out)
+    if reg.paths:
+        from prediction import evaluate
+        evaluate(reg, panel, meta, full, masked, scored, out)
+    else:
+        from backward import export
+        export(reg, meta, full, masked, scored, out)
 
 
 if __name__ == "__main__":

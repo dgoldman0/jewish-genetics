@@ -1,8 +1,14 @@
 # Modern placement against historical Jewish communities
 
-[Search backward from modern pairs](04_backward/README.md) · [Test the value of a second relative](03_blind/README.md) · [Follow shared intervals in both directions](02_snowball/README.md) · [Read the medieval pilot](01_medieval/README.md) · [Open the pilot explorer](01_medieval/figures/explorer.html)
+[Start from a dated burial](05_discovery/README.md) · [Search backward from modern pairs](04_backward/README.md) · [Test the value of a second relative](03_blind/README.md) · [Follow shared intervals in both directions](02_snowball/README.md) · [Read the medieval pilot](01_medieval/README.md) · [Open the pilot explorer](01_medieval/figures/explorer.html)
 
-The model can start from relatives buried in medieval Jewish cemeteries or from two modern people who share a stretch of DNA. The burial records locate the historical matches in time and space. Repeated matches can point to a particular sampled community. The genetic comparisons leave individual lines of descent unresolved.
+The model can start from any eligible dated burial or from two modern people who share a stretch of DNA. Each historical starting person sets the latest mean date for a new genome-wide search. Repeated matches can point to a particular sampled community. The genetic comparisons leave individual lines of descent unresolved.
+
+The [fifth study](05_discovery/README.md) started from the 28 historical people on the paths involving Erfurt or Tàrrega. Screening 87,182 pairs with enough observed DNA yielded 104 candidate pairs. Three crossed between sites. All 104 pairs had overlapping date ranges. The search expanded the evidence around the starting people, especially in Avar-period Austria and Hungary. None of the original 17 pairs qualified as genome-wide kinship candidates.
+
+The [prediction test](05_discovery/comparison/outputs/decisions.tsv) explains how far that expansion can take us. For each of six starting people, the partners found on other chromosomes predicted the starting person’s withheld DNA better than peers from the same site. Mismatch fell by 1.95 percentage points. Where the starting person's DNA was missing, using those partners to predict the original medieval match increased mismatch by 2.09 points. We keep a partner's own genetic evidence separate from any proposed connection to the medieval community.
+
+## How the starting people entered the search
 
 The [fourth study](04_backward/README.md) selected 5,120 stretches from modern pairs without using historical matches to choose the coordinates. In an exploratory comparison, modern Ashkenazi pairs led to 33 matches among 12 Erfurt burials and five among 12 other German burials of similar coverage and assay in the same date band. The result was sensitive to the small sample.
 

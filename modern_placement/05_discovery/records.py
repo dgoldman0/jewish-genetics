@@ -37,13 +37,13 @@ def save(out, name, rows, fields=None):
         w.writerows(rows)
 
 
-def inputs(cache=None):
+def inputs(cache=None, *, dated=False):
     manifest = OUT / "inputs.tsv"
     require(digest(manifest) == MANIFEST, "manifest")
     tables, files = {}, {}
     for r in read(manifest):
         loc, k = r["location"], r["key"]
-        if loc == "method" or (loc == "cache" and cache is None):
+        if loc == "method" or (loc == "cache" and cache is None) or (dated and k == "focal_paths"):
             continue
         p = (ROOT if loc == "repo" else cache) / r["source"]
         require(p.stat().st_size == int(r["size_bytes"]) and digest(p) == r["sha256"], p)
@@ -94,7 +94,8 @@ def opportunities(starts, people):
 
 
 class Registry:
-    def __init__(self, tables):
+    def __init__(self, tables, starts=None):
+        """Pass {public ID: chromosomes to withhold} for an independent dated search."""
         self.rows = tables["roster"]
         self.ids = [r["genetic_id"] for r in self.rows]
         self.index = {name: i for i, name in enumerate(self.ids)}
@@ -108,8 +109,13 @@ class Registry:
                     int(q["idx"]) == self.index[k] and q["assay"] == r["data_type"] and
                     q["full_date"] == r["full_date"] and q["mean_ce"] == r["date_ce"] and
                     q["site"] == r["locality"] and .45 <= float(q["gc"]) < .55, k)
-        self.paths = tables["focal_paths"]
+        self.paths = tables["focal_paths"] if starts is None else []
         self.chroms = defaultdict(set)
+        if starts is not None:
+            require(starts and set(starts) <= set(self.people), "ineligible or unknown starting record")
+            for name, mask in starts.items():
+                require(set(mask) < set(range(1, 23)), "expected a proper subset of the autosomes")
+                self.chroms[name] = set(mask)
         self.original = set()
         self.bounds = defaultdict(set)
         for r in self.paths:
@@ -119,15 +125,16 @@ class Registry:
             for k in ("recent", "earlier"):
                 self.chroms[r[k]].add(c)
         self.starts = set(self.chroms)
-        require(len(self.starts) == 28 and len(self.original) == 17, "starts")
         self.known = annotated(self.record)
         self.older = {r["genetic_id"] for r in tables["prior"] if r["role"] == "BG_HISTORICAL"}
         self.audited = {pair(r["jewish_id"], r["hist_id"]) for r in tables["audited"]}
         self.audited.update(pair(r["iid1"], r["iid2"]) for r in tables["focal"])
         self.tech = [r for r in tables["controls"] if r["label"] == "ERFURT_TECH_DUP"]
         self.pairs = list(opportunities(self.starts, self.people))
-        require(len(self.older) == 2196 and len(self.pairs) == 87334, "historical search space")
-        require(sum(self.scope(a, b) == "additional" for a, b in self.pairs) == 28277, "additional")
+        if starts is None:
+            require(len(self.starts) == 28 and len(self.original) == 17, "starts")
+            require(len(self.older) == 2196 and len(self.pairs) == 87334, "historical search space")
+            require(sum(self.scope(a, b) == "additional" for a, b in self.pairs) == 28277, "additional")
 
     def scope(self, a, b):
         if any(self.people[x]["role"].startswith("FOCAL") for x in (a, b)):

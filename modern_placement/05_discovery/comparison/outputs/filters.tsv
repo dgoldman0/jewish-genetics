@@ -1,0 +1,15 @@
+group	allele_check	fits	both_scores	genome_symmetry	tract_pattern	tract_symmetry
+all	registered	2879	1727	124	104	104
+all	omitted	2879	1727	1727	568	562
+annotated_local	registered	65	65	62	55	55
+annotated_local	omitted	65	65	65	58	58
+annotated_cross	registered	7	7	0	0	0
+annotated_cross	omitted	7	7	7	7	7
+other_local	registered	163	124	55	46	46
+other_local	omitted	163	124	124	87	87
+other_cross	registered	2644	1531	7	3	3
+other_cross	omitted	2644	1531	1531	416	410
+comparison	registered	600	44	0	0	0
+comparison	omitted	600	44	44	16	16
+original	registered	17	0	0	0	0
+original	omitted	17	0	0	0	0
