@@ -63,12 +63,18 @@ All Stage 3a metrics are tabulated in [`outputs/stage3a_te32_uhmm_allpairs.tsv`]
 
 ---
 
-## 3. Targeted Stage 3b Raw-BAM Follow-Up Candidates (Gated)
+## 3. Planned Next Stages (Ready to Start; Full Paper Deferred)
 
-Stages 1–3a ran with zero downloads using local `AADR v66.p1` archives and cached `te32` imputations. Three compact raw-BAM validation follow-ups remain open for explicit approval:
-1. **3-Grave Tàrrega Family (`ROQ12` + `ROQ2` + `ROQ13`, `PRJEB107193`, `~1.4 GB` total FASTQs):** Align and `GLIMPSE2`-impute `ROQ12` (`FS 164`) alongside `ROQ2` (`FS 166`) and `ROQ13` (`FS 54`), verify direct raw-BAM `IBS0` and damage stratification across `ROQ2 × ROQ12` (`chr10/15/20`) and `ROQ2 × ROQ13` (`chr1–22` + `29.9 cM` `chrX`), and evaluate a 3-way Tàrrega pedigree.
-2. **Unannotated Erfurt-ME kin (`I13863.AG.TW`, `I14851.AG`, `I14741.AG.TW`, `I14903.AG`, `PRJEB53475`/`PRJEB106907`, `1.09 GB` total BAMs):** Direct BAM-level damage-stratified pileup and `chrX` read-level check on `I13863 × I14851` and `I14741 × I14903`.
-3. **Norwich clean-BAM `chrX` & `SB604` check (`PRJEB55223`):** Only if BAM-level `chrX` sharing or `SB604.SG` imputation (`42 GB` BAM) is desired beyond the raw-TV inside/outside verification completed in Stage 3a.
+Stages 1–3a (plus Figure 4) ran with zero downloads using local `AADR v66.p1` archives and cached `te32` imputations. Two planned continuation phases remain before scoping a full manuscript (detailed in [`DESIGN.md`](DESIGN.md#5-planned-continuation-stage-3b-raw-bam-validation--stage-4-roman--late-antique-mediterranean---olevant-track)):
+
+1. **Stage 3b — Targeted Raw-BAM Validation & `ROQ12` Imputation (gated on cache check & download approval):**
+   - **3b-1 (Discovery + 3-grave pedigree):** `ROQ12` (`FS 164`) + `ROQ2` (`FS 166`) + `ROQ13` (`FS 54`) (`PRJEB107193`, `~1.4 GB` FASTQs) — align and `GLIMPSE2`-impute `ROQ12` (autosomes + `chrX`), test `ROQ12` `chrX` against `ROQ2`/`ROQ13` and shorter (`8–20 cM`) diploid cross-site IBD against Erfurt/Norwich, model the 3-grave Tàrrega pedigree, and run read-level ancient-DNA damage / `IBS0` / male-`chrX` audits.
+   - **3b-2 (Forensic hardening):** `I13863.AG.TW`, `I14851.AG`, `I14741.AG.TW`, `I14903.AG` + `I14736.AG`/`ROQ7` (`~1.1–1.4 GB` BAMs) — direct BAM-level damage-stratified pileups and `IBS0` checks on `I13863 × I14851`, `I14741 × I14903`, and the `21.4 cM` cross-site `chrX` link `ROQ7 × I14736`.
+   - **3b-3 (Optional Norwich `chrX` check):** Check cached Study 5 files first for Norwich `chrX` (`SB605`/`SB676`/`SB696`); keep `SB604.SG` (`~42 GB` BAM) deferred unless explicitly requested.
+2. **Stage 4 — Roman, Late Antique, & Early Medieval Mediterranean / `-oLevant` Track:**
+   - **4a (Zero-download, already extracted in `work/`):** All-vs-all within-era kinship (`R_dc` + `pHMM` + `ATLAS` `G/C`-skew audit) and ancestry-space profiling across the `1,983` Classical/Roman/Late Antique (`500 BCE–500 CE`) and Early Medieval Mediterranean genomes in `outputs/historical_roster.tsv` (including the `27` European `-oLevant` outliers, `13` ~700 CE Venosa/Basilicata burials, Roman Italy/Iberia, Punic/Roman Tunisia, Lebanon, and Turkey).
+   - **4b (Gated diploid imputation & short-IBD cross-era bridge):** Test `6–12 cM` diploid `ancIBD` sharing within Roman/Late Antique European `-oLevant` cohorts and across eras to Norwich/Erfurt/Tàrrega (calibrated against matched non-Jewish controls), after Stage 4a prioritization and explicit download/compute approval.
+   - **4c (Non-`AADR` dataset check):** Verify whether any additional public ancient Jewish or Mediterranean burial cohorts outside `AADR v66.p1` (beyond Tàrrega `PRJEB107193`) should be added before Stage 5 manuscript drafting.
 
 ---
 

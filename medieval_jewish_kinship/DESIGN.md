@@ -61,3 +61,40 @@ Strictly public datasets only (recorded with SHA-256 digests in `outputs/inputs.
 **Identifiability limits:**
 - Inside strongly bottlenecked medieval Jewish strata (`Erfurt-ME` empirical unrelated mean `~50–70 cM` `ancIBD`; `Norwich` `~200–380 cM` across only `3` lineages), distant kinship (`>= 5th` degree) cannot be separated from cumulative community endogamy; posteriors explicitly include `Unrelated_Stratum_BG` and report overlapping degrees transparently.
 - Stage 3a uses imputed BCFs/H5s and un-imputed `AADR 2M` genotypes; direct BAM read-end damage stratification, male `chrX` within-library contamination/mixture audits, and imputation of sub-floor burials (`ROQ10/11/12/15`, un-imputed Erfurt) are deferred to Stage 3b contingent on Stage 1–3a results and explicit download approval.
+- Stage 2's close-kinship screen (`R_dc` + pseudo-haploid IBD1 HMM targeting `>= 80 cM`) against the `50` 12th–14th century Jewish burials cannot detect direct ancestral links from Roman or Late Antique burials (`100–500 CE`, `~35–45` generations earlier), where shared tracts decay to `~4–12 cM`, nor did Stage 2 test all-vs-all kinship *among* the Roman/Late Antique cohorts themselves. Those questions require the dedicated Stage 4 design below.
+
+---
+
+## 5. Planned Continuation: Stage 3b (Raw-BAM Validation) & Stage 4 (Roman / Late Antique Mediterranean & `-oLevant` Track)
+
+Stages 1–3a (plus Figure 4 force-directed network graph) are complete and verified (`verify.py` `5/5` suites passing). Manuscript drafting is deferred until the following two planned phases are completed.
+
+### Stage 3b: Targeted Raw-BAM Validation & `ROQ12` Diploid Imputation (Gated on Cache Check + Download Approval)
+Before downloading any FASTQ/BAM, verify exact ENA file sizes and check local / `geekom` caches.
+
+1. **Stage 3b-1 — 3-Grave Tàrrega Family Discovery & Validation (`ROQ12` + `ROQ2` + `ROQ13`, `PRJEB107193`, `~1.4 GB` FASTQs):**
+   - Align and `GLIMPSE2`-impute `ROQ12` (`FS 164 UE 1213`, female, `103k` raw SNPs) on autosomes (`chr1–22`) and `chrX` alongside `ROQ2` (`FS 166`) and `ROQ13` (`FS 54`).
+   - Run `ancIBD` and `uHMM` on `ROQ2 × ROQ12`, `ROQ12 × ROQ13`, and `ROQ12 × all 37 imputed Tàrrega/Erfurt/Norwich genomes` to: (a) obtain an empirical-background-calibrated degree posterior for `ROQ2 × ROQ12`, (b) test whether `ROQ12` shares `chrX` with `ROQ2` or `ROQ13` (distinguishing same-parental-side vs. opposite-parental-side 3-grave pedigree topologies), and (c) check for shorter (`8–20 cM`) cross-site IBD ties missed by pseudo-haploid screening.
+   - Run direct read-level ancient-DNA damage stratification (5'/3' deaminated vs. undamaged reads), multi-read `IBS0`, and male `chrX` mixture/contamination checks across `ROQ2 × ROQ13` (`chr1–22` + `29.9 cM` `chrX`) and `ROQ2 × ROQ12`.
+2. **Stage 3b-2 — Forensic Read-Level Hardening for Erfurt-ME & Cross-Site `chrX` (`I13863.AG.TW`, `I14851.AG`, `I14741.AG.TW`, `I14903.AG`, plus `I14736.AG` & `ROQ7`; `~1.1–1.4 GB` BAMs):**
+   - Run direct BAM-level damage-stratified pileups and `IBS0` audits inside called autosomal tracts (`I13863 × I14851`, `I14741 × I14903`) and inside the `21.4 cM` cross-site `chrX` tract (`ROQ7 × I14736`), plus male `chrX` contamination audit on `ROQ7`.
+3. **Stage 3b-3 — Optional Norwich `chrX` Check (`PRJEB55223`):**
+   - First check whether Study 5 already holds cached clean-BAM alignments or `chrX` imputations for `SB605`/`SB676`/`SB696` to test Norwich ↔ Erfurt/Tàrrega `chrX` links without extra downloads. Keep `SB604.SG` (`~42 GB` BAM) deferred unless explicitly requested.
+
+### Stage 4: Roman, Late Antique, & Early Medieval Mediterranean / `-oLevant` Kinship & Cross-Era IBD Track
+1. **Stage 4a — Zero-Download All-vs-All Within-Era Kinship & Ancestry Structure (Already on Disk):**
+   - Focus on the `1,983` Classical/Hellenistic/Roman/Late Antique (`500 BCE–500 CE`) and Early Medieval Mediterranean genomes already extracted into `work/` and cataloged in `outputs/historical_roster.tsv`, specifically including:
+     - All `27` European `-oLevant` Roman / Late Antique / Early Medieval outliers (Rome/Lazio `R42/R70/R1547/R1550`, Moselle/Sarrebourg France `R11550–R11563`, Klosterneuburg/Ovilava Austria `R10654–R10668`, Alt-Inden/Cologne `IND009`, Pesaro Italy `PF28/PF32`, Croatia `R3742/I26709/I26753/I33809/I33893`, Serbia `R6769`, York `3DT26`, Sardinia `I22119`, Etruscan-oLevant `R10337/R10341`),
+     - `13` ~700 CE burials from Venosa, Basilicata (`VEN002–VEN022`),
+     - Roman/Late Antique Italy (`237`), Spain/Portugal (`104`), Punic/Roman Tunisia (`29`), Lebanon (`16`), Turkey (`37`), and early medieval Mediterranean/Levantine cohorts.
+   - Run all-vs-all double-centered `R_dc` + `Z_all`/`Z_tv` + pseudo-haploid IBD1 HMM **within and across** these Roman/Late Antique/Early Medieval sites, pairing every `.SG` library with the `ATLAS` `G/C`-vs-`A/T` bias audit from Stage 2.
+   - Run transversion `f4` and PCA/affinity profiling to test which Roman/Late Antique European `-oLevant` and Mediterranean burials align with the Levantine + Southern European ancestry space preceding medieval Ashkenazi and Sephardic communities (explicitly separating shared regional ancestry from founder-bottleneck drift).
+2. **Stage 4b — Gated Diploid Imputation & Short-IBD (`6–12 cM`) Cross-Era Bridge Test:**
+   - Contingent on Stage 4a prioritization, cache checks, and explicit download/compute approval, run `GLIMPSE2` diploid imputation + `ancIBD` (`>= 6–12 cM`) on high-coverage (`>= 500k` SNP) clean-BAM Roman/Late Antique European `-oLevant` and Mediterranean candidates to test:
+     1. Within-era cross-site distant IBD (`>= 8–12 cM`) connecting Roman/Late Antique `-oLevant` and Mediterranean burials across Europe, and
+     2. Cross-era short diploid IBD (`>= 6–12 cM`) between Roman/Late Antique genomes and the `37` imputed Norwich/Erfurt/Tàrrega genomes, calibrated strictly against matched non-Jewish medieval European and Roman-era null controls (same coverage/imputation pipeline, `FDR` / empirical background check).
+3. **Stage 4c — Non-`AADR` Public Dataset Check:**
+   - Survey public ENA/literature deposits for any newly released ancient/historical Jewish or Mediterranean diaspora burial cohorts outside `AADR v66.p1` (beyond Tàrrega `PRJEB107193`) before scoping the final manuscript.
+
+### Stage 5: Manuscript Drafting Gate (Deferred)
+- Do not draft a full paper until Stage 3b (`ROQ12` 3-grave pedigree + read-level validation) and Stage 4 (Roman/Late Antique Mediterranean & `-oLevant` screen and any approved cross-era diploid IBD follow-up) are complete, verified via `verify.py`, and scoped with respect to sister tracks (`tarrega_erfurt_kinship`, `medieval_tsarfat`, `medieval_jewish_diaspora`, `jewish_founder_populations`).
