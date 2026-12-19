@@ -6,6 +6,7 @@ from tempfile import TemporaryDirectory
 from common import MATRIX, OUT, digest, read, require, vote
 from prepare import prepare
 from results import run
+from network import verify as verify_network
 
 
 def verify(matrix=None):
@@ -49,4 +50,7 @@ def verify(matrix=None):
 if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--matrix",type=Path)
-    verify(parser.parse_args().matrix)
+    parser.add_argument("--tool", type=Path, help="compare the saved releases with the pinned discovery repository")
+    args=parser.parse_args()
+    verify(args.matrix)
+    verify_network(args.tool)
