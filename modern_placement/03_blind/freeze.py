@@ -37,7 +37,10 @@ def load_grid(files,t,names):
     bases = snp_bases(files['snp'],ch,bp,tv)
     # The previous audit expects the 31 medieval records after 325 modern rows.
     study.OUT = OUT
-    audit_people(t,files,[None]*325+names,raw,tv,f,bases)
+    quality = audit_people(t,files,[None]*325+names,raw,tv,f,bases)
+    for r in quality[31:]:
+        r['series'] = 'regional'
+    save('quality',quality)
     return keys,ch,bp,tv,cm,f,bases,raw
 
 
