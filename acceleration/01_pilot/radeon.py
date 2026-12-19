@@ -80,7 +80,7 @@ class Radeon:
             call(self.rt.hipMemcpy, buf, pointer(a), Size(a.nbytes), 1)
         return buf
 
-    def compute(self, g, h, tv, left, right):
+    def compute(self, g, h, tv, left, right, *, counts_only=False):
         a, b = len(left), len(right)
         rows, sites = a+b, len(h)
         require(g.dtype == np.uint8 and g.ndim == 2 and h.dtype == np.float32 and
@@ -97,16 +97,21 @@ class Radeon:
         packed = (Ptr*len(args))(*(C.addressof(v) for v in args))
         call(self.rt.hipModuleLaunchKernel, self.kernel, (cells+255)//256, 1, 1, 256, 1, 1, 0,
              None, packed, None)
-        host_result = np.empty((2, 3, a, b), np.float32)
+        products = [(mask, mask), (code, code)]
+        if not counts_only:
+            products.append((weighted, mask))
+        host_result = np.empty((2, len(products), a, b), np.float32)
         result = self.allocate("results", host_result.nbytes)
         alpha, beta = C.c_float(1.), C.c_float(0.)
         for j, (offset, k) in enumerate(((0, width), (rows*width, thin))):
             # Column major: B transpose times A yields the row-major A times B transpose.
-            for slot, (u, v) in enumerate(((mask, mask), (code, code), (weighted, mask))):
-                out = Ptr(result.value+4*a*b*(3*j+slot))
+            for slot, (u, v) in enumerate(products):
+                out = Ptr(result.value+4*a*b*(len(products)*j+slot))
                 call(self.blas.hipblasSgemm, self.handle, 112, 111, b, a, k, ref(alpha),
                      Ptr(v.value+4*(offset+a*k)), k, Ptr(u.value+4*offset), k, ref(beta), out, b)
         call(self.rt.hipMemcpy, pointer(host_result), result, Size(host_result.nbytes), 2)
+        if counts_only:
+            return tuple((ov, None, None, (ov-signed)*np.float32(.5)) for ov, signed in host_result)
         return tuple(finish(*x) for x in host_result)
 
     def close(self):
