@@ -1,6 +1,4 @@
 """An isolated, opt-in test of the archived replay. Never replace a frozen measurement."""
-from collections import defaultdict
-import os
 import subprocess
 import sys
 import tempfile
@@ -23,7 +21,7 @@ def accelerated(device, mixed):
 
     def pairwise(g, h, tv, slices, rows_a, rows_b, keep_chr=False):
         require(not keep_chr, "this adapter supplies calibration totals only")
-        assert g.dtype == np.uint8
+        require(g.dtype == np.uint8, "unsigned genotype codes")
         total = np.zeros((2, 3, len(rows_a), len(rows_b)), dtype="f")
         for _, start, end in slices:
             weights, flags = h[start:end], tv[start:end]

@@ -1,0 +1,6 @@
+comparison	baseline_s	test_s	throughput	savings_pct	wins	runs	reproducible	faster
+one_input_four_threads	29.536478	15.528458	1.90209	47.426	2	2	1	1
+batch_at_six_regions	32.576917	15.918369	2.0465	51.136	2	2	0	1
+batch_at_twelve_regions	18.8658965	16.4796175	1.1448	12.649	2	2	0	0
+twelve_regions_single	32.576917	18.8658965	1.72676	42.088	2	2	1	1
+twelve_regions_batched	15.918369	16.4796175	0.96594	-3.526	0	2	0	0

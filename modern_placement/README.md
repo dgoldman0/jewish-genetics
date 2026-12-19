@@ -40,6 +40,8 @@ To explore the [original pilot](01_medieval/DESIGN.md), open the pilot HTML file
 
 ## How this model can grow
 
+The [acceleration pilot](../acceleration/01_pilot/README.md) reproduced all 33 tables of the medieval replay with the Radeon GPU counting observed mismatches and the CPU calculating the weighted expectation. A separate test found that the way GLIMPSE2 groups input files can change genotype probabilities. Future comparisons should record the file list, its order and threads per region alongside the resulting calls.
+
 Each numbered study records its own evidence, prediction target, comparison models and checks. The [first prediction rule](model.py) takes training counts, modern panel labels, historical group labels and a symmetric matrix of measured genetic sharing. The [medieval data adapter](01_medieval/sources.py) handles the original file formats and the choice of one record per person.
 
 | Evidence available from a primary study | How it enters a later comparison |

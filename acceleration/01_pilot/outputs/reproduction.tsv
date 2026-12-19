@@ -1,0 +1,4 @@
+method	calibration_s	screen_s	elapsed_s	direct_window	direct_score	forecast_fixed_rank	forecast_fixed_window	top3_replaced	screen_lock	replay_lock	generated	identical	passed
+original	21.719208	67.765682	71.310997	0	0	0	0	0	7ded1fb59c005600570eaf1d7e173a8c48b68938d934d1f05e4ad8097cff1c20	da120c495df65612cefe4bf40b8bda70452afebd3ca0f09c59568f45e9f74b8b	33	33	1
+gpu	6.996349	46.343321	46.343535	0	2053	0	0	0	2785d2a0871ebda55376c6ead9ad3495c59aa02d4e80ef60e0dbb6326b512a21	pending	7	3	0
+mixed	6.651719	45.946722	48.965337	0	0	0	0	0	7ded1fb59c005600570eaf1d7e173a8c48b68938d934d1f05e4ad8097cff1c20	da120c495df65612cefe4bf40b8bda70452afebd3ca0f09c59568f45e9f74b8b	33	33	1

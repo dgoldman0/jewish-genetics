@@ -1,0 +1,7 @@
+timer	sum_s	share_pct
+hmm_s	184.98	82.608
+selection_s	25.13	11.223
+parse_s	2.4	1.072
+bam_s	0.68	0.304
+write_s	5.43	2.425
+wall_sum	223.925	100

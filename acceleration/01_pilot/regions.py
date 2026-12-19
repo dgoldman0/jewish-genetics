@@ -2,7 +2,6 @@
 import argparse
 from concurrent.futures import ThreadPoolExecutor
 import hashlib
-import re
 import subprocess
 import tempfile
 from time import perf_counter as clock
@@ -12,7 +11,7 @@ import numpy as np
 import pysam
 from cyvcf2 import VCF
 
-from common import BAM_SHA, CACHE, HVAR, OUT, WORK, Path, metadata, read, require, source, write
+from common import BAM_SHA, CACHE, HVAR, WORK, Path, metadata, require, source, write
 
 PANEL = CACHE/"shared_public/refs/1000g_phase3_b37"
 CHUNKS = PANEL/"glimpse2_chunks/chunks_chr22.txt"

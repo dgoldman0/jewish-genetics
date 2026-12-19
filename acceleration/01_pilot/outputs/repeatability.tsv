@@ -1,0 +1,9 @@
+batch	threads	first	second	markers	sample_regions	differing
+1	1	3	6	all	48	0
+1	1	3	6	tv	48	0
+1	2	1	8	all	48	0
+1	2	1	8	tv	48	0
+4	1	4	5	all	48	0
+4	1	4	5	tv	48	0
+4	2	2	7	all	48	48
+4	2	2	7	tv	48	48

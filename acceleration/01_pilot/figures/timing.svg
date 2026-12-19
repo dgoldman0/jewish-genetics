@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1010" height="594" viewBox="0 0 1010 594" role="img" aria-labelledby="title desc">
+<title id="title">Timing the two parts of the search</title>
+<desc id="desc">The first panel shows four ways to schedule the same chromosome work. The second panel compares two ways to reproduce all 33 tables of the medieval replay.</desc>
+<rect width="1010" height="594" fill="#fcfbf7"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="28" y="40" fill="#183744" font-size="24" font-weight="bold">Reconstructing chromosome 22 on the CPU</text>
+<text x="28" y="73" fill="#506573" font-size="17" font-weight="normal">Four technical inputs from one alignment, 12 regions per input and 12 CPU threads.</text>
+<text x="28" y="125" fill="#183744" font-size="17" font-weight="normal">Separate files  ·  6 regions at once</text>
+<rect x="392" y="111" width="488.65" height="16" fill="#006b63"/>
+<text x="891.6537549999999" y="125" fill="#006b63" font-size="16" font-weight="bold">32.6 s</text>
+<text x="28" y="168" fill="#183744" font-size="17" font-weight="normal">Separate files  ·  12 regions at once</text>
+<rect x="392" y="154" width="282.99" height="16" fill="#006b63"/>
+<text x="685.9884474999999" y="168" fill="#006b63" font-size="16" font-weight="bold">18.9 s</text>
+<text x="28" y="211" fill="#183744" font-size="17" font-weight="normal">Four files together  ·  6 regions at once</text>
+<rect x="392" y="197" width="238.78" height="16" fill="#95471b"/>
+<text x="641.775535" y="211" fill="#95471b" font-size="16" font-weight="bold">15.9 s</text>
+<text x="28" y="254" fill="#183744" font-size="17" font-weight="normal">Four files together  ·  12 regions at once</text>
+<rect x="392" y="240" width="247.19" height="16" fill="#95471b"/>
+<text x="650.1942625" y="254" fill="#95471b" font-size="16" font-weight="bold">16.5 s</text>
+<text x="28" y="301" fill="#506573" font-size="16" font-weight="normal">Times include indexing. Both separate-file schedules gave the same calls.</text>
+<text x="28" y="325" fill="#95471b" font-size="16" font-weight="normal">Processing files together changed some calls and their confidence estimates.</text>
+<rect x="28" y="352" width="953.00" height="1" fill="#bacbc7"/>
+<text x="28" y="398" fill="#183744" font-size="24" font-weight="bold">Replaying the complete medieval search</text>
+<text x="28" y="430" fill="#506573" font-size="17" font-weight="normal">A separate test using all 22 autosomes and the same four CPU workers.</text>
+<text x="28" y="478" fill="#183744" font-size="17" font-weight="normal">Original CPU computation</text>
+<rect x="392" y="464" width="492.05" height="16" fill="#506573"/>
+<text x="895.0458793" y="478" fill="#506573" font-size="16" font-weight="bold">71.3 s</text>
+<text x="28" y="521" fill="#183744" font-size="17" font-weight="normal">GPU counts and CPU weighting</text>
+<rect x="392" y="507" width="337.86" height="16" fill="#006b63"/>
+<text x="740.8608253" y="521" fill="#006b63" font-size="16" font-weight="bold">49.0 s</text>
+<text x="28" y="565" fill="#506573" font-size="16" font-weight="normal">Both runs reproduced all 33 archived tables byte for byte. Each ran once.</text>
+</g>
+</svg>
