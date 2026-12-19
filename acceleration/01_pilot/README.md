@@ -58,6 +58,8 @@ The [mixed version](end_to_end.py) calculates overlap and observed mismatch on t
 
 The workstation exposed its neural processor through the AMD driver. The study environment lacked the Python tools for custom neural processor kernels. We left the system configuration alone. The GPU already computes the integer counts exactly. Any neural processor implementation would need to improve on the mixed version including data movement. No neural processor speed was measured.
 
+A [subsequent experiment](../04_reuse/README.md) ran the integer counts on the neural processor using an isolated AMD toolkit. It reproduced all 33 archived tables and cut the time for a fresh two-worker replay by 25.1% against a comparably loaded CPU run. The Radeon replay finished sooner under lighter background use. Reusing previous measurements gave the largest saving when extending the search within a fixed panel.
+
 ## Records
 
 [Reproduction instructions](REPRODUCE.md) · [Input hashes](outputs/inputs.tsv) · [Machine time](outputs/resources.tsv) · [Test of the complete replay](REPLAY.md)

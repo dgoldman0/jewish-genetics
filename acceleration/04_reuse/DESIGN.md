@@ -19,3 +19,23 @@ Use 256 queries against the same 500 references as the earlier experiment. Inclu
 ## Resources
 
 Use at most two low-priority CPU workers for our work on GEEKOM. Keep one device experiment active at a time and leave the ongoing study and system configuration untouched. Use an isolated environment for the AMD compiler and runtime. Sample background CPU use and the number of installed GLIMPSE2 workers. Do not extrapolate to an idle machine, simultaneous processor throughput or time for a whole genome. Keep public marker data and reusable scores in ignored scratch storage.
+
+## Follow-up after the first expansion
+
+The initial extension took 30.75 seconds, including 1.39 seconds to score the new pairs. The original code decoded 5,939 rows, then used 43 rows in the direct comparisons. Measure a second, independent build that also saves those 43 direct-call rows and the marker information after filtering on the full background panel. Retain the public source checksum, roster, allele frequencies, score keys and fresh random partitions on every invocation. Reapply the original split of search, check and audit sites. Keep the compact input separate from the score cache, with no segment evidence or decisions. Require a failure on a request outside the stored set.
+
+Apply the same holdout, 78 new requests, unchanged repeat, 33 identical tables and full window-array digest as in the original design. Compare the compact extension with both the first extension and fresh computation. Record storage and build time. A 20% further saving over the first extension would support retaining this representation for repeated searches on an unchanged calibration panel. Treat this as an exploratory follow-up.
+
+## Follow-up after the first NPU comparison
+
+The neural processor returned exact counts, taking a median of 69.49 milliseconds for 256 by 500 people. The first implementation rebuilt the 500-reference operands and allocated new device buffers for every request. A fixed reference panel permits separating this cost from the repeated query cost.
+
+Keep the same integer operators and reference panel. Use compiled CPU packing in a single traversal, write into reusable mapped buffers and compare refreshing both sides with retaining the reference side. Price reference preparation separately. Record packing, device calls including synchronization and retrieval, and complete count times. Vary the query identities on every round to expose stale outputs. For 256 and 1,024 queries compare six rotations of these two variants and the existing CPU and Radeon implementations. Require exact agreement for every new count grid, including transversions. The original CPU and Radeon methods include their existing reference preparation costs. Measure a corresponding fixed-reference Radeon variant if practical. A timing advantage against the original methods alone would warrant testing the alternatives under the same reuse conditions before selecting a processor. Include no weights in this comparison.
+
+## Replication on the busier workstation
+
+The compact extension coincided with 12 background imputation workers. The first fresh comparison averaged less than one other CPU. Repeat the unchanged fresh control once under the current load, recording its actual overlap. Keep both controls, independent of which is faster.
+
+The fixed-reference device tests matched. Extend the NPU check to the original calibration over the 22 autosomes. Retain the original CPU weighted sums, query blocks and chromosome accumulation order. Break each chromosome's two disjoint classes into integer tiles as needed. Verify the integer arrays against the CPU at every block in a separate untimed check, then time one complete replay if the check passes. Enforce both evidence locks and all 33 table hashes. Use the same two-worker ceiling, including for the CPU-only control. This comparison tests fresh calibration. It has no effect on a cache hit.
+
+Repeat the earlier mixed Radeon calibration once as a matched two-worker reference for the NPU replay. The archived four-worker wall time used a different worker budget. Reuse the validated GPU implementation and require the same screen, replay and table checks. Report differences in background load and implementation, including NPU staging and GPU overlap with CPU work.

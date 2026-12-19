@@ -1,0 +1,2 @@
+run	namespace	stage_s	client_s	calibration_s	weighted_and_fit_s	requests	hits	computed	read_s	compute_s	write_s	cache_bytes	screen_s	elapsed_s	matched	windows	interval_s	primary_start	primary_end	other_cpu	process_s
+timed	77f03539601956dd617969922b3b025e156d3a8b57fe6a7fe134a066e2350ebd	0.472205	8.989832	19.139889	9.570202	2067	0	2067	0.000784	32.176964	0.000382	0	81.9537	85.560606	33	5a14642dbe023725ef44d88e060fd6984d87cc2de6c4f7e11e344de93afb7be2	85.590305	12	12	12.126	125.74115

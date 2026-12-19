@@ -1,0 +1,5 @@
+package	version	file	bytes	sha256
+fastflow-sdk	0.1.0	fastflow_sdk-0.1.0-cp312-abi3-manylinux_2_28_x86_64.whl	382649163	abf4b911c09a38fbc0339fdf4f2ed36dce1875d824f2325ed9b9b5ec31fd67c5
+cloudpickle	3.1.2	cloudpickle-3.1.2-py3-none-any.whl	22228	9acb47f6afd73f60dc1df93bb801b472f05ff42fa6c84167d25cb206be1fbf4a
+numpy	2.5.3	numpy-2.5.3-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl	16708577	a5fa86b80fd24bcd1aff83ad23be44ea323de3f787be8f8b15d4a65621e25321
+ml-dtypes	0.6.0	ml_dtypes-0.6.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl	410169	26b1f1fa4f0435a2946859823f6e2bf06796f1e9f10f5a05b08a5e3c8f46ff69

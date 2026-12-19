@@ -1,0 +1,2 @@
+run	namespace	calibration_s	requests	hits	computed	read_s	compute_s	write_s	cache_bytes	screen_s	elapsed_s	matched	windows	interval_s	primary_start	primary_end	other_cpu	process_s
+gpu	77f03539601956dd617969922b3b025e156d3a8b57fe6a7fe134a066e2350ebd	13.326175	2067	0	2067	0.001211	29.684093	0.000253	0	73.819738	76.941795	33	5a14642dbe023725ef44d88e060fd6984d87cc2de6c4f7e11e344de93afb7be2	76.968523	12	0	9.226	120.57705

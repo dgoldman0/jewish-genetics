@@ -46,6 +46,8 @@ The [reconstruction experiment](../acceleration/02_glimpse/README.md) kept the s
 
 The [rephasing experiment](../acceleration/03_rephasing/README.md) preserved the installed program’s calls and genotype probabilities in two regions from one public sample. A revised CPU routine reduced rephasing time by 5.8% alongside mixed imputation. The scheduler can assign whole regions without regrouping the samples. Its effect on a live search remains unmeasured.
 
+The [incremental search experiment](../acceleration/04_reuse/README.md) retained every window score so that a new connection could change which interval the search pursued. With the background and marker split fixed, adding 78 comparisons to 1,989 cached requests took 6.67 seconds against 114.28 seconds from scratch. The initial cache took 102.94 seconds to build. Both complete searches reproduced all 33 archived tables. A change to the underlying panel requires fresh calibration under this design.
+
 Each numbered study records its own evidence, prediction target, comparison models and checks. The [first prediction rule](model.py) takes training counts, modern panel labels, historical group labels and a symmetric matrix of measured genetic sharing. The [medieval data adapter](01_medieval/sources.py) handles the original file formats and the choice of one record per person.
 
 | Evidence available from a primary study | How it enters a later comparison |

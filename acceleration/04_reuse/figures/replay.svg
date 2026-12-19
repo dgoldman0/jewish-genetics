@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="540" viewBox="0 0 1060 540"
+ role="img" aria-labelledby="title description">
+<title id="title">Fresh and incremental medieval search times</title>
+<desc id="description">A compact cache of 1,989 direct measurements and 43 panel rows reduced a complete search to under seven seconds when adding 78 requests.</desc>
+<rect width="1060" height="540" fill="#fbfbf8"/>
+<g font-family="DejaVu Sans,sans-serif">
+<text x="32" y="41" font-size="27" font-weight="700" fill="#192e40" text-anchor="start">What changed the time to rerun the search?</text>
+<text x="32" y="73" font-size="17" font-weight="400" fill="#43586c" text-anchor="start">Other work averaged 12.1 logical CPUs in use, except during the Radeon run (9.2).</text>
+<rect x="32.000" y="98" width="22.000" height="15" fill="#13786a"/>
+<text x="64" y="112" font-size="16" font-weight="400" fill="#192e40" text-anchor="start">Calibration</text>
+<rect x="218.000" y="98" width="22.000" height="15" fill="#4274aa"/>
+<text x="250" y="112" font-size="16" font-weight="400" fill="#192e40" text-anchor="start">Scoring pairs</text>
+<rect x="420.000" y="98" width="22.000" height="15" fill="#c0ced5"/>
+<text x="452" y="112" font-size="16" font-weight="400" fill="#192e40" text-anchor="start">Input preparation, checks and all other work</text>
+<text x="32" y="154" font-size="18" font-weight="700" fill="#192e40" text-anchor="start">Fresh calculation of 2,067 comparisons</text>
+<text x="32" y="335" font-size="18" font-weight="700" fill="#192e40" text-anchor="start">Reusing the compact cache</text>
+<text x="1025" y="154" font-size="15" font-weight="600" fill="#43586c" text-anchor="end">Elapsed time</text>
+<rect x="270.000" y="169" width="1.000" height="124" fill="#dae1e3"/>
+<rect x="270.000" y="350" width="1.000" height="84" fill="#dae1e3"/>
+<text x="270.0" y="459" font-size="14" font-weight="400" fill="#43586c" text-anchor="middle">0</text>
+<rect x="377.000" y="169" width="1.000" height="124" fill="#dae1e3"/>
+<rect x="377.000" y="350" width="1.000" height="84" fill="#dae1e3"/>
+<text x="377.0" y="459" font-size="14" font-weight="400" fill="#43586c" text-anchor="middle">20</text>
+<rect x="484.000" y="169" width="1.000" height="124" fill="#dae1e3"/>
+<rect x="484.000" y="350" width="1.000" height="84" fill="#dae1e3"/>
+<text x="484.0" y="459" font-size="14" font-weight="400" fill="#43586c" text-anchor="middle">40</text>
+<rect x="591.000" y="169" width="1.000" height="124" fill="#dae1e3"/>
+<rect x="591.000" y="350" width="1.000" height="84" fill="#dae1e3"/>
+<text x="591.0" y="459" font-size="14" font-weight="400" fill="#43586c" text-anchor="middle">60</text>
+<rect x="698.000" y="169" width="1.000" height="124" fill="#dae1e3"/>
+<rect x="698.000" y="350" width="1.000" height="84" fill="#dae1e3"/>
+<text x="698.0" y="459" font-size="14" font-weight="400" fill="#43586c" text-anchor="middle">80</text>
+<rect x="805.000" y="169" width="1.000" height="124" fill="#dae1e3"/>
+<rect x="805.000" y="350" width="1.000" height="84" fill="#dae1e3"/>
+<text x="805.0" y="459" font-size="14" font-weight="400" fill="#43586c" text-anchor="middle">100</text>
+<rect x="912.000" y="169" width="1.000" height="124" fill="#dae1e3"/>
+<rect x="912.000" y="350" width="1.000" height="84" fill="#dae1e3"/>
+<text x="912.0" y="459" font-size="14" font-weight="400" fill="#43586c" text-anchor="middle">120</text>
+<text x="32" y="195" font-size="17" font-weight="400" fill="#192e40" text-anchor="start">CPU</text>
+<rect x="270.000" y="177" width="253.719" height="24" fill="#13786a"/>
+<rect x="523.719" y="177" width="172.021" height="24" fill="#4274aa"/>
+<rect x="695.740" y="177" width="185.671" height="24" fill="#c0ced5"/>
+<text x="1025" y="195" font-size="17" font-weight="600" fill="#192e40" text-anchor="end">114.28 s</text>
+<text x="32" y="239" font-size="17" font-weight="400" fill="#192e40" text-anchor="start">CPU and NPU</text>
+<rect x="270.000" y="221" width="102.398" height="24" fill="#13786a"/>
+<rect x="372.398" y="221" width="172.147" height="24" fill="#4274aa"/>
+<rect x="544.545" y="221" width="183.204" height="24" fill="#c0ced5"/>
+<text x="1025" y="239" font-size="17" font-weight="600" fill="#192e40" text-anchor="end">85.56 s</text>
+<text x="32" y="283" font-size="17" font-weight="400" fill="#192e40" text-anchor="start">CPU and Radeon</text>
+<rect x="270.000" y="265" width="71.295" height="24" fill="#13786a"/>
+<rect x="341.295" y="265" width="158.810" height="24" fill="#4274aa"/>
+<rect x="500.105" y="265" width="181.534" height="24" fill="#c0ced5"/>
+<text x="1025" y="283" font-size="17" font-weight="600" fill="#192e40" text-anchor="end">76.94 s</text>
+<text x="32" y="376" font-size="17" font-weight="400" fill="#192e40" text-anchor="start">78 new comparisons</text>
+<rect x="270.000" y="358" width="0.013" height="24" fill="#13786a"/>
+<rect x="270.013" y="358" width="8.674" height="24" fill="#4274aa"/>
+<rect x="278.687" y="358" width="26.987" height="24" fill="#c0ced5"/>
+<text x="1025" y="376" font-size="17" font-weight="600" fill="#192e40" text-anchor="end">6.67 s</text>
+<text x="32" y="420" font-size="17" font-weight="400" fill="#192e40" text-anchor="start">No new comparisons</text>
+<rect x="270.000" y="402" width="0.012" height="24" fill="#13786a"/>
+<rect x="270.012" y="402" width="0.000" height="24" fill="#4274aa"/>
+<rect x="270.012" y="402" width="26.564" height="24" fill="#c0ced5"/>
+<text x="1025" y="420" font-size="17" font-weight="600" fill="#192e40" text-anchor="end">4.97 s</text>
+<text x="32" y="498" font-size="16" font-weight="400" fill="#192e40" text-anchor="start">Cache construction took 102.94 seconds separately. The panel and the marker split stayed fixed.</text>
+<text x="32" y="523" font-size="15" font-weight="400" fill="#43586c" text-anchor="start">All five runs reproduced the same 33 tables. Each timing comes from one two-worker replay.</text>
+</g>
+</svg>

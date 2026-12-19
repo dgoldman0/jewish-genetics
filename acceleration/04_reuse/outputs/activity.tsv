@@ -1,0 +1,4 @@
+queries	interval_s	primary_start	primary_end	other_cpu	process_s
+256	0.723171	0	0	1.054	0.6878
+32	0.423604	0	0	1.071	0.40625
+1024	1.865472	0	0	1.08	1.79533

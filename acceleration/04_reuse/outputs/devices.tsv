@@ -1,0 +1,2 @@
+npu	firmware	backend	gpu	kernel	numpy	python	read_s	npu_setup_s	synthetic_s	gpu_setup_s
+RyzenAI-npu5	1.1.2.65	aie.utils.hostruntime.hrxruntime.tensor.HRXTensor	AMD Radeon 8060S Graphics	7.0.0-44-generic	2.5.3	3.13.18	2.253492	0.683984	0.116338	0.374071
