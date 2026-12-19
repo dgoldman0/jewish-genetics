@@ -148,6 +148,7 @@ def check_figures() -> None:
         "fig3_stratum_calibrated_pedigree_posteriors",
         "fig4_kinship_network_graph",
         "fig5_stage4a_roman_med_ancestry_and_kinship",
+        "fig6_stage3b_bam_damage_and_roq12_audit",
     ]
     for stem in expected:
         for ext in ("pdf", "png"):
@@ -187,6 +188,45 @@ def check_stage4a() -> None:
     print("[PASS] Suite 6: Stage 4a Roman/LA/EM Med & -oLevant kinship, ATLAS audit, Gate 1 (196/197), and ancestry profiles verified.")
 
 
+def check_stage3b() -> None:
+    inp3b = pd.read_csv(OUT / "stage3b_inputs.tsv", sep="\t")
+    assert len(inp3b) == 13
+    for _, r in inp3b.iterrows():
+        assert len(str(r["sha256"])) == 64 and int(r["bytes"]) > 0
+
+    qc = pd.read_csv(OUT / "stage3b_bam_qc_and_chrx_contam.tsv", sep="\t").set_index("sample_id")
+    assert len(qc) == 9
+    assert float(qc.loc["ROQ2", "male_chrx_contam_mom_all_pct"]) <= 1.0 and int(qc.loc["ROQ2", "chrx_dp2_sites_all"]) >= 4000
+    assert float(qc.loc["ROQ7", "male_chrx_contam_mom_all_pct"]) <= 1.0 and int(qc.loc["ROQ7", "chrx_dp2_sites_all"]) >= 300
+    assert float(qc.loc["ROQ13", "chrx_p_disc_all"]) >= 0.10
+
+    ba = pd.read_csv(OUT / "stage3b_bam_damage_ibs0_audit.tsv", sep="\t")
+    def get_ba(pair: str, strat: str):
+        sub = ba[(ba["pair_audit"] == pair) & (ba["stratum"] == strat)]
+        assert len(sub) == 1, f"Missing {pair} / {strat}"
+        return sub.iloc[0]
+
+    assert get_ba("ROQ2_x_ROQ13_aut", "DAMAGED_ANY")["Z_jk_5Mb"] >= 10.0
+    assert get_ba("ROQ2_x_ROQ13_aut", "DAMAGED_BOTH")["Z_jk_5Mb"] >= 5.0
+    assert get_ba("ROQ2_x_ROQ13_aut", "BAM_IBS0_TV")["Z_jk_5Mb"] >= 15.0
+    assert get_ba("ROQ2_x_ROQ13_chrX", "ALL_TRIM2")["Z_jk_5Mb"] >= 6.0 and 0.45 <= get_ba("ROQ2_x_ROQ13_chrX", "DAMAGED_ANY")["ratio_in_out"] <= 0.56
+    assert get_ba("ROQ2_x_ROQ12_aut_pHMM3", "ALL_TRIM2_TV")["Z_jk_5Mb"] >= 7.0
+    assert get_ba("ROQ2_x_ROQ12_aut_pHMM3", "DAMAGED_ANY_TV")["Z_jk_5Mb"] >= 3.0
+    assert get_ba("ROQ2_x_ROQ12_aut_pHMM3", "BAM_IBS0_TV")["Z_jk_5Mb"] >= 4.0
+    assert get_ba("I13863_x_I14851_aut", "ALL_TRIM2")["Z_jk_5Mb"] >= 12.0 and get_ba("I13863_x_I14851_aut", "BAM_IBS0_ALL")["Z_jk_5Mb"] >= 10.0
+    assert get_ba("I14741_x_I14903_aut", "DAMAGED_ANY_TV")["Z_jk_5Mb"] >= 4.0 and get_ba("I14741_x_I14903_aut", "BAM_IBS0_TV")["Z_jk_5Mb"] >= 7.0
+    assert get_ba("ROQ7_x_I14736_aut", "DAMAGED_ANY_TV")["Z_jk_5Mb"] >= 3.0
+    assert get_ba("ROQ7_x_I14736_chrX", "ALL_TRIM2_TV")["Z_jk_5Mb"] >= 3.0 and 0.40 <= get_ba("ROQ7_x_I14736_chrX", "ALL_TRIM2_TV")["ratio_in_out"] <= 0.60
+    assert get_ba("ROQ2_x_ROQ12_chrX", "ALL_TRIM2")["Z_jk_5Mb"] < 2.0
+
+    r12 = pd.read_csv(OUT / "stage3b_roq12_te32_ibd_allpairs.tsv", sep="\t")
+    assert len(r12) == 32 and r12.iloc[0]["iid2"] == "ROQ2" and r12.iloc[0]["ancibd_sum8"] >= 150.0
+    ped12 = pd.read_csv(OUT / "stage3b_roq2_roq12_pedigree.tsv", sep="\t")
+    for t, g in ped12.groupby("target"):
+        assert abs(float(g["post_1d_eqdeg"].sum()) - 1.0) < 0.01
+    print("[PASS] Suite 7: Stage 3b raw-BAM damage/IBS0, male chrX contamination (ROQ2/ROQ7), and ROQ12 audit verified.")
+
+
 def main() -> None:
     check_hygiene()
     check_provenance()
@@ -194,7 +234,8 @@ def main() -> None:
     check_stage3a()
     check_figures()
     check_stage4a()
-    print("\nALL 6 VERIFICATION SUITES PASSED.")
+    check_stage3b()
+    print("\nALL 7 VERIFICATION SUITES PASSED.")
 
 
 if __name__ == "__main__":

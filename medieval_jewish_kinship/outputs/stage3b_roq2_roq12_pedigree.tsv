@@ -1,0 +1,34 @@
+target	model	degree	obs_sum8	obs_sum12	obs_n12	obs_max	sim_mean_sum8	sim_sd_sum8	post_1d_eqdeg	post_4d_eqdeg	calibration_note
+ROQ2 x ROQ12 (raw AADR/BAM implied all=222 cM)	Degree_2_Half	2	222.1				1796.1	196.8	0.0		Imputation-free raw implied IBD1 + Tarrega_All empirical BG
+ROQ2 x ROQ12 (raw AADR/BAM implied all=222 cM)	Degree_3_Full	3	222.1				912.9	154.0	0.0		Imputation-free raw implied IBD1 + Tarrega_All empirical BG
+ROQ2 x ROQ12 (raw AADR/BAM implied all=222 cM)	Degree_3_Half	3	222.1				910.3	178.5	0.0		Imputation-free raw implied IBD1 + Tarrega_All empirical BG
+ROQ2 x ROQ12 (raw AADR/BAM implied all=222 cM)	Degree_4_Full	4	222.1				467.4	120.4	0.0304		Imputation-free raw implied IBD1 + Tarrega_All empirical BG
+ROQ2 x ROQ12 (raw AADR/BAM implied all=222 cM)	Degree_4_Half	4	222.1				469.4	132.2	0.0389		Imputation-free raw implied IBD1 + Tarrega_All empirical BG
+ROQ2 x ROQ12 (raw AADR/BAM implied all=222 cM)	Degree_5_Full	5	222.1				246.5	85.6	0.2744		Imputation-free raw implied IBD1 + Tarrega_All empirical BG
+ROQ2 x ROQ12 (raw AADR/BAM implied all=222 cM)	Degree_5_Half	5	222.1				246.8	93.6	0.2602		Imputation-free raw implied IBD1 + Tarrega_All empirical BG
+ROQ2 x ROQ12 (raw AADR/BAM implied all=222 cM)	Degree_6_Full	6	222.1				135.4	60.0	0.1625		Imputation-free raw implied IBD1 + Tarrega_All empirical BG
+ROQ2 x ROQ12 (raw AADR/BAM implied all=222 cM)	Degree_6_Half	6	222.1				136.1	63.8	0.1629		Imputation-free raw implied IBD1 + Tarrega_All empirical BG
+ROQ2 x ROQ12 (raw AADR/BAM implied all=222 cM)	Degree_7_Full	7	222.1				79.8	42.5	0.0702		Imputation-free raw implied IBD1 + Tarrega_All empirical BG
+ROQ2 x ROQ12 (raw AADR/BAM implied all=222 cM)	Unrelated_Stratum_BG	99	222.1				24.5	19.3	0.0004		Imputation-free raw implied IBD1 + Tarrega_All empirical BG
+ROQ2 x ROQ12 (raw AADR/BAM implied TV=271 cM)	Degree_2_Half	2	271.1				1796.1	196.1	0.0		Imputation-free raw implied IBD1 + Tarrega_All empirical BG
+ROQ2 x ROQ12 (raw AADR/BAM implied TV=271 cM)	Degree_3_Full	3	271.1				912.8	154.1	0.0		Imputation-free raw implied IBD1 + Tarrega_All empirical BG
+ROQ2 x ROQ12 (raw AADR/BAM implied TV=271 cM)	Degree_3_Half	3	271.1				910.2	178.5	0.0001		Imputation-free raw implied IBD1 + Tarrega_All empirical BG
+ROQ2 x ROQ12 (raw AADR/BAM implied TV=271 cM)	Degree_4_Full	4	271.1				467.4	120.8	0.0878		Imputation-free raw implied IBD1 + Tarrega_All empirical BG
+ROQ2 x ROQ12 (raw AADR/BAM implied TV=271 cM)	Degree_4_Half	4	271.1				469.3	132.5	0.0956		Imputation-free raw implied IBD1 + Tarrega_All empirical BG
+ROQ2 x ROQ12 (raw AADR/BAM implied TV=271 cM)	Degree_5_Full	5	271.1				246.5	85.5	0.3028		Imputation-free raw implied IBD1 + Tarrega_All empirical BG
+ROQ2 x ROQ12 (raw AADR/BAM implied TV=271 cM)	Degree_5_Half	5	271.1				246.8	93.5	0.2845		Imputation-free raw implied IBD1 + Tarrega_All empirical BG
+ROQ2 x ROQ12 (raw AADR/BAM implied TV=271 cM)	Degree_6_Full	6	271.1				135.3	59.9	0.0967		Imputation-free raw implied IBD1 + Tarrega_All empirical BG
+ROQ2 x ROQ12 (raw AADR/BAM implied TV=271 cM)	Degree_6_Half	6	271.1				136.1	64.0	0.1024		Imputation-free raw implied IBD1 + Tarrega_All empirical BG
+ROQ2 x ROQ12 (raw AADR/BAM implied TV=271 cM)	Degree_7_Full	7	271.1				79.7	42.9	0.0298		Imputation-free raw implied IBD1 + Tarrega_All empirical BG
+ROQ2 x ROQ12 (raw AADR/BAM implied TV=271 cM)	Unrelated_Stratum_BG	99	271.1				24.5	19.4	0.0002		Imputation-free raw implied IBD1 + Tarrega_All empirical BG
+ROQ2 x ROQ12 (ancIBD, ROQ12-own 0.007x BG)	Degree_2_Half	2	166.0	87.49	5.0	24.17	1785.4	200.6	0.0	0.0	ROQ12-own 31-pair ancIBD BG (median 37.8 cM); conservative lower bound due to 0.007x switch fragmentation
+ROQ2 x ROQ12 (ancIBD, ROQ12-own 0.007x BG)	Degree_3_Full	3	166.0	87.49	5.0	24.17	887.3	157.3	0.0	0.0	ROQ12-own 31-pair ancIBD BG (median 37.8 cM); conservative lower bound due to 0.007x switch fragmentation
+ROQ2 x ROQ12 (ancIBD, ROQ12-own 0.007x BG)	Degree_3_Half	3	166.0	87.49	5.0	24.17	901.6	180.9	0.0	0.0	ROQ12-own 31-pair ancIBD BG (median 37.8 cM); conservative lower bound due to 0.007x switch fragmentation
+ROQ2 x ROQ12 (ancIBD, ROQ12-own 0.007x BG)	Degree_4_Full	4	166.0	87.49	5.0	24.17	455.8	122.0	0.008	0.0048	ROQ12-own 31-pair ancIBD BG (median 37.8 cM); conservative lower bound due to 0.007x switch fragmentation
+ROQ2 x ROQ12 (ancIBD, ROQ12-own 0.007x BG)	Degree_4_Half	4	166.0	87.49	5.0	24.17	467.4	133.4	0.0095	0.0048	ROQ12-own 31-pair ancIBD BG (median 37.8 cM); conservative lower bound due to 0.007x switch fragmentation
+ROQ2 x ROQ12 (ancIBD, ROQ12-own 0.007x BG)	Degree_5_Full	5	166.0	87.49	5.0	24.17	246.2	87.8	0.138	0.1507	ROQ12-own 31-pair ancIBD BG (median 37.8 cM); conservative lower bound due to 0.007x switch fragmentation
+ROQ2 x ROQ12 (ancIBD, ROQ12-own 0.007x BG)	Degree_5_Half	5	166.0	87.49	5.0	24.17	251.9	94.7	0.1313	0.1178	ROQ12-own 31-pair ancIBD BG (median 37.8 cM); conservative lower bound due to 0.007x switch fragmentation
+ROQ2 x ROQ12 (ancIBD, ROQ12-own 0.007x BG)	Degree_6_Full	6	166.0	87.49	5.0	24.17	143.0	63.1	0.2009	0.2555	ROQ12-own 31-pair ancIBD BG (median 37.8 cM); conservative lower bound due to 0.007x switch fragmentation
+ROQ2 x ROQ12 (ancIBD, ROQ12-own 0.007x BG)	Degree_6_Half	6	166.0	87.49	5.0	24.17	146.9	67.1	0.1952	0.2162	ROQ12-own 31-pair ancIBD BG (median 37.8 cM); conservative lower bound due to 0.007x switch fragmentation
+ROQ2 x ROQ12 (ancIBD, ROQ12-own 0.007x BG)	Degree_7_Full	7	166.0	87.49	5.0	24.17	92.9	47.4	0.2556	0.2485	ROQ12-own 31-pair ancIBD BG (median 37.8 cM); conservative lower bound due to 0.007x switch fragmentation
+ROQ2 x ROQ12 (ancIBD, ROQ12-own 0.007x BG)	Unrelated_Stratum_BG	99	166.0	87.49	5.0	24.17	46.1	30.2	0.0616	0.0018	ROQ12-own 31-pair ancIBD BG (median 37.8 cM); conservative lower bound due to 0.007x switch fragmentation

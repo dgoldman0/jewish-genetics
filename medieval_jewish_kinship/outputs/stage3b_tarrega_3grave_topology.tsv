@@ -1,0 +1,10 @@
+metric	value	note
+ROQ2_x_ROQ13_aut_verified	332.96 cM uHMM / 252.63 cM ancIBD	BAM ALL_TRIM2 rat=0.741 (Z=+16.86), DAMAGED_ANY Z=+14.42, DAMAGED_BOTH Z=+6.31, BAM_IBS0_TV Z=+19.28
+ROQ2_x_ROQ13_chrX_verified	29.85 cM (Xq22-Xq27)	BAM ALL_TRIM2 rat=0.503 (Z=+7.56), DAMAGED_ANY rat=0.500 (Z=+4.68), BAM_IBS0_TV Z=+5.61 -> ROQ13 on ROQ2 MATERNAL side
+ROQ12_imputation_coverage_caveat	0.0072x (19.7% GP>=0.99)	Below diploid imputation floor: inflates uHMM to 269-803 cM (med ~525 cM) and ancIBD to 37.8 cM med (max 110.3 cM) on unrelated pairs
+ROQ2_x_ROQ12_aut_BAM_pHMM3	222-271 cM raw implied	BAM chr10/15/20 ALL_TRIM2_TV rat=0.750 (Z=+8.56), DAMAGED_ANY Z=+4.85, DAMAGED_ANY_TV Z=+3.74, BAM_IBS0_TV Z=+4.50
+ROQ2_x_ROQ12_aut_ancIBD_rank	#1 / 32 (166.0 cM, max 24.2 cM)	Raw AADR inside 13 ancIBD tracts: rat=0.757 (Z=+5.96), TV rat=0.777 (Z=+3.62); replicates chr10/chr20 + adds chr1/2/4/5/17
+ROQ2_x_ROQ12_chrX_BAM_audit	NEGATIVE (rat=0.912, Z=+0.61)	Imputed 22.0 cM uHMM chrX fails raw BAM audit (TV rat=0.809, Z=+1.02; high GP IBS0=0.049) -> no chrX sharing supported
+ROQ12_x_ROQ13_aut_raw_check	NEGATIVE (raw Z=+1.25/+1.52)	Spurious 803 cM uHMM (raw rat=0.974) and 109 cM ancIBD (raw Z=+1.52/+1.44 TV) reflect ROQ12 0.0072x noise floor
+ROQ12_x_ROQ7_aut_raw_check	NEGATIVE (raw TV Z=+0.68)	Spurious 108 cM ancIBD fails raw TV check (Z=+0.68); no close cross-pit link to ROQ7
+3grave_pedigree_interpretation	ROQ2 (FS166) bridges ROQ13 (FS54) & ROQ12 (FS164)	ROQ13 (mt H1bo) on ROQ2's (mt U4a2, Y E-CTS9507) maternal side (4th-5th deg, chrX shared); ROQ12 (mt K1a1b1a) ~4th-5th deg to ROQ2 (no chrX, no close tie to ROQ13)
