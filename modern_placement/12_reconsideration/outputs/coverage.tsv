@@ -1,0 +1,7 @@
+graph	site	hidden	contact	interval	same_locus	latest_within_six	earliest_within_six
+original	all	69	54	6	3	9	21
+original	within	59	51	4	1	7	19
+original	cross	10	3	2	2	2	2
+uniform	all	56	40	4	3	8	10
+uniform	within	50	38	2	1	6	8
+uniform	cross	6	2	2	2	2	2

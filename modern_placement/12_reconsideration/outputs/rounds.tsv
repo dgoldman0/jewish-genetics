@@ -1,0 +1,11 @@
+signal	outcome	pairs	earlier	same	later	unreviewed	absent
+contact	pass	43	18	1	17	0	7
+contact	fail	12	5	0	7	0	0
+contact	no_tract	86	15	3	36	0	32
+contact	sparse	1	0	0	0	0	1
+contact	unreviewed	183	0	0	0	1	182
+overlap	pass	43	2	0	4	0	37
+overlap	fail	12	0	0	0	0	12
+overlap	no_tract	86	0	0	0	0	86
+overlap	sparse	1	0	0	0	0	1
+overlap	unreviewed	183	0	0	0	0	183

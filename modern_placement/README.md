@@ -18,6 +18,12 @@ The [exploratory search](10_network_update/network/comparison.tsv) allowed segme
 
 The independent Genetic Network Discovery repository uses these public screens for both network expansion and placement along a particular chromosome interval. Its [automatic measurement test](11_calibration/README.md#how-much-of-the-search-ran-automatically) selected historical pairs and recomputed marker counts in batches. The test used archived imputed coordinates. The [first six live requests](09_network_discovery/README.md) concern other pairs and still await measurements.
 
+## When another comparison is worth making
+
+The [review of overlooked pairs](12_reconsideration/README.md) found a route back to one of the 26 supported pairs that the search from Tàrrega missed. Two people buried at Erfurt acquired a mutual contact in round 21. The complete archive records an 18.58-centimorgan match between them on a different chromosome from either of the two matches that suggested the comparison. The later quality filters retain the 18.58-centimorgan match and remove both clues.
+
+When we hid each supported pair in turn, seven of the ten cross-site pairs had no mutual contact in the original network. With six checks per trial, alternating direct and network suggestions recovered 19 of 69 hidden pairs against 13 by direct screening alone. Under the later filters the figures were 10 of 56 against 11. Direct screening remains important for finding a first connection between communities. The review can identify comparisons to reconsider when new evidence arrives.
+
 ## Following one modern person backward
 
 The [single-person search](08_single_seed/README.md) reached the medieval network from 619 starting people. For 278, at least one earlier candidate appeared only through a member of the Erfurt or Tàrrega network. The number of available modern partners strongly influenced these results. Of the [287 original nominations](08_single_seed/outputs/review.tsv), [nine now have complete surveys](10_network_update/network/retired.tsv), including both leads from the worked example in the discovery tool. None of the nine nominated windows overlapped a measured segment of at least six centimorgans.
