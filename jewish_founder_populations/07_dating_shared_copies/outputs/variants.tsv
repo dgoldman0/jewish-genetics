@@ -1,0 +1,4 @@
+dataset	variant	bp	ancestral	derived	copies	chromosomes	eligible	sites	known_gen
+control	s2000303	2000303	A	G	16	240	3780	11969	2275.85278468
+chr5	rs13360134	149575855	G	A	20	240	4	26978	unknown
+chr15	rs1986595	86405704	A	G	9	240	4	48422	unknown

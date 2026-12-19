@@ -1,0 +1,9 @@
+chrom	method	setting	earlier	later	accuracy
+5	relate	ideal	0.53125	0.5625	0.546875
+5	relate	switches	0.53125	0.1875	0.359375
+5	coalnn	ideal	0.59375	0.53125	0.5625
+5	coalnn	switches	0.1875	0.5	0.34375
+15	relate	ideal	0.5625	0.53125	0.546875
+15	relate	switches	0.40625	0.40625	0.40625
+15	coalnn	ideal	0.3125	0.40625	0.359375
+15	coalnn	switches	0.53125	0.625	0.578125
