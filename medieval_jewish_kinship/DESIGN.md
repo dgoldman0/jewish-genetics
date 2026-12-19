@@ -83,10 +83,10 @@ Before downloading any FASTQ/BAM, verify exact ENA file sizes and check local / 
 
 ### Stage 4: Roman, Late Antique, & Early Medieval Mediterranean / `-oLevant` Kinship & Cross-Era IBD Track
 1. **Stage 4a — Zero-Download All-vs-All Within-Era Kinship & Ancestry Structure (Already on Disk):**
-   - Focus on the `1,983` Classical/Hellenistic/Roman/Late Antique (`500 BCE–500 CE`) and Early Medieval Mediterranean genomes already extracted into `work/` and cataloged in `outputs/historical_roster.tsv`, specifically including:
-     - All `27` European `-oLevant` Roman / Late Antique / Early Medieval outliers (Rome/Lazio `R42/R70/R1547/R1550`, Moselle/Sarrebourg France `R11550–R11563`, Klosterneuburg/Ovilava Austria `R10654–R10668`, Alt-Inden/Cologne `IND009`, Pesaro Italy `PF28/PF32`, Croatia `R3742/I26709/I26753/I33809/I33893`, Serbia `R6769`, York `3DT26`, Sardinia `I22119`, Etruscan-oLevant `R10337/R10341`),
-     - `13` ~700 CE burials from Venosa, Basilicata (`VEN002–VEN022`),
-     - Roman/Late Antique Italy (`237`), Spain/Portugal (`104`), Punic/Roman Tunisia (`29`), Lebanon (`16`), Turkey (`37`), and early medieval Mediterranean/Levantine cohorts.
+   - Focus on the `1,983` Classical/Hellenistic/Roman/Late Antique (`500 BCE–500 CE`) genomes plus Early Medieval (`501–850 CE`) Mediterranean and `-oLevant` cohorts already extracted into `work/` and cataloged in `outputs/historical_roster.tsv`, specifically including:
+     - All `27` European `-oLevant` Roman / Late Antique / Early Medieval outliers (Rome/Lazio `R42/R70/R1547/R1550`, Moselle/Sarrebourg France `R11550–R11563`, Klosterneuburg/Ovilava Austria `R10654–R10668`, Alt-Inden/Cologne `IND009` [`600 CE`], Pesaro Italy `PF28/PF32` [`600 CE`], Croatia `R3742/I26709/I26753/I33809/I33893`, Serbia `R6769`, York `3DT26`, Sardinia `I22119`, Etruscan-oLevant `R10337/R10341`),
+     - `13` ~700–725 CE burials from Venosa, Basilicata (`VEN002–VEN022`),
+     - Classical/Roman/Late Antique (`500 BCE–500 CE`) Italy (`237`), Spain/Portugal (`104`), Punic Tunisia (`29`, `492–274 BCE`), Lebanon (`16`), Turkey (`37`), and `501–850 CE` Mediterranean/Levantine cohorts (noting `AADR v66.p1` holds `0` passing `500 BCE–500 CE` genomes from Israel, Jordan, Syria, Cyprus, or Egypt, and `1` from Greece).
    - Run all-vs-all double-centered `R_dc` + `Z_all`/`Z_tv` + pseudo-haploid IBD1 HMM **within and across** these Roman/Late Antique/Early Medieval sites, pairing every `.SG` library with the `ATLAS` `G/C`-vs-`A/T` bias audit from Stage 2.
    - Run transversion `f4` and PCA/affinity profiling to test which Roman/Late Antique European `-oLevant` and Mediterranean burials align with the Levantine + Southern European ancestry space preceding medieval Ashkenazi and Sephardic communities (explicitly separating shared regional ancestry from founder-bottleneck drift).
 2. **Stage 4b — Gated Diploid Imputation & Short-IBD (`6–12 cM`) Cross-Era Bridge Test:**
