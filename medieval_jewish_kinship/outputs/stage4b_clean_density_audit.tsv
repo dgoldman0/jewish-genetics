@@ -1,0 +1,12 @@
+section	label	n_tracts	n_pass	value	extra
+POS_CTRL_HVAR	I33809.TW x I33893.TW ancIBD >= 6 cM	42	34	320.1	sum6=1200.0cM, sum8=1167.0cM, raw_ver=39/42
+CROSS_ERA_FUNNEL	All unfiltered ancIBD >= 6 cM (527 pairs)	369	162	84.3	n_ge8=43, centro_mhc=212 (57.5%)
+CROSS_ERA_FUNNEL	Pass Ringbauer >= 220 SNPs/cM & non-centromere (>= 6 cM)	23	17	251.2	n_ge8=0, max_cm=7.13
+COV_AUDIT	Spearman(gp99, unfilt_cm8_per_pair), n=16	16	0	-0.723	p=0.0016
+COV_AUDIT	Spearman(gp99, clean220_ver6_per_pair), n=16	16	0	-0.1691	p=0.5312
+COHORT_unfilt_ver6_per_pair	EUR_OLEVANT_ALL (8) vs CTRL_ALL (6)	8	6	2.1818	ctrl_mean=1.8841, diff=+0.2976, p_perm=0.2901, p_mw=0.2454
+COHORT_clean220_ver6_per_pair	EUR_OLEVANT_ALL (8) vs CTRL_ALL (6)	8	6	0.1314	ctrl_mean=0.2422, diff=-0.1108, p_perm=0.8482, p_mw=0.8390
+COHORT_unfilt_ver6_per_pair	EUR_OLEVANT_d4D<1 (6) vs CTRL_ALL (6)	6	6	2.2533	ctrl_mean=1.8841, diff=+0.3692, p_perm=0.2777, p_mw=0.2424
+COHORT_clean220_ver6_per_pair	EUR_OLEVANT_d4D<1 (6) vs CTRL_ALL (6)	6	6	0.1398	ctrl_mean=0.2422, diff=-0.1024, p_perm=0.7946, p_mw=0.7925
+COHORT_unfilt_ver6_per_pair	VENOSA (2) vs CTRL_CAP (4)	2	4	2.2545	ctrl_mean=1.9911, diff=+0.2634, p_perm=0.3361, p_mw=0.4000
+COHORT_clean220_ver6_per_pair	VENOSA (2) vs CTRL_CAP (4)	2	4	0.1135	ctrl_mean=0.2065, diff=-0.0930, p_perm=0.6666, p_mw=0.6807

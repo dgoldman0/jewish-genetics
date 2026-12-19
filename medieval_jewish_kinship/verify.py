@@ -149,6 +149,7 @@ def check_figures() -> None:
         "fig4_kinship_network_graph",
         "fig5_stage4a_roman_med_ancestry_and_kinship",
         "fig6_stage3b_bam_damage_and_roq12_audit",
+        "fig7_stage4b_roman_short_ibd_and_qc",
     ]
     for stem in expected:
         for ext in ("pdf", "png"):
@@ -227,6 +228,39 @@ def check_stage3b() -> None:
     print("[PASS] Suite 7: Stage 3b raw-BAM damage/IBS0, male chrX contamination (ROQ2/ROQ7), and ROQ12 audit verified.")
 
 
+def check_stage4b() -> None:
+    inp4b = pd.read_csv(OUT / "stage4b_inputs.tsv", sep="\t")
+    assert len(inp4b) == 17 and (inp4b["build_chr1_len"] == 249_250_621).all()
+    assert inp4b["sha256"].str.len().eq(64).all() and inp4b["md5"].str.len().eq(32).all()
+
+    qc4b = pd.read_csv(OUT / "stage4b_imputation_qc.tsv", sep="\t").set_index("genetic_id")
+    assert len(qc4b) == 17
+    assert int(qc4b["pass_cov_gate"].sum()) == 16
+    assert (qc4b["raw_conc_tv"] >= 0.999).all()
+    assert qc4b.loc["I22119.AG", "roh_sum4_cm"] >= 150.0
+    for gid in ["IND009.AG", "I26753.AG", "I26709.AG", "I33893.TW", "R1550.SG", "R11550.SG", "VEN015.AG", "VEN013.AG"]:
+        assert qc4b.loc[gid, "roh_sum4_cm"] == 0.0
+
+    we = pd.read_csv(OUT / "stage4b_within_era_pairs.tsv", sep="\t")
+    assert len(we) == 17 * 16 // 2
+    pos = we[((we["iid1"] == "I33809.TW") & (we["iid2"] == "I33893.TW")) | ((we["iid1"] == "I33893.TW") & (we["iid2"] == "I33809.TW"))].iloc[0]
+    assert pos["sum_cm8"] >= 1100.0 and pos["raw_rat6_all"] < 0.85
+
+    ce = pd.read_csv(OUT / "stage4b_cross_era_pairs.tsv", sep="\t")
+    assert len(ce) == 17 * 32 and int((~ce["is_dup_i14852"]).sum()) == 17 * 31
+
+    aud = pd.read_csv(OUT / "stage4b_clean_density_audit.tsv", sep="\t")
+    funnel_cln = aud[(aud["section"] == "CROSS_ERA_FUNNEL") & (aud["label"].str.contains("220"))].iloc[0]
+    assert "n_ge8=0" in str(funnel_cln["extra"])
+    coh_cln = aud[(aud["section"] == "COHORT_clean220_ver6_per_pair") & (aud["label"].str.startswith("EUR_OLEVANT_ALL"))].iloc[0]
+    assert coh_cln["value"] < 0.25 and "p_perm=0.8" in str(coh_cln["extra"])
+
+    ct = pd.read_csv(OUT / "stage4b_cohort_tests.tsv", sep="\t")
+    cov_u8 = ct[(ct["target_medieval"] == "ALL_31") & (ct["comparison"] == "COVERAGE_AUDIT_Spearman_gp99") & (ct["metric"] == "mean_cm8")].iloc[0]
+    assert cov_u8["mean_a"] < -0.6 and cov_u8["p_perm_onesided"] < 0.01
+    print("[PASS] Suite 8: Stage 4b 17-genome imputation QC, Hvar pos-ctrl (1,200 cM), density/centromere audit, and cohort null verified.")
+
+
 def main() -> None:
     check_hygiene()
     check_provenance()
@@ -235,7 +269,8 @@ def main() -> None:
     check_figures()
     check_stage4a()
     check_stage3b()
-    print("\nALL 7 VERIFICATION SUITES PASSED.")
+    check_stage4b()
+    print("\nALL 8 VERIFICATION SUITES PASSED.")
 
 
 if __name__ == "__main__":
