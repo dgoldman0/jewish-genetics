@@ -150,6 +150,7 @@ def check_figures() -> None:
         "fig5_stage4a_roman_med_ancestry_and_kinship",
         "fig6_stage3b_bam_damage_and_roq12_audit",
         "fig7_stage4b_roman_short_ibd_and_qc",
+        "fig8_stage4d_discovery_leads_and_chr9_trio",
     ]
     for stem in expected:
         for ext in ("pdf", "png"):
@@ -281,6 +282,54 @@ def check_stage3c() -> None:
     print("[PASS] Suite 9: Stage 3c ROQ4×I13862×I14738 chr10 16.4 cM single-copy haplotype audit verified.")
 
 
+def check_stage4d() -> None:
+    acc = pd.read_csv(OUT / "stage4d_glimpse_accel_audit.tsv", sep="\t")
+    assert len(acc) == 3 and acc["cpu_exact_match"].all() and acc["gpu_exact_match"].all()
+    assert (acc["gpu_saved_pct"] >= 15.0).all()
+
+    inp = pd.read_csv(OUT / "stage4d_inputs.tsv", sep="\t")
+    assert len(inp) == 7 and (inp["build_chr1_len"] == 249_250_621).all()
+    assert inp["sha256"].str.len().eq(64).all()
+
+    qc = pd.read_csv(OUT / "stage4d_imputation_qc.tsv", sep="\t").set_index("genetic_id")
+    assert len(qc) == 7 and qc["pass_cov_gate"].all()
+    assert (qc["gp99_frac"] >= 0.85).all() and (qc["raw_conc_tv"] >= 0.999).all()
+    assert (qc["roh_sum4_cm"] == 0.0).all() and (qc["chunks_fallback"] == 0).all()
+
+    fw = pd.read_csv(OUT / "stage4d_focal_windows_audit.tsv", sep="\t")
+    assert len(fw) == 11 and (fw["anc_ov_cm"] == 0.0).all()
+    qb = fw[fw["source_tag"] != "08_s4b_overlap"]
+    assert int((qb["gp99_ibs0_ratio"] < 0.70).sum()) == 7
+
+    tr = pd.read_csv(OUT / "stage4d_tracts_verified.tsv", sep="\t")
+    ce_cln8 = tr[(tr["pair_type"] == "CROSS_ERA") & (tr["iid2"] != "I14852.AG") & (tr["clean_220"]) & (tr["length_cm"] >= 8.0)]
+    assert len(ce_cln8) == 2
+    assert set(ce_cln8["iid1"]) == {"I12991.AG"} and set(ce_cln8["iid2"]) == {"I14904.AG", "I13869.AG"}
+    assert (ce_cln8["ch"] == 9).all() and ce_cln8["raw_verified"].all()
+
+    csum = pd.read_csv(OUT / "stage4d_chr9_trio_summary.tsv", sep="\t").set_index("metric")
+    assert str(csum.loc["trio_3way_opp_hom_ov", "value"]).startswith("0/")
+    assert float(csum.loc["ld_ibd1_llr_i12991_i14904", "value"]) >= 20.0
+    assert float(csum.loc["ld_ibd1_llr_i12991_i13869", "value"]) >= 20.0
+
+    anc_c = pd.read_csv(OUT / "stage4d_chr9_ancient_carriers.tsv", sep="\t")
+    assert len(anc_c) == 56
+    assert set(anc_c[anc_c["incomp_rate"] == 0.0]["genetic_id"]) == {"I12991.AG", "I14904.AG", "I13869.AG"}
+    assert anc_c[anc_c["incomp_rate"] > 0.0]["incomp_rate"].min() >= 0.02
+
+    mod_c = pd.read_csv(OUT / "stage4d_chr9_modern_carriers.tsv", sep="\t")
+    kg = mod_c[mod_c["panel"].str.startswith("1000G")]
+    aj = mod_c[mod_c["panel"] == "Modern_AJ_GH272"]
+    assert len(kg) == 100 and int((kg["incomp_rate"] < 0.01).sum()) == 0
+    assert len(aj) == 272 and int((aj["incomp_rate"] < 0.01).sum()) == 2
+    assert set(aj[aj["incomp_rate"] < 0.01]["sample_id"]) == {"GH_205", "GH_128"}
+
+    mlad = pd.read_csv(OUT / "stage4d_chr9_modern_1mb_ladder.tsv", sep="\t").set_index("mb_start")
+    assert int(mlad.loc[81, "gh205_i14904_opp"]) == 0 and int(mlad.loc[81, "gh205_i12991_opp"]) >= 10
+    assert int(mlad.loc[81, "gh128_i14904_opp"]) == 0 and int(mlad.loc[81, "gh128_i12991_opp"]) >= 8
+    print("[PASS] Suite 10: Stage 4d Queue B 7-genome audit, 11-window forensics, and chr9 1,200-year I12991->Erfurt-EU->Modern AJ haplotype verified.")
+
+
 def main() -> None:
     check_hygiene()
     check_provenance()
@@ -291,7 +340,8 @@ def main() -> None:
     check_stage3b()
     check_stage4b()
     check_stage3c()
-    print("\nALL 9 VERIFICATION SUITES PASSED.")
+    check_stage4d()
+    print("\nALL 10 VERIFICATION SUITES PASSED.")
 
 
 if __name__ == "__main__":

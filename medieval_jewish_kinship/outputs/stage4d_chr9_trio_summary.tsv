@@ -1,0 +1,12 @@
+metric	value	detail
+parent_offspring_gw_ibs0	90/839867	rate=0.00011 (I14904 father -> I13869 daughter)
+trio_3way_opp_hom_ov	0/1796	2hom1het=547, all3het=131, forbidden_cyclic=678 (37.8%)
+ld_ibd1_llr_i12991_i14904	21.13	n_ld=135 (chr9:82.02-90.13 Mb, 10.57 cM, 332.2 SNPs/cM)
+ld_ibd1_llr_i12991_i13869	25.03	n_ld=105 (chr9:82.12-88.70 Mb, 8.92 cM, 326.0 SNPs/cM)
+clock_exp_G_before_I12991	4	95% CI 0-21 gen => MRCA ~705 CE (CI 229-817 CE)
+clock_gamma2_G_before_I12991	6	95% CI 0-27 gen => MRCA ~649 CE (CI 61-817 CE)
+raw_i12991_i14904	0.8315/0.8153	ALL n=1563 Z=+2.83; TV n=290 Z=+1.31
+raw_i12991_i13869	0.725/0.6796	ALL n=1050 Z=+3.82; TV n=198 Z=+1.88
+raw_kbs19_i14904	0.7508/0.6394	ALL n=1599 Z=+4.28; TV n=321 Z=+2.73
+raw_kbs19_i13869	0.7175/0.5201	ALL n=1042 Z=+3.93; TV n=204 Z=+2.89
+raw_kbs19_i12991	0.8388/0.7057	ALL n=1623 Z=+2.76; TV n=309 Z=+2.15

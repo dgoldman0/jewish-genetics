@@ -1,0 +1,4 @@
+sample_gid	chrom	chunk_idx	ref_bin	ref_bytes	n_records	stock_sec	cpu_packed_vec_sec	gpu_direct_vec_sec	cpu_saved_pct	gpu_saved_pct	stock_sha256	cpu_exact_match	gpu_exact_match
+TAQ004.AG	22	0	1000G_chr22_22_1_18908269.bin	23895092	69157	2.65	2.374	2.127	10.44	19.73	205605075fd35dd311cda560591c9fa9584baae31890c50ae6544c119463c7ae	True	True
+TAQ004.AG	22	6	1000G_chr22_22_28200299_33303962.bin	40999632	134460	4.605	4.211	3.755	8.56	18.47	588d0ce534e9ddbd21627a0b94a3721e02513048b1c893217e361619101db0ef	True	True
+TAQ004.AG	1	0	1000G_chr1_1_1_2752331.bin	25146220	77350	2.354	2.16	1.921	8.24	18.38	f42813fb97b81f6b2f88c5ffac39f768943f4c66bc9e16276c029c506d419528	True	True
