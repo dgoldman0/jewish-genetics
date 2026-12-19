@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1070 530" width="1070" height="530" role="img" aria-labelledby="title description">
+<title id="title">Additional DNA agreement after following a modern match back in time</title>
+<desc id="description">The original matches pass the additional score thresholds more frequently overall and in Bray. Replacing the newer burial can give similar results in the small Jewish cemetery subset.</desc>
+<rect width="1070" height="530" fill="#fafaf7"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="30" y="43" font-size="26" font-weight="bold" fill="#1c3038" text-anchor="start">What does the more recent burial add?</text>
+<text x="30" y="76" font-size="17" font-weight="normal" fill="#1c3038" text-anchor="start">Share of earlier candidates passing both score thresholds at markers outside the modern arrays</text>
+<circle cx="39" cy="111" r="6" fill="#00675f" stroke="#00675f" stroke-width="2.6"/>
+<text x="55" y="117" font-size="16" font-weight="bold" fill="#00675f" text-anchor="start">Matched burial</text>
+<circle cx="261" cy="111" r="6" fill="white" stroke="#98501e" stroke-width="2.6"/>
+<text x="277" y="117" font-size="16" font-weight="bold" fill="#98501e" text-anchor="start">Mean after swapping burials within each site</text>
+<line x1="325" y1="161" x2="325" y2="425" stroke="#dae0dc" stroke-width="1"/>
+<text x="325" y="152" font-size="14" font-weight="normal" fill="#536670" text-anchor="middle">0%</text>
+<line x1="405" y1="161" x2="405" y2="425" stroke="#dae0dc" stroke-width="1"/>
+<text x="405" y="152" font-size="14" font-weight="normal" fill="#536670" text-anchor="middle">1%</text>
+<line x1="485" y1="161" x2="485" y2="425" stroke="#dae0dc" stroke-width="1"/>
+<text x="485" y="152" font-size="14" font-weight="normal" fill="#536670" text-anchor="middle">2%</text>
+<line x1="565" y1="161" x2="565" y2="425" stroke="#dae0dc" stroke-width="1"/>
+<text x="565" y="152" font-size="14" font-weight="normal" fill="#536670" text-anchor="middle">3%</text>
+<line x1="645" y1="161" x2="645" y2="425" stroke="#dae0dc" stroke-width="1"/>
+<text x="645" y="152" font-size="14" font-weight="normal" fill="#536670" text-anchor="middle">4%</text>
+<line x1="725" y1="161" x2="725" y2="425" stroke="#dae0dc" stroke-width="1"/>
+<text x="725" y="152" font-size="14" font-weight="normal" fill="#536670" text-anchor="middle">5%</text>
+<line x1="805" y1="161" x2="805" y2="425" stroke="#dae0dc" stroke-width="1"/>
+<text x="805" y="152" font-size="14" font-weight="normal" fill="#536670" text-anchor="middle">6%</text>
+<text x="921" y="152" font-size="15" font-weight="bold" fill="#00675f" text-anchor="end">Matched</text>
+<text x="1033" y="152" font-size="15" font-weight="bold" fill="#98501e" text-anchor="end">Swapped</text>
+<text x="30" y="187" font-size="16" font-weight="bold" fill="#1c3038" text-anchor="start">All comparisons</text>
+<line x1="522.85" y1="189" x2="748.88" y2="173" stroke="#a9b7b4" stroke-width="2.6"/>
+<circle cx="522.85" cy="189" r="6" fill="white" stroke="#98501e" stroke-width="2.6"/>
+<circle cx="748.88" cy="173" r="6" fill="#00675f" stroke="#00675f" stroke-width="2.6"/>
+<text x="921" y="187" font-size="16" font-weight="bold" fill="#00675f" text-anchor="end">5.30%</text>
+<text x="1033" y="187" font-size="16" font-weight="bold" fill="#98501e" text-anchor="end">2.47%</text>
+<text x="30" y="232" font-size="16" font-weight="normal" fill="#1c3038" text-anchor="start">Behar pairs</text>
+<line x1="552.65" y1="234" x2="811.15" y2="218" stroke="#a9b7b4" stroke-width="2.6"/>
+<circle cx="552.65" cy="234" r="6" fill="white" stroke="#98501e" stroke-width="2.6"/>
+<circle cx="811.15" cy="218" r="6" fill="#00675f" stroke="#00675f" stroke-width="2.6"/>
+<text x="921" y="232" font-size="16" font-weight="bold" fill="#00675f" text-anchor="end">6.08%</text>
+<text x="1033" y="232" font-size="16" font-weight="bold" fill="#98501e" text-anchor="end">2.85%</text>
+<text x="30" y="277" font-size="16" font-weight="normal" fill="#1c3038" text-anchor="start">Bray pairs</text>
+<line x1="372.63" y1="279" x2="435.68" y2="263" stroke="#a9b7b4" stroke-width="2.6"/>
+<circle cx="372.63" cy="279" r="6" fill="white" stroke="#98501e" stroke-width="2.6"/>
+<circle cx="435.68" cy="263" r="6" fill="#00675f" stroke="#00675f" stroke-width="2.6"/>
+<text x="921" y="277" font-size="16" font-weight="bold" fill="#00675f" text-anchor="end">1.38%</text>
+<text x="1033" y="277" font-size="16" font-weight="bold" fill="#98501e" text-anchor="end">0.60%</text>
+<text x="30" y="322" font-size="16" font-weight="normal" fill="#1c3038" text-anchor="start">Between arrays</text>
+<line x1="364.87" y1="324" x2="362.91" y2="308" stroke="#a9b7b4" stroke-width="2.6"/>
+<circle cx="364.87" cy="324" r="6" fill="white" stroke="#98501e" stroke-width="2.6"/>
+<circle cx="362.91" cy="308" r="6" fill="#00675f" stroke="#00675f" stroke-width="2.6"/>
+<text x="921" y="322" font-size="16" font-weight="bold" fill="#00675f" text-anchor="end">0.47%</text>
+<text x="1033" y="322" font-size="16" font-weight="bold" fill="#98501e" text-anchor="end">0.50%</text>
+<text x="30" y="367" font-size="16" font-weight="normal" fill="#1c3038" text-anchor="start">Outside Hungary and Austria</text>
+<line x1="380.71" y1="369" x2="454.48" y2="353" stroke="#a9b7b4" stroke-width="2.6"/>
+<circle cx="380.71" cy="369" r="6" fill="white" stroke="#98501e" stroke-width="2.6"/>
+<circle cx="454.48" cy="353" r="6" fill="#00675f" stroke="#00675f" stroke-width="2.6"/>
+<text x="921" y="367" font-size="16" font-weight="bold" fill="#00675f" text-anchor="end">1.62%</text>
+<text x="1033" y="367" font-size="16" font-weight="bold" fill="#98501e" text-anchor="end">0.70%</text>
+<text x="30" y="412" font-size="16" font-weight="normal" fill="#1c3038" text-anchor="start">Jewish cemetery involved</text>
+<line x1="352.05" y1="414" x2="363.31" y2="398" stroke="#a9b7b4" stroke-width="2.6"/>
+<circle cx="352.05" cy="414" r="6" fill="white" stroke="#98501e" stroke-width="2.6"/>
+<circle cx="363.31" cy="398" r="6" fill="#00675f" stroke="#00675f" stroke-width="2.6"/>
+<text x="921" y="412" font-size="16" font-weight="bold" fill="#00675f" text-anchor="end">0.48%</text>
+<text x="1033" y="412" font-size="16" font-weight="bold" fill="#98501e" text-anchor="end">0.34%</text>
+<line x1="30" y1="437" x2="1040" y2="437" stroke="#bfcbc7" stroke-width="1"/>
+<text x="30" y="467" font-size="15" font-weight="normal" fill="#536670" text-anchor="start">The 39 swaps preserve site, date band, assay and coverage. Rows overlap. The last row covers 1,044 tests,</text>
+<text x="30" y="493" font-size="15" font-weight="normal" fill="#536670" text-anchor="start">including five passes. Twelve swaps produced a rate at least as high in that subset.</text>
+</g></svg>

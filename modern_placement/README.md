@@ -1,8 +1,14 @@
 # Modern placement against historical Jewish communities
 
-[Test the value of a second relative](03_blind/README.md) · [Follow shared intervals in both directions](02_snowball/README.md) · [Read the medieval pilot](01_medieval/README.md) · [Pilot design](01_medieval/DESIGN.md) · [Open the pilot explorer](01_medieval/figures/explorer.html)
+[Search backward from modern pairs](04_backward/README.md) · [Test the value of a second relative](03_blind/README.md) · [Follow shared intervals in both directions](02_snowball/README.md) · [Read the medieval pilot](01_medieval/README.md) · [Open the pilot explorer](01_medieval/figures/explorer.html)
 
-The first model describes where a modern public reference profile has candidate DNA matches among people buried at Tàrrega and Erfurt. It compares each profile with the other members of its panel and locates matches to medieval relatives on the same stretch of a chromosome. The burial records locate those medieval people in time and space. The genetic comparisons leave individual lines of descent unresolved.
+The model can start from relatives buried in medieval Jewish cemeteries or from two modern people who share a stretch of DNA. The burial records locate the historical matches in time and space. Repeated matches can point to a particular sampled community. The genetic comparisons leave individual lines of descent unresolved.
+
+The [fourth study](04_backward/README.md) selected 5,120 stretches from modern pairs without using historical matches to choose the coordinates. In an exploratory comparison, modern Ashkenazi pairs led to 33 matches among 12 Erfurt burials and five among 12 other German burials of similar coverage and assay in the same date band. The result was sensitive to the small sample.
+
+Following the matches further back gave us a way to test what another historical genome contributes. Among earlier candidates in the wider sample, 5.30% passed two additional DNA checks using the matched intermediate burial, compared with 2.47% on average after exchanging people within sites. The [17 candidate paths involving Erfurt or Tàrrega](04_backward/outputs/focal_paths.tsv) give specific intervals to investigate. The smaller comparison involving the medieval Jewish cemeteries remained inconclusive.
+
+## Earlier placement tests
 
 **The network helps most when we stay on the stretch of DNA that two medieval relatives shared.** In the pilot, giving extra weight to medieval people who shared DNA with a match slightly reduced accuracy on other chromosomes. The explorer therefore shows observed candidates and comparison rates. It gives no inferred rank to a medieval person on the strength of a network connection.
 
@@ -14,7 +20,7 @@ The [third study](03_blind/README.md) started from 54 additional medieval segmen
 
 Only three people in the wider Behar sample matched a full segment, close to the shuffled expectation of 1.8. In a separate exploratory comparison of 467 Ashkenazi participants in the Bray study, four repeated short windows passed a further check for agreement among modern participants. Two came from the original Tàrrega–Erfurt pair on chromosomes 3 and 16. Different people matched each window. The data leave open whether they inherited a common chromosome copy.
 
-To explore the first study, open the pilot HTML file locally in a browser. Select a modern panel and then a numbered public profile. The bars compare reported segment lengths per possible pair. The table beneath them lists overlaps involving two related medieval people. The chromosome 12 example shows the coordinates behind one such entry. All data are embedded, and the viewer works offline.
+To explore the [original pilot](01_medieval/DESIGN.md), open the pilot HTML file locally in a browser. Select a modern panel and then a numbered public profile. The bars compare reported segment lengths per possible pair. The table beneath them lists overlaps involving two related medieval people. The chromosome 12 example shows the coordinates behind one such entry. All data are embedded, and the viewer works offline.
 
 ## How this model can grow
 
@@ -30,4 +36,4 @@ Each numbered study records its own evidence, prediction target, comparison mode
 
 The first release covers seven people from Tàrrega and 24 from Erfurt. Norwich and older communities lack the same modern comparison in this release. A missing search must stay distinct from a search that found zero segments. A new numbered study can compare an updated model with this one on the same people and chromosomes, then evaluate performance separately on new data. Keep the original rule available for replay and register changes before scoring.
 
-The [comparison of two relatives with each partner alone](03_blind/outputs/gain.tsv) now uses identical coordinates and eligible modern participants. The next independent test could use DNA from a newly studied relative to check the alleles predicted before that person entered the model. The third study reserved the new data from the Tàrrega burial recorded as ROQ12 for that purpose. Such a test requires evidence that the relative shared the interval and enough directly observed markers to evaluate it.
+The [comparison of two relatives with each partner alone](03_blind/outputs/gain.tsv) uses identical coordinates and eligible modern participants. A prospective test could use directly observed DNA from a newly studied relative to check alleles predicted before that person entered the model. The third and fourth studies held out the Tàrrega burial recorded as ROQ12. The [primary study's low-coverage check](../medieval_jewish_kinship/README.md) found inflated sharing after imputation in that sample. A prospective test requires evidence that the relative shared the interval and enough direct measurements to evaluate it.
