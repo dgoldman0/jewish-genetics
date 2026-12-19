@@ -1,0 +1,7 @@
+# Predictions awaiting the cross-era comparison
+
+The [fixed forecast](outputs/forecast_fixed.tsv) uses the search positions of the direct historical calls alone. The [updated forecast](outputs/forecast_updated.tsv) lets each medieval person use an interval supported in the first two available medieval checks, on the same stretch only. Both tables cover 17 older genomes by 26 distinct medieval people. Rank 1 has highest priority for an older person. The recorded window is in centimorgans on the archived map. The [plan](DESIGN.md) specifies how to judge these predictions.
+
+On 19 December 2026 at 16:16:02 UTC the primary workstation had three of the 17 imputation checkpoints and no cross-era relationship tables. The roster comes from the previously selected primary study runs, so sample selection and earlier direct-call results were known. The two forecasts were computed before access to the new imputed outcomes. The final replay audit also remained sealed. The new study and this one share underlying genetic observations. Agreement will measure prediction across methods on these people.
+
+Use the two forecast files as archived. The digest of [the direct list of hashes](outputs/screen_lock.tsv) is `7ded1fb59c005600570eaf1d7e173a8c48b68938d934d1f05e4ad8097cff1c20`. The digest of [the replay list](outputs/replay_lock.tsv), including the requests made in each round, is `da120c495df65612cefe4bf40b8bda70452afebd3ca0f09c59568f45e9f74b8b`. Preserve these files when the new outcomes arrive.
