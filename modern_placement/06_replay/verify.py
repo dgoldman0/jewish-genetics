@@ -10,6 +10,7 @@ import audit
 import checks
 import direct
 import exchange
+import paths
 import replay
 import results
 import shared
@@ -148,6 +149,7 @@ def main():
                 copyfile(OUT/(name+".tsv"), out/(name+".tsv"))
         results.run(out)
         shared.run(out)
+        paths.run(out)
         expected = {p.name for p in OUT.glob("*.tsv")} - {"inputs.tsv"}
         require(expected == {p.name for p in out.glob("*.tsv")}, "output inventory")
         for name in sorted(expected):
