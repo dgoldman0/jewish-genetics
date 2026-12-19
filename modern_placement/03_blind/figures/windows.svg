@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="525" viewBox="0 0 1000 525" role="img" aria-labelledby="title desc">
+<title id="title">Matches across eight-centimorgan windows</title>
+<desc id="desc">With intact halves shuffled, the wider sample falls inside the observed shuffle range. The Bray sample remains above it. Sample sizes and marker sets differ.</desc>
+<rect width="1000" height="525" fill="#fcfbf7"/>
+<text x="34" y="42" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#182d33" font-weight="700" text-anchor="start">How much of a match survives when we keep nearby markers together?</text>
+<text x="34" y="73" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#475d64" font-weight="400" text-anchor="start">Eight-centimorgan windows  /  Each person counts once per matching region</text>
+<circle cx="43" cy="104" r="7" fill="#006d5b" stroke="#fcfbf7" stroke-width="1"/>
+<text x="61" y="109" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#182d33" font-weight="400" text-anchor="start">Observed</text>
+<line x1="177" y1="104" x2="230" y2="104" stroke="#ced7d9" stroke-width="12"/>
+<line x1="205" y1="94" x2="205" y2="114" stroke="#475d64" stroke-width="3"/>
+<text x="246" y="109" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#182d33" font-weight="400" text-anchor="start">Range and mean of 999 shuffles within population groups</text>
+<line x1="276.0" y1="166" x2="276.0" y2="261" stroke="#dce1df" stroke-width="1"/>
+<line x1="276.0" y1="303" x2="276.0" y2="398" stroke="#dce1df" stroke-width="1"/>
+<text x="276.0" y="419" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#475d64" font-weight="400" text-anchor="middle">0</text>
+<line x1="405.5" y1="166" x2="405.5" y2="261" stroke="#dce1df" stroke-width="1"/>
+<line x1="405.5" y1="303" x2="405.5" y2="398" stroke="#dce1df" stroke-width="1"/>
+<text x="405.5" y="419" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#475d64" font-weight="400" text-anchor="middle">50</text>
+<line x1="535.0" y1="166" x2="535.0" y2="261" stroke="#dce1df" stroke-width="1"/>
+<line x1="535.0" y1="303" x2="535.0" y2="398" stroke="#dce1df" stroke-width="1"/>
+<text x="535.0" y="419" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#475d64" font-weight="400" text-anchor="middle">100</text>
+<line x1="664.5" y1="166" x2="664.5" y2="261" stroke="#dce1df" stroke-width="1"/>
+<line x1="664.5" y1="303" x2="664.5" y2="398" stroke="#dce1df" stroke-width="1"/>
+<text x="664.5" y="419" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#475d64" font-weight="400" text-anchor="middle">150</text>
+<line x1="794.0" y1="166" x2="794.0" y2="261" stroke="#dce1df" stroke-width="1"/>
+<line x1="794.0" y1="303" x2="794.0" y2="398" stroke="#dce1df" stroke-width="1"/>
+<text x="794.0" y="419" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#475d64" font-weight="400" text-anchor="middle">200</text>
+<line x1="923.5" y1="166" x2="923.5" y2="261" stroke="#dce1df" stroke-width="1"/>
+<line x1="923.5" y1="303" x2="923.5" y2="398" stroke="#dce1df" stroke-width="1"/>
+<text x="923.5" y="419" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#475d64" font-weight="400" text-anchor="middle">250</text>
+<text x="34" y="152" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#182d33" font-weight="700" text-anchor="start">Wider Behar sample · 1,449 people</text>
+<text x="34" y="191" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#182d33" font-weight="400" text-anchor="start">Shuffle check markers</text>
+<line x1="348.52" y1="186" x2="459.89" y2="186" stroke="#ced7d9" stroke-width="12"/>
+<line x1="394.942901" y1="176" x2="394.942901" y2="196" stroke="#475d64" stroke-width="3"/>
+<text x="394.942901" y="212" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#475d64" font-weight="400" text-anchor="middle">45.9</text>
+<circle cx="615.29" cy="186" r="7" fill="#006d5b" stroke="#fcfbf7" stroke-width="1"/>
+<text x="628.29" y="191" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#006d5b" font-weight="700" text-anchor="start">131</text>
+<text x="34" y="238" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#182d33" font-weight="400" text-anchor="start">Shuffle intact halves</text>
+<line x1="509.1" y1="233" x2="667.0899999999999" y2="233" stroke="#ced7d9" stroke-width="12"/>
+<line x1="582.006169" y1="223" x2="582.006169" y2="243" stroke="#475d64" stroke-width="3"/>
+<text x="582.006169" y="259" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#475d64" font-weight="400" text-anchor="middle">118.1</text>
+<circle cx="615.29" cy="233" r="7" fill="#006d5b" stroke="#fcfbf7" stroke-width="1"/>
+<text x="628.29" y="221" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#006d5b" font-weight="700" text-anchor="start">131</text>
+<text x="34" y="289" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#182d33" font-weight="700" text-anchor="start">Bray sample · 467 people</text>
+<text x="34" y="328" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#182d33" font-weight="400" text-anchor="start">Shuffle check markers</text>
+<line x1="418.45" y1="323" x2="532.41" y2="323" stroke="#ced7d9" stroke-width="12"/>
+<line x1="472.81928" y1="313" x2="472.81928" y2="333" stroke="#475d64" stroke-width="3"/>
+<text x="472.81928" y="349" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#475d64" font-weight="400" text-anchor="middle">76.0</text>
+<circle cx="907.9599999999999" cy="323" r="7" fill="#006d5b" stroke="#fcfbf7" stroke-width="1"/>
+<text x="920.9599999999999" y="328" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#006d5b" font-weight="700" text-anchor="start">244</text>
+<text x="34" y="375" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#182d33" font-weight="400" text-anchor="start">Shuffle intact halves</text>
+<line x1="651.55" y1="370" x2="850.98" y2="370" stroke="#ced7d9" stroke-width="12"/>
+<line x1="747.574509" y1="360" x2="747.574509" y2="380" stroke="#475d64" stroke-width="3"/>
+<text x="747.574509" y="396" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#475d64" font-weight="400" text-anchor="middle">182.1</text>
+<circle cx="907.9599999999999" cy="370" r="7" fill="#006d5b" stroke="#fcfbf7" stroke-width="1"/>
+<text x="920.9599999999999" y="375" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#006d5b" font-weight="700" text-anchor="start">244</text>
+<line x1="34" y1="441" x2="966" y2="441" stroke="#c2cfcb" stroke-width="1"/>
+<text x="34" y="471" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#182d33" font-weight="400" text-anchor="start">Keeping each half intact preserves local patterns of inheritance. The higher baseline changes the</text>
+<text x="34" y="497" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#182d33" font-weight="400" text-anchor="start">interpretation in Behar. The two samples differ in recruitment, size and markers, so compare within rows.</text>
+</svg>

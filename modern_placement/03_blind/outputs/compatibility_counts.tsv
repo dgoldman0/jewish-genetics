@@ -1,0 +1,6 @@
+series	kind	repeated	enough	compatible	conflicting
+Behar	window	24	21	0	21
+Bray	full	10	9	0	9
+Bray	window	55	41	4	37
+both	full	2	1	0	1
+both	window	22	0	0	0

@@ -3,7 +3,8 @@ from collections import Counter, defaultdict
 from pathlib import Path
 import sys
 import numpy as np
-from records import WORK, save, table, require, ARRAYS, roster, sources
+from records import HERE, WORK, save, table, require, ARRAYS, roster, sources
+sys.path.insert(0,str(HERE))
 from blind import score, background, average_calls
 from search import template, evidence, Template
 from summarize import unpack, exchange, averaged, bootstrap, N
