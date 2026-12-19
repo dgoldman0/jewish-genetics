@@ -1,0 +1,13 @@
+block	history	tests	observed_IA	observed_IE	IA	IE	both	any20	IA_and_20	both_and_20
+main	early	1800	53	45	0	8	0	0	0	0
+main	intermediate	1800	53	45	51	377	51	0	0	0
+main	late	1800	53	45	565	1096	565	16	14	14
+main	medieval	1800	53	45	0	64	0	2	0	0
+main	recent	1800	53	45	1	41	0	83	0	0
+main	both	1800	53	45	3	138	0	75	2	0
+all	early	1800	56	57	0	3	0	0	0	0
+all	intermediate	1800	56	57	52	324	52	0	0	0
+all	late	1800	56	57	569	1018	569	17	15	15
+all	medieval	1800	56	57	0	31	0	2	0	0
+all	recent	1800	56	57	2	12	0	88	1	0
+all	both	1800	56	57	3	73	0	81	2	0

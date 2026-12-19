@@ -1,0 +1,7 @@
+# Which chromosome 4 observations change the fit?
+
+The [primary test](DESIGN.md) identified two candidates on 21 autosomes and none with all autosomes. Chromosome 4 contributes 12 of the 57 Italian Jewish–Erfurt segments, including a 25.695-centimorgan match outside the 22.925-centimorgan modern interval. Both cross-group comparisons have one segment reaching 20 centimorgans.
+
+For an exploratory influence analysis, retain the trained model and full-genome prediction thresholds. Recompute the complete cross-group features after deleting each of these observations alone and together. These deletions describe sensitivity. Their thresholds retain the full genome and have no separate calibration. Also restore chromosome 4 for just one comparison at a time, using the corresponding simulated chromosomes in training and testing to account for the different genetic lengths. Count both extremes in the same simulated panels. Summarize the distribution of the two sets of calls by chromosome with pooled and regularized frequencies, participant involvement, and the transversion check on the medieval matches.
+
+A further diagnostic groups overlapping calls in each comparison into connected intervals, using at least one base pair of intersection. Count these intervals once even if chains of observations connect different people. This describes the extent of clustering. It cannot count ancestral copies. Keep all primary decisions and do not refit the backgrounds, alter acceptance criteria or choose a date from the deletions.
