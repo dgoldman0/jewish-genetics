@@ -1,0 +1,10 @@
+grid	coverage	total	enough	original	planted
+AA	high	25000	24786	34	21010
+AA	low	25000	1121	0	241
+AA	middle	25000	20172	7	11005
+AB	high	3368	1978	1	472
+AB	low	3368	0	0	0
+AB	middle	3368	132	0	25
+BB	high	12592	11987	7	8405
+BB	low	12592	105	0	14
+BB	middle	12592	7426	0	3000

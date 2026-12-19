@@ -1,0 +1,898 @@
+kind	label	people	opportunities	testable	matches	recipients	merged	priorities	movable
+period	-500-500	1547	7920640	5393969	1706	798	1648	1626	1380
+period	1400-1850	299	1530880	965696	325	135	311	315	248
+period	501-850	1793	9180160	6550032	10109	1089	8319	9845	1693
+period	851-1399	1498	7669760	4872793	2028	714	1924	1957	1392
+role	BG_HISTORICAL	5096	26091520	17645506	14065	2711	12102	13643	4686
+role	FOCAL_ERFURT	32	163840	104752	90	20	87	87	25
+role	FOCAL_NORWICH	2	10240	571	0	0	0	0	2
+role	FOCAL_TARREGA	7	35840	31661	13	5	13	13	0
+assay	1240K,Twist1.4M	3	15360	14318	5	1	4	5	0
+assay	1240k	2604	13332480	9251634	9638	1464	8132	9372	2433
+assay	1240k,Shotgun	1	5120	867	0	0	0	0	0
+assay	1240k,Twist1.4M	27	138240	118079	58	20	58	56	9
+assay	Shotgun	2401	12293120	7933724	4151	1165	3712	4015	2206
+assay	TW_WGS	7	35840	31661	13	5	13	13	0
+assay	Twist1.4M	94	481280	432207	303	81	283	282	65
+coverage	high	2708	13864960	13133729	12621	2162	10767	12238	2508
+coverage	low	1133	5800960	166501	16	15	16	15	1047
+coverage	middle	1296	6635520	4482260	1531	559	1419	1490	1158
+country	Albania	16	81920	70735	15	9	14	15	8
+country	Algeria	3	15360	14450	3	2	3	2	0
+country	Armenia	26	133120	119609	49	18	49	46	18
+country	Austria	625	3200000	1913856	2382	301	2024	2326	614
+country	Azerbaijan	1	5120	2363	0	0	0	0	0
+country	Belgium	414	2119680	1658178	427	223	425	411	407
+country	Bulgaria	6	30720	18530	1	1	1	1	0
+country	Canary Islands	3	15360	11840	13	2	13	12	0
+country	Croatia	115	588800	539589	152	86	152	147	93
+country	Czechia	59	302080	200762	33	23	32	33	54
+country	Denmark	184	942080	595991	141	76	140	136	173
+country	Estonia	39	199680	167248	59	30	57	54	34
+country	Faroe Islands	17	87040	61407	21	8	21	20	9
+country	Finland	6	30720	9011	2	2	2	2	0
+country	France	101	517120	212876	47	28	45	44	94
+country	Germany	154	788480	458893	172	68	169	164	133
+country	Greece	2	10240	9587	1	1	1	0	0
+country	Hungary	867	4439040	3708672	7624	667	6168	7428	859
+country	Iceland	40	204800	137244	40	19	39	36	39
+country	Iran	1	5120	4799	0	0	0	0	0
+country	Ireland	37	189440	136104	43	21	43	38	30
+country	Israel	2	10240	7747	2	2	2	2	0
+country	Italy	337	1725440	1264701	401	196	400	388	321
+country	Kazakhstan	19	97280	52650	78	10	69	77	11
+country	Latvia	2	10240	4927	0	0	0	0	0
+country	Lebanon	29	148480	126840	37	19	37	37	21
+country	Lithuania	6	30720	23190	6	3	6	5	0
+country	Moldova	6	30720	15643	4	2	4	4	0
+country	Montenegro	6	30720	28309	5	5	5	4	0
+country	Netherlands	31	158720	143932	52	25	52	51	13
+country	North Macedonia	6	30720	19189	5	3	5	5	0
+country	Norway	38	194560	159218	54	23	54	50	25
+country	Poland	245	1254400	206891	26	18	26	24	241
+country	Portugal	13	66560	63209	23	10	22	22	8
+country	Romania	4	20480	11468	68	3	55	67	0
+country	Russia	205	1049600	757194	798	138	714	766	176
+country	Serbia	89	455680	260693	51	33	51	49	63
+country	Slovakia	19	97280	88996	19	14	19	19	9
+country	Slovenia	11	56320	46333	13	5	13	13	0
+country	Spain	166	849920	450268	128	67	126	121	140
+country	Sweden	176	901120	571746	153	80	152	143	160
+country	Switzerland	1	5120	4506	2	1	2	2	0
+country	Syria	4	20480	15855	12	3	11	12	0
+country	Tunisia	28	143360	120089	43	23	43	40	22
+country	Turkey	105	537600	431175	169	67	165	166	83
+country	Ukraine	74	378880	247857	139	35	127	137	69
+country	United Kingdom	767	3927040	2544450	639	357	628	608	762
+country	Yemen	32	163840	63670	16	9	16	16	24
+site	ANAS necropolis (Lazio, Rome, Acilia)	8	40960	38848	14	7	14	13	8
+site	ARES site (England, Cambridgeshire, Babraham Research Campus (ARC05))	1	5120	0	0	0	0	0	1
+site	Agarak Town Stadium (Syunik Province, Meghri Municipality)	3	15360	14764	5	2	5	5	0
+site	Aghitu (Syunik Province, Sisian Municipality)	3	15360	13482	4	2	4	4	2
+site	Ahlgade 15-17 (Holbæk)	24	122880	67655	13	7	13	11	24
+site	Aho Monte Carru (Sardinia, Sassari, Alghero)	3	15360	3753	1	1	1	1	3
+site	Aigirly (Mangystau Region, Tüpqarağan District, Taushyk Village)	5	25600	5920	3	1	3	3	4
+site	Aktaş-Mevki (Mardin, Midyat)	4	20480	14466	5	2	5	5	3
+site	Alattyán-Tulát (Jász-Nagykun-Szolnok County, Jászapáti)	7	35840	34781	11	7	11	11	7
+site	Albertirsa-Szentmártoni-ut (Pest County, Cegléd)	6	30720	27843	181	6	146	176	6
+site	Algyő-258-kútkörzet (Csongrád-Csanád County, Hódmezővásárhely)	4	20480	19729	53	4	46	53	4
+site	Alken Enge (Jutland Region)	1	5120	144	0	0	0	0	0
+site	Alsike (Uppsala län, Knivsta)	3	15360	6654	0	0	0	0	2
+site	Alsónyék-elkerülö 2 (Tolna County, Szekszárd)	1	5120	4597	0	0	0	0	1
+site	Alt-Inden (Nordrhein-Westfalen, Köln, Düren)	14	71680	55888	18	10	18	16	14
+site	Alteglofsheim (Bayern, Oberpfalz, Regensburg-Landkreis)	1	5120	134	0	0	0	0	1
+site	Altenerding-Klettham (Bayern, Oberbayern, Erding)	10	51200	4177	0	0	0	0	10
+site	Altheim (Bayern, Niederbayern, Landshut-Landkreis)	3	15360	9015	2	2	2	2	2
+site	Amesbury Down (England, Wiltshire)	3	15360	9694	1	1	1	1	3
+site	Anderten (Niedersachsen, Hannover, Hannover Region)	12	61440	54474	9	6	9	8	12
+site	Andreyevskaya-Shhel (Krasnodar Krai, Anapa Municipality, Gostagayevskaya Village)	3	15360	14881	6	3	6	6	3
+site	Apollonia (Bursa, Nilüfer)	2	10240	4259	1	1	1	1	1
+site	Apple Down (England, West Sussex, Chichester)	6	30720	2048	0	0	0	0	6
+site	Applecross (Scotland, Highland)	3	15360	14948	7	3	7	7	3
+site	Arkus-Koveshalom (Hajdú-Bihar County, Balmazújváros)	1	5120	4286	0	0	0	0	1
+site	Arnestad lille (25/1) (Nor South, Hedmark, Åmot)	1	5120	4873	0	0	0	0	1
+site	Arnestad store (24/1) (Nor South, Hedmark, Åmot)	1	5120	18	0	0	0	0	0
+site	"Asperg ""Grafenbuehl"" (Baden-Württemberg, Ludwigsburg)"	3	15360	11805	3	2	3	3	3
+site	Atrio de Menga (Andalusia, Málaga, Antequera)	1	5120	0	0	0	0	0	1
+site	Auchencraw Park (Scotland, Scottish Borders, Cumledge)	1	5120	0	0	0	0	0	1
+site	Bagódomb (Somogy County, Siófok)	1	5120	4850	2	1	2	2	1
+site	Bailuliai (Vilnius County, Vilnius city Municipality)	1	5120	4538	2	1	2	1	0
+site	Bakkendrup (Zealand Region)	3	15360	14071	3	2	3	3	3
+site	Balatonújlak (Somogy County, Marcali)	2	10240	9733	21	2	18	21	2
+site	Balczewo (Kuyavian-Pomeranian Province, Inowrocław)	1	5120	216	0	0	0	0	1
+site	Balintore (Scotland)	1	5120	5079	5	1	5	5	1
+site	Balladoole (Isle of Man)	1	5120	4939	0	0	0	0	1
+site	Barbing-Irlmauth (Bayern, Oberpfalz, Regensburg-Kreisfreie Stadt)	2	10240	887	0	0	0	0	2
+site	Barbuise les Grèves de Frécul (Grand Est Region, Aube Department, Nogent-sur-Seine Arrondissement)	3	15360	10894	1	1	1	1	3
+site	Bardhoc (Northeastern, Kukës District)	4	20480	19120	4	3	4	4	4
+site	Barton-Stacey Pipeline (England, Hampshire)	1	5120	4838	3	1	3	3	1
+site	Bartym (Bashkortostan, Karaidelsky District, Bartym Village)	1	5120	4576	2	1	2	2	1
+site	Barç (Korçë County, Korçë Municipality)	5	25600	25075	9	5	9	9	3
+site	Battlesbury Bowl (England, Wiltshire)	5	25600	21482	8	5	8	8	5
+site	Bayanovo (Perm Krai, Aleksandrovsk District, Bayanovo Village)	1	5120	4537	3	1	3	3	1
+site	Beirut	11	56320	46806	14	7	14	14	10
+site	Beniamin (Shirak Province, Akhuryan Municipality)	12	61440	57479	31	9	31	29	12
+site	Berettyóújfalu-Nagybócs-dűlő-Unknown-Site-2 (Hajdú-Bihar County, Berettyóújfalu)	1	5120	3134	1	1	1	1	1
+site	Besser (Zealand Region)	1	5120	3814	0	0	0	0	1
+site	Bestamak (Kostanay Region, Auliekol District)	1	5120	4739	3	1	3	3	0
+site	Bevendean (England, Sussex, Brighton)	1	5120	0	0	0	0	0	1
+site	Bezdanjača Cave (Lika-Senj County, Općina Vrhovine)	3	15360	13762	4	2	4	4	0
+site	Beška-Brest (Srem District, Inđija Municipality, Beška)	2	10240	9268	2	2	2	2	1
+site	Bicske-Galagonyás (Fejér County, Bicske)	1	5120	4467	1	1	1	1	1
+site	Bilsk hillfort (Forest-steppe, Left bank of Dnipro, Poltava)	4	20480	11255	1	1	1	1	4
+site	Birgi (Sicily, Trapani, Marsala)	5	25600	24260	7	5	7	6	5
+site	Birsk 2 (Bashkortostan Republic of, Birsky District, Birsk Municipality)	4	20480	9230	7	2	6	5	3
+site	Bisoba (Aqtöbe Region, Martök District, Rodinkovka vilage)	3	15360	6131	1	1	1	1	3
+site	Black-Fortress (Shirak Province, Akhuryan District, Gyumri)	1	5120	4776	0	0	0	0	0
+site	Blatné (Bratislava Region, Senec District)	1	5120	4725	1	1	1	1	0
+site	Bochkove (Forest-steppe, Siversky Donets basin, Kharkiv)	3	15360	8795	7	2	7	7	2
+site	Bodajk-Homoki-dűlő (Fejér County, Mór)	6	30720	23962	5	2	5	5	6
+site	Bodajk-Proletárföldek (Fejér County, Mór)	7	35840	28282	9	4	9	9	7
+site	Bodkergarden (Langeland Region)	2	10240	9511	6	2	6	6	2
+site	Bodzia (Kuyavian-Pomeranian Province, Wrocław County, Brześć Kujawski)	5	25600	17494	3	1	3	3	2
+site	Bogdanovka (Bashkortostan, Zianchurinsky District)	1	5120	54	0	0	0	0	1
+site	Bogevej (Langeland Region)	13	66560	57029	20	9	20	20	13
+site	Bolshie-Tigany (Tatarstan, Alexeyevsky District, Bolshie Tigany Village)	7	35840	33771	52	7	49	50	7
+site	Bolshoye-Davydovskoye-2 (Ivanovo Oblast, Gavrilovo-Posadsky District, Bolshoye Davydovskoye Village)	9	46080	37269	20	7	20	19	9
+site	Bonn (North Rhine-Westphalia)	1	5120	0	0	0	0	0	0
+site	Borse (Zealand Region)	1	5120	5029	1	1	1	1	1
+site	"Boyarka ""Aray"" (Udmurtia, Karakulinsky District, Boyarka Village)"	1	5120	3706	1	1	1	1	0
+site	Boğazköy-Ḫattuša (Çorum, Boğazkale)	4	20480	17808	8	3	8	8	0
+site	Bradley Fen (England, Cambridgeshire, Whittlesey)	2	10240	9677	0	0	0	0	2
+site	Brandýsek (Central Bohemian Region, Kladno District)	2	10240	9058	1	1	1	1	0
+site	Bratislava-Castle (Bratislava Region, Bratislava I District)	3	15360	12955	1	1	1	1	0
+site	Bratislava-Mlynská-dolina (Bratislava Region, Bratislava IV District)	1	5120	5072	2	1	2	2	0
+site	Bratskiye 1-ye Kurgany barrow cemetery (Chechnya Republic of)	1	5120	13	0	0	0	0	1
+site	Brimnes (Dalvik)	2	10240	5481	2	1	2	1	2
+site	Brondsager Torsiinre (Zealand Region)	1	5120	5068	1	1	1	1	0
+site	Broom Quarry (England, Bedfordshire)	4	20480	18322	3	2	3	2	4
+site	Brough Road Birsay (Scotland, Orkney)	3	15360	9470	3	2	2	3	2
+site	Broxmouth (Scotland, East Lothian)	9	46080	37495	12	6	11	11	9
+site	Brusyany (Samara Oblast, Stavropolsky District, Brusyany Village)	7	35840	34547	78	7	66	77	4
+site	Brăiliţa (Brăila, Vidin)	1	5120	0	0	0	0	0	0
+site	Bu (Scotland, Orkney)	2	10240	9929	5	2	5	5	2
+site	"Buchères ""PLA D37"" (Grand Est Region, Aube Department, Troyes Arrondissement)"	3	15360	2149	0	0	0	0	3
+site	Buckquoy (Scotland, Orkney)	2	10240	9760	2	2	2	2	1
+site	"Bucy-le-Long ""la Heronnière"" (Hauts-de-France Region, Aisne Department, Soissons Arrondissement)"	1	5120	50	0	0	0	0	1
+site	"Bucy-le-Long ""le fond du Marais"" (Hauts-de-France Region, Aisne Department, Soissons Arrondissement)"	1	5120	1602	0	0	0	0	1
+site	Budapest XIII, Népfürdő St. (Budapest)	2	10240	6130	0	0	0	0	0
+site	Budapest-Csepel-Kavicsbánya (Pest County, Ráckeve)	1	5120	5076	98	1	64	96	1
+site	Budapest-Vezér-utca (Pest County, Dunakeszi)	1	5120	5002	51	1	36	51	1
+site	Bugyi-Kisványpuszta (Pest County, Vecsés)	1	5120	5051	1	1	1	1	1
+site	Buje-Novo-Selo (Istria County, Grad Buje)	1	5120	4662	1	1	1	1	0
+site	Burgweinting-Nord-West-2 (Bayern, Oberpfalz, Regensburg-Kreisfreie Stadt)	2	10240	2785	1	1	1	1	2
+site	Burstwick (England, East Riding of Yorkshire)	1	5120	4850	2	1	2	2	1
+site	Bustanayevo (Bashkortostan, Burayevsky District, Bustanayevo Village)	1	5120	4887	11	1	9	11	1
+site	Bytča-Hrabové (Žilina Region, Bytca District)	2	10240	9329	3	2	3	3	1
+site	Békésszentandrás-Benda-tanya-76 (Békés County, Szarvas)	1	5120	0	0	0	0	0	1
+site	Ca's Moli (Balearic Islands, Eivissa, Saint Antoni de Portmany)	1	5120	3577	0	0	0	0	0
+site	Calle Mármoles (Andalusia, Málaga)	4	20480	9643	3	1	3	3	4
+site	Calle Panaderos 21-23 (Andalusia, Granada)	1	5120	0	0	0	0	0	1
+site	Camandras-and-Dalagöz (Muğla, Yatağan)	3	15360	14320	9	3	8	9	3
+site	Cambridgeshire (England)	195	998400	342065	66	44	66	65	195
+site	Campo de Hockey (Andalusia, Cádiz, San Fernando)	1	5120	4935	0	0	0	0	1
+site	Can Marines (Balearic Islands, Eivissa)	1	5120	4659	1	1	1	1	1
+site	Cancarro (Apulia, Foggia)	3	15360	14698	5	3	5	5	3
+site	Carrer Sagunto 49 (Valencia)	5	25600	9053	1	1	1	1	4
+site	Carsington Pasture Cave (England, Derbyshire, Brassington)	7	35840	28978	6	5	6	6	7
+site	Carthage (Tunis)	17	87040	76157	29	15	29	26	13
+site	Casal Bertole (Lazio, Rome)	2	10240	3200	0	0	0	0	2
+site	Casale del Dolce (Lazio, Frosinone)	4	20480	19019	5	3	5	5	4
+site	Casenovole (Tuscany, Grosseto)	12	61440	26262	4	3	4	3	11
+site	Caserma Tukory (Sicily, Palermo)	2	10240	9551	4	1	4	3	2
+site	Casterley Camp (England, Wiltshire)	3	15360	14492	7	3	6	7	3
+site	Catcote (England, Durham, Hartlepool)	1	5120	391	0	0	0	0	1
+site	Cedit (Samsun, İlkadım)	5	25600	24368	13	4	13	12	4
+site	Cedynia (West Pomeranian Province, Grodzisk County, Cedynia)	2	10240	3584	0	0	0	0	2
+site	Celio (Lazio, Rome)	2	10240	9536	2	1	2	2	2
+site	Centocelle (Lazio, Rome)	3	15360	14811	9	3	9	9	3
+site	Cepinski-Martinci (Osijek-Baranja County, Općina Čepin)	1	5120	5069	1	1	1	1	0
+site	Chalmny-Varre (Murmansk Oblast, Lovozersky District)	2	10240	8531	6	2	4	6	1
+site	"Champfleury ""RN51"" (Grand Est Region, Aube Department, Nogent-sur-Seine Arrondissement, Marne)"	1	5120	704	0	0	0	0	1
+site	Chaussé Saint Pierre (Pays de la Loire, Maine-et-Loire, Angers)	2	10240	0	0	0	0	0	1
+site	Chebotarev-5 (Rostov Oblast, Myasnikovsky District)	3	15360	8837	1	1	1	1	2
+site	Chemin de Coupetz (Grand Est Region, Marne Department, Châlons-en-Champagne Arrondissement)	18	92160	48466	9	5	8	9	18
+site	Chernigіv (Chernihiv Oblast, Chernihiv District, Chernihiv Municipality)	1	5120	4927	2	1	2	2	1
+site	Cherniy-Yar (Orenburg Oblast, Sol-Iletsky Municipality)	2	10240	8376	2	1	2	2	1
+site	Chhim (Mount Lebanon, Chouf, Iqlim el-Kharrub)	1	5120	4605	2	1	2	2	0
+site	Chiusi (Tuscany, Siena)	8	40960	18974	7	3	7	6	3
+site	Chograyskiy (Kalmykia Republic of, Iki-Burul'sky District)	2	10240	10026	23	2	20	22	2
+site	Chouč (Ústecký Region, Teplice District)	1	5120	2778	0	0	0	0	0
+site	Chumarovo-1 (Bashkortostan, Sterlitamaksky District)	1	5120	4514	4	1	4	4	1
+site	Church 2 (Sandoy, Sandur)	16	81920	59795	21	8	21	20	9
+site	Chémeré (Pays de la Loire Region, Chaumes-en-Retz commune)	1	5120	5069	0	0	0	0	0
+site	Civitanova Marche (Marche, Macerata)	1	5120	4424	2	1	2	2	1
+site	Cleevelands (England, Gloucestershire, Tewkesbury, Bishop's Cleeve)	3	15360	14366	5	3	5	5	3
+site	Cliffs End Farm (England, Kent, Ramsgate)	9	46080	34363	6	5	6	5	9
+site	Collegno (Piedmont, Turin)	22	112640	94007	36	16	36	35	22
+site	Conimbriga (Coimbra, Condeixa-à-Velha)	2	10240	9513	3	2	3	2	2
+site	Corona Moltana/ Zarau (Sardinia, Sassari, Bonnanaro)	2	10240	9668	2	2	2	2	2
+site	Cow Down (England, Wiltshire, Longbridge Deverill)	1	5120	0	0	0	0	0	1
+site	Crantock (England, Cornwall, Newquay)	2	10240	598	0	0	0	0	2
+site	Crypta Balbi (Lazio, Rome)	7	35840	33582	13	6	13	13	6
+site	Csokorgasse (Vienna)	74	378880	280481	73	46	73	70	74
+site	Csongrád-Berzsenyiutca (Csongrád-Csanád County, Szentes)	2	10240	9762	1	1	1	1	2
+site	Csákberény-Arató-szérű (Fejér County, Mór)	1	5120	4465	0	0	0	0	1
+site	Csólyospálos-Felsőpálos (Csongrád-Csanád County, Kistelek)	4	20480	19924	253	4	194	247	4
+site	Cueva Romero (Andalusia, Granada, Huéscar)	3	15360	9670	0	0	0	0	1
+site	Czarnówko (Pomeranian Province, Lębork County, Nowa Wieś Lęborska)	3	15360	48	0	0	0	0	3
+site	Czersk (Masovian Province, Piaseczno County, Piaseczno)	1	5120	0	0	0	0	0	1
+site	Dalton Parlours (England, West Yorkshire)	1	5120	4448	1	1	1	1	1
+site	Danebury (England, Hampshire, Nether Wallop)	8	40960	28785	13	5	13	13	7
+site	Dara (Mardin, Artuklu)	5	25600	24662	18	4	17	17	3
+site	Debrecen-Bordás-Tanya (Hajdú-Bihar County, Debrecen)	1	5120	3629	0	0	0	0	1
+site	Derecske-Bikás-dűlő (Hajdú-Bihar County, Derecske)	1	5120	4812	17	1	12	17	1
+site	Derecske-Hosszú-lapos (Hajdú-Bihar County, Derecske)	2	10240	9790	30	2	28	29	2
+site	Diamond Cottage (England, Somerset, Tickenham)	1	5120	4172	2	1	2	2	1
+site	Dibbles Farm (England, Somerset, Christon)	8	40960	34346	6	3	6	5	8
+site	Ditzingen-Schöckingen (Baden-Württemberg, Ludwigsburg)	1	5120	0	0	0	0	0	0
+site	Doclea Bjelovine (Podgorica)	6	30720	28309	5	5	5	4	0
+site	Donets hillfort (Forest-steppe, Siversky Donets basin, Kharkiv)	3	15360	8774	3	2	3	3	2
+site	Drantum (Niedersachsen, Weser-Ems, Cloppenburg)	12	61440	51404	17	7	17	16	12
+site	Driffield Terrace (England, Yorkshire)	7	35840	33401	8	4	8	8	7
+site	Dubrovsky (Udmurtia, Kiyasovsky District, Dubrovsky Village)	1	5120	4692	1	1	1	1	0
+site	Dunavecse-Kovacsosdűlő (Bács-Kiskun County, Kunszentmiklós)	1	5120	4959	5	1	4	3	1
+site	Dunum (Niedersachsen, Weser-Ems, Wittmund)	3	15360	6603	1	1	1	0	3
+site	Dziekanowice-22 (Greater Poland Province, Gniezno, Łubowo)	3	15360	7021	1	1	1	0	2
+site	East Coast Pipeline (field 16) (England, East Yorkshire, Thornholme)	6	30720	28859	8	4	8	6	6
+site	East Coast Pipeline (field 9) (England, East Riding of Yorkshire, Thornholme)	1	5120	4857	0	0	0	0	1
+site	East Kent Access Road (England, Kent, Ramsgate)	16	81920	75545	19	11	19	18	16
+site	Eastry (England, Kent)	6	30720	21888	9	3	8	9	6
+site	Ej-Jaouze Tombs (Mount Lebanon)	4	20480	16150	3	1	3	3	2
+site	Eksta Kvie (Gotlands län, Gotland)	1	5120	4795	0	0	0	0	1
+site	El Castillón (Andalusia, Granada, Montefrío)	9	46080	14479	4	2	4	4	9
+site	El Maraute (Andalusia, Granada, Torrenueva)	1	5120	0	0	0	0	0	1
+site	Els Estrets de la Rata (Valencian Community, Castellón, Vilafamés)	2	10240	9702	1	1	1	1	2
+site	Ely (England, Cambridgeshire)	6	30720	23782	7	3	7	7	6
+site	Előszállás-Bajcsihegy (Fejér County, Dunaújváros)	2	10240	8308	1	1	1	1	2
+site	Emona (Ljubljana, Gosposvetska Road)	7	35840	31112	4	2	4	4	0
+site	Enbacken (Örebro län, Örebro)	1	5120	5079	2	1	2	2	1
+site	Erfurt (Thuringia, Erfurt, Ackerhof)	32	163840	104752	90	20	87	87	25
+site	Eyrephort (Galway County)	1	5120	4805	1	1	1	1	0
+site	Fajsz-Garadomb-unknown-site-2 (Bács-Kiskun County, Kalocsa)	1	5120	4958	62	1	47	59	1
+site	Felgyő-Ürmöstanya (Csongrád-Csanád County, Szentes)	2	10240	5496	93	1	59	89	2
+site	Fin Cop Hillfort (England, Derbyshire)	12	61440	32885	7	6	7	7	12
+site	Finglas (Dublin County)	1	5120	4989	0	0	0	0	0
+site	Fox Holes Cave (England, North Yorkshire, Clapdale, Ingleborough Hill)	1	5120	307	0	0	0	0	1
+site	Fremri-Svartardalur (Northwestern Region, Sveitarfélagið Skagafjörðu)	1	5120	4193	0	0	0	0	1
+site	Frojel (Gotlands län, Gotland)	28	143360	65933	9	6	9	7	28
+site	Frösön (Jämtlands län, Östersund)	1	5120	5079	0	0	0	0	1
+site	Galgedil (Funen Region)	16	81920	54784	8	5	8	8	16
+site	Gammelbyn Börstil (Uppsala län, Östhammar)	1	5120	5079	1	1	1	1	1
+site	Ganj Dareh (Hamadan Province, Tuyserkan)	1	5120	4799	0	0	0	0	0
+site	Gannor (Gotlands län, Gotland)	1	5120	5077	3	1	3	3	0
+site	Gardun (Split-Dalmatia County, Grad Trilj, Novo Naselje)	3	15360	14772	6	3	6	6	3
+site	Gardun-Tilurium (Split-Dalmatia County, Grad Trilj)	3	15360	14078	3	1	3	3	1
+site	Gaski (Kuyavian-Pomeranian Province, Inowrocław County, Gniewkowo)	2	10240	4506	0	0	0	0	2
+site	Georgievsky-Bugor (Aqtöbe Region, Aktobe Municipality)	1	5120	4695	1	1	1	1	0
+site	Gerdrup (Zealand Region)	3	15360	198	0	0	0	0	0
+site	Gilsarteigur (Eastern Region)	1	5120	1	0	0	0	0	1
+site	Gl  Lejre (Zealand Region)	2	10240	5506	0	0	0	0	2
+site	Glina (Sisak-Moslavina County, Grad Glina)	2	10240	9679	1	1	1	1	2
+site	Glyn Llanbedrgoch (Wales, Anglesey)	1	5120	98	0	0	0	0	1
+site	Gnezdovo (Smolensk Oblast, Smolensky District, Gnezdovo Village)	9	46080	16877	3	2	3	3	9
+site	Gniezno (Greater Poland Province, Gniezno, Gniezno)	2	10240	0	0	0	0	0	2
+site	Gomolava (Srem District, Sremska Mitrovica Municipality, Hrtkovci)	1	5120	5078	2	1	2	2	0
+site	Gordion (Central, Ankara)	5	25600	18242	2	1	2	2	4
+site	Gorla (Stockholms län, Norrtälje)	1	5120	22	0	0	0	0	1
+site	Gornovo (Bashkortostan, Ufimsky District, Gornovo Village)	2	10240	9488	10	2	8	10	2
+site	Goxwiller (Grand Est Region, Bas-Rhin Department, Sélestat Arrondissement)	1	5120	3458	0	0	0	0	1
+site	Gołuń (Greater Poland Province, Poznań, Pobiedziska)	2	10240	0	0	0	0	0	2
+site	Gran Canaria (Canary Islands, Canarias, Palmas, Las)	2	10240	6765	2	1	2	1	0
+site	Gravelly Guy (England, Oxfordshire, Stanton Harcourt)	9	46080	43706	17	7	17	17	9
+site	Greystones Farm (England, Gloucestershire, Bourton-on-the-water)	2	10240	9677	1	1	1	1	2
+site	Grishkivka (Forest-steppe, Siversky Donets basin, Kharkiv)	1	5120	4749	2	1	2	2	1
+site	Grofove njive (Lower Carniola, Krško Municipality)	1	5120	835	0	0	0	0	0
+site	Groszowice (Opole Province, Opole)	2	10240	0	0	0	0	0	2
+site	Grotta Colombi (Sardinia, Cagliari, Sant'Elia Cape)	3	15360	1360	0	0	0	0	2
+site	Grove Park Road (England, North Somerset, Weston-super-Mare)	1	5120	2030	0	0	0	0	1
+site	Gulyukovo (Tatarstan Republic of, Menzelinsky District, Gulyukovo Village)	7	35840	34321	59	7	53	57	7
+site	Gurgy Les Noisats (Bourgogne-Franche-Comté Region, Yonne Department, Auxerre Arrondissement)	3	15360	777	0	0	0	0	3
+site	Győr-Kert-utca (Győr-Moson-Sopron County, Győr)	10	51200	41679	4	3	4	4	10
+site	Hablingbo Havor (Gotlands län, Gotland)	1	5120	5060	3	1	3	3	1
+site	Hajdúböszörmény-Homokbánya-4 (Hajdú-Bihar County, Hajdúböszörmény)	1	5120	4796	8	1	6	8	1
+site	Hajdúnánás (Hajdú-Bihar County, Hajdúnánás)	16	81920	58715	147	12	125	141	16
+site	Hajdúnánás-Fürj-halom-dűlő-2-M3 / 40A (Hajdú-Bihar County, Hajdúnánás)	13	66560	60910	22	10	22	22	13
+site	Hajós-Cifrahegy (Bács-Kiskun County, Kalocsa)	1	5120	4967	3	1	3	3	1
+site	Halikarnassos (Muğla, Bodrum, Yokuşbaşı)	5	25600	10034	2	2	2	2	3
+site	Halvay (Kostanay Region, Beimbet Mylin District)	1	5120	2385	6	1	6	6	0
+site	Ham Hill (England, Somerset)	13	66560	35181	10	6	10	9	13
+site	Hamar nor (Nor South, Innlandet, Hedmark)	1	5120	4999	1	1	1	0	1
+site	Harlyn Bay (England, Cornwall, Padstow, Harlyn)	7	35840	29987	6	4	6	6	7
+site	Harta-Freifelt (Bács-Kiskun County, Kalocsa)	1	5120	4871	8	1	8	8	1
+site	Hassleben (Thüringen, Thüringen, Sömmerda)	7	35840	25127	3	3	3	3	5
+site	Hatherdene (England, Cambridgeshire)	17	87040	76342	18	10	18	17	16
+site	Herdonia (Apulia, Foggia, Ordona)	2	10240	4769	0	0	0	0	2
+site	Hesselbjerg (Jutland Region)	7	35840	23411	6	5	6	6	7
+site	Hessum (Funen Region)	2	10240	9325	3	2	3	3	2
+site	Heuneburg (Baden-Württemberg, Herbertingen)	1	5120	1717	0	0	0	0	1
+site	Hiddestorf (Niedersachsen, Hannover, Hannover Region)	4	20480	16810	5	2	5	5	1
+site	High Pasture Cave (Scotland, Isle of Skye)	1	5120	2400	0	0	0	0	1
+site	Highsted (England, Kent, Sittingbourne)	1	5120	4614	0	0	0	0	1
+site	Himera (Sicily, Palermo, Termini Imerese)	23	117760	88824	34	15	34	34	21
+site	Himód-Káposztásföldek (Győr-Moson-Sopron County, Kapuvár)	12	61440	59057	30	12	30	30	12
+site	Hinxton Quarry (England, South Cambridgeshire, East Anglia)	5	25600	24721	12	5	10	12	5
+site	Hipogeo del Parking de Alcazabilla (Andalusia, Málaga)	3	15360	10815	3	3	3	3	3
+site	Hlinaia (Transnistria, Slobozia District)	6	30720	15643	4	2	4	4	0
+site	Hofstadir (Northeastern Region, Skútustaðahreppur)	14	71680	58089	14	7	14	13	14
+site	Hollow Banks (England, Scorton)	5	25600	19861	3	1	3	3	5
+site	Homokmégy-Halom (Bács-Kiskun County, Kalocsa)	2	10240	10097	2	1	2	2	2
+site	Homokmégy-Székes (Bács-Kiskun County, Kalocsa)	5	25600	24802	11	5	9	11	5
+site	Hort d'en Grimau (Catalonia, Barcelona, Castellví de la Marca)	1	5120	2287	0	0	0	0	1
+site	Horvnes (Nordland, Alstahaug)	1	5120	5079	1	1	1	1	0
+site	Hov (19/1, Løkta) (Nordland, Dønna)	1	5120	4881	3	1	3	3	1
+site	Howe of Howe (Scotland, Orkney)	1	5120	4474	0	0	0	0	1
+site	Hrbovice (Pardubice Region, Pardubice District)	1	5120	4850	0	0	0	0	1
+site	Hringsdalur (Westfjords, Vesturbyggð)	2	10240	9675	1	1	1	1	2
+site	Hrolfsstadir (Eastern Region, Norður-Múlasýsla)	1	5120	5079	6	1	6	5	1
+site	Hundstrup Mose (Zealand Region)	2	10240	8639	3	2	3	3	2
+site	Hvalba (Hvalba Municipality)	1	5120	1612	0	0	0	0	0
+site	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	20	102400	94625	39	19	39	36	18
+site	Ibrány-Esbóhalom (Szabolcs-Szatmár-Bereg County, Ibrány)	6	30720	24609	7	3	7	7	6
+site	Igren'-8 (Dnieperpetrovsk Oblast, Dnieper District, Dnieper Municipality)	1	5120	3360	0	0	0	0	1
+site	Ilmandu-3 (Harju County, Harku Municipality, Ilmandu Village)	1	5120	0	0	0	0	0	0
+site	Ilıpınar (Bursa, Orhangazi)	3	15360	10328	1	1	1	1	3
+site	Ingiridarstadir (Northeastern Region, Þingeyjarsveit)	1	5120	4514	0	0	0	0	1
+site	Islandbridge (Dublin County)	1	5120	55	0	0	0	0	0
+site	"Isles sur Suippe ""Les Sohettes"" (Grand Est Region, Marne Department, Reims Arrondissement)"	1	5120	4753	0	0	0	0	1
+site	Isola Sacra (Lazio, Rome)	19	97280	92404	37	15	37	36	19
+site	Issendorf (Niedersachsen, Lüneburg, Stade)	1	5120	94	1	1	1	1	0
+site	Jagodin Mala-Naissus (Nišava District, Niš Municipality, Niš)	2	10240	9441	2	1	2	2	2
+site	Jagodnjak-Krčevine (Osijek-Baranja County, Općina Jagodnjak)	3	15360	14773	6	2	6	6	3
+site	Jaher Di Aberho (Soqotra, Qalansiyah)	2	10240	5414	0	0	0	0	0
+site	Jakovo-Kormadin (Belgrade, Surčin Municipality, Jakovo)	4	20480	19392	2	2	2	2	0
+site	Jardin des Aubépines (Grand Est Region, Haut-Rhin Department, Colmar Arrondissement)	3	15360	539	0	0	0	0	3
+site	Jebel Hawari (Soqotra, Shiq)	2	10240	0	0	0	0	0	2
+site	Jebsen-Boden (Grand Est Region, Haut-Rhin Department, Colmar Arrondissement, Sainte Croix en Plaine)	1	5120	155	0	0	0	0	1
+site	Jevnaker nor (Nor South, Viken, Oppland)	2	10240	4867	5	1	5	5	1
+site	Jánoshida-Tótkérpuszta (Jász-Nagykun-Szolnok County, Jászapáti)	2	10240	9944	6	2	6	6	2
+site	Jászberény-Cserőhalom (Jász-Nagykun-Szolnok County, Jászberény)	3	15360	8777	1	1	1	1	3
+site	Kaagarden (Langeland Region)	6	30720	22807	9	5	9	9	6
+site	Kaba-Dögös (Hajdú-Bihar County, Hajdúszoboszló)	1	5120	5045	9	1	9	9	1
+site	Kalehöyük (Kırşehir, Kaman)	4	20480	12076	10	2	9	10	0
+site	Kamyshevkha-10 (Rostov Oblast, Aksaysky District)	1	5120	4941	11	1	7	11	1
+site	Karakas dűlő (Hajdú-Bihar County, Derecske)	3	15360	14647	34	3	29	33	3
+site	Karanayevo (Bashkortostan, Mechetlinsky District, Karanayevo Village)	5	25600	23707	48	5	41	47	5
+site	Karda (Jönköpings län, Värnamo)	6	30720	10352	1	1	1	1	6
+site	Karlsnes (Southern Region, Rangárþing ytra)	1	5120	2210	2	1	2	2	1
+site	Karmir Blur (Yerevan, Shengavit District, Teishebaini)	1	5120	4373	1	1	1	1	0
+site	Karos-1 (Borsod-Abaúj-Zemplén County)	1	5120	5023	29	1	22	27	1
+site	Karos-2 (Borsod-Abaúj-Zemplén County)	2	10240	186	0	0	0	0	2
+site	Karos-3 (Borsod-Abaúj-Zemplén County)	2	10240	3865	2	1	2	2	2
+site	Kaynbulak-2 (Aqtöbe Region, Martök District, Petropavlovka Village)	2	10240	3147	0	0	0	0	2
+site	Kazanlak (Stara Zagora Province, Kazanlak Municipality)	1	5120	0	0	0	0	0	0
+site	Kecskemét-Mindszenti-dűlő-2 (Bács-Kiskun County, Kecskemét)	8	40960	32300	8	6	8	8	8
+site	Kecskemét-Sallai-út (Bács-Kiskun County, Kecskemét)	1	5120	4934	73	1	50	72	1
+site	Kenézlő-Fazekaszug-1 (Borsod-Abaúj-Zemplén County, Sárospatak)	1	5120	113	0	0	0	0	1
+site	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	11	56320	43932	14	8	14	14	9
+site	Kerstovo-1 (Leningrad Oblast, Kingiseppsky District, Kerstovo Village)	2	10240	0	0	0	0	0	2
+site	Kesznyéten-Szérűskert (Borsod-Abaúj-Zemplén County, Tiszaújváros)	8	40960	39174	15	6	15	14	7
+site	Keti (Shirak Province, Akhuryan Municipality)	1	5120	2225	0	0	0	0	0
+site	Kibol-3 (Vladimir Oblast, Suzdalsky District)	2	10240	7583	2	1	2	2	1
+site	Kideksha (Vladimir Oblast, Suzdalsky District)	4	20480	19146	6	2	6	6	4
+site	Kilteasheen (Roscommon County)	33	168960	121231	39	19	39	34	30
+site	Kipchakovo (Bashkortostan, Ilishevsky District, Kipchakovo Village)	5	25600	24249	30	5	27	29	5
+site	Kiskundorozsma-Daruhalom-dűlő (Csongrád-Csanád County, Szeged)	4	20480	20105	18	3	17	17	4
+site	Kiskundorozsma-Hosszúhát (Csongrád-Csanád County, Szeged)	1	5120	5016	2	1	2	2	1
+site	Kiskundorozsma-Kettőshatár-1 (Csongrád-Csanád County, Szeged)	4	20480	20078	3	2	3	3	4
+site	Kiskundorozsma-Kettőshatár-2 (Csongrád-Csanád County, Szeged)	4	20480	15243	77	4	62	74	4
+site	Kiskőrös-Pohibuj-Mackódűlő (Bács-Kiskun County, Kecskemét)	3	15360	14562	7	2	7	6	3
+site	Kiskőrös-Vágóhídidűlő (Bács-Kiskun County, Kiskőrös)	3	15360	13262	59	3	51	57	3
+site	Kiszombor (Csongrád-Csanád County, Makó)	1	5120	3517	1	1	1	1	0
+site	Kivutkalns (Vidzeme Region, Salaspils District)	2	10240	4927	0	0	0	0	0
+site	Klosterneuburg (Lower Austria, Pannonia Province, Tulln)	6	30720	29025	8	5	8	8	6
+site	Knapton Wold (England, North Yorkshire)	2	10240	0	0	0	0	0	2
+site	Knowe of Skea (Scotland, Orkney, Westray)	3	15360	3960	1	1	1	1	3
+site	Koksijde (Abbey of Saint Idesbald)	26	133120	67898	21	9	20	19	26
+site	Kolomak (Forest-steppe, Left bank of Dnipro, Kharkiv)	2	10240	9405	5	2	5	5	2
+site	Kolomak-hillfort (Kharkiv Oblast, Bohodukhiv District, Kolomak Municipality)	1	5120	4155	1	1	1	1	1
+site	Komariv (Chernivtsi)	1	5120	3720	0	0	0	0	1
+site	Komariv-1 (Chernivtsi Oblast, Dnistrovskyi District, Kelmentsi Municipality)	1	5120	0	0	0	0	0	1
+site	Konobrže (Ústecký Region, Most District)	1	5120	4621	3	1	2	3	1
+site	Kopavogur (Capital Region, Kópavogsbær)	1	5120	2451	0	0	0	0	0
+site	Kopenhagen (Zealand Region)	15	76800	64968	15	7	15	13	10
+site	Kopparsvik (Gotlands län, Gotland)	22	112640	67372	20	12	20	19	22
+site	Kowalewko (Greater Poland Province, Oborniki County)	28	143360	30314	6	4	6	6	28
+site	Końskie (Świętokrzyskie Province, Końskie County, Końskie)	5	25600	706	0	0	0	0	5
+site	Kragehave Odetofter (Zealand Region)	1	5120	5063	1	1	1	1	0
+site	Krakow (Lesser Poland Province, Kraków)	1	5120	0	0	0	0	0	1
+site	Krasnoe-3 (Vladimir Oblast, Suzdalsky District)	1	5120	4950	0	0	0	0	1
+site	Kronan (Kalmar län, Mörbylånga)	12	61440	36221	2	2	2	2	8
+site	Kukruse (Ida-Viru County, Toila Municipality, Kabelimetsa Village)	1	5120	0	0	0	0	0	0
+site	Kumle hoje (Langeland Region)	1	5120	4952	1	1	1	1	1
+site	Kumy (Kharkiv Oblast, Krasnohrad District, Krasnohrad Municipality)	2	10240	6730	7	2	7	7	2
+site	Kunbábony (Bács-Kiskun County, Kunszentmiklós)	1	5120	4836	69	1	51	68	1
+site	Kunpeszér-Felsőpeszéri-út (Bács-Kiskun County, Kunszentmiklós)	26	133120	117824	650	22	497	639	26
+site	Kunpeszér-Felsőpeszériút-Homokbánya (Pest County, Dabas)	2	10240	9786	54	2	45	53	2
+site	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	56	286720	255062	2153	55	1642	2099	56
+site	Kurayly (Aqtöbe Region, Aktobe Municipality)	1	5120	4281	15	1	12	15	1
+site	Kurevanikha (Vologda Oblast, Ustyuzhensky District)	2	10240	5011	3	1	3	3	2
+site	Kutscherfeld-Palace (Bratislava Region, Bratislava I District, Hlavné námestie 7)	1	5120	4881	1	1	1	1	0
+site	Kápolnadomb-Gór (Vas County, Sárvár)	2	10240	7527	4	1	4	4	2
+site	Kënetë (Northeastern, Durrës County, Shtrazë)	1	5120	4634	0	0	0	0	0
+site	Kópháza-Széles-földek (Győr-Moson-Sopron County, Sopron)	6	30720	20882	4	2	4	4	6
+site	Kölked-Feketekapu (Baranya County, Mohács)	2	10240	8081	14	1	12	14	2
+site	Köröm-Kápolnadomb (Jász-Nagykun-Szolnok County, Szolnok)	1	5120	4973	2	1	2	1	1
+site	Kövegy-Nagyfoldek (Hajdú-Bihar County, Hajdúböszörmény)	1	5120	4785	0	0	0	0	1
+site	Kútvölgyi-dűlő-Zamárdi-56-89 (Somogy County, Siófok)	7	35840	27034	2	2	2	2	7
+site	L'Esquerda (Catalonia, Barcelona, Roda de Ter)	9	46080	5819	0	0	0	0	9
+site	La Hoya (Basque Country, Álava, Laguardia)	3	15360	9855	4	2	3	4	2
+site	La Monédière (Occitanie Region, Hérault Department, Béziers Arrondissement, Bessan)	2	10240	626	0	0	0	0	2
+site	Ladby (Funen Region)	2	10240	8885	4	2	4	4	2
+site	Lakenheath (England, Suffolk)	12	61440	59316	17	8	17	17	12
+site	"Langenenslingen ""Alte Burg"" (Baden-Württemberg, Biberach)"	1	5120	2312	0	0	0	0	1
+site	Langton Herring (England, Dorset)	1	5120	5034	1	1	1	1	1
+site	Lariey-Puy-Saint-Pierre (Provence-Alpes-Côte d'Azur, Hautes-Alpes Department)	10	51200	3810	1	1	1	1	9
+site	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	30	153600	114415	40	20	40	39	30
+site	Law Road (Scotland, East Lothian, North Berwick)	4	20480	13055	3	2	3	3	4
+site	Le Buissonnet (Hauts-de-France Region, Oise Department, Compiègne Arrondissement, Attichy-Bitry)	4	20480	4481	2	1	2	2	4
+site	"Le Cailar ""Place de la Saint-Jean"" (Occitanie Region, Gard Department, Nîmes Arrondissement)"	2	10240	5994	1	1	1	1	2
+site	Le Peyrou-2 (Occitanie Region, Hérault Department, Béziers Arrondissement, Agde)	3	15360	962	0	0	0	0	3
+site	Lechlade Memorial Hall/Skate Park (England, Gloucestershire, Lechlade on Thames)	1	5120	4695	1	1	1	1	1
+site	Lehedzyne (Cherkasy Oblast, Zvenyhorodka District, Talne Municipality)	3	15360	5514	0	0	0	0	3
+site	Leines (6/-) (Nordland, Steigen)	1	5120	5016	2	1	2	2	1
+site	Lejre (Zealand Region)	4	20480	11843	3	1	3	3	4
+site	Leobersdorf (Lower Austria, Baden District)	125	640000	397331	1987	95	1639	1945	125
+site	Les-Marmousets (Hauts-de-France Region, Oise Department, Clermont Arrondissement)	1	5120	4757	1	1	1	1	1
+site	Lesja nor (Nor South, Innlandet, Oppland)	1	5120	4935	3	1	3	3	1
+site	Levanluhta (Isokyro)	6	30720	9011	2	2	2	2	0
+site	Liebenau (Niedersachsen, Hannover, Nienburg (Weser))	2	10240	1414	1	1	1	1	0
+site	Lilybaeum (Sicily, Trapani, Marsala)	3	15360	14420	6	3	6	6	3
+site	Lilybaeum-Necropoli Monumentale (Sicily, Trapani, Marsala)	6	30720	28206	10	4	10	10	6
+site	Lilybaeum-Tribunale (Sicily, Trapani, Marsala)	5	25600	23638	4	2	4	3	5
+site	Lilybaeum-Via Berta (Sicily, Trapani, Marsala)	2	10240	0	0	0	0	0	2
+site	Lilybaeum-Via De Gasperi (Sicily, Trapani, Marsala)	3	15360	4155	2	1	2	2	3
+site	Lilybaeum-Via Gramsci (Sicily, Trapani, Marsala)	2	10240	3845	0	0	0	0	2
+site	Lincoln Castle (England, Lincolnshire, Lincoln)	1	5120	4755	0	0	0	0	0
+site	Linlithgow (Scotland, West Lothian)	2	10240	9540	2	2	2	2	2
+site	Linton (England, Cambridgeshire)	2	10240	8056	3	1	2	2	2
+site	Lisakovsk-1 (Kostanay Region, Beimbet Mylin District)	1	5120	5035	35	1	29	35	0
+site	Liubivka (Forest-steppe, Siversky Donets basin, Kharkiv)	1	5120	4918	1	1	1	1	1
+site	Ljungbacka (Skåne län, Vellinge)	2	10240	5316	0	0	0	0	2
+site	Llanmaes (Wales, Glamorgan, Llantwit Major)	1	5120	1087	1	1	1	1	1
+site	Lovö (Stockholms län, Ekerö)	1	5120	4920	1	1	1	0	0
+site	Lozyanka-Mogila (Yambol Province, Elhovo Municipality, Boyanovo)	1	5120	109	0	0	0	0	0
+site	"Ludwigsburg ""Römerhügel"" (Baden-Württemberg, Ludwigsburg)"	1	5120	1864	0	0	0	0	1
+site	Lundin Links (Scotland)	1	5120	4733	2	1	2	1	1
+site	Lunette (Grand Est Region, Moselle Department, Metz Arrondissement)	1	5120	4634	1	1	1	0	1
+site	Lunner nor (Nor South, Viken, Oppland)	1	5120	4927	0	0	0	0	1
+site	Lutsk (Volyn Oblast, Lutsk District, Lutsk Municipality)	1	5120	5052	5	1	5	5	1
+site	Ląd (Greater Poland Province, Słupca County, Lądek)	21	107520	8259	0	0	0	0	21
+site	Madaras-Téglavető (Bács-Kiskun County, Bácsalmás)	4	20480	19294	84	4	68	83	4
+site	Magyarhomorog-Kónyadomb (Hajdú-Bihar County, Berettyóújfalu)	4	20480	18122	16	3	12	15	4
+site	Maiden Newton (England, Dorset)	1	5120	4884	0	0	0	0	1
+site	Makó-Igási-járandó (Csongrád-Csanád County, Makó)	2	10240	6725	5	2	5	5	0
+site	Makó-Mikócsa-halom (Csongrád-Csanád County, Makó)	4	20480	15394	68	3	60	65	4
+site	Malaya-R'yazan (Samara Oblast, Stavropolsky District, Malaya Ryazan' Village)	1	5120	4666	22	1	19	22	1
+site	Malli (Leningrad Oblast, Kingiseppsky District, Kerstovo Village)	1	5120	0	0	0	0	0	1
+site	Mamai-Gora (Zaporizhia Oblast, Vasylivka District, Kamianka-Dniepervska Municipality)	2	10240	936	0	0	0	0	2
+site	Mamay-Gora (Steppe, Northern Black Sea Region, Zaporizhzhia)	10	51200	37838	71	7	62	70	9
+site	Mamay-Surka (Steppe, Northern Black Sea Region, Zaporizhzhia)	1	5120	3725	2	1	2	2	1
+site	Manhar-2 (Bashkortostan, Baymaksky District)	1	5120	0	0	0	0	0	1
+site	Marcellino & Pietro (Lazio, Rome)	6	30720	29956	12	5	12	12	6
+site	Markotabödöge-Mohos-tóra-dűlő (Győr-Moson-Sopron County, Csorna)	6	30720	29030	5	5	5	5	6
+site	Markowice (Kuyavian-Pomeranian Province, Mogilno County, Strzelno)	5	25600	4117	0	0	0	0	5
+site	Marosszentgyörgy-Kerekdomb (Mureș County, Gornești)	1	5120	4961	56	1	44	55	0
+site	Marsala (Sicily, Trapani)	1	5120	382	0	0	0	0	1
+site	Marshall's Jaguar Land Rover New Showroom (JLU15) (England, Cambridgeshire)	3	15360	13656	6	3	6	5	3
+site	Marsiliana d'Albegna (Tuscany, Grosseto)	1	5120	3315	1	1	1	1	1
+site	Martinikerkhof (Groningen)	19	97280	94713	36	16	36	35	13
+site	Marvelė Necropolis (Kaunas City)	4	20480	18131	4	2	4	4	0
+site	Marvinci Lisičin Dol (Tikveš, Valandovo)	5	25600	14546	4	2	4	4	0
+site	Mas Castellar (Catalonia, Girona, Pontós)	1	5120	7	0	0	0	0	1
+site	Mas Gassol (Catalonia, Tarragona, Alcover)	2	10240	0	0	0	0	0	2
+site	Mas d'en Boixos-1 (Catalonia, Barcelona, Pacs del Penedès)	3	15360	5198	1	1	1	1	3
+site	Maslyny (Crimea, Crimea )	3	15360	4425	2	1	2	2	3
+site	Masvatn (Vidar)	1	5120	0	0	0	0	0	1
+site	Masłomęcz (Lublin Province, Hrubieszów County, Hrubieszów)	10	51200	19443	3	2	3	3	10
+site	Mausoleo di Augusto (Lazio, Rome)	4	20480	19642	10	4	10	10	4
+site	Mazzano Romano (Lazio, Rome)	3	15360	14703	3	2	3	3	3
+site	Meare Lake Village West (England, Somerset)	1	5120	273	0	0	0	0	1
+site	Medijana (Nišava District, Niš Municipality, Medijana)	2	10240	3705	0	0	0	0	2
+site	Melem (Herstaen) (84/-) (Sør-Trøndelag, Bjugn)	1	5120	4820	1	1	1	1	0
+site	Mellyatamak-3 (Tatarstan Republic of, Muslyumovsky District, Mellya-Tamak Village)	1	5120	3503	1	1	1	1	1
+site	Melton Quarry (England, East Riding of Yorkshire, North Ferriby)	3	15360	5717	2	1	2	1	3
+site	Midlum (Friesland)	7	35840	34030	11	6	11	11	0
+site	Mikušovce (Trenčín Region, Ilava District)	1	5120	4564	0	0	0	0	1
+site	Milicz (Lower Silesian Province, Milicz)	8	40960	256	0	0	0	0	8
+site	Milla Skerra (Scotland, Shetland, Unst)	1	5120	0	0	0	0	0	1
+site	Mirine-Fulfinum (Primorje-Gorski Kotar County, Općina Omišalj, Omišalj)	3	15360	13983	3	3	3	3	3
+site	Miroiço (Lisbon, Cascais)	8	40960	38667	12	6	11	12	6
+site	Monte Bernorio (Castilla y León, Palencia, Villarén de Valdivia)	4	20480	7496	0	0	0	0	3
+site	Monte da Nora (Portalegre, Elvas)	3	15360	15029	8	2	8	8	0
+site	Monteriggioni (Tuscany, Siena)	1	5120	2248	0	0	0	0	1
+site	Monterotondo (Lazio, Rome)	5	25600	23941	9	4	9	9	5
+site	Monterozzi necropolis (Lazio, Viterbo, Tarquinia)	10	51200	48275	19	8	19	18	10
+site	Motya (Mozia) (Sicily, Trapani, Marsala, San Pantaleo Island)	7	35840	18911	5	3	5	5	7
+site	Mullovka (Ulyanovsk Oblast, Melekessky District, Mullovka Village)	1	5120	4934	6	1	6	6	1
+site	Mursa (Osijek-Baranja County, Grad Osijek, Trg B  Josipa Jelačića)	3	15360	13074	2	1	2	2	3
+site	Mélykút-Sáncdűlő (Bács-Kiskun County, Kiskunhalas)	2	10240	9738	1	1	1	1	2
+site	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	406	2078720	1141691	294	148	285	283	406
+site	Mödling-Lerchengasse (Lower Austria, Mödling District)	5	25600	20486	4	3	4	4	0
+site	Nadezhdinka (Saratov Oblast, Pugachyovsky District, Nadezhdinka Village)	1	5120	5004	4	1	4	3	1
+site	Nagykőrös-Fekete-dűlő (Pest County, Cegléd)	1	5120	5059	29	1	24	28	1
+site	Nagytarcsa-Homokbánya (Pest County, Aszód)	4	20480	19429	7	4	7	7	4
+site	Naurzum (Kostanay Region, Nauyrzym District)	1	5120	3210	0	0	0	0	0
+site	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	14	71680	46733	9	6	9	7	14
+site	Necrópolis Granada (Catalonia, Girona, Empúries)	6	30720	23291	19	5	19	16	5
+site	Necrópolis Santa Magdalena (Catalonia, Girona, Empúries)	1	5120	1	0	0	0	0	1
+site	Necrópolis de Cobertizo Viejo (Andalusia, Granada, La Zubia)	2	10240	661	0	0	0	0	0
+site	Necrópolis de las Delicias (Andalusia, Granada, Ventas de Zafarraya)	1	5120	4732	2	1	2	2	0
+site	Neori-Tvera (Southern Region, Rangárþing eystra)	1	5120	2395	0	0	0	0	1
+site	Nesterivka (Cherkasy Oblast, Uman District, Mankivka Municipality)	1	5120	1	0	0	0	0	1
+site	Nesvetay-2 (Rostov Oblast, Myasnikovsky District)	2	10240	7940	2	1	2	2	2
+site	Nesvetay-4 (Rostov Oblast, Myasnikovsky District)	1	5120	4506	3	1	3	3	1
+site	NevalıÇori (Şanlıurfa Province)	2	10240	9883	6	2	6	6	2
+site	New Buildings (England, Hampshire, Stockbridge)	2	10240	9190	4	2	4	4	2
+site	Newark Deerness (Scotland, Orkney)	3	15360	9767	0	0	0	0	3
+site	Niederstotzingen (Baden-Württemberg, Stuttgart, Heidenheim)	9	46080	19950	4	3	4	4	9
+site	Niemcza (Lower Silesian Province, Dzierżoniów County, Niemcza)	18	92160	24462	5	3	5	5	18
+site	Nizhne-Khozyatovo (Bashkortostan, Chishminsky District, Nizhne-Khozyatovo Village)	7	35840	34119	40	7	36	39	7
+site	Njarovik (Eastern Region, Múlaþing Municipality)	1	5120	251	0	0	0	0	1
+site	Noratus (Gegharkunik Province, Gavar Municipality)	1	5120	4925	1	1	1	1	1
+site	Nord-Trøndelag (Stjørdal, Kil søndre)	1	5120	5067	5	1	5	4	1
+site	Nordland, (17/- Vågehamn) (Nordland, Værøy)	1	5120	4042	5	1	5	5	0
+site	Norrsunda (Stockholms län, Sigtuna)	1	5120	3643	0	0	0	0	1
+site	North Bersted (England, Sussex)	1	5120	4761	1	1	1	1	1
+site	North Perrott Manor (England, Somerset, North Perrott)	2	10240	9579	4	2	4	3	2
+site	Norton (England, Yorkshire, Teeside)	1	5120	858	1	1	1	1	1
+site	Norton East Mill/Bishops Mill (England, North Yorkshire, Stockton-on-Tees, Norton)	8	40960	36915	11	6	11	11	8
+site	Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)	2	10240	571	0	0	0	0	2
+site	Novinki (Samara Region, Volzhsky District, Novinki Village)	5	25600	22958	29	5	24	28	4
+site	Novo-Muraptalovo-7 (Bashkortostan, Kuyurgazinsky District)	1	5120	3896	1	1	1	1	1
+site	Nunburnholme Wold (England, East Riding of Yorkshire)	2	10240	9782	2	2	2	2	2
+site	Nuštar (Vukovar-Syrmia County, Općina Nuštar, Dvorac)	9	46080	44329	16	8	16	14	6
+site	Nyzhnia Gyivka (Forest-steppe, Siversky Donets basin, Kharkiv)	2	10240	5580	0	0	0	0	2
+site	Nécropolis de Torna Alta (Andalusia, Granada, Lecrín, Mondújar)	5	25600	13501	4	3	4	4	0
+site	Oakington (England, South Cambridgeshire)	20	102400	93953	34	14	34	30	20
+site	Oberes Holzackerfeld (Grand Est Region, Haut-Rhin Department, Colmar Arrondissement, Sainte Croix en Plaine)	1	5120	321	0	0	0	0	1
+site	Oblaczkowo (Greater Poland Province, Września County, Września)	4	20480	82	0	0	0	0	4
+site	Obrežje (jesenice na Dolenjskem)	1	5120	5065	4	1	4	4	0
+site	Octagon (Ephesos)	1	5120	4948	0	0	0	0	0
+site	Oland	28	143360	110764	21	15	21	19	22
+site	Oleksandrivskyi necropolis (Left bank of Ingul, Mykolaiv)	1	5120	4408	0	0	0	0	1
+site	Olive Street (England, Durham, Hartlepool)	1	5120	4507	3	1	3	3	1
+site	Ondverdarnes (Western Region, Snæfellsbær)	1	5120	489	0	0	0	0	1
+site	Oppidum du Plan de la Tour (Occitanie Region, Gard Department, Le Vigan Arrondissement, Gaillhan)	2	10240	1353	0	0	0	0	2
+site	Ormsstadir (Eastern Region, Múlaþing Municipality)	1	5120	167	0	0	0	0	1
+site	Orondpuszta (Fejér County, Mór)	2	10240	8941	0	0	0	0	2
+site	Orosháza-Béketsz-Homokbánya (Békés County, Orosháza)	2	10240	10074	4	2	4	4	2
+site	Orosháza-BónumTéglagyár (Békés County, Békéscsaba)	5	25600	24688	19	4	19	18	5
+site	Osijek (Osijek-Baranja County, Grad Osijek, Trg B Josipa Jelačića)	5	25600	23987	5	3	5	5	4
+site	Ostrów Lednicki (Greater Poland Province, Gniezno County, Łubowo)	11	56320	22509	0	0	0	0	11
+site	Over Needingworth Quarry (England, Cambridgeshire)	1	5120	4791	0	0	0	0	1
+site	Ovilava (Upper Austria, Wels)	4	20480	20114	1	1	1	1	2
+site	Ovilava-PP (Upper Austria, Wels)	1	5120	5010	6	1	5	6	1
+site	Oylum Höyük (Southeast Turkey, Kilis)	4	20480	12325	4	3	4	4	3
+site	Pada (Lääne-Viru County, Viru-Nigula Municipality, Aasukalda Village)	1	5120	46	0	0	0	0	0
+site	Palau Castell de Betxí (Valencian Community, Castellón, Betxí)	2	10240	8693	3	2	3	3	2
+site	Palazzo della Cancelleria (Lazio, Rome, Campo Marzio)	16	81920	76288	16	11	15	16	13
+site	Palestrina Antina (Lazio, Rome)	1	5120	5010	4	1	4	4	1
+site	Palestrina Colombella (Lazio, Rome)	1	5120	4907	2	1	2	2	1
+site	Palestrina Selciata (Lazio, Rome)	1	5120	5001	3	1	3	3	1
+site	Paseíllos Universitarios-Fuentenueva (Andalusia, Granada)	2	10240	6942	0	0	0	0	2
+site	Pazhok (Central Albania, Elbasan County, Cërrik Municipality, Gostimë)	1	5120	4833	0	0	0	0	1
+site	Pech-Maho (Occitanie Region, Aude Department, Narbonne Arrondissement)	4	20480	3643	0	0	0	0	4
+site	Perevolochan-2 (Bashkortostan, Khaybullinsky District)	1	5120	3019	0	0	0	0	1
+site	Pesaro (Marche, Pesaro e Urbino)	13	66560	8181	0	0	0	0	12
+site	Petrykiv (Ternopil)	1	5120	4193	0	0	0	0	1
+site	Petőfiszállás (Bács-Kiskun County, Kiskunfélegyháza)	1	5120	5044	98	1	63	96	1
+site	Pisochyn (Forest-steppe, Siversky Donets basin, Kharkiv)	3	15360	13693	6	3	5	5	3
+site	Pitvaros-Víztározó (Békés County, Mezőkovácsháza)	5	25600	20840	11	3	11	10	5
+site	Pla de l'Horta (Catalonia, Girona, Sarrià de Ter)	8	40960	17074	3	3	3	2	8
+site	Plaza Einstein (Andalusia, Granada)	4	20480	11520	4	2	4	4	4
+site	Plaza Parroquial (Valencian Community, Castellón, Vinaròs)	1	5120	3868	0	0	0	0	1
+site	Ploieşti-Triaj (Prahova County, Ploiești)	1	5120	4775	11	1	10	11	0
+site	Ploske (Forest-steppe, Siversky Donets basin, Donetsk)	1	5120	3319	0	0	0	0	1
+site	Pocklington (England, East Yorkshire)	31	158720	139850	27	18	27	26	31
+site	Poggio Pelliccia (Tuscany, Grosseto)	1	5120	4844	0	0	0	0	1
+site	Pokrovka-2 (Orenburg Oblast, Novosergiyevsky District, Pokrovka Village)	4	20480	8101	1	1	1	1	4
+site	Polhill (England, Kent)	9	46080	39242	7	5	7	7	9
+site	Pompeii (Campania, Naples)	4	20480	5604	0	0	0	0	4
+site	Pons Saravi-Marxberg (Grand Est Region, Moselle Department, Sarrebourg Arrondissement)	10	51200	47011	14	8	13	13	10
+site	Popova-zemlja (Osijek-Baranja County, Grad Beli Manastir)	2	10240	9626	4	2	4	4	2
+site	Poprad-Matejovce (Prešov Region, Poprad District)	1	5120	4662	1	1	1	1	1
+site	Port-Bara (Bretagne Region, Morbihan Department, Lorient Arrondissement, Saint-Pierre Quiberon)	1	5120	4842	0	0	0	0	0
+site	Pottenbrunn (Lower Austria, St. Polten)	4	20480	19718	9	2	9	9	0
+site	Poznań (Greater Poland Province, Poznań)	6	30720	79	0	0	0	0	6
+site	Poznań Sołacz (Pomeranian Province, Słupsk)	2	10240	0	0	0	0	0	2
+site	Poznań-Śródka (Greater Poland Province, Poznań)	16	81920	3	0	0	0	0	16
+site	Praha-Jinonice (Prague Region, Prague District, Prague-5)	27	138240	64075	9	7	9	9	25
+site	Praha-Ruzyně (Prague Region, Prague District, Prague-6)	1	5120	4818	0	0	0	0	1
+site	Priddy (England, Somerset)	1	5120	67	0	0	0	0	1
+site	Pruszcz Gdański (Pomeranian Province, Gdańsk, Pruszcz Gdański)	22	112640	2842	0	0	0	0	22
+site	Pskov (Pskov Oblast, Pskov Municipality)	2	10240	3772	0	0	0	0	2
+site	Public Library Site/Folkebibliotekstomten (Trondheim)	5	25600	11185	1	1	1	0	1
+site	Puente Noy (Andalusia, Granada, Almuñécar)	1	5120	0	0	0	0	0	1
+site	Puig de Sant Andreu (Catalonia, Girona, Ullastret)	4	20480	6142	0	0	0	0	4
+site	Puig des Molins (Balearic Islands, Eivissa)	4	20480	14026	1	1	1	1	4
+site	Pusztataskony-Ledence-I (Jász-Nagykun-Szolnok County, Kunhegyes)	4	20480	14936	19	3	17	17	4
+site	Puzhalova-gora (Vladimir Oblast, Gorokhovets Municipality)	1	5120	4699	2	1	2	2	1
+site	Pákozd-Börgöndpuszta (Fejér County, Gárdony)	2	10240	9060	5	2	4	5	2
+site	Pálffy-Palace (Bratislava Region, Bratislava I District)	1	5120	4917	2	1	2	2	0
+site	Püspökladány-Eperjesvölgy (Hajdú-Bihar County, Püspökladány)	10	51200	27552	22	6	20	22	10
+site	Płońsk (Masovian Province, Płońsk County)	10	51200	10388	1	1	1	1	10
+site	Qornet ed-Deir (Keserwan-Jbeil, Kesrouan)	4	20480	18346	4	3	4	4	3
+site	RAF St Athan (Wales, Glamorgan)	1	5120	4877	2	1	2	2	1
+site	Radovesice-1 (Ústecký Region, Litoměřice District)	10	51200	40190	6	5	6	6	10
+site	Radovesice-2 (Ústecký Region, Litoměřice District)	16	81920	70372	14	9	14	14	16
+site	Rantzausminde (Funen Region)	3	15360	9826	0	0	0	0	3
+site	Ribe (Jutland Region)	9	46080	43698	13	7	13	13	9
+site	Ridgeway Hill Mass Grave (England, Dorset, Weymouth)	9	46080	39396	10	6	10	10	9
+site	Ringsaker nor (Nor South, Innlandet, Hedmark)	2	10240	9924	6	2	6	5	2
+site	Romback (Västernorrlands län, Ånge)	1	5120	5077	5	1	5	5	0
+site	Rookery Hill (England, Sussex, Bishopstone)	7	35840	31622	6	3	6	5	7
+site	Roquepertuse (Provence-Alpes-Côte d'Azur Region, Bouches-du-Rhône Department, Aix-en-Provence Arrondissement, Velaux)	6	30720	17523	3	3	3	2	6
+site	Rosemarkie Cave (Scotland, Black Isle)	1	5120	4596	0	0	0	0	1
+site	Rowbarrow (England, Wiltshire, Salisbury)	1	5120	4416	2	1	2	2	1
+site	Rozovo (Stara Zagora Province, Kazanlak Municipality)	1	5120	3990	0	0	0	0	0
+site	Rumin (Greater Poland Province, Konin, Stare Miasto)	4	20480	1610	0	0	0	0	4
+site	Ryahovets (Veliko Tarnovo Province, Lyaskovets Municipality, Gorna Oryahovitsa)	2	10240	9540	0	0	0	0	0
+site	Rysovo-1 (Tatarstan Republic of, Agryzsky District)	1	5120	4103	3	1	3	3	0
+site	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	313	1602560	1287425	1704	241	1477	1655	313
+site	Rønvik nedre (32/100, Rønvik) (Nordland, Bodø)	2	10240	9300	1	1	1	1	2
+site	Rønvik Øvre (31/-) (Nordland, Bodø)	1	5120	4927	1	1	1	1	1
+site	S'Orcu ‘e Tueri (Sardinia, Nuoro, Perdasdefogu)	1	5120	4946	3	1	3	3	1
+site	Sablon (Grand Est Region, Moselle Department, Metz Arrondissement)	2	10240	8623	2	2	2	2	2
+site	Saint Lupien Rezé (Pays de la Loire)	1	5120	0	0	0	0	0	1
+site	Saint-Pierre-aux-Nannains (Grand Est Region, Moselle Department, Metz Arrondissement)	2	10240	9238	9	2	9	9	0
+site	Sala (Västmanlands län, Sala)	1	5120	5079	5	1	5	5	1
+site	Salapia (Apulia, Foggia, Cerignola)	2	10240	102	0	0	0	0	2
+site	Salme (Saare County, Saaremaa Municipality, Tehumardi Village)	34	174080	167202	59	30	57	54	34
+site	Samantaş (Aegean, Muğla, Yatağan)	6	30720	26819	11	4	11	11	6
+site	Samovodene (Veliko Tarnovo Province, Gorna Oryahovitsa Municipality)	1	5120	4891	1	1	1	1	0
+site	San Ercolano (Lazio, Rome)	5	25600	23357	2	2	2	2	5
+site	San Giovanni Rotondo (Apulia, Foggia)	1	5120	0	0	0	0	0	1
+site	San Lorenzo (Sud, Puglia, Foggia)	2	10240	5603	1	1	1	1	1
+site	San Nicola Necropoli Esterna (Sardinia, Sassari)	1	5120	3765	0	0	0	0	0
+site	Sandby Borg (Kalmar län, Mörbylånga)	1	5120	4749	1	1	1	1	0
+site	Sandeødegården on Nedre Hov (262/- or 263/-, Lindbak) (Nor South, Oppland, Gran)	1	5120	4900	3	1	3	3	1
+site	Sandomierz (Świętokrzyskie Province, Sandomierz County, Sandomierz)	1	5120	1190	0	0	0	0	1
+site	Sant Juilà de Ramis (Catalonia, Girona)	6	30720	13048	2	2	2	2	5
+site	Sant' Imbenia (Sardinia, Sassari, Porto Conte)	4	20480	19146	10	4	10	9	4
+site	Santok (Lubusz Province, Gorzów Wielkopolski, Santok)	34	174080	1876	0	0	0	0	34
+site	Sapibulak (Aqtöbe Region, Alğa District)	1	5120	3084	4	1	4	4	1
+site	Sarukhan (Gegharkunik Province, Gavar Municipality)	3	15360	12682	6	2	6	5	2
+site	Sasta (Stockholms län, Täby)	1	5120	3708	1	1	1	1	1
+site	Saxon Way (England, Gloucestershire, Fairford)	1	5120	4737	1	1	1	1	1
+site	Sayiher Di Hadiboh (Soqotra, Qalansiyah)	3	15360	5653	0	0	0	0	3
+site	Schipluiden-Harnaschpolder (Zuid-Holland, Schipluiden)	1	5120	4976	3	1	3	3	0
+site	Schleswig (Schleswig-Holstein, Schleswig-Holstein, Schleswig-Flensburg)	14	71680	58892	12	7	12	12	14
+site	Schortens (Niedersachsen, Weser-Ems, Friesland (DE))	1	5120	0	0	0	0	0	1
+site	Sedgeford (England, Norfolk)	19	97280	62684	13	9	13	13	19
+site	Segizsay (Aqtöbe Region, Oiyl District)	2	10240	10023	10	2	10	9	0
+site	Selinunte-Case Manuzza (Sicily, Trapani, Castelvetrano)	6	30720	17919	3	3	3	3	6
+site	Ses Païsses de Cala d'Hort (Balearic Islands, Eivissa)	2	10240	4649	1	1	1	1	2
+site	Shadrinsk (Kurgan Oblast, Dalmatovsky District)	1	5120	5017	8	1	7	8	1
+site	Shamakhi (Mountainous Shirvan Economic Region, Shamakhi District)	1	5120	2363	0	0	0	0	0
+site	Shekshovo-2 (Ivanovo Oblast, Gavrilovo-Posadsky District, Sheksnovo Village)	2	10240	7211	12	2	12	12	2
+site	Shekshovo-9 (Ivanovo Oblast, Gavrilovo-Posadsky District, Sheksnovo Village)	9	46080	24824	4	3	4	4	6
+site	Shestovytsia (Chernihiv Oblast, Chernihiv District, Kyjinka Municipality)	2	10240	9736	1	1	1	1	2
+site	Ship Street Great (Dublin County)	1	5120	5024	3	1	3	3	0
+site	Shmakovo (Kurgan Oblast, Ketovsky District, Shmakovo Village)	2	10240	9927	16	2	14	15	2
+site	Shtikë (Korçë County, Kolonjë District)	1	5120	4842	2	1	1	2	0
+site	Shyshaky (Poltava Oblast, Myrhorod District, Shyshaky Municipality)	1	5120	403	0	0	0	0	1
+site	Shуshakу (Forest-steppe, Left bank of Dnipro, Poltava)	7	35840	24612	1	1	1	1	7
+site	Sibay-1 (Bashkortostan, Baymaksky District)	1	5120	3926	2	1	2	2	1
+site	Sidon (Liban-Sud, Saida)	9	46080	40933	14	7	14	14	6
+site	Sigtuna (Stockholms län, Upplands-Bro)	1	5120	4921	4	1	4	4	1
+site	Sigtuna, cemetery 1 (Nunnnan)	3	15360	10758	6	2	6	6	3
+site	Sigtuna, cemetery 2 (Kålsängen)	1	5120	282	0	0	0	0	1
+site	Sigtuna, cemetery 3 (Kållandet)	2	10240	5625	1	1	1	1	2
+site	Sigtuna, cemetery 4 (Bensinst )	4	20480	3831	2	1	2	2	4
+site	Sigtuna, church 1 (St  Gertrud)	9	46080	27862	8	4	8	7	9
+site	Sigtuna, mass grave (St  Lars)	3	15360	33	0	0	0	0	3
+site	Silastadir (Northeastern Region, Hörgársveit)	3	15360	10144	5	2	4	5	3
+site	Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)	284	1454080	1152979	308	159	308	295	284
+site	Sipar (Istria County, Umag Municipality, Zambratija)	7	35840	32256	4	3	4	4	3
+site	Sirmium-55 (Srem District, Sremska Mitrovica Municipality, Sremska Mitrovica)	2	10240	9229	3	2	3	3	1
+site	Sirmium-76 (Srem District, Sremska Mitrovica Municipality, Sremska Mitrovica)	1	5120	4739	2	1	2	2	0
+site	Sirmium-77 (Srem District, Sremska Mitrovica Municipality, Sremska Mitrovica)	2	10240	8732	1	1	1	1	0
+site	Sisak-Pogorelec (Sisak-Moslavina County, Grad Sisak)	7	35840	29433	5	5	5	5	6
+site	Sisak-Pogorelec-West (Sisak-Moslavina County, Grad Sisak)	3	15360	13178	3	3	3	3	3
+site	Sitifis (Necropole Orientale)	3	15360	14450	3	2	3	2	0
+site	Skien nor (Nor South, Vestfold og Telemark, Telemark)	3	15360	13806	5	2	5	5	1
+site	Skjåk nor (Nor South, Innlandet, Oppland)	1	5120	4940	0	0	0	0	1
+site	Skomsta (Uppsala län, Uppsala)	2	10240	9729	2	1	2	2	2
+site	Slonk Hill (England, Sussex, Brighton)	2	10240	9611	5	2	5	5	2
+site	Smyrlaberg (Northwestern Region, Húnavatnshreppur)	1	5120	5055	2	1	2	2	1
+site	South Cadbury (England, South Somerset)	2	10240	8756	5	2	5	5	2
+site	Sowinki (Greater Poland Province, Poznań County, Mosina)	2	10240	0	0	0	0	0	2
+site	Sretensky-monastery (Vladimir Oblast, Gorokhovetsky District)	1	5120	4161	1	1	1	0	1
+site	St John's College Oxford (England, Oxford)	18	92160	78176	14	8	14	13	18
+site	St Rombout's (Vlaams Gewest, Antwerpen, Malines, Mechelen)	40	204800	179375	43	25	43	42	35
+site	St. Isidor Cathedral (Chios, Lechena)	1	5120	4626	0	0	0	0	0
+site	Staraya-Ladoga (Leningrad Oblast, Olhava District)	17	87040	53603	10	6	10	9	17
+site	Starokirgizovo (Bashkortostan, Ilishevsky District, Starokirgizovo Village)	5	25600	19683	20	3	19	19	5
+site	Staryi-Merchik-2 (Kharkiv Oblast, Bohodukhiv District, Valkiv Municipality)	1	5120	3819	0	0	0	0	1
+site	Steigen Mellem (78/- Hagbartsholm) (Nordland, Steigen)	1	5120	2195	0	0	0	0	0
+site	Steigen øvre (77/1) (Nordland, Steigen)	1	5120	4819	0	0	0	0	0
+site	Stengade I (Langeland Region)	1	5120	4055	0	0	0	0	1
+site	Stokke (79/1) (Nordland, Tjelsund)	1	5120	5072	3	1	3	3	1
+site	Stratonikeia-West-Church (Muğla, Yatağan)	9	46080	40039	13	6	13	13	9
+site	Stratonikeia-and-Lagina (Muğla, Yatağan)	2	10240	9426	2	1	2	2	2
+site	Straubing (Bayern, Niederbayern, Straubing-Kreisfreie Stadt)	17	87040	28789	5	2	5	5	14
+site	Straumur (Norður-Múlasýsla)	1	5120	5078	1	1	1	1	1
+site	Suddern Farm (England, Hampshire, Middle Wallop)	9	46080	38840	11	6	11	11	9
+site	Sukhoy-Log (Udmurtia, Syumsinsky District, Sukhoy-Log Village)	2	10240	3164	0	0	0	0	0
+site	Surtsstadir (Norður-Múlasýsla)	1	5120	0	0	0	0	0	1
+site	Sveta-Ana (Lika-Senj County, Općina Perušić, Gornji Kosinj)	6	30720	30239	11	5	11	11	6
+site	Sveti-Križ-Brdovečki (Zagreb County, Općina Marija Gorica)	4	20480	19039	4	3	4	4	4
+site	Sviloš-Kruševlje (West Bačka District, Sombor Municipality, Kruševlje)	2	10240	8910	4	1	4	4	1
+site	Svinadalur (Northeastern Region, Norðurþing)	1	5120	3333	1	1	1	1	1
+site	Szakony-Kavicsbánya-unknown-site-2 (Győr-Moson-Sopron County, Sopron)	1	5120	2770	0	0	0	0	1
+site	Szalkszentmárton-Táborállás (Bács-Kiskun County, Kunszentmiklós)	1	5120	1	0	0	0	0	1
+site	Szarvas-Grexatéglagyár (Jász-Nagykun-Szolnok County, Mezőtúr)	8	40960	40314	122	8	96	121	8
+site	Szarvas-Kovács-halom-8 / 1 (Békés County, Szarvas)	4	20480	19486	128	4	101	127	4
+site	Szeged-Csongrádiút (Csongrád-Csanád County, Szeged)	1	5120	5028	2	1	2	1	1
+site	Szeged-Fehértó-A (Csongrád-Csanád County, Szeged)	4	20480	15515	9	3	9	9	4
+site	Szeged-Kiskundorozsma (Csongrád-Csanád County, Szeged)	1	5120	4741	3	1	3	2	1
+site	Szeged-Kundomb (Csongrád-Csanád County, Szeged)	5	25600	19971	10	4	10	10	5
+site	Szeged-Makkoserdő (Csongrád-Csanád County, Hódmezővásárhely)	4	20480	19933	13	4	13	12	4
+site	Szeged-Öthalom (Csongrád-Csanád County, Szeged)	4	20480	19331	23	4	21	23	4
+site	Szeged-Öthalom-unknown-site-1 (Csongrád-Csanád County, Hódmezővásárhely)	1	5120	4918	9	1	9	9	1
+site	Szegvár-Oromdűlő (Csongrád-Csanád County, Szentes)	8	40960	39788	88	8	66	86	8
+site	Szegvár-Szőlőkalja (Csongrád-Csanád County, Szentes)	5	25600	25232	26	4	23	25	5
+site	Szilvásvárad-Lovaspálya (Borsod-Abaúj-Zemplén County, Ózd)	1	5120	4927	4	1	4	4	1
+site	Székesfehérvár-Rádiótelep (Fejér County, Székesfehérvár)	5	25600	20998	10	5	10	10	5
+site	Székesfehérvár-Sárkeresztúri-út (Fejér County, Székesfehérvár)	4	20480	13545	1	1	1	1	4
+site	Székesfehérvár-Sóstó-Homokbánya (Vízművek) (Fejér County, Székesfehérvár)	1	5120	3875	1	1	1	1	1
+site	Székesfehérvár-Táci-úti-repülőtér (Fejér County, Székesfehérvár)	1	5120	4077	1	1	1	1	1
+site	Székkutas-Kápolnadűlő (Csongrád-Csanád County, Hódmezővásárhely)	5	25600	24876	11	5	11	9	5
+site	Szólád (Somogy County, Kaposvár)	35	179200	144039	52	24	51	48	35
+site	Sándorfalva-Eperjes (Csongrád-Csanád County, Szeged)	2	10240	9173	2	1	2	2	1
+site	Sándorfalva-Eperjes-Unknown-Site-1 (Csongrád-Csanád County, Szentes)	1	5120	4196	1	1	1	1	0
+site	Sándorfalva-Eperjes-Unknown-Site-3 (Csongrád-Csanád County, Kistelek)	7	35840	34882	26	6	24	25	7
+site	Sárbogárd-Tringer-tanya (Fejér County, Sárbogárd)	12	61440	47357	7	6	7	7	12
+site	Sárrétudvari-Hízóföld (Hajdú-Bihar County, Püspökladány)	6	30720	20114	8	4	8	8	6
+site	Sárrétudvari-Poroshalom (Hajdú-Bihar County, Püspökladány)	3	15360	14531	21	3	20	20	3
+site	Sárrétudvari-Őrhalom-unknown-site-2 (Hajdú-Bihar County, Püspökladány)	1	5120	5033	9	1	8	9	1
+site	Sørherøy (Prestegården, 4/1) (Nordland, Herøy)	1	5120	5013	0	0	0	0	1
+site	Sükösd-Ságod (Bács-Kiskun County, Jánoshalma)	6	30720	28915	37	5	36	37	6
+site	Tancred Quarry (England, Scorton)	3	15360	7902	0	0	0	0	3
+site	Tankeevka (Tatarstan Republic of, Spassky District, Tankeevka Village)	6	30720	26665	11	4	11	9	6
+site	Tarasovo (Udmurtia, Sarapulsky District, Tarasovo Village)	1	5120	80	0	0	0	0	0
+site	Tarquinia (Lazio, Viterbo)	23	117760	99701	20	13	20	20	23
+site	Tarrega_LesRoquetes_FS164	5	25600	21912	11	4	11	11	0
+site	Tarrega_LesRoquetes_FS166	1	5120	5039	2	1	2	2	0
+site	Tarrega_LesRoquetes_FS54	1	5120	4710	0	0	0	0	0
+site	Tell Masaikh (Syrian Middle Euphrates)	2	10240	9459	3	2	3	3	0
+site	Tell el-Hesi (Southern District, Ashkelon)	2	10240	7747	2	2	2	2	0
+site	TellQarassa (Al-Hasakah Governorate, Al Qamisil, Hasawiyah Fawgani)	2	10240	6396	9	1	8	9	0
+site	Temyaysovo-1 (Bashkortostan, Baymaksky District)	3	15360	8903	4	2	4	4	2
+site	Tenerife (Canary Islands, Canarias, Santa Cruz de Tenerife)	1	5120	5075	11	1	11	11	0
+site	Tesárske-Mlyňany (Nitra Region, Zlatc Moravce District)	6	30720	28198	7	5	7	7	5
+site	Teversham (England, Cambridgeshire)	1	5120	4755	1	1	1	1	1
+site	Thame (England, Oxfordshire)	7	35840	25992	6	3	6	5	7
+site	Tharros (Sardinia, Oristano, Cabras)	15	76800	42154	10	6	10	10	15
+site	Tiel-De Reth (Gelderland)	1	5120	0	0	0	0	0	0
+site	Tilbeşar Höyük (Southeast Turkey, Gaziantep, Oğuzeli)	7	35840	20600	8	3	8	8	6
+site	Timacum-Minus-Kuline (Zaječar District, Knjaževac Municipality, Ravna)	5	25600	20686	2	2	2	2	0
+site	Timacum-Minus-Slog (Zaječar District, Knjaževac Municipality, Ravna)	11	56320	30217	5	3	5	5	10
+site	Tiszafüred-Majoros-halom (Borsod-Abaúj-Zemplén County, Mezőkövesd)	6	30720	30010	8	4	8	8	6
+site	Tiszagyenda-Búszerző (Northern Great Plain)	2	10240	4857	14	1	13	14	2
+site	Tiszagyenda-Lakhatom (Northern Great Plain)	8	40960	23462	12	5	12	10	8
+site	Tiszanána-Csehtanya (Heves County, Füzesabony)	2	10240	9748	10	2	10	10	2
+site	Tiszapüspöki-Holt-Tisza (Jász-Nagykun-Szolnok County, Törökszentmiklós)	3	15360	13153	4	2	4	4	3
+site	Tiszavasvári-Városföldje (Szabolcs-Szatmár-Bereg County, Tiszavasvári)	1	5120	4754	0	0	0	0	1
+site	Tivoli Palazzo Cianti (Lazio, Rome)	3	15360	14512	8	3	8	8	3
+site	Tjærby (Randers Municipality)	27	138240	60759	7	5	7	7	27
+site	Tokod-Altáró (Komárom-Esztergom County, Esztergom)	1	5120	4839	0	0	0	0	1
+site	Tollemosegard (Zealand Region)	4	20480	15356	3	2	3	3	4
+site	Tommeidet (98/22) (Nordland, Nesna)	1	5120	4986	2	1	2	2	1
+site	Tongeren-Beukenbergweg (Vlaams Gewest, Limburg)	2	10240	9447	2	1	2	2	0
+site	Torre Alta (Andalusia, Cádiz, San Fernando)	1	5120	34	0	0	0	0	1
+site	Town Pasture (England, East Riding of Yorkshire, Thornholme)	1	5120	4840	2	1	2	2	1
+site	Tregunnel (England, Cornwall, Newquay)	3	15360	14184	3	2	3	3	3
+site	Trekroner-Grydehej (Zealand Region)	1	5120	4865	3	1	3	3	1
+site	Trestiana (Vaslui County, Grivița)	1	5120	1732	1	1	1	1	0
+site	Trethellan Farm (England, Cornwall, Redruth, Trethellan Water)	5	25600	13687	1	1	1	1	5
+site	Trogir (Split-Dalmatia County, Grad Trogir, Matije Gupca 15)	6	30720	29049	11	6	11	11	4
+site	Trogir-Dobrić (Split-Dalmatia County, Općina Marina)	4	20480	17789	5	3	5	5	2
+site	Trogir-Dragulin (Split-Dalmatia County, Grad Trogir)	7	35840	33230	4	3	4	4	7
+site	Trogir-Policija (Split-Dalmatia County, Općina Marina)	1	5120	3889	0	0	0	0	1
+site	Trudoplein (Sint-Truiden)	56	286720	228411	52	28	51	52	56
+site	Trumpington Meadows (England, Cambridgeshire)	5	25600	24215	8	5	8	8	5
+site	Trygstad i Bø (188/10) (Troms, Tromsø, Tussøy)	1	5120	4997	1	1	1	1	1
+site	Tumba S Opticari (Bitola, Opticari)	1	5120	4643	1	1	1	1	0
+site	Tunga I Gönguskördum (Northwestern Region, Sveitarfélagið Skagafjörðu)	1	5120	4092	0	0	0	0	1
+site	Turaevo-1 (Tatarstan Republic of, Mendeleevsky District, Turaevo Village)	2	10240	7073	4	2	4	3	0
+site	Tussøy, (188/1) (Troms, Tromsø)	1	5120	5006	1	1	1	1	1
+site	Túrkeve-Burkus-Halom (Jász-Nagykun-Szolnok County, Mezőtúr)	1	5120	4804	1	1	1	1	1
+site	Uelgi (Chelyabinsk Oblast, Kunashaksky District, Kanzafarovo Village)	9	46080	43442	86	9	75	81	8
+site	Uitgeest-Dorregeest (Noord-Holland)	1	5120	2876	1	1	1	1	0
+site	Unknown, Kirovsky (North Ossetia - Alania Republic of, Kirovsky District)	1	5120	4865	2	1	2	1	1
+site	Unknown, Malokarachayevsky (Karachay-Cherkessia, Malokarachayevsky District)	1	5120	5076	2	1	2	2	1
+site	Unknown, Pravoberezhny (North Ossetia - Alania Republic of, Pravoberezhny District)	1	5120	5047	4	1	4	4	0
+site	Unknown, Shebekinsky (Belgorod Oblast, Shebekinsky Municipality)	2	10240	8	0	0	0	0	0
+site	Unknown, Veydelevsky (Belgorod Oblast, Veydelevsky District)	1	5120	0	0	0	0	0	0
+site	Untergasse (Grand Est Region, Bas-Rhin Department, Sélestat Arrondissement, Erstein)	4	20480	4172	0	0	0	0	4
+site	Urbino Bivio C.M. (Marche, Pesaro e Urbino)	4	20480	18118	4	3	4	3	4
+site	Urville-Nacqueville (Normandie Region, Manche Department, Cherbourg-en-Cotentin Arrondissement)	3	15360	8839	2	1	2	2	2
+site	Usellus (Sardinia, Oristano)	1	5120	4606	0	0	0	0	1
+site	Ust'-Menzel'skoye (Tatarstan Republic of, Menzelinsky District, Menzelinsk Town)	1	5120	5067	9	1	9	8	1
+site	Vaabina (Võru County, Antsla Municipality, Vaabina Village)	1	5120	0	0	0	0	0	0
+site	Vana-Kuuste (Tartu County, Kambja Municipality, Lalli Village)	1	5120	0	0	0	0	0	0
+site	Vardbakh (Yerevan, Shengavit District)	1	5120	4903	1	1	1	1	1
+site	Varnhem (Västra Götalands län, Skara)	30	153600	115823	46	21	45	45	30
+site	Varni (Udmurtia, Debyossky District, Varni Village)	2	10240	9719	10	2	9	10	2
+site	"Vasseny ""Dessus des Groins"" (Hauts-de-France Region, Aisne Department, Soissons Arrondissement)"	2	10240	2734	0	0	0	0	2
+site	Vasterhus (Jämtlands län, Östersund)	6	30720	29746	9	4	9	7	6
+site	Vatnsdalur (Westfjords, Vesturbyggð)	2	10240	9708	5	2	5	5	2
+site	Veere-R57 (Noord-Holland)	1	5120	2837	1	1	1	1	0
+site	Velim-Kosa (Zadar County, Grad Benkovac)	2	10240	9141	2	1	2	2	2
+site	Velić (Split-Dalmatia County, Grad Trilj)	1	5120	4631	3	1	3	3	1
+site	Velsen-Hoogoventerrein (Noord-Holland, Velsen)	1	5120	4500	0	0	0	0	0
+site	Velyka Znamianka (Steppe, Northern Black Sea Region, Zaporizhzhia)	1	5120	3372	0	0	0	0	1
+site	Vendel (Uppsala)	1	5120	3157	0	0	0	0	0
+site	Venosa (Basilicata, Potenza)	11	56320	14109	2	1	2	2	11
+site	Verkhnii Saltiv (Forest-steppe, Siversky Donets basin, Kharkiv)	6	30720	23219	18	4	16	18	5
+site	Vesele (Forest-steppe, Siversky Donets basin, Kharkiv)	2	10240	8294	2	1	2	2	2
+site	Vetulonia (Tuscany, Grosseto)	3	15360	14154	3	2	3	3	3
+site	Via Paisiello (Necropoli Salaria) (Lazio, Metropolitan City of Rome)	6	30720	28313	8	4	8	7	6
+site	Viale Rossini (Necropoli Salaria) (Lazio, Metropolitan City of Rome)	5	25600	23329	11	5	11	10	5
+site	Vikran Nordre (71/2) (Nordland, Steigen)	1	5120	4855	0	0	0	0	1
+site	Villa Magna (Lazio, Rome)	13	66560	64545	27	11	27	27	13
+site	Villamar (Sardinia, South Sardinia)	3	15360	3966	0	0	0	0	3
+site	Villaricos (Andalusia, Almería, Cuevas del Almazora)	10	51200	22082	9	4	8	9	7
+site	Viminacium-Kod-Koraba (Braničevo District, Požarevac Municipality, Kostolac)	1	5120	4759	1	1	1	1	1
+site	Viminacium-Pirivoj (Branicevo District, Požarevac Municipality, Kostolac)	22	112640	49148	7	5	7	7	21
+site	Viminacium-Pécine (Braničevo District, Požarevac Municipality, Kostolac)	9	46080	14827	3	3	3	3	8
+site	Viminacium-Rit (Braničevo District, Požarevac Municipality, Kostolac)	8	40960	19988	4	3	4	4	7
+site	Viminacium-Rudine (Braničevo District, Požarevac Municipality, Kostolac)	2	10240	6995	0	0	0	0	0
+site	Viminacium-Stari-Kostolac (Braničevo District, Požarevac Municipality, Kostolac)	2	10240	4984	4	1	4	2	0
+site	Viminacium-Svetinja (Braničevo District, Požarevac Municipality, Kostolac)	1	5120	4169	1	1	1	1	0
+site	Viminacium-Vise-Grobalja (Braničevo District, Požarevac Municipality, Kostolac)	10	51200	26426	6	3	6	6	9
+site	Visegrád-Esperesi (Pest County, Szentendre)	4	20480	18098	6	2	6	5	4
+site	Visegrád-Széchenyi-25 (Pest County, Szentendre)	3	15360	13573	3	2	3	3	3
+site	Visonta-Nagycsapás (Heves County, Gyöngyös)	3	15360	14354	3	2	3	3	3
+site	Volterra (Tuscany, Pisa)	1	5120	4934	1	1	1	1	1
+site	Vor Frue Kirkegård (Aalborg)	32	163840	74730	18	8	17	17	32
+site	Vorobyevo-1 (Kurgan Oblast, Dalmatovsky District)	2	10240	0	0	0	0	0	2
+site	Vranas Marathon (Attica, East Attica, Marathonas)	1	5120	4961	1	1	1	0	0
+site	Vypovziv (Lower Desna, Left bank of Dniprо, Chernigiv)	2	10240	5441	1	1	1	1	1
+site	Vörs-Papkert-B (Zala County, Keszthely)	5	25600	24373	29	4	27	29	5
+site	Vȳčapy-Opatovce (Nitra Region, Nitra District, Výčapy-Opatovce)	1	5120	4860	0	0	0	0	0
+site	Wadi Asserho (Soqotra, Nouged)	4	20480	270	0	0	0	0	4
+site	Wartau (St  Gallen, Sankt Gallen)	1	5120	4506	2	1	2	2	0
+site	Wattle Syke (England, West Yorkshire)	7	35840	27635	7	5	7	5	7
+site	Weklice (Warmian-Masurian Province, Elbląg County, Elbląg)	9	46080	40919	6	5	6	5	9
+site	West Heslerton (England, North Yorkshire, Vale of Pickering)	44	225280	170358	31	20	30	31	44
+site	Wettholsheim-Ricoh (Grand Est Region, Haut-Rhin Department, Mulhouse Arrondissement)	1	5120	697	1	1	1	1	1
+site	Winnall Down (England, Hampshire, Winchester)	4	20480	4961	1	1	1	1	4
+site	Winterbourne Kingston (England, Dorset)	53	271360	199921	57	30	55	52	53
+site	Wolverton (England, Buckinghamshire)	3	15360	14175	4	1	4	4	3
+site	Woodingdean (England, Sussex, Brighton)	1	5120	4053	5	1	4	5	1
+site	Worlebury (England, North Somerset)	5	25600	24247	9	4	9	9	5
+site	Worth Matravers (England, Dorset)	17	87040	20742	4	3	4	4	17
+site	Wulpen (Flemish Region, West Flanders, Koksijde Municipality)	6	30720	20068	1	1	1	1	6
+site	Yarnton (England, Oxfordshire)	12	61440	48328	10	5	10	9	12
+site	Ytra-Gardshorn (Northeastern Region, Dalvíkurbyggð Municipality)	1	5120	4839	1	1	1	0	1
+site	Ytterstad (17/-) (Nordland, Lødingen)	1	5120	4819	2	1	2	2	1
+site	Zadar-Hypo-banka (Zadar County, Grad Zadar)	1	5120	4670	0	0	0	0	1
+site	Zadar-Polačišća (Zadar County, Grad Zadar, Ulica Polačišća)	1	5120	4828	1	1	1	1	1
+site	Zadar-Poliklinika (Zadar County, Grad Zadar)	2	10240	9615	2	1	2	2	2
+site	Zadar-Relja (Zadar County, Grad Zadar, Ulica Polačišća)	3	15360	13432	4	3	4	4	3
+site	Zaflah (Soqotra, Momi)	21	107520	52333	16	9	16	16	15
+site	Zagorje ob Savi (Central Sava)	2	10240	9321	5	2	5	5	0
+site	Zalavár-Vársziget-Hadrianus-Templom (Zala County, Keszthely)	19	97280	93075	44	16	44	44	19
+site	Zayukovo-3 cemetery (Kabardino-Balkarian Republic, Baksan District)	2	10240	0	0	0	0	0	2
+site	Zeytinliada (Balikesir, Erdek)	7	35840	33879	10	5	10	10	7
+site	Zielonka (Greater Poland Province, Poznań County, Murowana Goślina)	2	10240	0	0	0	0	0	2
+site	Zohor (Bratislava Region, Malacky District)	1	5120	4833	1	1	1	1	1
+site	Zolka (Kabardino-Balkaria, Zolsky District)	1	5120	6	0	0	0	0	1
+site	Zolochiv (Forest-steppe, Siversky Donets basin, Kharkiv)	1	5120	4625	0	0	0	0	1
+site	Zuevy-Klyuchi-2 (Udmurtia, Karakulinsky District, Zuyevy Klyuchi Village)	10	51200	44795	89	9	78	85	9
+site	Zvenihorod (Lviv)	1	5120	4864	1	1	1	1	1
+site	unknown, Alagirsky (North Ossetia - Alania Republic of, Alagirsky District)	2	10240	6992	1	1	1	1	0
+site	unknown, Panevėžio (Panevezys County, Panevėžio rajono savivaldybė)	1	5120	521	0	0	0	0	0
+site	Árkus-Homokbánya (Hajdú-Bihar County, Balmazújváros)	16	81920	76509	287	15	219	280	16
+site	Ároktő-Csík-Gát (Borsod-Abaúj-Zemplén County, Mezőcsát)	1	5120	5017	45	1	34	45	1
+site	Árpás-Dombiföld-Szérűskert (Győr-Moson-Sopron County, Tét)	1	5120	5019	3	1	3	3	1
+site	Çapalıbağ (Aegean, Muğla, Yatağan )	12	61440	55529	28	10	27	27	11
+site	Çinamak (Northern Albania, Kukës County, Kukës Municipality, Surroj)	4	20480	12231	0	0	0	0	0
+site	Østråt (Austrått) (82/91) (Sør-Trøndelag, Ørlandet)	1	5120	4950	2	1	2	2	1
+site	İznik-Basilica (Marmara, Bursa, İznik)	9	46080	39790	13	6	13	13	7
+site	İznik-Yenişehirkapı (Bursa, İznik)	6	30720	27374	5	4	5	5	6
+site	Łęgowo (Greater Poland Province, Wągrowiec)	3	15360	4967	1	1	1	1	3
+site	Ščitarjevo (Zagreb County, Grad Velika Gorica)	2	10240	8751	2	1	2	2	2
