@@ -1,0 +1,49 @@
+array	markers	kind	comparison	intervals	chromosomes	positive	difference_pp	low_pp	high_pp
+Behar	all	assay	1240k	49	21	21	0.760885	0.619945	0.905134
+Behar	all	assay	Shotgun	49	21	21	0.730913	0.588122	0.869012
+Behar	all	cemeteries	both	49	21	21	0.741592	0.61609	0.872902
+Behar	all	cemetery	Germany	49	21	21	0.701853	0.574574	0.833881
+Behar	all	cemetery	Spain	49	21	21	0.767222	0.631434	0.910921
+Behar	all	country	France	49	21	17	0.620594	0.277342	0.911977
+Behar	all	country	Germany	49	21	21	0.742597	0.597882	0.888605
+Behar	all	country	Italy	49	21	21	0.737037	0.601664	0.875296
+Behar	all	country	Lebanon	49	21	20	0.733228	0.522442	0.938983
+Behar	all	country	Spain	49	21	19	0.678579	0.426533	0.92162
+Behar	all	country	Turkey	49	21	21	0.798248	0.657375	0.926463
+Behar	all	pooled	available countries	49	21	20	0.71838	0.56282	0.873955
+Behar	tv	assay	1240k	48	21	17	0.76261	0.409448	1.135755
+Behar	tv	assay	Shotgun	48	21	17	0.713559	0.354922	1.06047
+Behar	tv	cemeteries	both	48	21	19	0.703407	0.380113	1.010866
+Behar	tv	cemetery	Germany	48	21	18	0.631599	0.296793	0.947695
+Behar	tv	cemetery	Spain	48	21	18	0.682487	0.328421	1.038502
+Behar	tv	country	France	48	21	14	0.559649	-0.024063	1.124236
+Behar	tv	country	Germany	48	21	15	0.633938	0.300292	0.984102
+Behar	tv	country	Italy	48	21	19	0.741774	0.417565	1.067714
+Behar	tv	country	Lebanon	48	21	16	0.613905	0.14364	1.094505
+Behar	tv	country	Spain	48	21	13	0.258144	-0.384393	0.864122
+Behar	tv	country	Turkey	48	21	18	0.869142	0.443929	1.29332
+Behar	tv	pooled	available countries	48	21	16	0.612759	0.236985	0.99573
+Bray	all	assay	1240k	46	20	19	1.84186	1.152446	2.613365
+Bray	all	assay	Shotgun	46	20	19	1.81985	1.125253	2.601681
+Bray	all	cemeteries	both	46	20	17	1.756901	1.065391	2.546819
+Bray	all	cemetery	Germany	46	20	17	1.736119	1.050701	2.500923
+Bray	all	cemetery	Spain	46	20	17	1.714885	1.010998	2.539447
+Bray	all	country	France	46	20	17	1.728267	0.953499	2.610903
+Bray	all	country	Germany	46	20	20	1.828098	1.143505	2.593226
+Bray	all	country	Italy	46	20	19	1.816042	1.121418	2.59261
+Bray	all	country	Lebanon	46	20	19	1.833593	1.15128	2.645236
+Bray	all	country	Spain	46	20	15	1.460425	0.685966	2.299882
+Bray	all	country	Turkey	46	20	18	1.896633	1.184118	2.676748
+Bray	all	pooled	available countries	46	20	19	1.76051	1.051741	2.554667
+Bray	tv	assay	1240k	46	20	18	2.288899	1.131775	3.50614
+Bray	tv	assay	Shotgun	46	20	16	2.466359	1.186624	3.820495
+Bray	tv	cemeteries	both	46	20	16	2.276178	1.09859	3.478835
+Bray	tv	cemetery	Germany	46	20	16	2.325535	1.148277	3.50267
+Bray	tv	cemetery	Spain	46	20	18	1.989718	0.911579	3.016959
+Bray	tv	country	France	46	20	15	2.150072	0.984756	3.235718
+Bray	tv	country	Germany	46	20	18	2.258532	1.113186	3.47125
+Bray	tv	country	Italy	46	20	16	2.428979	1.103903	3.833712
+Bray	tv	country	Lebanon	46	20	19	2.745507	1.531899	4.087777
+Bray	tv	country	Spain	45	20	16	2.552901	0.984026	4.293554
+Bray	tv	country	Turkey	46	20	16	2.286744	1.084981	3.513985
+Bray	tv	pooled	available countries	46	20	17	2.403789	1.192643	3.628535

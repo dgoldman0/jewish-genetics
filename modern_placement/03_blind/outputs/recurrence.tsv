@@ -1,0 +1,7 @@
+array	kind	scope	people	starts	template_ok	testable	discoveries	raw_matches	unique_people	matched_regions	person_regions	shuffled_mean	ge_observed	p
+Behar	full	all	1449	54	53	75333	217	3	3	3	3	1.7958	260	0.261
+Behar	full	groups_ge10	1159	54	53	60257	172	3	3	3	3	1.5876	203	0.204
+Behar	window	all	1449	231	221	257738	2881	139	124	20	131	45.9239	0	0.001
+Behar	window	groups_ge10	1159	231	221	206195	2280	114	100	19	107	33.2873	0	0.001
+Bray	full	all	467	54	53	23342	413	45	41	12	45	9.6747	0	0.001
+Bray	window	all	467	231	207	79929	3087	308	198	30	244	75.992	0	0.001
