@@ -1,0 +1,29 @@
+key	location	source	accession	size_bytes	sha256
+people	repo	medieval_jewish_diaspora/04_sepharad_segments/outputs/people.tsv	Behar et al. 2013 Estonian Biocentre khazar3	19221	e06aff7ed5986fa57216a8fbfca5f5d2493ab0470e5eef96dbedf7613c139a6c
+burials	repo	medieval_jewish_diaspora/04_sepharad_segments/outputs/burials.tsv	PRJEB107193	759	df52c88bb856b3a7ad228c199926ed9333bc219dcca844bd7a639c36bb6c2912
+recipients	repo	modern_placement/01_medieval/outputs/recipients.tsv	PRJEB107193, PRJEB53475, PRJEB106907, AADR v66.p1 GRCh37 doi:10.7910/DVN/FFIDCW, Behar et al. 2013 Estonian Biocentre khazar3	3724	837a2fbb72156ca9d751b130efc628a924f944a5f20958c375e4dad3a0eb5064
+roster	repo	medieval_jewish_kinship/outputs/historical_roster.tsv	PRJEB107193, PRJEB53475, PRJEB106907, PRJEB55223, AADR v66.p1 GRCh37 doi:10.7910/DVN/FFIDCW	2091091	a43a18d966d1272654757ff57cd8f42e49cf32a46721498ceeac4e2dbf77e5b8
+map	repo	medieval_tsarfat/03_demographic_separation/outputs/map_inputs.tsv	AADR v66.p1 GRCh37 doi:10.7910/DVN/FFIDCW	559	b337cf7ed7175300dd89af9d5e295e9e2ec87ce3a3bd4ae173508aaceb6bbb9e
+audit	repo	medieval_jewish_kinship/outputs/stage2_atlas_ac_gt_bias_audit.tsv	PRJEB107193, PRJEB53475, PRJEB106907, PRJEB55223, AADR v66.p1 GRCh37 doi:10.7910/DVN/FFIDCW	1403	a5b538f488b4dff08ff4c4f984537973dde6827319144a2648a27b40cf851b11
+bed	cache	shared_public/khazar3_1-22_maf0.01mind0.035geno0.005.bed	Behar et al. (2013) Estonian Biocentre khazar3 modern Jewish & West Eurasian panel BED	120278715	25cd5e2f24d297565b22a26a84dabdfa4863688564885f925133e4cfd74ab6e0
+bim	cache	shared_public/khazar3_1-22_maf0.01mind0.035geno0.005.bim	Behar et al. (2013) Estonian Biocentre khazar3 modern Jewish & West Eurasian panel BIM	7522220	14db779480560d75806d38fea3be0bdae9d2f8be4bc4ba8fec3b7a6b9e23fe27
+fam	cache	shared_public/khazar3_1-22_maf0.01mind0.035geno0.005.fam	Behar et al. (2013) Estonian Biocentre khazar3 modern Jewish & West Eurasian panel FAM	51650	6843a2933eab2bda057c8df642df31c3668eb6c7be2d7cbcfbbb4953654c9c26
+tsv	cache	shared_public/khazar3_public_samples.tsv	Behar et al. (2013) public population assignments (khazar3)	157790	19430902015b9ffc741cab13e58f5c1dff7661b0390c515f7953aaa16f22bb5b
+snp	cache	shared_public/v66.p1_2M_compatibility.aadr.patch.PUB.snp	AADR v66.p1 GRCh37	78342453	8ded7425997160914c2f9b6e31350a6c1d9a6b9467daaca06fb66043f9a406d0
+anno	cache	medieval_jewish_diaspora/03_eastern_affinity/work/v66.p1_1240K.aadr.PUB.anno	AADR v66.p1 GRCh37 doi:10.7910/DVN/FFIDCW	13443726	4a8e15d0b8d5a8bd6c929ccab7ff83a17091dc91b5e0d8015d9896dd9a5f7f7a
+matrix	cache	medieval_jewish_kinship/work/medieval_jewish_and_hist_2m.npz	PRJEB107193, PRJEB53475, PRJEB106907, PRJEB55223, AADR v66.p1 GRCh37 doi:10.7910/DVN/FFIDCW	1721341052	a3393fc8ef4401357229a8bc6534551c49044d03a14821f63b10a257acaa0a8b
+retained	repo	medieval_tsarfat/02_diaspora_ibd_and_european_source/outputs/ashkenazi_cline_per_individual.tsv	Gladstein and Hammer 2019, Bray et al. 2010, GEO GSE23636, PRJEB107193, PRJEB53475, PRJEB106907	608334	4792fe75f60377c020f161902f353fb84f6c6fce26ca259e930f111620ed5e29
+br_bed	cache	medieval_tsarfat/02_diaspora_ibd_and_european_source/work/gse23636/gse23636.bed	Bray et al. 2010, GEO GSE23636	86401727	f2406c59107811e1d6668cf2b979c071753f4410b809d1a1a5d147a6a5997535
+br_bim	cache	medieval_tsarfat/02_diaspora_ibd_and_european_source/work/gse23636/gse23636.bim	Bray et al. 2010, GEO GSE23636	25287613	9ff2f3697e5a3ce8245280f192933c1cee9e254a136721b20dd0474b7f101dad
+br_fam	cache	medieval_tsarfat/02_diaspora_ibd_and_european_source/work/gse23636/gse23636.fam	Bray et al. 2010, GEO GSE23636	8364	58c1f46d9b918f0f46ea5a96a03f1010e6c7da4149cba67b31f249eb7e455b88
+starts	repo	modern_placement/02_snowball/outputs/starts.tsv	Placement 02, 2958068	7796	265ae07a240e4be68e0bbd9c0e56629dfe2ed98a290a7474751e19ac7863a79a
+data	repo	modern_placement/02_snowball/data.py	Placement 02, 2958068	10146	e82e5f92f720a724c8f42b028bb61f181fa9fe7f5b4a4458f4e7cf391ab687c3
+study	repo	modern_placement/02_snowball/study.py	Placement 02, 2958068	4640	60147e91b0c2a83b0315a918f1d2acebfdcd50e5701a23072c01b81d57dddcf2
+arrays	repo	modern_placement/03_blind/arrays.py	Modern placement 03, 3a81fda	6780	74e70825865ab41bf3f2edb43253ea50697a98bc731af68e6126ac78e1376ca1
+records	repo	modern_placement/03_blind/records.py	Modern placement 03, 3a81fda	3292	44a586d0850daa1a622cc3cb7515602ff2c027e701fa0c3b861a535b7321443f
+labels	repo	modern_placement/03_blind/outputs/labels.tsv	Modern placement 03, 3a81fda	58769	44718b1f3bd825c8d03cfae2ea093d201653ff744f3d4bb0d2468c1cf798a2de
+regions	repo	modern_placement/03_blind/outputs/segments.tsv	Modern placement 03, 3a81fda	3544	c71160376f95ddc2ba0345d245bfe5163769a79d9e8eca7b382a1133a2460ad9
+prior_hits	repo	modern_placement/03_blind/outputs/matches.tsv	Modern placement 03, 3a81fda	35062	c707c51b666e5a902c2a27cba304eeecc2d403f10a9e128d137d45c122de2c25
+prior_windows	repo	modern_placement/03_blind/outputs/windows.tsv	Modern placement 03, 3a81fda	23920	5eb6f0f7eb2372a2bffcbd874d5531cc3f40d348cdfabf5bb8bb9ebd42cea839
+prior_inputs	repo	modern_placement/03_blind/outputs/inputs.tsv	Modern placement 03, 3a81fda	10335	58d5912db3fce401935598585a8f52e1561cac7075dfe5f3c8d79545c678181e
+prior_dupes	repo	modern_placement/03_blind/outputs/duplicate_audit.tsv	Modern placement 03, 3a81fda	81	146ab632d79608c900c7572686fe09fe203bc89f1f3818b808b24d1128435ef0
