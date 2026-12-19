@@ -1,0 +1,16 @@
+target	omit_partner_site	partners	observations	directions	starts	intervals	sites	peer	partner	gain	gain_tv
+start	none	98	100	6	6	4	7	0.24644953	0.22699001	0.01945952	0.021338409
+start	Csokorgasse (Vienna)	97	99	6	6	4	6	0.246431096	0.226832174	0.019598922	0.021456226
+start	Hajdúnánás (Hajdú-Bihar County, Hajdúnánás)	94	96	5	5	4	6	0.247089483	0.227689828	0.019399655	0.021584691
+start	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	96	98	5	5	3	6	0.246078275	0.226836043	0.019242233	0.021372786
+start	Kunpeszér-Felsőpeszéri-út (Bács-Kiskun County, Kunszentmiklós)	96	97	6	6	4	6	0.244587118	0.223788348	0.020798769	0.023899568
+start	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	96	98	6	6	4	6	0.248235626	0.230157152	0.018078474	0.018794159
+start	Leobersdorf (Lower Austria, Baden District)	38	40	6	6	4	6	0.248005288	0.227698969	0.020306318	0.020979045
+start	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	71	72	5	5	3	6	0.247548135	0.231340419	0.016207716	0.019131107
+opposite	none	78	79	6	6	4	6	0.253611777	0.274511662	-0.020899884	-0.002779095
+opposite	Hajdúnánás (Hajdú-Bihar County, Hajdúnánás)	74	75	5	5	4	5	0.249971246	0.275371163	-0.025399917	-0.013770005
+opposite	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	76	77	5	5	3	5	0.255982589	0.277859517	-0.021876927	-0.002809921
+opposite	Kunpeszér-Felsőpeszéri-út (Bács-Kiskun County, Kunszentmiklós)	76	76	6	6	4	5	0.248707077	0.269343904	-0.020636827	0.007103055
+opposite	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	76	77	6	6	4	5	0.258491101	0.279663389	-0.021172288	-0.01288584
+opposite	Leobersdorf (Lower Austria, Baden District)	21	22	6	6	4	5	0.254092807	0.274803938	-0.020711131	0.001570646
+opposite	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	67	68	4	4	2	5	0.260705309	0.277057071	-0.016351761	-0.003147295

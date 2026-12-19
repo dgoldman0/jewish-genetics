@@ -1,0 +1,6 @@
+key	source	accession	size_bytes	sha256
+Wang2025	https://pmc-oa-opendata.s3.amazonaws.com/PMC11864967.1/41586_2024_8418_MOESM3_ESM.zip	PMC11864967.1, doi:10.1038/s41586-024-08418-5, Supplementary Tables 3 and 4	13256620	9ce884f8ba60fd83a9bc0317ba66613343f2364212b8fa1cbe4500c77e84fa24
+audits	outputs/audits.tsv	Dated discovery from design 4e5eaf5	1370650	16179641c72d60e26aaf0d3f551c1d868c2d08455b3551cb40c603cbe8c64b3b
+prediction	outputs/prediction.tsv	Dated discovery from design 4e5eaf5	51617	b2ab323f8f49bcf70c36bb39d437a17e074810a18a100de0badb3075607653f3
+exposure	outputs/exposure.tsv	Dated discovery from design 4e5eaf5	4418	140ab88183d340f05872fdc6f9222f822b5eba5f1ec667af4fd146e352a8b273
+inputs	outputs/inputs.tsv	Dated discovery from design 4e5eaf5	2308	0e6eebc4d5fceb28e1d47f5a45b4fea8effae66f422ccac2ac779bc04c67576d
