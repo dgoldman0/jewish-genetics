@@ -1,0 +1,16 @@
+metric	value	note
+stage4a_total_genomes	2196	1,983 (500 BCE–500 CE) + 213 (501–850 CE Med/-oLevant/Venosa)
+stage4a_pairs_screened	2410110	Exact all-vs-all double-centered R_dc,all & R_dc,tv
+atlas_gc_skew_flagged_4a	17	mean_GC_over_AT >= 0.545 (0 -oLevant, 0 Venosa)
+gate1_aadr_known_kin_total	202	Exact token-matched AADR aadr_family_rel pairs inside Stage 4a
+gate1_aadr_known_kin_ov3k	197	AADR known kin pairs with ov_all >= 3,000 & ov_tv >= 600
+gate1_aadr_known_kin_recovered	196	Recovered at Z_all >= 4.5 & Z_tv >= 2.5
+olevant_allpairs_audited	351	All 27x26/2 pairs among European -oLevant outliers
+olevant_cross_site_tier1	0	Cross-site -oLevant x -oLevant Tier-1 pHMM hits
+venosa_allpairs_audited	78	All 13x12/2 pairs among ~700-725 CE Venosa burials
+venosa_unannotated_tier1	0	Unannotated Venosa within-site Tier-1 hits
+cross_site_triggers_audited	2047	100% of non-both-ATLAS cross-site triggers across 2.41M pairs
+cross_site_tier1_total	33	All cross-site Tier-1 hits (incl. Hunnic/Steppe & Med)
+med_within_site_unannot_tier1	20	Unannotated focal-Med within-site kin (LLR_all>=15, LLR_tv>=4)
+ancestry_profiles_scored	2084	Focal Jewish + Stage 4a genomes profiled on 4D TV f4 + TV PCA
+stage4b_candidates_ranked	282	High-coverage (>=400k SNPs) Roman/LA/EM Med & -oLevant candidates

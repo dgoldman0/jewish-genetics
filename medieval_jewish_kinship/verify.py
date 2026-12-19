@@ -147,6 +147,7 @@ def check_figures() -> None:
         "fig2_raw_p0_verification_and_roq2_family",
         "fig3_stratum_calibrated_pedigree_posteriors",
         "fig4_kinship_network_graph",
+        "fig5_stage4a_roman_med_ancestry_and_kinship",
     ]
     for stem in expected:
         for ext in ("pdf", "png"):
@@ -157,13 +158,43 @@ def check_figures() -> None:
     print(f"[PASS] Suite 5: All {len(expected)*2} static figure artifacts (PDF + PNG) and interactive network HTML verified.")
 
 
+def check_stage4a() -> None:
+    g4 = pd.read_csv(OUT / "stage4a_validation_gates.tsv", sep="\t").set_index("metric")["value"].to_dict()
+    assert int(g4["stage4a_total_genomes"]) == 2196
+    assert int(g4["stage4a_pairs_screened"]) == 2196 * 2195 // 2
+    assert int(g4["gate1_aadr_known_kin_ov3k"]) >= 190
+    assert int(g4["gate1_aadr_known_kin_recovered"]) >= int(g4["gate1_aadr_known_kin_ov3k"]) - 2
+    assert int(g4["olevant_allpairs_audited"]) == 351
+    assert int(g4["olevant_cross_site_tier1"]) == 0
+    assert int(g4["venosa_allpairs_audited"]) == 78
+    assert int(g4["venosa_unannotated_tier1"]) == 0
+    assert int(g4["cross_site_triggers_audited"]) == 2047
+
+    atl4 = pd.read_csv(OUT / "stage4a_atlas_bias_audit.tsv", sep="\t")
+    assert len(atl4[atl4["cohort_tag"].isin(["EUR_OLEVANT", "VENOSA_700CE"]) & atl4["atlas_gc_skew_flag"]]) == 0
+
+    ole = pd.read_csv(OUT / "stage4a_olevant_allpairs.tsv", sep="\t")
+    assert len(ole) == 351
+    hvar = ole[((ole["iid1"] == "I33809.TW") & (ole["iid2"] == "I33893.TW")) | ((ole["iid1"] == "I33893.TW") & (ole["iid2"] == "I33809.TW"))].iloc[0]
+    assert hvar["llr_all"] >= 100.0 and hvar["llr_tv"] >= 40.0
+
+    prof = pd.read_csv(OUT / "stage4a_ancestry_profile.tsv", sep="\t")
+    assert len(prof) >= 2000
+    ind009 = prof[prof["genetic_id"] == "IND009.AG"].iloc[0]
+    assert ind009["min_dist4D_MedJew"] <= 0.50 and ind009["delta_Rdc_tv_ItaImp_minus_ErfME"] <= 0.008
+    sb605 = prof[prof["genetic_id"] == "SB605.SG"].iloc[0]
+    assert sb605["delta_Rdc_tv_ItaImp_minus_ErfME"] >= 0.012
+    print("[PASS] Suite 6: Stage 4a Roman/LA/EM Med & -oLevant kinship, ATLAS audit, Gate 1 (196/197), and ancestry profiles verified.")
+
+
 def main() -> None:
     check_hygiene()
     check_provenance()
     check_stage1_stage2()
     check_stage3a()
     check_figures()
-    print("\nALL 5 VERIFICATION SUITES PASSED.")
+    check_stage4a()
+    print("\nALL 6 VERIFICATION SUITES PASSED.")
 
 
 if __name__ == "__main__":
