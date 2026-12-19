@@ -1,0 +1,5 @@
+# Check overlap between samples
+
+The five Bray candidates have no conflicts at 325 complete markers in the second half of the interval. Before interpreting the additional sample, check whether a candidate could be a repeat observation of one of the quartet. Use the [previous array comparison](../09_chromosome4_network/METHODS.md) on all shared markers outside chromosome 7. Record discordance in the 20 pairings. Flag a possible duplicate below 2% discordance or with fewer than 10,000 available markers. Check the five-person mean and maximum pair similarity outside chromosome 7 against 5,000 random sets of five on the previous linkage-pruned grid. A high value in the top 5% would flag unusual background similarity. This comparison cannot establish pedigree independence.
+
+Also check the 404 phase controls against the 1,770 background participants in their unphased input. Screen for possible duplicates by comparing 1,000 evenly spaced aligned sites on chromosome 7, then all available chromosome 7 sites for any pairs below 5% initial discordance. Report control recovery separately if any full comparisons fall below 2%. Preserve all results.
