@@ -1,0 +1,38 @@
+seed	arm	chrom	start_bp	end_bp	members	recovery	partner_panels	target	round	parent	series	label	block	country	full_date	review	archive	merged
+F03	medieval	1	116337217	145730160	I14850.AG,I14853.AG	M092	1240k,1240k	M053	1	NA	modern	Eastern_Ashkenazi	Eastern_Ashkenazi	NA	NA	NA	NA	M053/1/116337217
+F05	medieval	10	122513414	127742994	I14850.AG,I14853.AG	M208	1240k,1240k	HUAS86.SG	1	NA	later	Shotgun	Shotgun_high	Hungary	1300-1500 CE	provisional,damage_missing,mt_missing	NA	HUAS86.SG/10/122513414
+F09	medieval	14	24538205	30290431	I13869.AG,I14904.AG	M057	1240k,1240k	M130	1	NA	modern	Yemen_Jew	Yemen_Jew	NA	NA	NA	NA	M130/14/24538205
+F09	medieval	14	24538205	30290431	I13869.AG,I14904.AG	M057	1240k,1240k	M235	1	NA	modern	Iran_Kurd_Jew	Iran_Kurd_Jew	NA	NA	NA	NA	M235/14/24538205
+F09	medieval	14	24538205	30290431	I13869.AG,I14904.AG	M057	1240k,1240k	M253	1	NA	modern	CTRL_Druze	CTRL_Druze	NA	NA	NA	NA	M253/14/24538205
+F17	medieval	8	127740139	131936854	I13863.AG.TW,I14851.AG	M045	1240k,Twist1.4M,1240k	M051	1	NA	modern	Turkish_Sephardic	Turkish_Sephardic	NA	NA	NA	NA	M051/8/127740139
+F18	medieval	10	82424127	92609306	I13863.AG.TW,I14851.AG	M058	1240k,Twist1.4M,1240k	M057	1	NA	modern	Eastern_Ashkenazi	Eastern_Ashkenazi	NA	NA	NA	NA	M057/10/82424127
+F24	medieval	4	159076826	167645029	I14741.AG.TW,I14903.AG	M226	1240k,Twist1.4M,1240k	M227	1	NA	modern	France_Jew	France_Jew	NA	NA	NA	NA	M227/4/159076826
+B04	modern	3	122354037	132837961	M195,M059	NA	Italy_Jew,Eastern_Ashkenazi	ST0415.SG	1	NA	later	Shotgun	Shotgun_high	Belgium	1528-1950 calCE (239±26 BP, RICH-29934)	damage_missing,mt_missing	NA	ST0415.SG/3/122354037
+B06	modern	7	18886177	24330765	M195,M089	NA	Italy_Jew,Western_Ashkenazi	R1288.SG	1	NA	later	Shotgun	Shotgun_high	Italy	1350-1500 CE	damage_missing,mt_missing	NA	R1288.SG/7/18886177
+B07	modern	1	24828929	32062066	M196,M044	NA	Italy_Jew,Eastern_Ashkenazi	M224	1	NA	modern	France_Jew	France_Jew	NA	NA	NA	carrier_full,carrier_window,quartet_segments_listed	M224/1/24828929
+B12	modern	7	4452636	8567347	M196,M087	NA	Italy_Jew,Western_Ashkenazi	M053	1	NA	modern	Eastern_Ashkenazi	Eastern_Ashkenazi	NA	NA	NA	carrier_window,diaspora_failed,exchange_failed,italy_failed	M053/7/4452636
+B15	modern	6	36805767	42126529	M205,M045	NA	Italy_Jew,Eastern_Ashkenazi	I14739.AG	1	NA	medieval	1240k	1240k	Germany	1250-1400 CE	release_warning	NA	I14739.AG/6/36805767
+B21	modern	9	17988492	23718520	M205,M089	NA	Italy_Jew,Western_Ashkenazi	I13864.AG	1	NA	medieval	1240k	1240k	Germany	1250-1400 CE	none	NA	I13864.AG/9/17988492
+B27	modern	1	11032827	15167003	M207,M085	NA	Italy_Jew,Western_Ashkenazi	CGG100445.SG	1	NA	later	Shotgun	Shotgun_high	Denmark	1500-1600 CE	none	NA	CGG100445.SG/1/11032827
+B37	modern	10	18444535	25883475	M213,M087	NA	Italy_Jew,Western_Ashkenazi	ST0253.SG	2	ROQ4	later	Shotgun	Shotgun_high	Belgium	1600-1800 CE	damage_missing,mt_missing	NA	ST0253.SG/10/18444535
+B46	modern	1	24670264	37074351	M216,M059	NA	Italy_Jew,Eastern_Ashkenazi	M049	1	NA	modern	Turkish_Sephardic	Turkish_Sephardic	NA	NA	NA	carrier_full,carrier_window,diaspora_pass,exchange_pass	M049/1/24670264
+B55	modern	22	17823261	21376092	M216,M090	NA	Italy_Jew,Western_Ashkenazi	M227	1	NA	modern	France_Jew	France_Jew	NA	NA	NA	carrier_window,quartet_segments_listed	M227/22/17823261
+T153	joint	3	37891706	55734681	M204,ROQ3	NA	Italy_Jew,capture + shotgun	CGG100415.SG	1	NA	later	Shotgun	Shotgun_high	Denmark	1400-1450 CE	none	NA	CGG100415.SG/3/37891706
+T210	joint	20	13843293	20289413	M009,ROQ1	NA	Iran_Kurd_Jew,capture + shotgun	M095	1	NA	modern	Balkan_Sephardic	Balkan_Sephardic	NA	NA	NA	NA	M095/20/13843293
+T341	joint	2	2775695	5488456	M090,ROQ4	NA	Western_Ashkenazi,capture + shotgun	M088	1	NA	modern	Western_Ashkenazi	Western_Ashkenazi	NA	NA	NA	NA	M088/2/2775695
+T409	joint	19	36675065	45726106	M205,ROQ4	NA	Italy_Jew,capture + shotgun	M204	1	NA	modern	Italy_Jew	Italy_Jew	NA	NA	NA	NA	M204/19/36675065
+T422	joint	18	65515011	70948491	M100,ROQ7	NA	Balkan_Sephardic,capture + shotgun	M255	1	NA	modern	CTRL_Druze	CTRL_Druze	NA	NA	NA	NA	M255/18/65515011
+T422	joint	18	65515011	70948491	M100,ROQ7	NA	Balkan_Sephardic,capture + shotgun	I14850.AG	1	NA	medieval	1240k	1240k	Germany	1297-1395 calCE (630±15 BP, PSUAMS-9124)	release_warning	NA	I14850.AG/18/65515011
+T422	joint	18	65515011	70948491	M100,ROQ7	NA	Balkan_Sephardic,capture + shotgun	WPK002.SG	1	NA	later	Shotgun	Shotgun_high	Belgium	1327-1432 calCE (538±22 BP, RICH-30419)	damage_missing,mt_missing	NA	WPK002.SG/18/65515011
+T442	joint	2	237149941	241558936	M204,ROQ2	NA	Italy_Jew,capture + shotgun	M111	1	NA	modern	Morocco_Jew	Morocco_Jew	NA	NA	NA	NA	M111/2/237149941
+T557	joint	7	146580713	151440162	M092,ROQ7	NA	Balkan_Sephardic,capture + shotgun	M090	1	NA	modern	Western_Ashkenazi	Western_Ashkenazi	NA	NA	NA	NA	M090/7/146580713
+T603	joint	8	12606760	17455169	M203,ROQ13	NA	Maghreb_Other_Jew,capture + shotgun	VK46.SG	1	NA	later	Shotgun	Shotgun_high	Faroe Islands	1500-1700 CE	damage_missing,mt_missing	NA	VK46.SG/8/12606760
+T656	joint	16	78492951	81429819	M208,ROQ7	NA	France_Jew,capture + shotgun	M185	1	NA	modern	CTRL_Italian_South	CTRL_Italian_South	NA	NA	NA	NA	M185/16/78492951
+T656	joint	16	78492951	81429819	M208,ROQ7	NA	France_Jew,capture + shotgun	ROQ5	1	NA	medieval	capture + shotgun	capture + shotgun	Spain	1348 CE (July pogrom mass grave)	none	NA	ROQ5/16/78492951
+T663	joint	18	61170782	67326733	M058,ROQ4	NA	Eastern_Ashkenazi,capture + shotgun	ST1635.SG	1	NA	later	Shotgun	Shotgun_high	Belgium	1250-1600 CE	damage_missing,mt_missing	NA	ST1635.SG/18/61170782
+T670	joint	9	110700994	116715090	M106,ROQ7	NA	Morocco_Jew,capture + shotgun	ST0287.SG	1	NA	later	Shotgun	Shotgun_high	Belgium	1600-1800 CE	damage_missing,mt_missing	NA	ST0287.SG/9/110700994
+T761	joint	8	74007347	87249971	M212,ROQ7	NA	France_Jew,capture + shotgun	M096	1	NA	modern	Balkan_Sephardic	Balkan_Sephardic	NA	NA	NA	NA	M096/8/74007347
+T789	joint	6	125082498	133077063	M038,ROQ2	NA	Turkish_Sephardic,capture + shotgun	VK237.SG	1	NA	later	Shotgun	Shotgun_high	Faroe Islands	1500-1700 CE	damage_missing,mt_missing	NA	VK237.SG/6/125082498
+T801	joint	17	57371432	64947310	M039,ROQ5	NA	Turkish_Sephardic,capture + shotgun	M011	1	NA	modern	Iraq_Jew	Iraq_Jew	NA	NA	NA	NA	M011/17/57371432
+T801	joint	17	57371432	64947310	M039,ROQ5	NA	Turkish_Sephardic,capture + shotgun	M065	1	NA	modern	Caucasus_CA_Syria_Jew	Caucasus_CA_Syria_Jew	NA	NA	NA	NA	M065/17/57371432
+T801	joint	17	57371432	64947310	M039,ROQ5	NA	Turkish_Sephardic,capture + shotgun	M226	1	NA	modern	France_Jew	France_Jew	NA	NA	NA	NA	M226/17/57371432

@@ -1,0 +1,55 @@
+arm	series	subset	people	searched	testable	prior_pass	eligible	testable_additional	discovery	first	second_proposed	second	prior_second
+all	modern	Balkan_Sephardic	9	1459	1405	3	1451	1397	6	2	0	0	0
+all	modern	CTRL_Druze	42	6846	6594	0	6846	6594	10	2	0	0	0
+all	modern	CTRL_French	27	4401	4239	0	4400	4239	10	0	2	0	0
+all	modern	CTRL_Italian_NorthCent	19	3097	2983	0	3096	2982	7	0	0	0	0
+all	modern	CTRL_Italian_South	24	3912	3768	0	3912	3768	15	1	2	0	0
+all	modern	CTRL_Lebanese_Syrian	24	3912	3766	0	3912	3766	15	0	1	0	0
+all	modern	CTRL_Lithuanian_Belo	19	3097	2982	0	3097	2982	8	0	3	0	0
+all	modern	CTRL_Moroccans	10	1630	1570	0	1630	1570	8	0	0	0	0
+all	modern	CTRL_Spaniards	12	1956	1884	0	1955	1883	4	0	1	0	0
+all	modern	Caucasus_CA_Syria_Jew	16	2608	2512	0	2608	2512	8	1	1	0	0
+all	modern	Eastern_Ashkenazi	9	1434	1381	12	1416	1363	10	3	2	0	0
+all	modern	France_Jew	6	967	931	6	956	921	10	4	0	0	0
+all	modern	Iran_Kurd_Jew	19	3095	2982	0	3095	2982	10	1	1	0	0
+all	modern	Iraq_Jew	10	1630	1570	0	1630	1570	8	1	1	0	0
+all	modern	Italy_Jew	10	1560	1502	4	1550	1492	5	1	1	0	0
+all	modern	Maghreb_Other_Jew	17	2762	2660	0	2761	2659	8	0	2	0	0
+all	modern	Morocco_Jew	15	2435	2346	2	2432	2343	8	1	1	0	0
+all	modern	Romanian_Jew	3	488	470	2	486	468	2	0	0	0	0
+all	modern	Turkish_Sephardic	10	1619	1560	1	1618	1559	8	2	1	0	0
+all	modern	Western_Ashkenazi	9	1422	1368	6	1403	1349	9	2	1	0	0
+all	modern	Yemen_Jew	15	2445	2355	0	2445	2355	6	1	0	0	0
+all	modern	Jewish panels	148	23924	23042	36	23851	22970	98	19	11	0	0
+all	modern	Comparisons	177	28851	27786	0	28848	27784	77	3	9	0	0
+all	medieval	1240k	20	3222	2968	14	3157	2910	30	3	7	0	0
+all	medieval	1240k,Twist1.4M	4	643	596	2	631	584	8	0	1	0	0
+all	medieval	capture + shotgun	7	1060	951	2	1051	943	12	1	5	0	0
+all	later	1240k	67	10921	9021	0	10921	9021	31	0	17	0	0
+all	later	1240k,Twist1.4M	2	326	318	0	326	318	1	0	0	0	0
+all	later	Shotgun	250	40750	22865	0	40750	22865	115	10	57	1	0
+all	later	Twist1.4M	9	1467	1363	0	1467	1363	12	0	4	0	0
+all	later	Albania	11	1793	1722	0	1793	1722	8	0	3	0	0
+all	later	Armenia	1	163	159	0	163	159	0	0	0	0	0
+all	later	Belgium	86	14018	10431	0	14018	10431	51	4	19	1	0
+all	later	Croatia	4	652	468	0	652	468	1	0	1	0	0
+all	later	Czechia	1	163	150	0	163	150	0	0	0	0	0
+all	later	Denmark	31	5053	2610	0	5053	2610	14	2	7	0	0
+all	later	Estonia	2	326	113	0	326	113	0	0	0	0	0
+all	later	Faroe Islands	16	2608	1954	0	2608	1954	11	2	10	0	0
+all	later	France	10	1630	127	0	1630	127	0	0	1	0	0
+all	later	Germany	1	163	0	0	163	0	0	0	0	0	0
+all	later	Hungary	4	652	549	0	652	549	5	1	2	0	0
+all	later	Iceland	1	163	60	0	163	60	0	0	0	0	0
+all	later	Iran	1	163	159	0	163	159	1	0	0	0	0
+all	later	Israel	2	326	272	0	326	272	0	0	0	0	0
+all	later	Italy	14	2282	2172	0	2282	2172	11	1	7	0	0
+all	later	Lithuania	1	163	159	0	163	159	1	0	1	0	0
+all	later	Portugal	9	1467	1363	0	1467	1363	12	0	4	0	0
+all	later	Russia	9	1467	1328	0	1467	1328	4	0	3	0	0
+all	later	Serbia	3	489	452	0	489	452	1	0	1	0	0
+all	later	Spain	10	1630	476	0	1630	476	2	0	3	0	0
+all	later	Sweden	12	1956	1116	0	1956	1116	6	0	2	0	0
+all	later	Turkey	19	3097	2824	0	3097	2824	7	0	3	0	0
+all	later	Ukraine	9	1467	1019	0	1467	1019	4	0	3	0	0
+all	later	United Kingdom	71	11573	3884	0	11573	3884	20	0	8	0	0

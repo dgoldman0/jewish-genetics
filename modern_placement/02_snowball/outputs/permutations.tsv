@@ -1,0 +1,4 @@
+series	people	blocks	discovery	observed	mean	n_shuffles	at_least	upper_tail	passes
+modern	325	21	175	22	4.457	999	0	0.001	1
+medieval	31	3	50	4	0.511	999	2	0.003	1
+later	328	6	159	10	1.655	999	0	0.001	1

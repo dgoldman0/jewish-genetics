@@ -1,0 +1,65 @@
+# How far can we follow a shared stretch of DNA?
+
+**Starting with a shared stretch of DNA, we could predict who would match at other markers along that stretch.** The first search found 36 matches outside the starting register. Adding those who matched to the search produced one further lead. At markers less sensitive to ancient DNA damage, that person ranked near the middle of the cemetery comparison. We can use the network to find candidates at particular places on a chromosome. The evidence for extending a family line across centuries remains thin.
+
+In the [first placement study](../01_medieval/README.md), giving extra weight to a medieval person's relatives slightly reduced prediction accuracy on other chromosomes. Here we kept the chromosome interval fixed. If two people inherited the same copy, a position where one has two identical alleles can tell us which allele the other must carry. We used such positions to search in both directions through time. A third person could then help resolve positions where both original partners carried two different alleles.
+
+## What came into view
+
+On chromosome 8, two people buried in the Jewish cemetery at Erfurt shared a stretch that also matched an eastern Ashkenazi participant in the first study. We used the two medieval people alone to infer the alleles to look for. **The search recovered the eastern Ashkenazi participant and picked up a Turkish Sephardic participant.** Both fit all 39 informative search markers and all 111 reserved markers, including 23 reserved transversions. These changes are less susceptible to ancient DNA damage. Only the Ashkenazi match had helped define [this interval, F17](outputs/starts.tsv), from 127.74 to 131.94 million base pairs.
+
+Looking backward, one Italian Jewish participant shared two different stretches with two Ashkenazi participants. The stretch shared with the eastern Ashkenazi participant on chromosome 6 led to the Erfurt burial recorded as I14739. The stretch shared with the western Ashkenazi participant on chromosome 9 led to another Erfurt burial, I13864. Both have archived date ranges of 1250–1400 CE.
+
+The [earlier search for repeated chromosome copies](../../jewish_founder_populations/11_repeated_haplotypes/README.md) recorded good agreement in directly observed DNA at both locations. I14739 agreed at 14 of 14 transversions and I13864 at 15 of 19. Neither had the archived overlap required by that study, and its full-interval simulations recovered only 20 of 128 examples on the first interval and zero of 128 on the second. The [old measurements](outputs/previous_checks.tsv) explain what the new rule brings into view. It can flag a medieval person from the alleles implied by a modern pair even when previous pairwise searches reported no overlapping match. The observations overlap between studies, so the older counts offer context for the same evidence.
+
+The first search also found a wider pattern around Tàrrega. On chromosome 17, a woman buried there in July 1348, recorded as ROQ5, and a Turkish Sephardic participant defined a stretch that three more participants fit. The [original sample labels](../../medieval_jewish_diaspora/04_sepharad_segments/outputs/people.tsv) place them in Jewish samples from Iraq, Uzbekistan and France. A pattern this widely distributed could reflect ancestry shared across several communities. It would do little to assign a person to any one of them. Even complete agreement at the tested positions leaves open whether the alleles travelled together on one chromosome.
+
+## How often the search worked
+
+The [registered search](DESIGN.md) began with 24 intervals defined by medieval pairs, 59 by modern groups and 80 by a Tàrrega burial and a modern Jewish participant. Five medieval pairs account for the 24 forward starts. Of 163 starting intervals, 159 met the marker and conflict requirements on both sets. We recovered 23 of 24 selected modern examples and one of two selected medieval examples. One missed example had too few expected conflicts to discriminate among people. The other missed the check in directly observed transversions. These deliberately selected examples measure recovery under favorable conditions.
+
+For the main test we set aside links already in the starting register. We asked how often a person who matched the search markers also fit the reserved markers. We then reassigned whole sets of reserved results among comparable people 999 times, keeping each modern panel separate. Medieval and later samples were grouped by laboratory method, with an additional coverage split for later samples.
+
+| People searched | People | Additional comparisons with enough data on both sets | Passed search¹ | Passed both | Mean after shuffling | Upper tail |
+|---|---:|---:|---:|---:|---:|---:|
+| Modern participants | 325 | 50,754 | 175 | 22 | 4.46 | 0.001 |
+| Medieval burials | 31 | 4,437 | 50 | 4 | 0.51 | 0.003 |
+| Later burials | 328 | 33,567 | 159 | 10 | 1.66 | 0.001 |
+
+¹ Search counts include people whose reserved markers later proved insufficient. Each comparison concerns one person and one starting interval. All three [shuffle tails](outputs/permutations.tsv) meet the registered 0.05/3 threshold. Nearby markers often travel together. Shared population history, correlated errors and differences in coverage can all help predict agreement. The shuffled means measure how much agreement survives a change of person within groups. They give no false-positive probability for a particular match.
+
+![Observed and shuffled first-round matches, followed by the separate direct comparison in Sint-Truiden](figures/intervals.svg)
+
+The 36 additional first-round matches involve 34 people. Another 54 matches repeated links in the starting register, including the 24 selected recoveries. **Additional means outside that register.** A subsequent [archive comparison](outputs/additions.tsv) found all four modern additions from modern-only starts in an earlier carrier search, two over a full span and two in shorter windows. Restricting attention to starts with a medieval partner leaves [18 modern matches against a shuffled mean of 3.54](outputs/medieval_starts.tsv). Fifteen involved Jewish panels and three involved comparison panels. We chose the starting intervals through Jewish samples, so these counts cannot estimate how specific a match is to Jewish ancestry.
+
+## Where the second search stopped
+
+Of 113 further candidates identified after adding a person, 86 lost their supporting match on the reserved markers. Of the remaining 27, one passed both the original and revised checks. Across both rounds, the [37 additional matches](outputs/additions.tsv) involve 35 people on 30 starting intervals. Merging overlaps within each person and chromosome leaves 37 observations.
+
+In that one second-round case, an Italian Jewish and a western Ashkenazi participant defined an interval on chromosome 10. A man buried at Tàrrega in July 1348, recorded as ROQ4, already matched the Italian participant there. He supplied 13 more search positions and 27 more check positions. A person buried at Sint-Truiden in present-day Belgium, dated 1600–1800 CE, moved from a search score of 1.99 to 2.68, crossing the 2.5 threshold. The reserved score was 3.42. These scores measure excess agreement with expected alleles. Nearby positions are correlated.
+
+We then [specified a further test](DIRECT_CHECK.md) and compared directly observed DNA outside the modern marker set. The Sint-Truiden individual matched ROQ4 more closely than 39 of 59 cemetery peers across all usable positions and **23 of 47 at transversions**. That result gives little reason to single out this burial. Of [eight later matches with a medieval partner](outputs/direct.tsv), none met the follow-up criterion on both marker sets. Two lacked enough transversion comparisons to make the call. The other three later matches started from modern people alone and had no medieval partner for this test.
+
+Another Sint-Truiden burial from the first search illustrates how the comparison group matters. On chromosome 18 this person exceeded all 46 cemetery peers in agreement with ROQ4, and 40 of 41 at transversions. Against the wider group matched for sequencing method and coverage, the figures were 122 of 131 and 104 of 116. Both fall short of the 95% criterion. The burial range of 1250–1600 CE also leaves the order of the two deaths open.
+
+All 11 later matches on the common marker set came from shotgun sequencing. The [historical records](outputs/quality.tsv) include date ranges, assay, coverage, damage, contamination estimates and release warnings. Selection used mean dates of 1400–1850 CE. Several ranges extend into the fourteenth century. Of the 328 records, 23 carry provisional assessments and many lack individual authentication fields. A burial locates a person, and the community to which that person belonged remains a separate historical question.
+
+## Iberia and descendants of converts
+
+The later roster included nine burials from Portugal and ten from Spain, including two from the Canary Islands. Neither these burials nor the 12 modern Spanish comparison participants yielded a match on the common grid. We could check both marker sets in [1,363 Portuguese and 476 Spanish burial comparisons](outputs/subgroups.tsv). The samples come from particular cemeteries and represent no documented group of descendants of converts.
+
+We followed the [Portuguese review](https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2015.00012/full), the [Mallorcan study](https://www.nature.com/articles/s41598-020-78487-9) and their references to the communities of Belmonte, Bragança and the Chuetas of Mallorca. The [autosomal comparison including the Chuetas and Bragança](https://pubmed.ncbi.nlm.nih.gov/26610303/) used 38 insertion or deletion markers across the genome. We found no public individual-level panel in these sources with enough markers along each interval. These communities remain outside the autosomal counts. This targeted citation search leaves wider coverage open.
+
+The maternal evidence shows why the three communities deserve separate comparisons. [Ferragut and colleagues](https://www.nature.com/articles/s41598-020-78487-9) reported the mitochondrial branch K1a1b1a in four of 104 Chuetas. [Table 2 of the Tàrrega study](https://www.mdpi.com/2073-4425/17/3/358) reports the same branch for ROQ12. Nine of our 24 Erfurt records also carry that label. The more frequent Chueta branch R0a2m, seen in 21 participants, differs from the R0a4 branch of the man recorded as ROQ7 at Tàrrega. Their common prefix can obscure that distinction.
+
+[Bragança and Belmonte](https://pmc.ncbi.nlm.nih.gov/articles/PMC4402619/) share a more specific clue, a variant at mitochondrial position 8520 within HV0b. The branch occurs in about 12% of the 57 Bragança participants and 93% of the 30 in the [earlier Belmonte sample](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0002062). None of the [34 medieval records checked](outputs/maternal.tsv) carries that label. This comparison uses ten sequenced Tàrrega mass-grave burials, including three outside the autosomal search, and the same 24 Erfurt participants. Each mitochondrial genome follows just one maternal line. Shared labels give no individual genealogy or evidence of a conversion.
+
+## What denser data changed
+
+For the 24 medieval starts we could also use the larger historical marker set. Alternating 250,000-base-pair blocks supplied discovery and check markers. The [denser search](outputs/dense_summary.tsv) could assess 6,759 of 7,872 later comparisons, up from 4,630. It found 30 matches in 25 people, or 29 after merging overlapping intervals within recipients. A supplementary shuffle gave a mean of 13.13. The single later match from those same starts on the common grid fell short on the dense check. The two searches overlap in markers, use different frequency references and yield different leads.
+
+In a simulation we kept missing positions and replaced each observed historical allele with the proposed allele with probability one half. The search recovered 5,454 of 6,759 assessable examples. It recovered 202 of 216 in Portugal and 92 of 149 in Spain. Neither country yielded a dense match in the observed data. The simulation imposes unusually strong sharing and omits the complexity of actual inheritance. It measures the opportunity to detect that specific signal.
+
+The next useful evidence would come from a dated community with enough DNA to distinguish the two chromosome copies, or from a public genome-wide panel with documented community sampling. For now the placement model can report which intervals connect several samples and how well those intervals survived checks. The first pilot's prediction across chromosomes remains unchanged.
+
+[Reproduction and table guide](REPRODUCE.md) · [Starting intervals](outputs/starts.tsv) · [Additional matches](outputs/additions.tsv) · [Maternal sources](maternal_sources.tsv)

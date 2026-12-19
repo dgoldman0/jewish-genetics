@@ -1,0 +1,13 @@
+arm	series	subset	people	searched	testable	prior_pass	eligible	testable_additional	discovery	first	second_proposed	second	prior_second
+all	modern	all	325	52775	50828	36	52699	50754	175	22	20	0	0
+medieval	modern	all	325	7800	7472	26	7762	7435	41	7	4	0	0
+modern	modern	all	325	19055	18732	5	19037	18714	21	4	1	0	0
+joint	modern	all	325	25920	24624	5	25900	24605	113	11	15	0	0
+all	medieval	all	31	4925	4515	18	4839	4437	50	4	13	0	0
+medieval	medieval	all	31	696	622	5	676	605	6	0	1	0	0
+modern	medieval	all	31	1829	1754	8	1804	1730	17	2	3	0	0
+joint	medieval	all	31	2400	2139	5	2359	2102	27	2	9	0	0
+all	later	all	328	53464	33567	0	53464	33567	159	10	78	1	0
+medieval	later	all	328	7872	4630	0	7872	4630	26	1	16	0	0
+modern	later	all	328	19352	12776	0	19352	12776	59	3	15	1	0
+joint	later	all	328	26240	16161	0	26240	16161	74	6	47	0	0

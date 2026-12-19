@@ -1,12 +1,16 @@
 # Modern placement against historical Jewish communities
 
-[Open the offline explorer](01_medieval/figures/explorer.html) · [Read the medieval pilot](01_medieval/README.md) · [Inspect the registered comparison](01_medieval/DESIGN.md)
+[Follow shared intervals in both directions](02_snowball/README.md) · [Read the medieval pilot](01_medieval/README.md) · [Pilot design](01_medieval/DESIGN.md) · [Open the pilot explorer](01_medieval/figures/explorer.html)
 
 The first model describes where a modern public reference profile has candidate DNA matches among people buried at Tàrrega and Erfurt. It compares each profile with the other members of its panel and locates matches to medieval relatives on the same stretch of a chromosome. The burial records locate those medieval people in time and space. The genetic comparisons leave individual lines of descent unresolved.
 
 **The network adds context at specific locations on a chromosome. Giving extra weight to medieval people who shared DNA with a match slightly reduced accuracy on other chromosomes.** The explorer therefore shows observed candidates and comparison rates. It gives no inferred rank to a medieval person on the strength of a network connection.
 
-Open the HTML file locally in a browser. Select a modern panel and then a numbered public profile. The bars compare reported segment lengths per possible pair. The table beneath them lists overlaps involving two related medieval people. The chromosome 12 example shows the coordinates behind one such entry. All data are embedded, and the viewer works offline.
+The [second study](02_snowball/README.md) asks how much we can learn by staying on the same stretch of DNA. Two medieval people at Erfurt led to a Turkish Sephardic participant as well as the eastern Ashkenazi participant whose earlier match defined the interval. Working backward from two modern pairs highlighted two Erfurt burials. On the same intervals, the search predicted agreement at reserved markers more often than shuffling people within comparison groups did.
+
+Across 163 starting intervals the first search produced 36 matches outside the starting register. One further candidate emerged on the second search. At additional positions less sensitive to DNA damage, that person matched a Tàrrega man more closely than 23 of 47 peers from the same Belgian cemetery. The [candidate records](02_snowball/outputs/additions.tsv) preserve the interval, its original partners and the checks needed to assess a proposed link. The later burials remain leads for further comparison. The [maternal comparison](02_snowball/outputs/maternal.tsv) with documented communities in Mallorca and Portugal follows a separate line of evidence.
+
+To explore the first study, open the pilot HTML file locally in a browser. Select a modern panel and then a numbered public profile. The bars compare reported segment lengths per possible pair. The table beneath them lists overlaps involving two related medieval people. The chromosome 12 example shows the coordinates behind one such entry. All data are embedded, and the viewer works offline.
 
 ## How this model can grow
 
@@ -22,4 +26,4 @@ Each numbered study records its own evidence, prediction target, comparison mode
 
 The first release covers seven people from Tàrrega and 24 from Erfurt. Norwich and older communities lack the same modern comparison in this release. A missing search must stay distinct from a search that found zero segments. A new numbered study can compare an updated model with this one on the same people and chromosomes, then evaluate performance separately on new data. Keep the original rule available for replay and register changes before scoring.
 
-The next useful test is whether an overlap with a medieval pair predicts better agreement at unused markers inside that interval than equally long matches to comparable people. That question needs its own controls for shared ancestry, assay, coverage and the number of opportunities to overlap. It remains open.
+The second study compared people within modern panels and within historical groups defined by assay and coverage. A further question remains open. Does a match involving a medieval pair predict agreement better than an equally long match involving just one comparable medieval person? That comparison would isolate the contribution of the second relative.
