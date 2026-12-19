@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 340" width="1060" height="340" role="img" aria-labelledby="title desc">
+<title id="title">Chromosome 12 in public profile 46 and the Tàrrega–Erfurt pair</title>
+<desc id="desc">The three intervals overlap from 106.803 to 115.448 centimorgans. Sharing the same copy of the DNA remains unverified.</desc>
+<rect width="1060" height="340" fill="#ffffff"/>
+<g font-family="Arial, sans-serif" fill="#17334a">
+<text x="28" y="40" font-weight="bold" font-size="23">Chromosome 12 · Eastern Ashkenazi profile 46</text>
+<text x="28" y="68" font-size="16">The shaded region marks the intersection of three candidate segments.</text>
+<rect x="616.47" y="114" width="198.83" height="149" fill="#fce6c0"/>
+<text x="715.89" y="105" font-size="17" font-weight="bold" text-anchor="middle" fill="#8c4506">8.645 cM</text>
+<path d="M368.0 114v157" stroke="#dfdfdf"/>
+<text x="368.0" y="292" font-size="15" text-anchor="middle">96</text>
+<path d="M460.0 114v157" stroke="#dfdfdf"/>
+<text x="460.0" y="292" font-size="15" text-anchor="middle">100</text>
+<path d="M552.0 114v157" stroke="#dfdfdf"/>
+<text x="552.0" y="292" font-size="15" text-anchor="middle">104</text>
+<path d="M644.0 114v157" stroke="#dfdfdf"/>
+<text x="644.0" y="292" font-size="15" text-anchor="middle">108</text>
+<path d="M736.0 114v157" stroke="#dfdfdf"/>
+<text x="736.0" y="292" font-size="15" text-anchor="middle">112</text>
+<path d="M828.0 114v157" stroke="#dfdfdf"/>
+<text x="828.0" y="292" font-size="15" text-anchor="middle">116</text>
+<path d="M920.0 114v157" stroke="#dfdfdf"/>
+<text x="920.0" y="292" font-size="15" text-anchor="middle">120</text>
+<path d="M1012.0 114v157" stroke="#dfdfdf"/>
+<text x="1012.0" y="292" font-size="15" text-anchor="middle">124</text>
+<text x="28" y="141" font-size="17">ROQ7 and I14852</text>
+<rect x="366.16" y="127" width="493.12" height="16" rx="3" fill="#203e57"/>
+<text x="28" y="193" font-size="17">Profile 46 and ROQ7</text>
+<rect x="616.47" y="179" width="365.01" height="16" rx="3" fill="#167775"/>
+<text x="28" y="245" font-size="17">Profile 46 and I14852</text>
+<rect x="600.37" y="231" width="214.93" height="16" rx="3" fill="#167775"/>
+<path d="M616.47 114v149 M815.30 114v149" stroke="#ae5b0f" stroke-width="1.7" stroke-dasharray="4 3"/>
+<text x="28" y="322" font-size="15">ROQ7 · Tàrrega</text>
+<text x="178" y="322" font-size="15">I14852 · Erfurt</text>
+<text x="1012" y="322" font-size="15" text-anchor="end">Genetic position in centimorgans (cM)</text></g></svg>

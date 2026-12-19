@@ -1,0 +1,32 @@
+recipient	site	date	stratum	build	assay	audited_ct_pct	mt_match	x_estimate	hapcon	warning	coverage_x
+I13861.AG	Erfurt	1250-1400 CE	Erfurt_ME	GRCh37	1240k	5.45	[0.990,0.999]	n/a (female)	n/a (female)	..	0.0616
+I13862.AG	Erfurt	1250-1400 CE	Erfurt_EU	GRCh37	1240k	3.07	[0.971,0.987]	[0.001,0.005]	[0,0.002]	damage.ds.half=0.029	0.32
+I13863.AG.TW	Erfurt	1250-1400 CE	Erfurt_ME	GRCh37	1240k,Twist1.4M	2.2	[0.979,0.994]	n/a (female)	n/a (female)	damage.ds.half=0.025	0.1304
+I13864.AG	Erfurt	1250-1400 CE	Erfurt_ME	GRCh37	1240k	2.95	[0.986,0.998]	[0,0]	[0,0.002]	..	0.21
+I13865.AG	Erfurt	1250-1400 CE	Erfurt_ME	GRCh37	1240k	2.71	[0.996,1.000]	[0,0.009]	[0,0.004]	damage.ds.half=0.027	0.1334
+I13866.AG	Erfurt	1250-1400 CE	Erfurt_EU	GRCh37	1240k	3.16	[0.989,0.999]	[0,0.003]	[0,0.003]	..	0.1826
+I13867.AG	Erfurt	1250-1400 CE	Erfurt_ME	GRCh37	1240k	5.26	[0.984,0.996]	n/a (female)	n/a (female)	..	0.2985
+I13868.AG	Erfurt	1250-1400 CE	Erfurt_EU	GRCh37	1240k	3.49	[0.991,1.000]	[0,0.008]	[0.001,0.005]	..	0.1398
+I13869.AG	Erfurt	1276-1377 calCE	Erfurt_EU	GRCh37	1240k	6.73	[0.986,0.998]	n/a (female)	n/a (female)	..	0.1451
+I13870.AG	Erfurt	1250-1400 CE	Erfurt_ME	GRCh37	1240k	7.44	[0.974,0.990]	[0,0]	[0,0.003]	..	0.0762
+I14736.AG	Erfurt	1250-1400 CE	Erfurt_ME	GRCh37	1240k	8.56	[0.971,0.989]	n/a (female)	n/a (female)	damage.ss.USER=0.045	0.133
+I14737.AG	Erfurt	1296-1394 calCE	Erfurt_ME	GRCh37	1240k	8.59	[0.996,1.000]	n/a (female)	n/a (female)	damage.ss.USER=0.044	0.0593
+I14738.AG	Erfurt	1250-1400 CE	Erfurt_EU	GRCh37	1240k	6.19	[0.995,1.000]	n/a (female)	n/a (female)	damage.ss.USER=0.034	0.2154
+I14739.AG	Erfurt	1250-1400 CE	Erfurt_ME	GRCh37	1240k	8.35	[0.990,0.999]	n/a (female)	n/a (female)	damage.ss.USER=0.043	0.0526
+I14740.AG	Erfurt	1304-1398 calCE	Erfurt_EU	GRCh37	1240k	7.42	[0.982,0.996]	n/a (female)	n/a (female)	damage.ss.USER=0.036	0.2346
+I14741.AG.TW	Erfurt	1285-1389 calCE	Erfurt_ME	GRCh37	1240k,Twist1.4M	6.45	[0.973,0.989]	n/a (female)	n/a (female)	..	0.1244
+I14847.AG	Erfurt	1250-1400 CE	Erfurt_EU	GRCh37	1240k	5.59	[0.966,0.986]	[0.003,0.007]	[0.004,0.008]	damage.ss.USER=0.029	0.246
+I14850.AG	Erfurt	1297-1395 calCE	Erfurt_EU	GRCh37	1240k	6.08	[0.970,0.987]	n/a (female)	n/a (female)	damage.ss.USER=0.032	0.0984
+I14851.AG	Erfurt	1301-1397 calCE	Erfurt_ME	GRCh37	1240k	5.48	[0.989,0.998]	n/a (female)	n/a (female)	damage.ss.USER=0.032	0.0591
+I14852.AG.TW	Erfurt	1250-1400 CE	Erfurt_I14852	GRCh37	1240k,Twist1.4M	7.65	[0.954,0.978]	n/a (female)	n/a (female)	mtcontam=[0.954,0.978]	0.2347
+I14853.AG	Erfurt	1288-1389 calCE	Erfurt_EU	GRCh37	1240k	9.23	[0.980,0.993]	[0,0.005]	[0,0.001]	damage.ss.USER=0.05	0.0827
+I14897.AG.TW	Erfurt	1295-1394 calCE	Erfurt_EU	GRCh37	1240k,Twist1.4M	4.2	[0.987,0.997]	n/a (female)	n/a (female)	..	0.1766
+I14903.AG	Erfurt	1250-1400 CE	Erfurt_ME	GRCh37	1240k	4.16	[0.986,0.997]	n/a (female)	n/a (female)	..	0.1108
+I14904.AG	Erfurt	1296-1390 calCE	Erfurt_EU	GRCh37	1240k	3.45	[0.994,1.000]	[0,0.002]	[0,0.002]	..	0.1864
+ROQ1	Tàrrega	July 1348 CE	Tarrega_West	GRCh37	capture + shotgun	11.02	[0.9365225,0.9688773]	NA	NA	NA	0.0341
+ROQ13	Tàrrega	July 1348 CE	Tarrega_Iberian	GRCh37	capture + shotgun	14.01	[0.9685783,0.9943879]	NA	NA	NA	0.0786
+ROQ2	Tàrrega	July 1348 CE	Tarrega_Iberian	GRCh37	capture + shotgun	7.75	[0.95854,0.9804768]	NA	NA	NA	0.3516
+ROQ3	Tàrrega	July 1348 CE	Tarrega_Iberian	GRCh37	capture + shotgun	10.35	[0.9674358,0.9935148]	NA	NA	NA	0.2097
+ROQ4	Tàrrega	July 1348 CE	Tarrega_West	GRCh37	capture + shotgun	7.36	[0.9821147,0.9960065]	NA	NA	NA	0.4892
+ROQ5	Tàrrega	July 1348 CE	Tarrega_West	GRCh37	capture + shotgun	7.81	[0.9735365,0.9957224]	NA	NA	NA	0.0526
+ROQ7	Tàrrega	July 1348 CE	Tarrega_West	GRCh37	capture + shotgun	7.07	[0.9488629,0.9986307]	NA	NA	NA	0.0366

@@ -1,0 +1,11 @@
+train	criterion	passed
+odd	beats_panel	no
+odd	beats_group	no
+odd	pruned_gain	no
+odd	transversion_gain	no
+even	beats_panel	no
+even	beats_group	no
+even	pruned_gain	no
+even	transversion_gain	no
+odd	shuffle_tail_at_most_0.05	no
+both	promising_for_follow_up	no

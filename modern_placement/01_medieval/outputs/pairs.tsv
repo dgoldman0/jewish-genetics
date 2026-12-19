@@ -1,0 +1,13 @@
+a	b	method	intervals	series	matched_a	matched_b	matched_both	same_locus_people	same_locus_events
+I14850.AG	I14853.AG	phased	76	Jewish	9	8	6	6	6
+I14850.AG	I14853.AG	phased	76	Control	0	0	0	0	0
+I13869.AG	I14904.AG	phased	57	Jewish	15	20	10	9	9
+I13869.AG	I14904.AG	phased	57	Control	0	1	0	0	0
+I14852.AG.TW	ROQ7	unphased	28	Jewish	15	13	3	1	1
+I14852.AG.TW	ROQ7	unphased	28	Control	1	3	0	0	0
+I13863.AG.TW	I14851.AG	unphased	21	Jewish	27	23	14	3	3
+I13863.AG.TW	I14851.AG	unphased	21	Control	0	2	0	0	0
+ROQ13	ROQ2	unphased	20	Jewish	11	8	2	0	0
+ROQ13	ROQ2	unphased	20	Control	2	0	0	0	0
+I14741.AG.TW	I14903.AG	unphased	17	Jewish	29	33	22	4	5
+I14741.AG.TW	I14903.AG	unphased	17	Control	0	2	0	0	0

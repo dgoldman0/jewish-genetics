@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Modern placement · Tàrrega and Erfurt</title>
+<style>
+:root{--ink:#17334a;--gray:#485d69;--wash:#edf4f2;--green:#137371;--line:#d5dfe0;--gold:#9e540b}
+*{box-sizing:border-box}body{background:#fafbf9;color:var(--ink);margin:0;font:16px/1.48 Arial,sans-serif}
+main{max-width:1050px;margin:auto;padding:32px 30px 48px}header{border-top:4px solid var(--ink);padding-top:18px}
+small,label,.meta{font:700 12px/1.4 Arial,sans-serif;text-transform:uppercase;letter-spacing:.11em;color:var(--green)}
+h1,h2{font:normal 42px/1.1 Georgia,serif;margin:9px 0}h2{font-size:27px;margin:0 0 10px}
+p{margin:7px 0 13px;max-width:86ch}header p{font-size:17px}.muted,footer{color:var(--gray);font-size:14px}
+nav{display:flex;align-items:end;gap:14px;margin:24px 0 15px;padding:17px 20px 20px;background:var(--wash);flex-wrap:wrap}
+label{flex:1;min-width:220px}select,button{color:var(--ink);font:15px Arial,sans-serif;padding:10px 12px;border:1px solid #95afae;border-radius:4px;background:white;cursor:pointer}
+select{display:block;width:100%;margin-top:6px;height:42px}button{background:var(--ink);color:white;border:0;height:42px}
+button:hover{background:var(--green)}button.link{background:none;color:var(--green);height:auto;text-decoration:underline;padding:0 2px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+section,details,footer{margin-top:24px;padding-top:20px;border-top:1px solid var(--line)}summary{font:normal 23px Georgia,serif;cursor:pointer}
+.scroll{overflow:auto}table{font-variant-numeric:tabular-nums;width:100%;font-size:15px;border-collapse:collapse}
+th,td{text-align:right;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}th{color:var(--gray);font-size:13px}
+td:first-child,th:first-child{text-align:left;padding-left:0}tr:last-child td{border:0}
+tr.site{background:var(--wash);font-weight:700}tr.site td:first-child{padding-left:10px}
+tr.sub td:first-child{padding-left:25px}.track{width:32%;min-width:112px}
+.bar{background:var(--green);height:11px;border-radius:2px}.peer{background:#a9babb;height:6px;margin-top:3px}
+.note{padding-left:14px;border-left:3px solid #bb6b19;margin-top:16px}
+#status{font-size:17px}#example svg{width:100%;min-width:730px;height:auto;display:block}
+@media(max-width:660px){main{padding:18px 16px}h1{font-size:36px}nav{padding:14px;gap:10px}nav>*{width:100%}
+th,td{font-size:13px;padding:8px 5px}.track{min-width:58px}tr.sub td:first-child{padding-left:10px}
+#bars,#bars tbody{display:block}#bars tr{display:grid;grid-template-columns:1.6fr 1fr .8fr 1fr 1.1fr;border-bottom:1px solid var(--line);align-items:center}
+#bars tr>*{white-space:normal;padding:6px 3px;border:0;line-height:1.25}
+#bars tr>:nth-child(4){grid-area:2/1/3/6;width:100%;padding:0 5px 4px}
+#bars tr.site td:first-child{padding-left:5px}#bars tr.sub td:first-child{padding-left:9px}
+#bars .bar{height:6px}#bars .peer{height:4px}#family th,#family td,#loss th{white-space:normal}
+#loss td,#loss th{font-size:12px;padding:7px 3px}#example .scroll:before{content:"Scroll across the figure to see the full interval.";font-size:13px}
+}
+</style>
+<main>
+<header>
+<small>Modern placement &nbsp; / &nbsp; Medieval pilot</small>
+<h1>Tàrrega and Erfurt</h1>
+<p>Compare 325 public profiles with 31 people buried in two medieval Jewish communities.</p>
+<p class="muted">Tàrrega · July 1348 &nbsp; / &nbsp; Erfurt · individual dates within 1250–1400 CE</p>
+</header>
+<nav aria-label="Select a public profile">
+<label>Modern panel<select id="panel"></select></label>
+<label>Public roster<select id="person"></select></label>
+<button id="show">Chromosome 12 example</button>
+</nav>
+<div id="status" aria-live="polite"></div>
+<section>
+<h2>Where the matches occur</h2>
+<p class="muted" id="legend"></p>
+<div class="scroll"><table id="bars"></table></div>
+<p class="muted">The indented rows group people by genetic affinity within each site. The woman from Erfurt grave 41 appears separately. Each person counts once in the site total.</p>
+<p id="quality"></p>
+</section>
+<section>
+<h2>Matches to both members of a medieval pair</h2>
+<p>An entry requires two candidate matches that overlap the pair’s own segment by at least 4 centimorgans. The comparison covers six pairs. The coordinates alone cannot establish inheritance of the same copy of DNA.</p>
+<div id="family" class="scroll"></div>
+<div id="example" hidden><div class="scroll">@@SVG@@</div>
+<p class="muted">The additional marker check covers the match to ROQ7 at Tàrrega. The matching interval for I14852 at Erfurt lacks that check. This example was selected after inspection.</p></div>
+</section>
+<details id="list"><summary>Candidate segments and burial dates</summary>
+<p class="muted">Dates marked calCE are calibrated radiocarbon ranges. The final column gives the difference in allele agreement relative to peers on additional transversion markers, in percentage points. Each value covers the entire candidate segment. A dash means no measurement.</p>
+<div class="scroll" id="links"></div></details>
+<section>
+<h2>Does the network improve prediction?</h2>
+<p>Of the 148 people in Jewish panels, 58 had matches on both odd and even chromosomes. The network gave slightly worse predictions in both directions. The profiles above show observed candidates only.</p>
+<div class="scroll"><table id="loss"></table></div>
+<p class="muted">Lower scores mean better predictions. Each score averages the cost in bits of predicting a medieval match on withheld chromosomes, weighting each scored person equally. Both directions reuse people.</p>
+</section>
+<footer>All modern comparisons use the public Behar panel and a minimum segment length of 8 centimorgans. The original screen fell short of its Ashkenazi allele frequency target and found two segments at least 12 centimorgans long in European controls. Sample sizes, relatedness and uneven genome coverage affect detection. A missing match leaves ancestry unresolved. Norwich and earlier sites await comparable measurements.</footer>
+</main>
+<script>
+const data=@@DATA@@
+const el=id=>document.getElementById(id),panel=el("panel"),person=el("person")
+const names={Eastern_Ashkenazi:"Eastern Ashkenazi",Western_Ashkenazi:"Western Ashkenazi",Iran_Kurd_Jew:"Iranian and Kurdish Jews",
+ Iraq_Jew:"Iraqi Jews",Turkish_Sephardic:"Turkish Sephardic",Romanian_Jew:"Romanian Jews",Caucasus_CA_Syria_Jew:"Caucasus, Central Asian and Syrian Jews",
+ Morocco_Jew:"Moroccan Jews",Balkan_Sephardic:"Balkan Sephardic",Yemen_Jew:"Yemenite Jews",Maghreb_Other_Jew:"Other Maghrebi Jews",
+ Italy_Jew:"Italian Jews",France_Jew:"French Jews",CTRL_Lithuanian_Belo:"Lithuanian and Belarusian",CTRL_Lebanese_Syrian:"Lebanese and Syrian",
+ CTRL_Italian_NorthCent:"North and central Italian",CTRL_Italian_South:"Southern Italian"}
+const label=k=>names[k]||k.replace("CTRL_","")
+const groups={"Tàrrega":"Tàrrega",Tarrega_West:"Western",Tarrega_Iberian:"Iberian",Erfurt:"Erfurt",Erfurt_ME:"Middle Eastern affinity",Erfurt_EU:"European affinity",Erfurt_I14852:"Grave 41"}
+const short=k=>k.split(".")[0]
+const row=(a,type="td",style="")=>'<tr class="'+style+'">'+a.map(v=>'<'+type+'>'+v+'</'+type+'>').join("")+'</tr>'
+const table=(head,items)=>items.length?"<table>"+row(head,"th")+items.map(a=>row(a)).join("")+"</table>":"<p>No qualifying segments in this selection.</p>"
+for(const s of ["Jewish","Control"]){
+ const list=document.createElement("optgroup")
+ list.label=s==="Jewish"?"Jewish panels":"Comparison panels"
+ for(const c of data.coverage.filter(c=>c.series===s&&c.panel!=="All").sort((a,b)=>label(a.panel).localeCompare(label(b.panel)))){
+   list.append(new Option(label(c.panel)+" ("+c.people+")",c.panel))
+ }
+ panel.append(list)
+}
+function selectPanel(key,index="All"){
+ panel.value=key
+ person.replaceChildren(new Option("Whole panel","All"))
+ for(const id of data.people[key])person.append(new Option("Profile "+id,id))
+ person.value=index
+ render()
+}
+function render(){
+ const key=panel.value, index=person.value, all=index==="All", ids=new Set(all?data.people[key]:[Number(index)])
+ const rows=Object.fromEntries((all?data.panels:data.profiles).filter(r=>r[0]===(all?key:index)).map(r=>[r[1],r]))
+ const c=data.coverage.find(r=>r.panel===key), n=rows.All[2]
+ const matches=data.calls.filter(r=>ids.has(+r[0])).sort((a,b)=>+a[2]-b[2]||+a[0]-b[0])
+ const hits=data.overlaps.filter(r=>ids.has(+r[0]))
+ const historical=Object.fromEntries(data.nodes.map(r=>[r[0],r]))
+ el("status").textContent=all?c.any_match+" of "+c.people+" people had at least one match. "+c.both_sites+" had matches at both sites. "+c.both_halves+" had matches on both odd and even chromosomes.":
+   "Profile "+index+" has "+n+" candidate segment"+(+n===1?"":"s")+" across "+new Set(matches.map(r=>r[2])).size+" chromosomes."
+ const max=Math.max(.01,...Object.keys(groups).flatMap(k=>[+rows[k][3],all?0:+rows[k][4]]))
+ el("legend").textContent="Teal bars show centimorgans (cM) per possible modern–medieval pair. Calls count reported segments. "+(all?"Matched counts include each modern person once per row.":"Gray bars show cM per pair among the other people in this panel.")+" The scale adjusts to the selection."
+ let html=row(["Group","Buried","Calls","", "cM / pair",all?"Matched":"Peers"],"th")
+ for(const [g,name] of Object.entries(groups)){
+   const r=rows[g],site=name===g, number=data.nodes.filter(n=>n[site?1:3]===g).length
+   const bar=(v,cls)=>'<div class="bar '+cls+'" style="width:'+100*v/max+'%"></div>'
+   const bars=bar(+r[3],"")+(all?"":bar(+r[4],"peer"))
+   html+='<tr class="'+(site?"site":"sub")+'"><td>'+name+'</td><td>'+number+'</td><td>'+r[2]+'</td><td class="track">'+bars+'</td><td>'+(+r[3]).toFixed(2)+'</td><td>'+(all?r[4]+" / "+ids.size:(+r[4]).toFixed(2))+'</td></tr>'
+ }
+ el("bars").innerHTML=html
+ el("quality").textContent=+n?rows.All[5]+" of "+n+" candidate segments have an additional marker check.":"No reported match reaches the detection threshold for this selection."
+ el("family").innerHTML=table(["Profile","Medieval pair","Chromosome","Common span (cM)"],hits.map(([i,a,b,ch,cm])=>
+   ['<button class="link" data-choice="'+i+'">'+i+'</button>',short(a)+" and "+short(b),ch,(+cm).toFixed(3)]))
+ el("example").hidden=index!=="46"
+ el("links").innerHTML=table(["Profile","Burial","Site","Date","Chromosome","Length (cM)","Extra markers","Difference"],matches.map(([i,k,ch,cm,m,v])=>
+    [i,short(k),historical[k][1],historical[k][2],ch,(+cm).toFixed(3),m==="NA"?"—":m,v==="NA"?"—":(100*v/m).toFixed(1)]))
+}
+el("loss").innerHTML=row(["Withheld","People scored","Pooled","Panel","Group","Network"],"th")+data.scores.map(s=>
+ row([s.train==="odd"?"Even":"Odd",s.scored,...["pooled","panel","group","network"].map(k=>(+s[k+"_bits"]).toFixed(3))])).join("")
+panel.onchange=()=>selectPanel(panel.value)
+person.onchange=render
+el("show").onclick=()=>{selectPanel("Eastern_Ashkenazi","46");el("example").scrollIntoView({block:"center"})}
+el("family").onclick=e=>{if(e.target.dataset.choice){person.value=e.target.dataset.choice;render();person.focus()}}
+selectPanel("Eastern_Ashkenazi")
+</script></html>
