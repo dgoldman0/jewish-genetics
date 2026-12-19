@@ -1,0 +1,5 @@
+# Compare the same genetic halves across all marker sets
+
+All five conflicts in the frozen Bray trio at 385 unused markers fell in the first genetic half. The same held for all nine conflicts among the five candidates at 378 such markers. The full-span tests failed. Keep those outcomes and examine the halves as an exploratory follow-up.
+
+Use the same genetic midpoint at 12.1676835 centimorgans. For each half of the interval report the positions tested and conflicts among the five candidates on the original extra grid and the withheld grid separately and together. Compare the original quartet with all five on every fully typed common site, including positions that did and did not determine the required allele in the four. Count transversions separately. The second sample alone can inform agreement at its extra markers. Compare each half with the same 5,000 random five-person sets, giving all groups the opportunity to match in either half. The comparison describes unselected groups. It cannot reproduce how candidates were selected and supplies no independent significance test.
