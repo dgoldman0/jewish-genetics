@@ -26,7 +26,7 @@ In the [sixth study](06_replay/README.md), we replayed discovery from 25 medieva
 
 Of 47 arrivals through an intermediary, 22 had a supported direct match between the original and final people. Just [one path](06_replay/figures/trio.svg) had an interval in common across all three pairs. ROQ4 at Tàrrega and I13862 and I14738 at Erfurt share an overlap of 16.4 centimorgans on chromosome 10. Whether they shared one chromosome copy remains open. This distinction matters for tracing a modern match. A new partner can reveal more of the surrounding community even when the original connection ends with that partner.
 
-The [predictions for 17 older people](06_replay/FORECAST.md) were recorded before the cross-era comparison became available. These predictions test the extra weight given to a shared interval. The medieval replay measures how well a search finds supported pairs within one historical setting.
+The [cross-era forecast test](06_replay/forecast_evaluation/README.md) asked whether giving extra weight to a checked medieval match on the same stretch improved predictions for older people. Among 16 older genomes with enough data, both forecasts chose the same single pair with raw support at eight centimorgans in 48 top choices. Neither located the observed segment. The primary study's density and location checks retained no segment that long. At six centimorgans, five pairs passed those checks and raw verification. Neither shortlist contained any of them. The result supports keeping network expansion and prediction of a particular interval separate.
 
 ## Searching from dated burials
 

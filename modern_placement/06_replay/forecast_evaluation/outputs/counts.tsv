@@ -1,0 +1,17 @@
+tier	cm	forecast	n	pairs	hit	overlap	tv_measured	tv_pass	both	hit_rate
+registered	8	fixed	3	48	1	0	1	1	0	0.02083333
+registered	8	fixed	26	416	19	0	19	19	0	0.04567308
+registered	8	updated	3	48	1	0	1	1	0	0.02083333
+registered	8	updated	26	416	19	0	19	19	0	0.04567308
+registered	6	fixed	3	48	5	0	5	5	0	0.10416667
+registered	6	fixed	26	416	97	0	97	96	0	0.23317308
+registered	6	updated	3	48	7	0	7	7	0	0.14583333
+registered	6	updated	26	416	97	2	97	96	1	0.23317308
+density	8	fixed	3	48	0	0	0	0	0	0.0
+density	8	fixed	26	416	0	0	0	0	0	0.0
+density	8	updated	3	48	0	0	0	0	0	0.0
+density	8	updated	26	416	0	0	0	0	0	0.0
+density	6	fixed	3	48	0	0	0	0	0	0.0
+density	6	fixed	26	416	5	0	5	5	0	0.01201923
+density	6	updated	3	48	0	0	0	0	0	0.0
+density	6	updated	26	416	5	0	5	5	0	0.01201923

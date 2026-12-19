@@ -65,9 +65,11 @@ All [six previously studied pairs](outputs/benchmarks.tsv) appeared in the first
 
 For [29 pairs](outputs/specificity.tsv) requested by checked expansion with eligible segments and at least three comparable substitutions, 24 passed both checks (82.8%). Replacing one person with someone from the same site and direct assay gave an average of 21.3% at the original coordinates. Each original pair received equal weight. The full set of 90 pairs with enough substitutions gave 73.3% and 11.3%, including three original pairs with insufficient observations as unrecovered. Selection of the original segments and the presence of relatives among substitutes limit this comparison to those positions.
 
-## The next test across time
+## What the forecasts predicted across time
 
-The [frozen forecasts](FORECAST.md) rank 26 medieval people against each of 17 older people. They differ only in whether a checked medieval match contributes on the same stretch. They test that particular prediction across time. The medieval replay tests the separate benefit of changing whom we search from. The update changed 213 of 442 ranks. Only eight of the 51 places in the top three changed hands, spread across seven older people. This leaves relatively few opportunities to distinguish the predictions. The pending primary study will determine how many older people have enough data to evaluate.
+The [frozen forecasts](FORECAST.md) rank 26 medieval people against each of 17 older people. They differ only in whether a checked medieval match contributes on the same stretch. The update changed 213 of 442 ranks. Eight of the 51 places in the top three changed hands across seven older people. After the coverage check, 16 older people remained and seven of the 48 places had changed.
+
+In the [completed evaluation](forecast_evaluation/README.md), each forecast placed one of 19 pairs with raw support at eight centimorgans in its top three. Both selected the same Trogir–Tàrrega pair and predicted a different chromosome from the observed segment. The primary density and location checks retained no segment that long. At six centimorgans, five eligible pairs passed those checks and raw verification. Neither shortlist included any of the five.
 
 For modern placement, this supports using a checked historical match to look for more members of the community around that person. Carrying a particular match further requires checking the new person directly against the original one and tracing the relevant region. The present replay leaves the prediction of a modern person's ancestry untested.
 
