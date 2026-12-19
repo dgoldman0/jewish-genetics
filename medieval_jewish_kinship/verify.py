@@ -146,12 +146,15 @@ def check_figures() -> None:
         "fig1_stage2_screen_and_atlas_audit",
         "fig2_raw_p0_verification_and_roq2_family",
         "fig3_stratum_calibrated_pedigree_posteriors",
+        "fig4_kinship_network_graph",
     ]
     for stem in expected:
         for ext in ("pdf", "png"):
             p = FIG / f"{stem}.{ext}"
             assert p.exists() and p.stat().st_size > 15_000, f"Missing or tiny figure: {p}"
-    print(f"[PASS] Suite 5: All {len(expected)*2} publication figure artifacts (PDF + 300-DPI PNG) verified.")
+    html_p = FIG / "fig4_kinship_network_interactive.html"
+    assert html_p.exists() and html_p.stat().st_size > 15_000, f"Missing or tiny interactive HTML: {html_p}"
+    print(f"[PASS] Suite 5: All {len(expected)*2} static figure artifacts (PDF + PNG) and interactive network HTML verified.")
 
 
 def main() -> None:
