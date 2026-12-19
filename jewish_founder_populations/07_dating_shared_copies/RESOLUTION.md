@@ -1,0 +1,10 @@
+# Interpreting the recovery tests
+
+The [registered comparison](DESIGN.md) asks for one of four dates. For the genealogy programs assign the nearest date in generations as the direct reading. Also allow a correction for systematic bias. Leave out one replicate number across all four dates, fit the median log time at each date on the remaining donors, then classify each withheld time by its nearest fitted median. Count ties fractionally. Report both results and the proportion of medians younger than the medieval sample. Require the registered recovery criteria before relying on either reading. The direct reading supplies the proposed dates for the observed runs only if the method qualifies.
+
+The initial length comparison separated the four dates poorly. The chromosome 5 overlap was unusually short given the pairwise thresholds. Two exploratory checks assess the consequences.
+
+* Count examples with a difference between the shortest pair and the overlap at least as large as observed. Repeat at endpoint standard deviations from zero through one centimorgan. Retain the 0.25 centimorgan primary setting. Check a separate, coarser classification of earlier (300 and 700 CE) against later (1050 and 1225 CE) dates by grouping the training probabilities before classifying held-out lengths. Compare the two older and two younger dates with equal frequency in each class. Use the same minimum overall and per-class recovery as in the four-date comparison.
+* Check the direction of these broad classifications on the genealogy estimates using a separate trained median for each of the two groups and the same donor exclusions. An exploratory binary comparison cannot qualify a four-way date.
+
+The local length score measures closeness to four recorded lengths, using a Gaussian kernel with a width of 0.5 centimorgans per measurement. Keep the number of effectively contributing simulations beside each score. The score has no demographic prior or correction for localized marker density. A score conditional on length selection answers a different question from the probability of passing the search thresholds at a given age.
