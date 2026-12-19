@@ -15,8 +15,9 @@ def table(block,y):
             yield GROUPS[g],f,y[...,n,col]
         yield GROUPS[g],'total',y[...,n,:2 if block=='even' else 5].sum(-1)
 
-def score(block,a,b):
-    raw=observed(block,BACKGROUND if block=='even' else TARGET)
+def score(block,a,b,raw=None):
+    if raw is None:
+        raw=observed(block,BACKGROUND if block=='even' else TARGET)
     real=get_features(block,raw[None])
     a=get_features(block,a)
     b=get_features(block,b)

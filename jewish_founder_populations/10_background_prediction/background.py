@@ -10,6 +10,7 @@ import panel
 import model
 from panel import (GROUPS,KINDS,EDGES,LENGTHS,N,read,digest,dump,Evidence,SOURCE)
 from model import FEATURES,TMAX,draw,expected,settings,scenario_times
+sys.path.insert(0,str(HERE))
 OUT=HERE/'outputs'
 WORK=HERE/'work'
 CHROMS=set(range(1,23))

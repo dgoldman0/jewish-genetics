@@ -1,0 +1,11 @@
+check	block	pooled	value	passes
+recovery	main	False	0.503425925926	False
+recovery	main	True	0.499259259259	False
+recovery	all	False	0.50537037037	False
+recovery	all	True	0.501018518519	False
+fit	even	False	early,intermediate,late,medieval,recent,both	True
+fit	main	False	late,both	False
+fit	main	True	none	False
+fit	all	False	none	False
+fit	all	True	none	False
+historical_assignment	joint	both	unresolved	False
