@@ -1,0 +1,9 @@
+array	scope	filter	segments	events	people	occupied	regions	trials	detected	false
+Behar	full	all	53	8	6	6	4	6784	6783	0
+Behar	full	calibrated	53	8	6	6	4	6784	6783	0
+Behar	window	all	53	226	171	38	28	6784	6783	31
+Behar	window	calibrated	48	141	109	33	25	6144	6143	5
+Bray	full	all	53	135	108	36	30	6784	6773	0
+Bray	full	calibrated	53	135	108	36	30	6784	6773	0
+Bray	window	all	53	1229	427	49	37	6784	6490	95
+Bray	window	calibrated	25	507	304	25	21	3200	3197	12

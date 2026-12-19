@@ -1,0 +1,16 @@
+test	result	passes
+interpretable_regions	38	False
+conditional_classes	43-44	False
+tree_pair_sensitivity	0.0400943396226	False
+tree_pair_false_positive	0	True
+tree_overlap_sensitivity	0.0424107142857	False
+tree_overlap_false_positive	0	True
+phase_pair_sensitivity	0.0129716981132	False
+phase_pair_false_positive	0	True
+phase_overlap_sensitivity	0.0223214285714	False
+phase_overlap_false_positive	0	True
+primary_calibrated_common_only	0	False
+exploratory_calibrated_common_only	4	True
+erfurt_full_calibrated	0	False
+similar_count_histories	0	False
+historical_copy_count	unresolved	False

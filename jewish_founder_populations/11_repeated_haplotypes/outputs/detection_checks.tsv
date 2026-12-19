@@ -1,0 +1,8 @@
+series	history	paired	changed	net	absolute	largest
+independent	early	100	28	20	0.44	5
+independent	intermediate	100	64	-38	1.56	8
+independent	late	100	89	-67	3.89	22
+independent	medieval	100	62	9	1.13	6
+independent	recent	100	73	-8	1.28	5
+independent	both	100	70	5	1.59	9
+independent_extra	late	600	521	-18	3.8	27

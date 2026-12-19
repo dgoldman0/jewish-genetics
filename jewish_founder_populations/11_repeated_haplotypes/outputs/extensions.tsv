@@ -1,0 +1,5 @@
+test	chrom	indices	n	links	fully_typed	op	held	bad	new	new_bad	tv	tv_bad	determined	bray	members	extra	bad_extra	tv_extra	bad_extra_tv
+23	6	91,214,216	3	2	767	0	516	0	211	0	93	0	689	0	none	0	0	0	0
+26	7	76,87,196	3	3	428	0	243	0	94	0	46	0	379	5	36,304,356,384,442	115	4	19	0
+26	7	76,87,196,224	4	6	428	0	243	0	94	0	46	0	396	5	36,304,356,384,442	115	4	19	0
+51	13	85,89,196	3	2	396	0	259	0	108	0	45	0	344	1	364	0	0	0	0

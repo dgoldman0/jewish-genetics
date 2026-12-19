@@ -1,0 +1,5 @@
+series	selection	n	backgrounds	enough	segments_low	segments_median	segments_high	regions_low	regions_median	regions_high	extra_low	extra_median	extra_high	chromosomes_low	chromosomes_median	chromosomes_high	overlaps_low	overlaps_median	overlaps_high	overlaps	split_person	common40	common60	common80	one_40	one_60	one_80
+comparable	all	74	58	True	40	49.5	64.175	30.825	40	51	5	10	16	15	18	20	3	7	11	512	41	88	234	250	85	223	237
+comparable	first	58	58	True	40	50	63.725	30.425	40	50.575	5	9.5	15	15	18	20	3	7	11	401	34	76	185	197	73	175	186
+independent_extra	all	75	61	True	41	48	66	31.7	39	51.15	4	10	19.15	14.85	18	20	2.85	7	13.15	539	43	71	224	243	67	215	229
+independent_extra	first	61	61	True	41	49	66	31	39	50.5	4	10	19.5	15	18	20	2.5	7	13.5	447	33	60	180	195	56	172	185

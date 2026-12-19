@@ -1,0 +1,15 @@
+scope	method	kind	tests	n	hits	rate
+pair	phase	observed	53	53	0	0
+pair	phase	shared	53	1696	22	0.0129716981132
+pair	phase	unrelated	53	1696	0	0
+pair	tree	observed	53	53	0	0
+pair	tree	shared	53	424	17	0.0400943396226
+pair	tree	unrelated	53	424	0	0
+overlap	phase	observed	14	14	0	0
+overlap	phase	separate	14	448	0	0
+overlap	phase	shared	14	448	10	0.0223214285714
+overlap	phase	triangle	7	224	0	0
+overlap	tree	observed	14	14	0	0
+overlap	tree	separate	14	448	0	0
+overlap	tree	shared	14	448	19	0.0424107142857
+overlap	tree	triangle	7	224	0	0

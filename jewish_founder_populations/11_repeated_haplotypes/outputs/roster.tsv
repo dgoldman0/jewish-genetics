@@ -1,0 +1,31 @@
+id	group	row	date	assay	damage	mt	x	hapcon	kin	warning	sites
+I13861.AG	Erfurt_ME	360	1250-1400 CE	1240k	0.058	[0.990,0.999]	n/a (female)	n/a (female)	False	..	290228
+I13862.AG	Erfurt_EU	361	1250-1400 CE	1240k	0.029	[0.971,0.987]	[0.001,0.005]	[0,0.002]	False	damage.ds.half=0.029	765976
+I13863.AG.TW	Erfurt_ME	362	1250-1400 CE	1240k,Twist1.4M	0.025	[0.979,0.994]	n/a (female)	n/a (female)	False	damage.ds.half=0.025	540278
+I13864.AG	Erfurt_ME	363	1250-1400 CE	1240k	0.037	[0.986,0.998]	[0,0]	[0,0.002]	False	..	619591
+I13865.AG	Erfurt_ME	364	1250-1400 CE	1240k	0.027	[0.996,1.000]	[0,0.009]	[0,0.004]	False	damage.ds.half=0.027	497723
+I13866.AG	Erfurt_EU	365	1250-1400 CE	1240k	0.032	[0.989,0.999]	[0,0.003]	[0,0.003]	False	..	585397
+I13867.AG	Erfurt_ME	366	1250-1400 CE	1240k	0.049	[0.984,0.996]	n/a (female)	n/a (female)	False	..	716953
+I13868.AG	Erfurt_EU	367	1250-1400 CE	1240k	0.035	[0.991,1.000]	[0,0.008]	[0.001,0.005]	False	..	555044
+I13869.AG	Erfurt_EU	368	1276-1377 calCE	1240k	0.061	[0.986,0.998]	n/a (female)	n/a (female)	True	..	538308
+I13870.AG	Erfurt_ME	369	1250-1400 CE	1240k	0.07	[0.974,0.990]	[0,0]	[0,0.003]	False	..	327176
+I14736.AG	Erfurt_ME	370	1250-1400 CE	1240k	0.045	[0.971,0.989]	n/a (female)	n/a (female)	False	damage.ss.USER=0.045	602152
+I14737.AG	Erfurt_ME	371	1296-1394 calCE	1240k	0.044	[0.996,1.000]	n/a (female)	n/a (female)	False	damage.ss.USER=0.044	334512
+I14738.AG	Erfurt_EU	372	1250-1400 CE	1240k	0.034	[0.995,1.000]	n/a (female)	n/a (female)	False	damage.ss.USER=0.034	739540
+I14739.AG	Erfurt_ME	374	1250-1400 CE	1240k	0.043	[0.990,0.999]	n/a (female)	n/a (female)	False	damage.ss.USER=0.043	282900
+I14740.AG	Erfurt_EU	375	1304-1398 calCE	1240k	0.036	[0.982,0.996]	n/a (female)	n/a (female)	False	damage.ss.USER=0.036	749098
+I14741.AG.TW	Erfurt_ME	377	1285-1389 calCE	1240k,Twist1.4M	0.064	[0.973,0.989]	n/a (female)	n/a (female)	False	..	574755
+I14847.AG	Erfurt_EU	378	1250-1400 CE	1240k	0.029	[0.966,0.986]	[0.003,0.007]	[0.004,0.008]	False	damage.ss.USER=0.029	763343
+I14850.AG	Erfurt_EU	380	1297-1395 calCE	1240k	0.032	[0.970,0.987]	n/a (female)	n/a (female)	True	damage.ss.USER=0.032	487376
+I14851.AG	Erfurt_ME	381	1301-1397 calCE	1240k	0.032	[0.989,0.998]	n/a (female)	n/a (female)	False	damage.ss.USER=0.032	370467
+I14853.AG	Erfurt_EU	382	1288-1389 calCE	1240k	0.05	[0.980,0.993]	[0,0.005]	[0,0.001]	True	damage.ss.USER=0.05	450506
+I14897.AG.TW	Erfurt_EU	383	1295-1394 calCE	1240k,Twist1.4M	0.04	[0.987,0.997]	n/a (female)	n/a (female)	False	..	513650
+I14903.AG	Erfurt_ME	384	1250-1400 CE	1240k	0.045	[0.986,0.997]	n/a (female)	n/a (female)	False	..	538045
+I14904.AG	Erfurt_EU	385	1296-1390 calCE	1240k	0.03	[0.994,1.000]	[0,0.002]	[0,0.002]	True	..	640756
+ROQ1	Tarrega_western	3	July 1348 CE	capture + shotgun	11.02%	0.9556799	NA	NA	False	NA	344940
+ROQ4	Tarrega_western	4	July 1348 CE	capture + shotgun	7.36%	0.9906899	NA	NA	False	NA	1028957
+ROQ5	Tarrega_western	5	July 1348 CE	capture + shotgun	7.81%	0.9878823	NA	NA	False	NA	515182
+ROQ7	Tarrega_western	6	July 1348 CE	capture + shotgun	7.07%	0.9895662	NA	NA	False	NA	411160
+ROQ2	Tarrega_Iberian	0	July 1348 CE	capture + shotgun	7.75%	0.9709162	NA	NA	True	NA	1011267
+ROQ3	Tarrega_Iberian	1	July 1348 CE	capture + shotgun	10.35%	0.9841212	NA	NA	False	NA	873593
+ROQ13	Tarrega_Iberian	2	July 1348 CE	capture + shotgun	14.01%	0.9843615	NA	NA	True	NA	663725
