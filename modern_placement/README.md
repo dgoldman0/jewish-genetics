@@ -4,6 +4,10 @@
 
 The model can start from an eligible dated burial or from one of 1,916 public modern participants. For a modern search it finds possible partners, identifies stretches they may share and looks for those patterns in historical DNA. Each historical starting person sets the latest mean date for a new genome-wide search. Repeated matches can point to a particular sampled community. The genetic comparisons leave individual lines of descent unresolved.
 
+## Expanding the network
+
+The independent Genetic Network Discovery repository now uses these public screens for both network expansion and placement along a particular chromosome interval. This study keeps the original measurements and a [record of the first six requests](09_network_discovery/README.md). All six await independent checks. The [archived replay](09_network_discovery/outputs/handoff.tsv) shows how a returned measurement can open a new search from another person.
+
 ## Following one modern person backward
 
 The [single-person search](08_single_seed/README.md) reached the medieval network from 619 starting people. For 278, at least one earlier candidate appeared only through a member of the Erfurt or Tàrrega network. The number of available modern partners strongly influenced these results. The [287 proposed comparisons](08_single_seed/outputs/review.tsv) await independent checks.
