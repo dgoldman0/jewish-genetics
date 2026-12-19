@@ -1,0 +1,9 @@
+topology	degree	description	sim_aut_med_sum8	sim_chrx_mean_cm	sim_chrx_p_ge8	sim_chrx_p_ge20	post_aut_only	post_joint_aut_chrx
+Deg3_Full_1C_MaternalUncle	3	ROQ2's mother & ROQ13's father are full siblings (distinct mtDNA)	859.5	45.1	0.7581	0.6512	0.0	0.0
+Deg3_Half_MatHalfAunt_via_GF	3	ROQ2's mother & ROQ13 are paternal half-sisters (shared grandfather; distinct mtDNA)	875.4	89.9	0.8883	0.8417	0.0	0.0
+Deg4_Full_1C1R_ROQ13_via_F	4	ROQ2's mother's full sibling's son's daughter (ROQ13 via father; distinct mtDNA)	429.4	67.4	0.9256	0.8527	0.1769	0.1492
+Deg4_Full_1C1R_ROQ2_desc	4	ROQ13's father's sister's daughter's son (ROQ2; distinct mtDNA)	429.4	22.6	0.5147	0.3869	0.1769	0.186
+Deg4_Half_1C_SharedGF	4	ROQ2's mother & ROQ13's mother are paternal half-sisters (shared GF; distinct mtDNA)	436.6	44.6	0.6776	0.5858	0.1322	0.1154
+Deg4_Half_1C_SharedGM_via_Pat	4	ROQ2's mother & ROQ13's father are maternal half-siblings (distinct mtDNA)	436.6	44.7	0.7565	0.6471	0.1322	0.1349
+Deg5_Full_2C_CrossSex	5	Full 2nd cousins entering via ROQ2's mother & ROQ13's father (distinct mtDNA)	217.5	33.8	0.6697	0.5407	0.2158	0.2424
+Deg5_Half_1C1R_CrossSex	5	Half 1C1R via ROQ2's mother & shared ancestor (distinct mtDNA)	222.5	22.7	0.5116	0.387	0.1661	0.172

@@ -1,0 +1,9 @@
+dataset_id	bytes	sha256	public_provenance
+AADR_v66.p1_2M.geno.zst	3798700047	298918b354106031b568d552e5655219a7e919c05c7f15060c5c7eb447c1bd92	Public AADR v66.p1 2M TGENO matrix (Reich Lab / Harvard Dataverse, DOI 10.7910/DVN/FFIDCW)
+AADR_v66.p1_2M_compat.ind	1017856	90f4afa19115bcbacc65ad5c4cf149a80cf8b9cd7d622cf0591da64ff0e3fe8b	Public AADR v66.p1 2M individual manifest (23,098 rows)
+AADR_v66.p1_1240K.anno	13443726	4a8e15d0b8d5a8bd6c929ccab7ff83a17091dc91b5e0d8015d9896dd9a5f7f7a	Public AADR v66.p1 1240K metadata annotation table
+PRJEB107193_Tarrega_11_called.npz	10305817	c63f90d298149a1e4fa36d91df2008f19996ff12cc1a8e824a5fed49ac091128	Public 1348 CE Tàrrega PRJEB107193 (Pallares-Vina et al. 2026) 11-genome calls on AADR 2M 1.15M grid
+Study3_ancibd_segments.tsv	82444	1474a2658042b269a3ef5b86676ed52ccfeebcd5b0f4a10294379bbc3fed0190	Study 3 GLIMPSE2/ancIBD v0.8 autosomal segments across 32 public Tàrrega + Erfurt BAMs
+Study5_ancibd_3site_pair_summary.tsv	69121	4f9b257ca66663fa5818b256f852f851762313a7e09d4f972aa4f8515d2cd731	Study 5 37-genome three-site ancIBD pair summary (Tàrrega + Erfurt + Norwich PRJEB55223)
+Study5_ancibd_norwich_segments.tsv	136482	7da93003d16f31dd93d8939915aab2f9b53af8b90f7717250476ae9d52b93a90	Study 5 Norwich PRJEB55223 clean-BAM ancIBD v0.8 segments
+Study6_tarrega_mass_grave_stratification.tsv	3649	55d6e2ba3566f7d1cef8b6f114ef70af33899015399d8698a45d02709d88bce1	Study 6 archaeological pit/stratigraphic metadata for Les Roquetes Tàrrega burials

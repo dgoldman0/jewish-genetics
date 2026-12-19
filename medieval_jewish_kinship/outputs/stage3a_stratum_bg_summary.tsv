@@ -1,0 +1,17 @@
+stratum_pair	n_pairs	mean_uhmm_sum8	sd_uhmm_sum8	median_uhmm_sum8	p95_uhmm_sum8	max_uhmm_sum8	mean_uhmm_sum12	mean_uhmm_n8	max_tract_cm
+Erfurt_EU_x_Erfurt_EU	53	50.7	29.6	49.62	94.87	139.27	27.99	3.87	54.2
+Erfurt_EU_x_Erfurt_I14852	11	13.99	10.71	16.65	29.39	34.48	6.37	1.27	16.69
+Erfurt_EU_x_Erfurt_ME	132	13.59	13.82	10.08	39.56	71.19	6.59	1.16	31.08
+Erfurt_EU_x_Tarrega_Iberian	33	3.37	5.42	0.0	13.84	17.45	0.53	0.33	17.45
+Erfurt_EU_x_Tarrega_West	44	10.32	12.41	8.64	33.36	54.08	5.57	0.84	27.64
+Erfurt_I14852_x_Erfurt_ME	12	26.62	15.77	25.01	47.81	50.79	7.32	2.5	19.25
+Erfurt_I14852_x_Tarrega_Iberian	3	16.53	8.99	12.5	27.33	28.98	13.83	1.33	15.0
+Erfurt_I14852_x_Tarrega_West	3	14.03	14.41	8.23	31.28	33.85	4.28	1.33	12.85
+Erfurt_ME_x_Erfurt_ME	64	99.89	50.96	97.36	197.45	228.96	63.6	7.3	43.56
+Erfurt_ME_x_Tarrega_Iberian	36	9.78	9.75	8.55	25.15	35.37	2.58	0.92	22.13
+Erfurt_ME_x_Tarrega_West	48	24.07	22.32	19.04	63.2	106.65	12.29	2.0	25.28
+Tarrega_All_Unrel	20	24.47	19.3	18.05	60.38	65.04	11.14	2.05	23.23
+Tarrega_Iberian_x_Tarrega_Iberian	2	25.56	12.27	25.56	36.6	37.82	6.65	2.5	13.29
+Tarrega_Iberian_x_Tarrega_West	12	22.23	21.38	13.55	62.13	65.04	11.04	1.75	19.7
+Tarrega_West_x_Tarrega_West	6	28.6	15.79	27.61	52.71	60.14	12.83	2.5	23.23
+Tarrega_x_ErfurtME_Unrel	90	17.76	18.99	12.83	49.12	106.65	8.19	1.52	25.28
