@@ -1,0 +1,9 @@
+sample	policy	requests	via_neighbor	passes	replicated	overlap	same_interval
+additional	closed	8742	0	0	0	0	0
+additional	combined	8742	4760	5609	5415	79	18
+additional	expand	8742	4662	5848	5693	79	18
+additional	fixed	8742	0	4879	4546	95	20
+previous	closed	546	0	0	0	0	0
+previous	combined	546	293	351	345	2	0
+previous	expand	546	287	363	359	2	0
+previous	fixed	546	0	307	279	2	0

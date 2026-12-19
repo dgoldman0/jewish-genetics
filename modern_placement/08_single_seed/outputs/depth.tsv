@@ -1,0 +1,13 @@
+policy	min_edges	requests	people	directed_pairs	overlap
+fixed	1	4825	604	65	97
+fixed	2	0	0	0	0
+fixed	3	0	0	0	0
+expand	1	6052	604	84	81
+expand	2	3376	593	47	0
+expand	3	919	459	15	0
+combined	1	5760	604	82	81
+combined	2	3063	595	44	0
+combined	3	636	424	10	0
+closed	1	0	0	0	0
+closed	2	0	0	0	0
+closed	3	0	0	0	0

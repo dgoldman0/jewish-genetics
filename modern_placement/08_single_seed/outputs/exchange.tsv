@@ -1,0 +1,5 @@
+match	sample	people	starts	testable	observed	expected
+country	previous	4713	5120	16290387	13559	7625.22279
+country	additional	4713	36195	114262025	57435	42376.081375
+site	previous	3232	5120	11413991	10102	7575.10218
+site	additional	3232	36195	80198653	42047	35099.800421

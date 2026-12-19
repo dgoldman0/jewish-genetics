@@ -1,8 +1,14 @@
 # Modern placement against historical Jewish communities
 
-[Add people to a running search](07_incremental/README.md) · [Replay three rounds of discovery](06_replay/README.md) · [Start from a dated burial](05_discovery/README.md) · [Search backward from modern pairs](04_backward/README.md) · [Test the value of a second relative](03_blind/README.md) · [Follow shared intervals in both directions](02_snowball/README.md) · [Read the medieval pilot](01_medieval/README.md) · [Open the pilot explorer](01_medieval/figures/explorer.html)
+[Start from one modern person](08_single_seed/README.md) · [Add people to a running search](07_incremental/README.md) · [Replay three rounds of discovery](06_replay/README.md) · [Start from a dated burial](05_discovery/README.md) · [Search backward from modern pairs](04_backward/README.md) · [Test the value of a second relative](03_blind/README.md) · [Follow shared intervals in both directions](02_snowball/README.md) · [Read the medieval pilot](01_medieval/README.md) · [Open the pilot explorer](01_medieval/figures/explorer.html)
 
-The model can start from any eligible dated burial or from two modern people who share a stretch of DNA. Each historical starting person sets the latest mean date for a new genome-wide search. Repeated matches can point to a particular sampled community. The genetic comparisons leave individual lines of descent unresolved.
+The model can start from an eligible dated burial or from one of 1,916 public modern participants. For a modern search it finds possible partners, identifies stretches they may share and looks for those patterns in historical DNA. Each historical starting person sets the latest mean date for a new genome-wide search. Repeated matches can point to a particular sampled community. The genetic comparisons leave individual lines of descent unresolved.
+
+## Following one modern person backward
+
+The [single-person search](08_single_seed/README.md) reached the medieval network from 619 starting people. For 278, at least one earlier candidate appeared only through a member of the Erfurt or Tàrrega network. The number of available modern partners strongly influenced these results. The [287 proposed comparisons](08_single_seed/outputs/review.tsv) await independent checks.
+
+One of [seven candidate windows](08_single_seed/outputs/continuity.tsv) overlaps 8.65 centimorgans of a chromosome 1 segment shared by the original Tàrrega–Erfurt pair. Starting from either of two modern participants recovered that window. Across the wider search, 593 modern people could reach a second checked medieval connection. None of those longer paths retained four centimorgans of the original window throughout. A medieval relative can lead us to another person through a different part of the genome.
 
 ## Adding people as evidence becomes available
 
