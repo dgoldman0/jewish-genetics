@@ -34,9 +34,9 @@ Those differences matter because confidence determines which sites enter later c
 
 ### Where a custom GPU reconstruction could help
 
-Across the 60 single-input regional jobs, the [program timers](outputs/profile.tsv) attributed about 82.6% of summed process time to the hidden Markov model used to infer missing genotypes. Selecting reference haplotypes accounted for another 11.2%. Parsing the reference panel accounted for 1.1% and reading the alignment for 0.3%. These times are local to the regional processes. They exclude network transfer, initial alignment and later relationship tests.
+Across the 60 single-input regional jobs, the [program timers](outputs/profile.tsv) attributed about 82.6% of summed process time to the step GLIMPSE2 labels “HMM imputation.” The separate search for matching reference haplotypes accounted for another 11.2%. Parsing the reference panel accounted for 1.1% and reading the alignment for 0.3%. These times are local to the regional processes. They exclude network transfer, initial alignment and later relationship tests.
 
-The imputation calculation is the first candidate for a custom GPU implementation if reconstruction remains expensive after batching. A timed comparison would need to preserve the sampling procedure and compare resulting probabilities and segments against a fixed CPU configuration. This pilot ran GLIMPSE2 2.1.0 on the CPU throughout. The read alignment for IND009 and the subsequent relationship tests were outside its scope.
+This pilot ran GLIMPSE2 2.1.0 on the CPU throughout. A [subsequent experiment](../02_glimpse/README.md) measured the components of that timer separately. The two probability calculations took 38.5% of elapsed time in the three-region CPU comparison. Preparing the selected references and rephasing accounted for much of the balance inside the timer. The follow-up reproduced the fixed batch with a custom CPU and GPU implementation. Neither experiment tested alignment for IND009 or subsequent relationships.
 
 ## What the Radeon accelerated
 

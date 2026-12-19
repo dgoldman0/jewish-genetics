@@ -42,6 +42,8 @@ To explore the [original pilot](01_medieval/DESIGN.md), open the pilot HTML file
 
 The [acceleration pilot](../acceleration/01_pilot/README.md) reproduced all 33 tables of the medieval replay with the Radeon GPU counting observed mismatches and the CPU calculating the weighted expectation. A separate test found that the way GLIMPSE2 groups input files can change genotype probabilities. Future comparisons should record the file list, its order and threads per region alongside the resulting calls.
 
+The [reconstruction experiment](../acceleration/02_glimpse/README.md) kept the same four technical inputs in the same order. A mixed CPU and GPU calculation reproduced the intermediate probabilities and final records. This gives us a way to test a faster computation against a fixed batch before using it in a search. Comparing results across different batches still requires a separate check.
+
 Each numbered study records its own evidence, prediction target, comparison models and checks. The [first prediction rule](model.py) takes training counts, modern panel labels, historical group labels and a symmetric matrix of measured genetic sharing. The [medieval data adapter](01_medieval/sources.py) handles the original file formats and the choice of one record per person.
 
 | Evidence available from a primary study | How it enters a later comparison |

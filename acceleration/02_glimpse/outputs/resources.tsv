@@ -1,0 +1,6 @@
+step	wall_s	max_rss_kib	exit_status
+single	179.88	494408	0
+parallel	32.36	491100	0
+fields	26.36	493332	0
+workload	182.67	618116	0
+schedule	171.57	615992	0

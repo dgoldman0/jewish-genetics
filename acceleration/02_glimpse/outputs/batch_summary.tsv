@@ -1,0 +1,5 @@
+schedule	regions	method	first_s	second_s	median_s	saved_pct_vs_installed	saved_pct_vs_cpu	saved_pct_vs_packed	timing_pass	inputs
+concurrent	0-11	installed	16.4664789	18.3143759	17.3904274	0.0	-0.6159	-6.8421	0	4
+concurrent	0-11	cpu	16.8760072	17.6919276	17.2839674	0.6122	0.0	-6.188	0	4
+concurrent	0-11	packed	16.4433492	16.1101741	16.27676165	6.4039	5.8274	0.0	0	4
+concurrent	0-11	direct	17.8279272	18.258905	18.0434161	-3.7549	-4.3939	-10.8538	0	4
