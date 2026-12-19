@@ -6,6 +6,8 @@ The model can start from an eligible dated burial or from one of 1,916 public mo
 
 ## Expanding the network
 
+The [public network update](10_network_update/README.md) checks the completed historical surveys against the original evidence rules. One of the six new cross-era candidates passed on both marker sets. The 8.92-centimorgan match from Blatné to Erfurt belongs in a separate exploratory comparison. The main release retains the 12-centimorgan threshold.
+
 The independent Genetic Network Discovery repository now uses these public screens for both network expansion and placement along a particular chromosome interval. This study keeps the original measurements and a [record of the first six requests](09_network_discovery/README.md). All six await independent checks. The [archived replay](09_network_discovery/outputs/handoff.tsv) shows how a returned measurement can open a new search from another person.
 
 ## Following one modern person backward
