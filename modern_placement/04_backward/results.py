@@ -4,7 +4,7 @@ import sys
 import numpy as np
 from common import N,PERIOD,table,save,require,sources
 from history import eligible,stratum,lock
-from direct import decode
+from historical_screen import decode
 
 
 def arrays():

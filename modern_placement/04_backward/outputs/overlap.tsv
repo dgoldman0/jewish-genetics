@@ -1,0 +1,4 @@
+prior	seed	id	chrom	start_bp	end_bp	people	reused	n	conflicts	tv	tv_conflicts	outcome	raw_n	agree	raw_tv	agree_tv
+S42w02	M04205	I13864.AG	16	28274492	29199058	4	0	8	1	1	0	insufficient	3	3.0	0	0.0
+S42w02	M04223	ROQ5	16	28274492	52026087	4	0	210	35	27	2	conflicting	74	49.0	10	9.0
+S46w02	M04889	I14738.SG	20	36534247	42349984	6	0	277	64	41	10	conflicting	252	173.0	38	23.0
