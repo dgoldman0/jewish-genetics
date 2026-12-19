@@ -1,0 +1,5 @@
+# Fix the phasing window from the pilot
+
+The full chromosome alignment has 14,608 sites. In a pilot on the first participant and seed, Beagle 5.5 set its first analysis window at 46,239–22,482,415 base pairs on chromosome 7, the first 2,837 sites. This extends to 39.885 centimorgans. The target ends at 16.618 centimorgans, far inside the first window and outside the two-centimorgan overlap with the next. The first two burn-in iterations took 20 and 13 seconds on one processor. The original pilot has a 300-second limit. Retain its log and any partial output.
+
+Run all four roles with all three seeds over exactly this first window. Keep all 2,175 samples per run, all aligned genotypes, the full genetic map, default iterations, seeds and thresholds. Verify the pilot window endpoints and marker count. Compare inferred alleles on the target with the same seed in the pilot when its first window is available. Directly compare the allele arrays and equivalence after replacing a participant's two haplotype labels throughout the interval. The change limits the work to the analysis window containing the match. No later windows are used in scoring.
