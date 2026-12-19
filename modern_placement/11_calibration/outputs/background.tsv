@@ -1,0 +1,4 @@
+control	unmasked	sum_cm	measurable	check_in	check_out	audit_in	audit_out	matched	all_lower	below_rule
+Erfurt	54	3103.1046	29	0.1825162	0.1790790	0.1841621	0.1755941	29	23	21
+Tarrega_Erfurt	32	702.8697	23	0.1807910	0.2394415	0.1860465	0.2427581	23	13	12
+Hvar	33	1099.3740	22	0.1934215	0.2434351	0.1957857	0.2463927	0	0	0

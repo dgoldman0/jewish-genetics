@@ -4,6 +4,12 @@
 
 The model can start from an eligible dated burial or from one of 1,916 public modern participants. For a modern search it finds possible partners, identifies stretches they may share and looks for those patterns in historical DNA. Each historical starting person sets the latest mean date for a new genome-wide search. Repeated matches can point to a particular sampled community. The genetic comparisons leave individual lines of descent unresolved.
 
+## What the placement counts mean
+
+The [calibration study](11_calibration/README.md) found a substantial excess of repeated historical matches even below 12 centimorgans. For medieval stretches from 8 to under 12 centimorgans, the pair-weighted rate of passing both marker checks was 42.7%, compared with 6.1% using other people from the same site, population stratum and assay. The cross-era sample had only ten intervals with measurable substitutes.
+
+Modern placement faces a different test. The main network lets 122 modern participants reach a second historical person. Reassigning entire sets of starts among matched historical people produced 110.3 participants on average, and 22.5% of the draws reached at least 122. The three additional people in the exploratory network also fell within the usual range of gains under reassignment. A continuous interval identifies a candidate to investigate. Its specificity to the particular historical people remains open.
+
 ## Expanding the network
 
 The [updated public network](10_network_update/README.md) includes 139 historical segments across 70 pairs. The 17 additional segments at the 12-centimorgan threshold all come from a single comparison pair on Hvar, outside the group reachable from the medieval starting people. Repeating the search for all 1,916 modern participants leaves 122 whose intervals continue through a measured historical link.
