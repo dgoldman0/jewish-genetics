@@ -11,7 +11,7 @@ body = r"""
     using namespace experiment;
     const std::string mode = getenv("PILOT_MODE") ? getenv("PILOT_MODE") : "cpu";
     bool paired = getenv("PILOT_CHECK") && std::string(getenv("PILOT_CHECK")) == "1";
-    if (mode != "cpu" && mode != "mixed" && mode != "gpu")
+    if (mode != "cpu" && mode != "mixed" && mode != "paired" && mode != "direct" && mode != "gpu")
         throw std::runtime_error("unknown mode");
     Times times;
     auto start = Clock::now();
@@ -36,7 +36,7 @@ body = r"""
             init(HL);
         }
         auto &out = paired ? test : HP;
-        ws.calculate(C, Emissions.data(), flat, mode == "mixed", times);
+        ws.calculate(C, Emissions.data(), flat, mode != "gpu", mode == "paired" || mode == "direct", mode == "direct", times);
         finish(C, HL, flat, out, ws);
         candidate = elapsed(start);
         if (paired) {
@@ -59,7 +59,8 @@ orig = source.decode()
 i = orig.index("void imputation_hmm::computePosteriors(")
 j = orig.index("{", i) + 1
 k = orig.index("\n}", j)
-data = orig[:i] + (here/"adapter.inc").read_text() + "\n" + orig[i:j] + body + orig[k:]
+adapter = (here/"adapter.inc").read_text().replace("struct Workspace {", (here/"paired.inc").read_text() + "\nstruct Workspace {")
+data = orig[:i] + adapter + "\n" + orig[i:j] + body + orig[k:]
 dest = here/"work/build"/target
 if dest.read_text() != data:
     dest.write_text(data)
@@ -91,3 +92,47 @@ code = code.replace(key, r"""
 dest = here/"work/build"/target
 if dest.read_text() != code:
     dest.write_text(code)
+
+target = "phase/src/containers/conditioning_set.cpp"
+src = (here/"work/source"/target).read_bytes()
+if hashlib.sha256(src).hexdigest() != "7b730f0407f52265da8dbec9b7e1233d4652f1c6f0cea81d5c54dd26d5705c2a":
+    raise ValueError("Different reference selection")
+text = src.decode()
+start = text.index("\tfor (int labs = 0, lrel = 0, lcom = 0")
+a = text.index("\t\t\t//The 8 bits", start)
+b = text.index("\t\t\tlrel++;", a)
+end = text.index("\t//We just rebuilt", b)
+packing = r"""
+    const bool fast = getenv("PILOT_PACK") && std::string(getenv("PILOT_PACK")) == "1";
+    const bool verify = fast && getenv("PILOT_CHECK") && std::string(getenv("PILOT_CHECK")) == "1";
+    if (fast && !__builtin_cpu_supports("bmi2")) throw std::runtime_error("BMI2 required");
+    ColumnPlan plan(states, fast ? n_states : 0, H.HvarRef.n_cols/8);
+    std::vector<unsigned char> expected(verify ? plan.width() : 0);
+    unsigned tested = 0;
+"""
+branch = r"""
+            if (verify) {
+                std::memcpy(expected.data(), hvar_row, plan.width());
+                plan.extract(ref_row, expected.data());
+            }
+            if (fast && !verify) {
+                plan.extract(ref_row, hvar_row);
+            } else {
+"""
+audit = r"""
+            }
+            if (verify) {
+                if (std::memcmp(hvar_row, expected.data(), plan.width()))
+                    throw std::runtime_error("reference packing mismatch");
+                ++tested;
+            }
+"""
+log = r"""
+    if (verify) std::fprintf(stderr, "\nPACKED %u %u\n", tested, plan.width());
+"""
+patch = (text[:start] + packing + text[start:a] + branch + text[a:b] + audit +
+         text[b:end] + log + text[end:])
+dest = here/"work/build"/target
+patch = (here/"pack.hpp").read_text().replace("#pragma once", "") + patch
+if dest.read_text() != patch:
+    dest.write_text(patch)

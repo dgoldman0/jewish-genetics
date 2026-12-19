@@ -23,6 +23,9 @@ extern "C" {
                               unsigned, void *, void **, void **);
     int hipMalloc(void **, size_t);
     int hipFree(void *);
+    int hipHostRegister(void *, size_t, unsigned);
+    int hipHostGetDevicePointer(void **, void *, unsigned);
+    int hipHostUnregister(void *);
     int hipMemcpy(void *, const void *, size_t, int);
     int hipDeviceSynchronize();
 }
@@ -57,6 +60,8 @@ static_assert(sizeof(Site) == 28 && sizeof(Pair) == 8);
 
 struct Device {
     void *module = nullptr, *scan = nullptr, *posterior = nullptr;
+    void *mapped = nullptr, *host = nullptr;
+    size_t capacity = 0;
     Buffer sites, bits, edge, scale, out;
     Device() {
         const char *path = getenv("PILOT_KERNEL");
@@ -67,7 +72,28 @@ struct Device {
         ok(hipModuleGetFunction(&scan, module, "scan"));
         ok(hipModuleGetFunction(&posterior, module, "posterior"));
     }
-    ~Device() { hipModuleUnload(module); }
+    float *checkpoints(size_t bytes) {
+        if (bytes > capacity) {
+            if (host) {
+                ok(hipHostUnregister(host));
+                std::free(host);
+                host = nullptr;
+            }
+            capacity = (bytes+4095) & ~size_t(4095);
+            host = std::aligned_alloc(4096, capacity);
+            if (!host) throw std::bad_alloc();
+            ok(hipHostRegister(host, capacity, 2));
+            ok(hipHostGetDevicePointer(&mapped, host, 0));
+        }
+        return static_cast<float *>(host);
+    }
+    ~Device() {
+        if (host) {
+            hipHostUnregister(host);
+            std::free(host);
+        }
+        hipModuleUnload(module);
+    }
 };
 
 struct Times {
@@ -125,7 +151,7 @@ struct Workspace {
     std::vector<Pair> result;
     std::vector<float> edge, scale;
     void calculate(conditioning_set *C, const float *emissions, const std::vector<bool>& flat,
-                   bool mixed, Times &times) {
+                   bool mixed, bool paired_walk, bool direct, Times &times) {
         const unsigned char *bits = C->Hvar.bytes;
         int n = C->polymorphic_sites.size(), m = C->n_states;
         const int tiles = (n + B - 1) / B, stride = (m + 7) / 8;
@@ -142,14 +168,26 @@ struct Workspace {
         }
         auto start = Clock::now();
         static thread_local Device d;
+        float *checkpoint = nullptr;
+        if (direct) checkpoint = d.checkpoints(size_t((C->n_tot_sites+B-1)/B) * 2 * 2048 * sizeof(float));
         times.setup = elapsed(start);
         const int count = tiles * m;
         if (mixed) {
             start = Clock::now();
-            edge.resize(2 * count);
+            if (!direct) {
+                edge.resize(2 * count);
+                checkpoint = edge.data();
+            }
             scale.resize(2 * n);
-            walk<false>(sites.data(), bits, n, m, edge.data(), scale.data());
-            walk<true>(sites.data(), bits, n, m, edge.data()+count, scale.data()+n);
+            if (paired_walk) {
+                if (!__builtin_cpu_supports("avx512bitalg") || !__builtin_cpu_supports("avx512vl") ||
+                    !__builtin_cpu_supports("avx512dq") || !__builtin_cpu_supports("avx512bw"))
+                    throw std::runtime_error("paired AVX-512 unavailable");
+                paired_scan(sites.data(), bits, n, m, checkpoint, scale.data());
+            } else {
+                walk<false>(sites.data(), bits, n, m, edge.data(), scale.data());
+                walk<true>(sites.data(), bits, n, m, edge.data()+count, scale.data()+n);
+            }
             times.cpu_scan = elapsed(start);
         }
         start = Clock::now();
@@ -157,14 +195,15 @@ struct Workspace {
         d.bits.upload(bits, n*stride);
         d.out.reserve(n*sizeof(Pair));
         if (mixed) {
-            d.edge.upload(edge.data(), 2*count*sizeof(float));
+            if (!direct) d.edge.upload(checkpoint, 2*count*sizeof(float));
             d.scale.upload(scale.data(), 2*n*sizeof(float));
         } else {
             d.edge.reserve(2*count*sizeof(float));
             d.scale.reserve(2*n*sizeof(float));
         }
         times.io = elapsed(start);
-        void *args[] = {&d.sites.data, &d.bits.data, &n, &m, &d.edge.data, &d.scale.data, &d.out.data};
+        void *address = direct ? d.mapped : d.edge.data;
+        void *args[] = {&d.sites.data, &d.bits.data, &n, &m, &address, &d.scale.data, &d.out.data};
         if (!mixed) {
             start = Clock::now();
             ok(hipModuleLaunchKernel(d.scan, 2,1,1, 256,1,1, 0,nullptr,args,nullptr));

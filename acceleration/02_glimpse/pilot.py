@@ -50,10 +50,12 @@ def setup():
 
 
 def run(mode, i, dest, log, paired=False):
+    packed = mode in ("packed", "combined", "direct")
+    path = {"packed": "cpu", "combined": "paired"}.get(mode, mode)
     binary = PHASE if mode == "installed" else PROGRAM
     cmd = [binary, "--bam-list", LIST, "--reference", reference(i),
            "--output", dest, "--threads", "1"]
-    env = dict(os.environ, PILOT_MODE=mode, PILOT_CHECK=str(int(paired)),
+    env = dict(os.environ, PILOT_MODE=path, PILOT_PACK=str(int(packed)), PILOT_CHECK=str(int(paired)),
                PILOT_KERNEL=str(WORK/"blocks.hsaco"))
     with log.open("wb") as f:
         start = perf_counter()
