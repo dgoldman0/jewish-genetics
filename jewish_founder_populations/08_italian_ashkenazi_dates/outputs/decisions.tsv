@@ -1,0 +1,12 @@
+check	observed	passes
+implant_checks	5	False
+four_way_recovery	0.581041666667	False
+observed_alleles	0.0722615520473	True
+primary_compatible_histories	0	False
+single_compatible_histories	0	False
+regularized_compatible_histories	0	False
+person_class_stability	1	True
+chromosome_class_stability	1	True
+regularized_class_stability	1	True
+single_class_stability	1	True
+historical_assignment	unresolved	False

@@ -1,0 +1,16 @@
+comparison	truth	helped	hurt	tied
+modern_to_full	early	168	74	958
+modern_to_full	intermediate	208	87	905
+modern_to_full	late	106	57	1037
+modern_to_full	two_periods	235	147	818
+modern_to_full	all	717	365	3718
+modern_to_with_mixed	early	171	71	958
+modern_to_with_mixed	intermediate	201	85	914
+modern_to_with_mixed	late	91	62	1047
+modern_to_with_mixed	two_periods	218	144	838
+modern_to_with_mixed	all	681	362	3757
+with_mixed_to_full	early	24	30	1146
+with_mixed_to_full	intermediate	50	45	1105
+with_mixed_to_full	late	51	31	1118
+with_mixed_to_full	two_periods	62	48	1090
+with_mixed_to_full	all	187	154	4459

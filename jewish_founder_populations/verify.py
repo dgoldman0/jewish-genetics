@@ -11,8 +11,8 @@ def run():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--all-inputs',action='store_true',help='require staged array files and tools')
     args=parser.parse_args()
-    folders=sorted(d for d in TRACK.glob('0[1-7]_*') if d.is_dir())
-    assert len(folders)==7
+    folders=sorted(d for d in TRACK.glob('0[1-8]_*') if d.is_dir())
+    assert len(folders)==8
     unique={}
     env=dict(os.environ,OPENBLAS_NUM_THREADS='1',OMP_NUM_THREADS='1',MKL_NUM_THREADS='1')
     for directory in [TRACK]+folders:
@@ -35,7 +35,7 @@ def run():
         print(directory.name,flush=True)
         subprocess.run([sys.executable,'-B','verify.py'],cwd=directory,env=env,check=True)
     present=sum(p.is_file() for p in unique)
-    print(f'All seven compact analyses verified. {present}/{len(unique)} distinct inputs available here.')
+    print(f'All eight compact analyses verified. {present}/{len(unique)} distinct inputs available here.')
 
 if __name__=='__main__':
     run()

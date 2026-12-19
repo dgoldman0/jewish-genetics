@@ -1,0 +1,13 @@
+id	group	row	date	assay	damage	mt	x	hapcon	kin	warning	sites
+I13861.AG	Erfurt_ME	360	1250-1400 CE	1240k	0.058	[0.990,0.999]	n/a (female)	n/a (female)	False	..	290228
+I13863.AG.TW	Erfurt_ME	362	1250-1400 CE	1240k,Twist1.4M	0.025	[0.979,0.994]	n/a (female)	n/a (female)	False	damage.ds.half=0.025	540278
+I13864.AG	Erfurt_ME	363	1250-1400 CE	1240k	0.037	[0.986,0.998]	[0,0]	[0,0.002]	False	..	619591
+I13865.AG	Erfurt_ME	364	1250-1400 CE	1240k	0.027	[0.996,1.000]	[0,0.009]	[0,0.004]	False	damage.ds.half=0.027	497723
+I13867.AG	Erfurt_ME	366	1250-1400 CE	1240k	0.049	[0.984,0.996]	n/a (female)	n/a (female)	False	..	716953
+I13870.AG	Erfurt_ME	369	1250-1400 CE	1240k	0.07	[0.974,0.990]	[0,0]	[0,0.003]	False	..	327176
+I14736.AG	Erfurt_ME	370	1250-1400 CE	1240k	0.045	[0.971,0.989]	n/a (female)	n/a (female)	False	damage.ss.USER=0.045	602152
+I14737.AG	Erfurt_ME	371	1296-1394 calCE	1240k	0.044	[0.996,1.000]	n/a (female)	n/a (female)	False	damage.ss.USER=0.044	334512
+I14739.AG	Erfurt_ME	374	1250-1400 CE	1240k	0.043	[0.990,0.999]	n/a (female)	n/a (female)	False	damage.ss.USER=0.043	282900
+I14741.AG.TW	Erfurt_ME	377	1285-1389 calCE	1240k,Twist1.4M	0.064	[0.973,0.989]	n/a (female)	n/a (female)	False	..	574755
+I14851.AG	Erfurt_ME	381	1301-1397 calCE	1240k	0.032	[0.989,0.998]	n/a (female)	n/a (female)	False	damage.ss.USER=0.032	370467
+I14903.AG	Erfurt_ME	384	1250-1400 CE	1240k	0.045	[0.986,0.997]	n/a (female)	n/a (female)	False	..	538045

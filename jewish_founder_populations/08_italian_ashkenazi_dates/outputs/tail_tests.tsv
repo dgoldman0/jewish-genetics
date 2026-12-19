@@ -1,0 +1,10 @@
+setting	history	draws	any20	at_least_56	ash_low	ash_median	ash_high
+primary	early	1200	0	0	140	411	1210.175
+primary	intermediate	1200	0	43	142.95	428.5	1222.075
+primary	late	1200	14	431	133	429.5	1354.05
+primary	two_periods	1200	1	6	127	411.5	1252.025
+short	early	1200	0	0	46	123	334.025
+short	intermediate	1200	1	29	46	126	325.075
+short	late	1200	17	398	50.975	149	411.1
+short	two_periods	1200	0	2	44	121.5	319.125
+short	postmedieval	1200	76	5	42	117	323.225

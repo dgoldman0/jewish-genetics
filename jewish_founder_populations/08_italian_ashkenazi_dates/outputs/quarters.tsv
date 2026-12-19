@@ -1,0 +1,17 @@
+method	quarter	grid	n	opposite	span
+pool	1	all	137	0	22.925
+pool	1	tv	28	0	22.925
+pool	2	all	142	0	22.925
+pool	2	tv	31	0	22.925
+pool	3	all	167	0	22.925
+pool	3	tv	27	0	22.925
+pool	4	all	169	0	22.925
+pool	4	tv	27	0	22.925
+regularized	1	all	137	0	22.757
+regularized	1	tv	29	0	22.757
+regularized	2	all	141	0	22.757
+regularized	2	tv	30	0	22.757
+regularized	3	all	167	0	22.757
+regularized	3	tv	27	0	22.757
+regularized	4	all	163	0	22.757
+regularized	4	tv	26	0	22.757
