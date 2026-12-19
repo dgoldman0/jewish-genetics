@@ -1,0 +1,17 @@
+array	comparison	markers	measure	intervals	chromosomes	positive	effect_pp	low_pp	high_pp
+Behar	cemeteries	all	paired	49	21	21	0.666776	0.520673	0.816745
+Behar	cemeteries	all	increment	49	21	9	0.087633	-0.063236	0.24174
+Behar	cemeteries	tv	paired	48	21	18	0.605948	0.315717	0.882852
+Behar	cemeteries	tv	increment	48	21	13	0.089791	-0.197179	0.365094
+Behar	regional	all	paired	49	21	20	0.680815	0.535503	0.823279
+Behar	regional	all	increment	49	21	11	0.078065	-0.062331	0.222875
+Behar	regional	tv	paired	48	21	17	0.618237	0.293706	0.927779
+Behar	regional	tv	increment	48	21	12	0.113613	-0.219463	0.447688
+Bray	cemeteries	all	paired	46	20	17	1.756901	1.065391	2.546819
+Bray	cemeteries	all	increment	46	20	11	0.047747	-0.233831	0.364896
+Bray	cemeteries	tv	paired	46	20	16	2.276178	1.09859	3.478835
+Bray	cemeteries	tv	increment	46	20	14	0.55621	-0.010541	1.085757
+Bray	regional	all	paired	46	20	19	1.811643	1.116609	2.594699
+Bray	regional	all	increment	46	20	11	0.008542	-0.277785	0.310732
+Bray	regional	tv	paired	46	20	17	2.384904	1.17965	3.637748
+Bray	regional	tv	increment	46	20	14	0.478559	-0.017364	0.948961
