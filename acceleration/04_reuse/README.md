@@ -6,6 +6,8 @@ That distinction matters for following a historical connection. Several routes t
 
 ![Comparison of fresh and incremental search times on GEEKOM](figures/replay.svg)
 
+The [incremental discovery system](../../modern_placement/07_incremental/README.md) now applies this approach to new combinations and additional people from the registered public matrix. Its [operating guide](../../modern_placement/07_incremental/REPRODUCE.md) covers CPU, Radeon and NPU calibration.
+
 ## What the cache buys
 
 The 26 medieval people and 17 older targets already belonged to the public panel. We withheld the comparisons to the last three older targets in the frozen order, R51.SG, VEN013.AG and VEN015.AG. This left 26 × 3 requests for the extension. The original marker filters, 5,876-person background, 500 calibration references and independent partitions of the DNA remained fixed. The [input records](../../modern_placement/06_replay/outputs/people.tsv) retain each person's dates, assay, genome build, damage and quality information.

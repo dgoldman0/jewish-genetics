@@ -1,8 +1,14 @@
 # Modern placement against historical Jewish communities
 
-[Replay three rounds of discovery](06_replay/README.md) · [Start from a dated burial](05_discovery/README.md) · [Search backward from modern pairs](04_backward/README.md) · [Test the value of a second relative](03_blind/README.md) · [Follow shared intervals in both directions](02_snowball/README.md) · [Read the medieval pilot](01_medieval/README.md) · [Open the pilot explorer](01_medieval/figures/explorer.html)
+[Add people to a running search](07_incremental/README.md) · [Replay three rounds of discovery](06_replay/README.md) · [Start from a dated burial](05_discovery/README.md) · [Search backward from modern pairs](04_backward/README.md) · [Test the value of a second relative](03_blind/README.md) · [Follow shared intervals in both directions](02_snowball/README.md) · [Read the medieval pilot](01_medieval/README.md) · [Open the pilot explorer](01_medieval/figures/explorer.html)
 
 The model can start from any eligible dated burial or from two modern people who share a stretch of DNA. Each historical starting person sets the latest mean date for a new genome-wide search. Repeated matches can point to a particular sampled community. The genetic comparisons leave individual lines of descent unresolved.
+
+## Adding people as evidence becomes available
+
+The [incremental search](07_incremental/README.md) can add a person from the registered public data and reuse earlier comparisons. Two Erfurt burials outside the original search gave the same 52 comparisons whether we added them later or included them from the start. Four people appeared on both shortlists. For each, the two searches favored different chromosomes. Those recurrences suggest where to check for connections. The [12 requests](07_incremental/outputs/queue.tsv) remain open.
+
+The model stores every window score and rebuilds the history of each search from the available checks. With the archived checks, 79 of 150 requests came through another person. With the same measured DNA and all checks withheld, every request came from the starting person.
 
 ## What a checked match adds
 

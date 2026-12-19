@@ -1,0 +1,6 @@
+root	retained	model	available	cycle	slot	origin	target	depth	partner	score	window	check
+ROQ4	100	expand	4	1	1	ROQ4	I13862.AG	1	none	5.80714543	483	pass
+ROQ4	100	expand	4	1	2	ROQ4	I14738.AG	1	none	5.17821815	483	pass
+ROQ4	100	expand	4	2	1	I14738.AG	I14901.AG	2	none	2.9740737	368	pending
+ROQ4	100	expand	4	2	2	ROQ4	I14898.AG	1	none	2.61859616	344	pending
+ROQ4	100	expand	4	3	1	I13862.AG	I14901.AG	2	none	2.85285265	48	pending
