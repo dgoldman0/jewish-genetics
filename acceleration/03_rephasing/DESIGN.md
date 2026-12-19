@@ -21,3 +21,9 @@ Compare CPU-only, the fixed three historically slowest assignments, and dynamic 
 ## Resource limits
 
 The concurrent primary research retains its 12 workers and all of its files. Use isolated source and output directories, at most two low-priority CPU workers and one GPU client. Use cached public inputs only. Keep temporary individual records out of Git. Use offline traces for all multi-worker tests. No full-scale benchmark during this work.
+
+## Additional comparison after region 0
+
+The transition and uncertain-site checks both matched on the development region. Its initial CPU control spent about 0.04 seconds on segment transitions and 0.18 seconds combining uncertain sites, out of 0.80 seconds in rephasing across the 21 iterations. Much of the work lies in constructing the probabilities used by those operations.
+
+Test advancing the two independent directions in opposite halves of an AVX-512 vector. Retain the upstream addition order within each direction. Save the earlier of each pair of uncertain-site rows only until its counterpart arrives, and evaluate the segment transition matrices before drawing in original order. Compare all directional row sums and totals at every processed site as well as the transition and uncertain-site checks in the original plan. Include a case with an unpaired central position if present. Check final results on both the original and previously accelerated imputation paths. Keep region 6 reserved until development on region 0 finishes.
