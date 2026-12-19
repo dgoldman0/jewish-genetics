@@ -11,6 +11,7 @@ from inputs import OUT, digest, prepare, read, require
 import diagnostic
 import extract
 import historical
+import measured
 import overlap
 from worker import CACHE
 
@@ -50,7 +51,7 @@ def validation(out):
             "substitutions")
 
 
-def verify(matrix=None):
+def verify(matrix=None,tool=None):
     arithmetic()
     expected={"observations.tsv":"84212ed1788e8b195a0f6e6e34a074c7a74a6a0874574a67e38f9d046754d373",
               "control.tsv":"6ef3e6d392d7b336352c20859a8e51ede0511b48eb1577ff8dd1d9bf3764b23f",
@@ -69,6 +70,7 @@ def verify(matrix=None):
         diagnostic.run(out,work)
         overlap.report(out,work)
         validation(out)
+        measured.verify(work,tool)
         require({p.name for p in out.iterdir()}=={p.name for p in OUT.iterdir()},"outputs")
         for p in out.iterdir():
             require(p.read_bytes()==(OUT/p.name).read_bytes(),p.name)
@@ -78,4 +80,6 @@ def verify(matrix=None):
 if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--matrix",type=Path)
-    verify(parser.parse_args().matrix)
+    parser.add_argument("--tool",type=Path,help="compare all raw results against the pinned discovery tool")
+    args=parser.parse_args()
+    verify(args.matrix,args.tool)
