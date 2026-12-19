@@ -1,0 +1,17 @@
+omit	comparison	metric	value	others	median	at_least	greater	upper_fraction
+chr4	all	common	7	179	5	57	35	0.322222222222
+chr4	all	overlapping	0	179	0	179	12	1
+chr4	all	i_degree	19	179	16	7	0	0.0444444444444
+chr4	all	a_degree	20	179	19	88	54	0.494444444444
+chr4	matched	common	7	44	6.5	22	18	0.511111111111
+chr4	matched	overlapping	0	44	0	44	4	1
+chr4	matched	i_degree	19	44	16	0	0	0.0222222222222
+chr4	matched	a_degree	20	44	19	18	12	0.422222222222
+own	all	common	7	179	4	51	27	0.288888888889
+own	all	overlapping	0	179	0	179	9	1
+own	all	i_degree	19	179	15	7	0	0.0444444444444
+own	all	a_degree	20	179	19	83	52	0.466666666667
+own	matched	common	7	44	5.5	16	10	0.377777777778
+own	matched	overlapping	0	44	0	44	1	1
+own	matched	i_degree	19	44	15	0	0	0.0222222222222
+own	matched	a_degree	20	44	18	13	10	0.311111111111

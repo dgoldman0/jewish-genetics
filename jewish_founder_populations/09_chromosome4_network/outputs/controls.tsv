@@ -1,0 +1,17 @@
+array	test	kind	trials	passed	rate
+Behar	full	carrier	192	192	1
+Behar	full	unrelated	192	0	0
+Behar	half	carrier	192	192	1
+Behar	half	unrelated	192	0	0
+Behar	window	carrier	192	192	1
+Behar	window	unrelated	192	0	0
+Behar	phased_window	carrier	192	7	0.0364583333333
+Behar	phased_window	unrelated	192	0	0
+Bray	full	carrier	192	192	1
+Bray	full	unrelated	192	0	0
+Bray	half	carrier	192	192	1
+Bray	half	unrelated	192	0	0
+Bray	window	carrier	192	192	1
+Bray	window	unrelated	192	1	0.00520833333333
+Bray	phased_window	carrier	192	1	0.00520833333333
+Bray	phased_window	unrelated	192	0	0

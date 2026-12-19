@@ -1,0 +1,10 @@
+index	panel	i_chr4_cm	a_chr4_cm	joint_chr4_cm	i_outside	a_outside	common_outside	overlap_outside_cm
+59	Ashkenazi	0	0	0	1	1	True	0
+62	Romanian_Jew	8.011698723	5.662095547	0	0	0	False	0
+85	Ashkenazi	0	0	0	5	1	True	0
+90	Ashkenazi	0	0	0	1	1	True	0
+195	Italy	0	0	0	1	1	True	0
+205	Italy	0	0	0	1	2	True	0
+224	France_Jew	0	0	0	2	3	True	0
+225	France_Jew	0	0	0	0	2	False	0
+227	France_Jew	0	0	0	1	1	True	0
