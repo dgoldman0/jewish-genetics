@@ -1,8 +1,18 @@
 # Modern placement against historical Jewish communities
 
-[Start from a dated burial](05_discovery/README.md) · [Search backward from modern pairs](04_backward/README.md) · [Test the value of a second relative](03_blind/README.md) · [Follow shared intervals in both directions](02_snowball/README.md) · [Read the medieval pilot](01_medieval/README.md) · [Open the pilot explorer](01_medieval/figures/explorer.html)
+[Replay three rounds of discovery](06_replay/README.md) · [Start from a dated burial](05_discovery/README.md) · [Search backward from modern pairs](04_backward/README.md) · [Test the value of a second relative](03_blind/README.md) · [Follow shared intervals in both directions](02_snowball/README.md) · [Read the medieval pilot](01_medieval/README.md) · [Open the pilot explorer](01_medieval/figures/explorer.html)
 
 The model can start from any eligible dated burial or from two modern people who share a stretch of DNA. Each historical starting person sets the latest mean date for a new genome-wide search. Repeated matches can point to a particular sampled community. The genetic comparisons leave individual lines of descent unresolved.
+
+## What a checked match adds
+
+In the [sixth study](06_replay/README.md), we replayed discovery from 25 medieval starting people with six pair checks each. Following checked matches let us reach an average of 3.36 people per start, up from 2.60 when we kept searching from the same person. Weighting the stretch shared with a partner gave no further gain. With a single budget of 36 checks from six Tàrrega burials, expansion recovered 12 distinct supported pairs compared with five for the fixed search. The seven extra pairs were all within Erfurt. When almost everyone could start a search, ranking the direct scores together found the most distinct pairs.
+
+Of 47 arrivals through an intermediary, 22 had a supported direct match between the original and final people. Just [one path](06_replay/figures/trio.svg) had an interval in common across all three pairs. ROQ4 at Tàrrega and I13862 and I14738 at Erfurt share an overlap of 16.4 centimorgans on chromosome 10. Whether they shared one chromosome copy remains open. This distinction matters for tracing a modern match. A new partner can reveal more of the surrounding community even when the original connection ends with that partner.
+
+The [predictions for 17 older people](06_replay/FORECAST.md) were recorded before the cross-era comparison became available. These predictions test the extra weight given to a shared interval. The medieval replay measures how well a search finds supported pairs within one historical setting.
+
+## Searching from dated burials
 
 The [fifth study](05_discovery/README.md) started from the 28 historical people on the paths involving Erfurt or Tàrrega. Screening 87,182 pairs with enough observed DNA yielded 104 candidate pairs. Three crossed between sites. All 104 pairs had overlapping date ranges. The search expanded the evidence around the starting people, especially in Avar-period Austria and Hungary. None of the original 17 pairs qualified as genome-wide kinship candidates.
 

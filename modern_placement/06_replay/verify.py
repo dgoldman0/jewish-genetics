@@ -13,7 +13,9 @@ import exchange
 import paths
 import replay
 import results
+import score_forecast as future
 import shared
+import trios
 import update
 from study import (DEPTH, OUT, digest, groups, key, overlap, rank_score, read,
                    registry, require, save, sources)
@@ -120,11 +122,43 @@ def boundaries():
     require(not links and audited[-1]["blocked"] == 1, "broken path")
 
 
+def future_test():
+    # Synthetic identifiers only. No primary comparison table enters the replay.
+    old = ["early", "excluded"]
+    panel = [f"m{i}" for i in range(26)]
+    quality = [dict(genetic_id=k, gp99_frac=f, pass_cov_gate=str(f >= .65))
+               for k, f in zip(old, [.7, .6], strict=True)]
+    pairs = [dict(iid1=q["genetic_id"], iid2=m, gp99_1=q["gp99_frac"], is_dup_i14852="False",
+                  n_tr6=0, n_tr8=0, n_ver6=0, n_ver8=0) for q in quality for m in panel]
+    pairs[0].update(n_tr6=1, n_tr8=1, n_ver6=1, n_ver8=1)
+    pairs[3].update(n_tr6=1, n_ver6=1)
+    hits = [dict(iid1=old[0], iid2=panel[i], ch=2, StartM=.04, EndM=end, length_cm=n,
+                 raw_verified="True", raw_n_in_tv=6, raw_rat_tv=ratio)
+            for i, n, end, ratio in ((0, 8, .12, .9), (3, 6, .10, "nan"))]
+    for pair_table, segments in ((pairs[:-1], hits), (pairs+pairs[:1], hits), (pairs, [])):
+        try:
+            future.prepare(old, panel, quality, pair_table, segments)
+        except ValueError:
+            continue
+        raise ValueError("incomplete comparison accepted")
+    keep, data = future.prepare(old, panel, quality, pairs, hits)
+    require(keep == {old[0]}, "quality filter")
+    order = panel.copy()
+    order[0], order[3] = order[3], order[0]
+    ranks = {m: [dict(older=old[0], medieval=p, rank=i, chrom=2, start_cm=0, end_cm=8)
+                 for i, p in enumerate(names, 1)] for m, names in zip(future.MODELS, [panel, order], strict=True)}
+    _, _, rates = future.evaluate(ranks, keep, data, {panel[0]})
+    require([r["hits"] for r in rates] == [1, 1, 0, 1, 1, 2, 1, 2] and
+            rates[0]["both_rate"] == .33333333 and rates[6]["tv_measured_rate"] == 0,
+            "prospective thresholds, rank changes and transversions")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--cache", type=Path, help="recompute measurements from public project cache")
     cache = parser.parse_args().cache
     boundaries()
+    future_test()
     histories()
     with TemporaryDirectory() as folder:
         work = Path(folder)
@@ -150,6 +184,7 @@ def main():
         results.run(out)
         shared.run(out)
         paths.run(out)
+        trios.run(out)
         expected = {p.name for p in OUT.glob("*.tsv")} - {"inputs.tsv"}
         require(expected == {p.name for p in out.glob("*.tsv")}, "output inventory")
         for name in sorted(expected):
