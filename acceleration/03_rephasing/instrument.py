@@ -113,5 +113,60 @@ body = body[:body.rindex("}")]+r"""
 """
 dest = build/"phasing_hmm.cpp"
 updated = old[:a]+prelude+"\n"+body+old[b:]
-if dest.read_text() != updated:
-    dest.write_text(updated)
+
+# The twin audit computes the experimental rows first. The unchanged loops
+# then overwrite scratch space, drive all draws, and check the paired rows.
+code = updated
+code = code.replace("void phasing_hmm::forward()", (here/"twin.inc").read_text()+"\nvoid phasing_hmm::forward()")
+code = code.replace('gpu = mode == "radeon";', """if (mode == "twin") { mode = "control"; audit = false; }
+        gpu = mode == "radeon";""")
+code = code.replace("trial.report();", "if (!twin.enabled) trial.report();")
+code = code.replace("//PHASE COMMON HETS", """if (twin.checking) twin.row(curr_idx_locus,false,probSumH.data(),probSumT);
+        //PHASE COMMON HETS""")
+code = code.replace("if (trial.audit) {\n                    std::copy_n(HProbs", """
+                if (twin.checking) {
+                    const float *p = twin.transitions.data()+s*65;
+                    twin.compare(p,HProbs.data(),64);
+                    twin.compare(p+64,&sumHProbs,1);
+                }
+                if (trial.audit) {
+                    std::copy_n(HProbs""")
+code = code.replace("trial.flat_time += elapsed(start);", """
+            if (twin.checking) twin.compare(twin.values.data()+8*idx,imputeProbOf1s.data()+8*idx,8);
+            trial.flat_time += elapsed(start);""")
+code = code.replace("//STORE PROBS FOR PHASING RARE HETS", """
+        if (recheck::twin.checking) recheck::twin.row(curr_idx_locus,true,probSumH.data(),probSumT);
+        //STORE PROBS FOR PHASING RARE HETS""")
+code = code.replace("\tbackward();", r"""
+    auto &pairscan = recheck::twin;
+    pairscan.enabled = getenv("REPHASE") && std::string(getenv("REPHASE")) == "twin";
+    pairscan.checking = pairscan.enabled && getenv("REPHASE_CHECK") && std::string(getenv("REPHASE_CHECK")) == "1";
+    if (pairscan.enabled) {
+        if (!__builtin_cpu_supports("avx512f") || !__builtin_cpu_supports("avx512dq") ||
+            !__builtin_cpu_supports("avx512vl")) throw std::runtime_error("paired vector support unavailable");
+        pairscan.run(C,VAR_TYP,VAR_ALT,VAR_ABS,VAR_REL,segments,EMIT0,EMIT1,imputeProb.data(),phasingProb.data());
+        if (pairscan.nf != n_miss) throw std::runtime_error("missing count");
+    }
+    if (!pairscan.enabled || pairscan.checking) backward();
+    else {
+        std::copy_n(pairscan.right[0].h,8,phasingProbSum.data());
+        phasingProbSumSum[0] = pairscan.right[0].total;
+        std::copy(pairscan.values.begin(),pairscan.values.end(),imputeProbOf1s.begin());
+    }""")
+code = code.replace("\tforward();", r"""
+    if (!pairscan.enabled || pairscan.checking) forward();
+    else {
+        for (int s=0; s<pairscan.nb; ++s) {
+            curr_segment_index = s;
+            const float *p = pairscan.transitions.data()+s*65;
+            std::copy_n(p,64,HProbs.data());
+            sumHProbs = p[64];
+            if (!std::isfinite(sumHProbs) || sumHProbs < std::numeric_limits<float>::min() || SAMPLE_DIP())
+                throw std::runtime_error("invalid paired draw");
+        }
+    }
+    if (pairscan.enabled) pairscan.report();""")
+if "twin.compare(p,HProbs" not in code or "pairscan.report()" not in code:
+    raise ValueError("expected audit hooks")
+if dest.read_text() != code:
+    dest.write_text(code)

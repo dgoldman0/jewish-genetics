@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="610" viewBox="0 0 1080 610"
+ role="img" aria-labelledby="title desc">
+<title id="title">Rephasing time for two regions on chromosome 22</title>
+<desc id="desc">The single CPU pass over the reference per boundary had the shortest mean rephasing time with either imputation method. Each row shows two trial orders.</desc>
+<rect width="1080" height="610" fill="#fafbf9"/>
+<g font-family="DejaVu Sans,sans-serif">
+<text x="32" y="43" font-size="28" font-weight="700" fill="#162c42" text-anchor="start">Rephasing time for two regions on chromosome 22</text>
+<text x="32" y="76" font-size="17" font-weight="400" fill="#465b70" text-anchor="start">Seconds spent rephasing a single public sample in two successive jobs. Shorter times are to the left.</text>
+<text x="32" y="118" font-size="18" font-weight="700" fill="#162c42" text-anchor="start">CPU imputation</text>
+<text x="1043" y="118" font-size="16" font-weight="700" fill="#465b70" text-anchor="end">Mean</text>
+<line x1="32" y1="129" x2="1043" y2="129" stroke="#b8c8d3" stroke-width="1"/>
+<line x1="315" y1="130" x2="315" y2="275" stroke="#d6dfe4" stroke-width="1"/>
+<text x="315" y="295" font-size="14" font-weight="400" fill="#465b70" text-anchor="middle">1.6</text>
+<line x1="415" y1="130" x2="415" y2="275" stroke="#d6dfe4" stroke-width="1"/>
+<text x="415" y="295" font-size="14" font-weight="400" fill="#465b70" text-anchor="middle">1.7</text>
+<line x1="515" y1="130" x2="515" y2="275" stroke="#d6dfe4" stroke-width="1"/>
+<text x="515" y="295" font-size="14" font-weight="400" fill="#465b70" text-anchor="middle">1.8</text>
+<line x1="615" y1="130" x2="615" y2="275" stroke="#d6dfe4" stroke-width="1"/>
+<text x="615" y="295" font-size="14" font-weight="400" fill="#465b70" text-anchor="middle">1.9</text>
+<line x1="715" y1="130" x2="715" y2="275" stroke="#d6dfe4" stroke-width="1"/>
+<text x="715" y="295" font-size="14" font-weight="400" fill="#465b70" text-anchor="middle">2.0</text>
+<line x1="815" y1="130" x2="815" y2="275" stroke="#d6dfe4" stroke-width="1"/>
+<text x="815" y="295" font-size="14" font-weight="400" fill="#465b70" text-anchor="middle">2.1</text>
+<line x1="915" y1="130" x2="915" y2="275" stroke="#d6dfe4" stroke-width="1"/>
+<text x="915" y="295" font-size="14" font-weight="400" fill="#465b70" text-anchor="middle">2.2</text>
+<text x="32" y="158" font-size="16" font-weight="400" fill="#465b70" text-anchor="start">Original rephasing</text>
+<line x1="568.88" y1="152" x2="617.67" y2="152" stroke="#465b70" stroke-width="2"/>
+<circle cx="568.88" cy="152" r="5.4" stroke="#465b70" stroke-width="2.6" fill="#465b70"/>
+<circle cx="617.67" cy="152" r="5.4" stroke="#465b70" stroke-width="2.6" fill="#fafbf9"/>
+<text x="1043" y="158" font-size="17" font-weight="700" fill="#465b70" text-anchor="end">1.878 s</text>
+<text x="32" y="194" font-size="16" font-weight="700" fill="#007366" text-anchor="start">One CPU pass per boundary</text>
+<line x1="412.32" y1="188" x2="507.93" y2="188" stroke="#007366" stroke-width="2"/>
+<circle cx="412.32" cy="188" r="5.4" stroke="#007366" stroke-width="2.6" fill="#007366"/>
+<circle cx="507.93" cy="188" r="5.4" stroke="#007366" stroke-width="2.6" fill="#fafbf9"/>
+<text x="1043" y="194" font-size="17" font-weight="700" fill="#007366" text-anchor="end">1.745 s</text>
+<text x="32" y="230" font-size="16" font-weight="400" fill="#a24724" text-anchor="start">Radeon at boundaries</text>
+<line x1="871.79" y1="224" x2="803.27" y2="224" stroke="#a24724" stroke-width="2"/>
+<circle cx="871.79" cy="224" r="5.4" stroke="#a24724" stroke-width="2.6" fill="#a24724"/>
+<circle cx="803.27" cy="224" r="5.4" stroke="#a24724" stroke-width="2.6" fill="#fafbf9"/>
+<text x="1043" y="230" font-size="17" font-weight="700" fill="#a24724" text-anchor="end">2.123 s</text>
+<text x="32" y="266" font-size="16" font-weight="400" fill="#162c42" text-anchor="start">Paired CPU scans</text>
+<line x1="445.18" y1="260" x2="543.14" y2="260" stroke="#162c42" stroke-width="2"/>
+<circle cx="445.18" cy="260" r="5.4" stroke="#162c42" stroke-width="2.6" fill="#162c42"/>
+<circle cx="543.14" cy="260" r="5.4" stroke="#162c42" stroke-width="2.6" fill="#fafbf9"/>
+<text x="1043" y="266" font-size="17" font-weight="700" fill="#162c42" text-anchor="end">1.779 s</text>
+<text x="32" y="340" font-size="18" font-weight="700" fill="#162c42" text-anchor="start">CPU and Radeon imputation</text>
+<text x="1043" y="340" font-size="16" font-weight="700" fill="#465b70" text-anchor="end">Mean</text>
+<line x1="32" y1="351" x2="1043" y2="351" stroke="#b8c8d3" stroke-width="1"/>
+<line x1="315" y1="352" x2="315" y2="497" stroke="#d6dfe4" stroke-width="1"/>
+<text x="315" y="517" font-size="14" font-weight="400" fill="#465b70" text-anchor="middle">1.6</text>
+<line x1="415" y1="352" x2="415" y2="497" stroke="#d6dfe4" stroke-width="1"/>
+<text x="415" y="517" font-size="14" font-weight="400" fill="#465b70" text-anchor="middle">1.7</text>
+<line x1="515" y1="352" x2="515" y2="497" stroke="#d6dfe4" stroke-width="1"/>
+<text x="515" y="517" font-size="14" font-weight="400" fill="#465b70" text-anchor="middle">1.8</text>
+<line x1="615" y1="352" x2="615" y2="497" stroke="#d6dfe4" stroke-width="1"/>
+<text x="615" y="517" font-size="14" font-weight="400" fill="#465b70" text-anchor="middle">1.9</text>
+<line x1="715" y1="352" x2="715" y2="497" stroke="#d6dfe4" stroke-width="1"/>
+<text x="715" y="517" font-size="14" font-weight="400" fill="#465b70" text-anchor="middle">2.0</text>
+<line x1="815" y1="352" x2="815" y2="497" stroke="#d6dfe4" stroke-width="1"/>
+<text x="815" y="517" font-size="14" font-weight="400" fill="#465b70" text-anchor="middle">2.1</text>
+<line x1="915" y1="352" x2="915" y2="497" stroke="#d6dfe4" stroke-width="1"/>
+<text x="915" y="517" font-size="14" font-weight="400" fill="#465b70" text-anchor="middle">2.2</text>
+<text x="32" y="380" font-size="16" font-weight="400" fill="#465b70" text-anchor="start">Original rephasing</text>
+<line x1="586.37" y1="374" x2="639.53" y2="374" stroke="#465b70" stroke-width="2"/>
+<circle cx="586.37" cy="374" r="5.4" stroke="#465b70" stroke-width="2.6" fill="#465b70"/>
+<circle cx="639.53" cy="374" r="5.4" stroke="#465b70" stroke-width="2.6" fill="#fafbf9"/>
+<text x="1043" y="380" font-size="17" font-weight="700" fill="#465b70" text-anchor="end">1.898 s</text>
+<text x="32" y="416" font-size="16" font-weight="700" fill="#007366" text-anchor="start">One CPU pass per boundary</text>
+<line x1="499.29" y1="403" x2="505.44" y2="417" stroke="#007366" stroke-width="2"/>
+<circle cx="499.29" cy="403" r="5.4" stroke="#007366" stroke-width="2.6" fill="#007366"/>
+<circle cx="505.44" cy="417" r="5.4" stroke="#007366" stroke-width="2.6" fill="#fafbf9"/>
+<text x="1043" y="416" font-size="17" font-weight="700" fill="#007366" text-anchor="end">1.787 s</text>
+<text x="32" y="452" font-size="16" font-weight="400" fill="#a24724" text-anchor="start">Radeon at boundaries</text>
+<line x1="544.91" y1="446" x2="596.03" y2="446" stroke="#a24724" stroke-width="2"/>
+<circle cx="544.91" cy="446" r="5.4" stroke="#a24724" stroke-width="2.6" fill="#a24724"/>
+<circle cx="596.03" cy="446" r="5.4" stroke="#a24724" stroke-width="2.6" fill="#fafbf9"/>
+<text x="1043" y="452" font-size="17" font-weight="700" fill="#a24724" text-anchor="end">1.855 s</text>
+<text x="32" y="488" font-size="16" font-weight="400" fill="#162c42" text-anchor="start">Paired CPU scans</text>
+<line x1="564.87" y1="475" x2="567.57" y2="489" stroke="#162c42" stroke-width="2"/>
+<circle cx="564.87" cy="475" r="5.4" stroke="#162c42" stroke-width="2.6" fill="#162c42"/>
+<circle cx="567.57" cy="489" r="5.4" stroke="#162c42" stroke-width="2.6" fill="#fafbf9"/>
+<text x="1043" y="488" font-size="17" font-weight="700" fill="#162c42" text-anchor="end">1.851 s</text>
+<circle cx="39" cy="553" r="5.4" stroke="#465b70" stroke-width="2.6" fill="#465b70"/>
+<circle cx="193" cy="553" r="5.4" stroke="#465b70" stroke-width="2.6" fill="#fafbf9"/>
+<text x="55" y="559" font-size="16" font-weight="400" fill="#465b70" text-anchor="start">First order</text>
+<text x="209" y="559" font-size="16" font-weight="400" fill="#465b70" text-anchor="start">Reverse order</text>
+<text x="32" y="591" font-size="15" font-weight="400" fill="#465b70" text-anchor="start">Both orders ran on a shared workstation. The lines join observations from the same pair of regions.</text>
+</g>
+</svg>

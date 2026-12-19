@@ -4,6 +4,8 @@
 
 The CPU improvement alone brought the batch down to 15.35 seconds. Adding the mixed calculation on three regions saved another 2.24 seconds, or 14.6%. This falls short of the [20% threshold against both CPU controls](SCHEDULING.md). The split schedule is a candidate for a wider trial. The primary study keeps its existing executable, batch choices and checkpoints.
 
+A [follow-up on rephasing and scheduling](../03_rephasing/README.md) found that reading the reference copies once per segment boundary on the CPU shortened rephasing by 5.8% alongside mixed imputation in two serial regions. A replay of the timings below showed that assigning more work when GPU slots open can help only if jobs are still waiting. The effect on a live batch remains unmeasured.
+
 ## Reconstructing a fixed batch
 
 Each job reconstructed one region of chromosome 22 for the same four inputs. We kept the original order and the original sampling settings, launched all twelve regions together and used one CPU thread per region. Each input contained a different share of the same public Hvar alignment. This choice let us compare the new program directly with the [archived workload](../01_pilot/BATCH.md).

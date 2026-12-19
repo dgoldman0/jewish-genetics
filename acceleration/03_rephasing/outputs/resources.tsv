@@ -1,0 +1,2 @@
+command	wall_s	user_s	system_s	peak_kib	exit_status
+bench.py	152.78	145.84	5.72	526168	0

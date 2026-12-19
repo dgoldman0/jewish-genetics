@@ -1,0 +1,17 @@
+trial	workers	policy	assumption	gpu_jobs	peak_gpu	reused	proxy	last_region	finish_s
+1	12	cpu	archived	0	0	0	0	6	15.4500348
+1	12	fixed	archived	3	3	0	0	8	12.6728162
+1	12	dynamic	archived	3	3	0	0	8	12.6728162
+1	6	cpu	archived	0	0	0	0	7	25.3358905
+1	6	fixed	archived	3	3	0	0	1	23.634647
+1	6	dynamic	scaled	6	3	3	3	1	23.634647
+1	6	dynamic	equal	6	3	3	3	1	23.634647
+1	6	dynamic	crowded	6	3	3	3	7	25.8878887
+2	12	cpu	archived	0	0	0	0	10	15.231743
+2	12	fixed	archived	3	3	0	0	4	13.5274682
+2	12	dynamic	archived	3	3	0	0	4	13.5274682
+2	6	cpu	archived	0	0	0	0	7	25.4206785
+2	6	fixed	archived	3	3	0	0	7	24.3651089
+2	6	dynamic	scaled	6	3	3	3	1	23.9027529
+2	6	dynamic	equal	6	3	3	3	7	24.3651089
+2	6	dynamic	crowded	6	3	3	3	7	27.1176636
