@@ -1,0 +1,9 @@
+origin	source	accession	bytes	sha256
+repo	modern_placement/06_replay/outputs/inputs.tsv	Replay at 37ec2e9	3206	a379f555369128483a93cf704d18e245a56cb38e603d4f4d1412b163a2fab9a8
+repo	medieval_jewish_kinship/outputs/historical_roster.tsv	PRJEB107193, PRJEB53475, PRJEB106907, PRJEB55223, AADR v66.p1 GRCh37 doi:10.7910/DVN/FFIDCW	2091091	a43a18d966d1272654757ff57cd8f42e49cf32a46721498ceeac4e2dbf77e5b8
+cache	medieval_jewish_kinship/work/medieval_jewish_and_hist_2m.npz	PRJEB107193, PRJEB53475, PRJEB106907, PRJEB55223, AADR v66.p1 GRCh37 doi:10.7910/DVN/FFIDCW	1721341052	a3393fc8ef4401357229a8bc6534551c49044d03a14821f63b10a257acaa0a8b
+repo	modern_placement/04_backward/outputs/quality.tsv	Historical search 04, 8f9b19d	1645894	780a1d92f643219703fada00b69b741311f639b3ebf8b549d11c8ec15ed0322f
+repo	medieval_jewish_kinship/stage2_jewish_and_historical_screen.py	Medieval Jewish kinship at 8f9b19d	49320	ba8e7cc1dc22733b0b0bb14aca5353bd65d7eb30faa79df701fc52b9b1e584c3
+repo	medieval_tsarfat/03_demographic_separation/outputs/map_inputs.tsv	AADR v66.p1 GRCh37 doi:10.7910/DVN/FFIDCW	559	b337cf7ed7175300dd89af9d5e295e9e2ec87ce3a3bd4ae173508aaceb6bbb9e
+repo	modern_placement/05_discovery/measure.py	Dated discovery at a108050	10325	0cf8bf7c52bad2680e8b3a53147178a2e5e9a9e30302997ca17585e0225b4d23
+repo	modern_placement/05_discovery/records.py	Dated discovery at a108050	6390	7a3144462f49f2dcff46a7118491ee0c4ba203a11acb27eb504c8701add862c4

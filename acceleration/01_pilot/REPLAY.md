@@ -1,0 +1,9 @@
+# Follow-up on end-to-end speed and reproducibility
+
+The chromosome 22 trial met the numerical and speed criteria for a larger test. For 1,024 by 500 people, median GPU time was 23.1 ms and the fastest CPU time was 72.9 ms. Normalized mismatch differed by up to 0.0000041. The sum of weighted site counts depends on the order of floating-point arithmetic.
+
+Use [the complete frozen medieval replay](../../modern_placement/06_replay/REPRODUCE.md) at 37ec2e9 and its original marker split. Test the original CPU calculation, the GPU calculation across all autosomes and a mixed calculation with the original CPU accumulation of the expected count and GPU overlap and observed mismatch. Keep the original order of chromosome totals and the four-worker budget. Load and process the public inputs afresh in each run. Time calibration separately from direct scoring and from the complete replay. Retain one timing per version as an exploratory measurement on a shared system.
+
+The sole substitution is the routine that supplies chromosome-level counts for reference calibration. Compare direct measurements, selected windows and ranks with the previously frozen files. Require the exact original digest before opening any check, and the existing replay digest before opening the audit. Stop a divergent run at the first failed lock and report the differences. Require all 33 regenerated tables to match byte for byte to recommend a version for further use. Match the existing scientific code without replacing or modifying any original file. The primary study runs independently.
+
+Separate this test from the GLIMPSE2 scheduling result. The chromosome 22 timing logs also permit an estimate of what fraction of summed worker time went to imputation, reference selection, panel input, alignment input and output. Report the rounded tool timings against measured process wall times. These concurrent durations are distinct from end-to-end elapsed time.
