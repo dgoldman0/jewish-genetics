@@ -1,0 +1,17 @@
+indices	size	side	typed	bad	tv	tv_bad	passes
+304,356,384	3	all	385	5	81	0	False
+304,356,384	3	left	143	5	21	0	False
+304,356,384	3	right	242	0	60	0	True
+36,304,356,384,442	5	all	378	9	80	1	False
+36,304,356,384,442	5	left	139	9	20	1	False
+36,304,356,384,442	5	right	239	0	60	0	True
+36,304	2	all	379	1	80	0	True
+36,356	2	all	379	0	80	0	True
+36,384	2	all	379	4	80	0	False
+36,442	2	all	378	1	80	0	True
+304,356	2	all	385	0	81	0	True
+304,384	2	all	385	5	81	0	False
+304,442	2	all	384	2	81	1	True
+356,384	2	all	385	0	81	0	True
+356,442	2	all	384	1	81	1	True
+384,442	2	all	384	3	81	0	True

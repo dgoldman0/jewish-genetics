@@ -1,0 +1,13 @@
+grid	side	selection	typed	bad	tv	tv_bad	passes
+earlier	left	NA	29	4	3	0	False
+earlier	right	NA	86	0	16	0	True
+earlier	all	NA	115	4	19	0	False
+withheld	left	NA	139	9	20	1	False
+withheld	right	NA	239	0	60	0	True
+withheld	all	NA	378	9	80	1	False
+combined	left	NA	168	13	23	1	False
+combined	right	NA	325	0	76	0	True
+combined	all	NA	493	13	99	1	False
+all_nine	left	24	25	0	3	0	False
+all_nine	right	62	65	0	8	0	False
+all_nine	all	86	90	0	11	0	True

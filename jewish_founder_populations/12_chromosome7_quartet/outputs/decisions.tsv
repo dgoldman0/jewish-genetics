@@ -1,0 +1,6 @@
+test	numerator	denominator	result
+continuous_controls	17	1616	insufficient_recovery
+four_copies	0	4	unresolved
+western_label_allocations	1507	5005	unresolved
+bray_trio_full_conflicts	5	385	fails
+bray_five_right_conflicts	0	325	exploratory_compatible
