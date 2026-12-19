@@ -1,0 +1,13 @@
+cohort	model	spent	admitted	repeated	connected	outside	between_sites	earlier	low	high	wins	losses
+all	fixed	150	58.39	51.39	51.39	1	4.07	30.28	51	53	0	0
+all	expand	150	58.08	51.08	51.08	1	4	29.92	50	52	11	37
+all	interval	150	58.42	51.42	51.42	1	5	30.15	51	53	21	16
+all	combined	150	59.27	52.27	52.27	1	5	30.99	51	53	70	3
+all	unchecked	150	61.22	54.22	54.22	1	5	33.22	52	55	96	0
+all	pooled_fixed	150	63	57	57	1	7	37	57	57	100	0
+Tarrega	fixed	36	6	5	5	3	4	4	5	5	0	0
+Tarrega	expand	36	13	12	12	8	4	7	12	12	100	0
+Tarrega	interval	36	7	6	6	4	5	5	6	6	100	0
+Tarrega	combined	36	12	12	12	7	5	8	12	12	100	0
+Tarrega	unchecked	36	21.03	18.96	15.88	9	5	11.98	17	20	100	0
+Tarrega	pooled_fixed	36	7	6	6	4	5	5	6	6	100	0
