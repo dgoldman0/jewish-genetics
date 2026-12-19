@@ -1,0 +1,5 @@
+# How close is the sixth pairing to the search threshold?
+
+With the Italian Jewish, eastern Ashkenazi and combined western Ashkenazi frequency panels, the original western participant 87 and Italian participant 196 lose their qualifying chromosome 7 match. All six pairs qualify when the French group is separate.
+
+For this sensitivity check reconstruct the two-state probabilities on the full chromosome under each of the four frequency definitions. Record the continuous run of markers with posterior probability at least 0.8 that overlaps the frozen interval the most for each pair, including the length before the eight-centimorgan filter, the check markers and conflicting homozygotes. Verify every qualifying result against the original search engine. Keep the eight-centimorgan filter and all primary decisions. A shortfall explains the dependence of the graph on frequency estimation. The six pairwise probabilities use the same observations and cannot be multiplied into independent support.
