@@ -1,0 +1,6 @@
+control	id1	id2	votes	longest	tv_longest	alt_longest	max_common
+Hesi_sisters	I11094.AG	I11095.AG	20	120.5	26.0	103.5	15.0
+Erfurt_first	I13869.AG	I14904.AG	20	217.5	57.5	217.5	57.5
+Erfurt_second	I14850.AG	I14853.AG	20	204.0	33.5	204.5	33.5
+Tarrega_Erfurt	I14852.AG.TW	ROQ7	20	111.0	0.0	111.0	0.0
+Hvar	I33809.TW	I33893.TW	20	118.0	72.0	116.0	71.5

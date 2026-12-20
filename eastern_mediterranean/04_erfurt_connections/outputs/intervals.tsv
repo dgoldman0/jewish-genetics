@@ -1,0 +1,171 @@
+west	east	western_site	eastern_site	region	west_date	east_date	west_assay	east_assay	west_review	east_review	chrom	start	end	cm	tv_cm	alternative_cm	all_cm
+I14737.AG	I20571.AG	Erfurt	Çapalıbağ	Anatolia	1296-1394 calCE (635±15 BP, PSUAMS-7669)	1444-1618 calCE (400±20 BP, PSUAMS-8836)	1240k	1240k	warning	none	10	111.5	150.0	38.5	0.0	38.5	0.0
+I13866.AG	I8370.AG	Erfurt	İznik-Basilica	Anatolia	1250-1400 CE	500-700 CE	1240k	1240k	none	none	1	179.5	213.5	34.0	0.0	34.0	0.0
+I13866.AG	I20572.AG	Erfurt	Çapalıbağ	Anatolia	1250-1400 CE	1325-1425 calCE (550±20 BP, PSUAMS-8791)	1240k	1240k	none	none	3	85.5	117.0	31.5	0.0	31.5	0.0
+I13870.AG	I14820.AG	Erfurt	Zeytinliada	Anatolia	1250-1400 CE	1479-1635 calCE (340±20 BP, PSUAMS-6789)	1240k	1240k	none	none	19	53.5	83.5	30.0	0.0	30.0	0.0
+I14737.AG	R3482.SG	Erfurt	Doclea Bjelovine	Balkans	1296-1394 calCE (635±15 BP, PSUAMS-7669)	1025-1152 calCE (975±15 BP, UCIAMS-235937)	1240k	Shotgun	warning	mt_unknown,damage_unknown	20	45.5	75.0	29.5	0.0	29.5	0.0
+ROQ13	R2042.SG	Tarrega	Sisak-Pogorelec-West	Balkans	1348 CE (July pogrom mass grave)	252-402 calCE (1730±15 BP, UCIAMS-237590)	TW_WGS	Shotgun	none	mt_unknown,damage_unknown	7	123.0	163.5	40.5	0.0	29.0	0.0
+I13862.AG	I14839.AG	Erfurt	İznik-Yenişehirkapı	Anatolia	1250-1400 CE	426-541 calCE (1590±20 BP, PSUAMS-6792)	1240k	1240k	warning	none	9	115.5	144.0	28.5	0.0	28.5	0.0
+I13861.AG	R10477.SG	Erfurt	Emona	Balkans	1250-1400 CE	238-333 calCE (1775±15 BP, UCIAMS-237827)	1240k	Shotgun	none	mt_unknown,damage_unknown	16	45.5	82.0	36.5	0.0	28.0	0.0
+I14739.AG	I14687.AG	Erfurt	Bardhoc	Balkans	1250-1400 CE	1400-1700 CE	1240k	1240k	warning	none	4	177.5	205.0	27.5	0.0	27.5	0.0
+I14851.AG	I13833.AG.TW	Erfurt	Barç	Balkans	1301-1397 calCE (620±15 BP, PSUAMS-7675)	1450-1800 CE	1240k	1240k,Twist1.4M	warning	warning	6	14.5	41.0	26.5	0.0	26.5	0.0
+ROQ13	I33811.TW	Tarrega	Hvar-Radošević	Balkans	1348 CE (July pogrom mass grave)	300-500 CE	TW_WGS	Twist1.4M	none	none	2	165.5	190.5	25.0	0.0	24.5	0.0
+I13862.AG	R6701.SG	Erfurt	Sviloš-Kruševlje	Balkans	1250-1400 CE	236-331 calCE (1780±15 BP, UCIAMS-237801)	1240k	Shotgun	warning	mt_unknown,damage_unknown	17	26.0	49.5	23.5	0.0	23.5	0.0
+I14851.AG	I26762.AG	Erfurt	Sisak-Pogorelec	Balkans	1301-1397 calCE (620±15 BP, PSUAMS-7675)	300-450 CE	1240k	1240k	warning	none	4	140.5	164.0	23.5	0.0	23.5	0.0
+I14897.AG.TW	I34297.TW	Erfurt	Hvar-Radošević	Balkans	1295-1394 calCE (640±15 BP, PSUAMS-7677)	300-500 CE	1240k,Twist1.4M	Twist1.4M	none	warning	7	62.5	86.0	23.5	0.0	23.5	0.0
+I13864.AG	I28392.AG	Erfurt	Nuštar	Balkans	1250-1400 CE	700-900 CE	1240k	1240k	none	none	12	6.0	29.0	23.0	0.0	23.0	0.0
+ROQ7	I7833.AG	Tarrega	Vranas Marathon	Balkans	1348 CE (July pogrom mass grave)	252-412 calCE (1715±25 BP, PSUAMS-3469)	TW_WGS	1240k	X_unknown	mt_unknown,damage_unknown	5	30.5	52.5	22.0	0.0	22.0	0.0
+ROQ4	I10546.AG	Tarrega	Ilıpınar	Anatolia	1348 CE (July pogrom mass grave)	600-800 CE	TW_WGS	1240k	X_unknown	none	1	34.0	55.5	21.5	0.0	21.5	0.0
+ROQ7	I26895.AG	Tarrega	Gardun	Balkans	1348 CE (July pogrom mass grave)	350-600 CE	TW_WGS	1240k	X_unknown	warning	7	45.0	65.5	20.5	0.0	20.5	0.0
+I14736.AG	I26897.AG	Erfurt	Gardun	Balkans	1250-1400 CE	597-652 calCE (1435±20 BP, PSUAMS-13178)	1240k	1240k	warning	warning	1	105.5	143.5	38.0	0.0	20.0	0.0
+I14853.AG	I15555.AG	Erfurt	Timacum-Minus-Slog	Balkans	1288-1389 calCE (655±15 BP, PSUAMS-7676)	400-450 CE	1240k	1240k	warning	none	10	108.0	127.5	19.5	0.0	19.5	0.0
+ROQ3	I35014.TW	Tarrega	Sveta-Ana	Balkans	1348 CE (July pogrom mass grave)	1000-1250 CE	TW_WGS	Twist1.4M	none	none	18	8.0	27.5	19.5	0.0	19.5	0.0
+I13869.AG	I10495.AG	Erfurt	Ploieşti-Triaj	Balkans	1276-1377 calCE (699±13 BP) [R_combine: (725±20 BP, PSUAMS-9126), (685±15 BP, PSUAMS-10329)]	991-1025 calCE (1045±15 BP, PSUAMS-7904)	1240k	1240k	none	none	18	92.0	111.0	19.0	0.0	19.0	0.0
+I14847.SG	R6688.SG	Erfurt	Beška-Brest	Balkans	1250-1400 CE	200-450 CE	Shotgun	Shotgun	mt_unknown,damage_unknown	mt_unknown,damage_unknown	9	0.0	19.0	19.0	0.0	19.0	0.0
+I13867.AG	R6750.SG	Erfurt	Viminacium-Pirivoj	Balkans	1250-1400 CE	80-215 calCE (1895±20 BP, UCIAMS-237804)	1240k	Shotgun	none	mt_unknown,damage_unknown	18	88.5	108.5	20.0	0.0	18.0	0.0
+I14904.AG	R10477.SG	Erfurt	Emona	Balkans	1296-1390 calCE (643±11 BP) [R_combine: (655±15 BP, PSUAMS-9127), (630±15 BP, PSUAMS-10333)]	238-333 calCE (1775±15 BP, UCIAMS-237827)	1240k	Shotgun	none	mt_unknown,damage_unknown	6	53.5	77.0	23.5	0.0	17.5	0.0
+ROQ7	I13839.AG	Tarrega	Shtikë	Balkans	1348 CE (July pogrom mass grave)	889-989 calCE (1120±20 BP, PSUAMS-5943)	TW_WGS	1240k	X_unknown	none	7	62.0	80.0	18.0	0.0	17.5	0.0
+I13868.AG	I20265.AG	Erfurt	Samantaş	Anatolia	1250-1400 CE	450-750 CE	1240k	1240k	none	warning	20	19.5	37.0	17.5	0.0	17.5	0.0
+I14740.SG	R9919.SG	Erfurt	Doclea Bjelovine	Balkans	1304-1398 calCE (610±15 BP, PSUAMS-9123)	900-1024 calCE (1065±15 BP, UCIAMS-237785)	Shotgun	Shotgun	mt_unknown,damage_unknown	mt_unknown,damage_unknown	17	80.5	98.0	17.5	0.0	17.5	0.0
+I14897.AG.TW	I26746.AG	Erfurt	Jagodnjak-Krčevine	Balkans	1295-1394 calCE (640±15 BP, PSUAMS-7677)	652-774 calCE (1330±20 BP, PSUAMS-14161)	1240k,Twist1.4M	1240k	none	warning	7	62.5	80.0	17.5	0.0	17.5	0.0
+I13869.AG	I27296.AG	Erfurt	Jakovo-Kormadin	Balkans	1276-1377 calCE (699±13 BP) [R_combine: (725±20 BP, PSUAMS-9126), (685±15 BP, PSUAMS-10329)]	435-587 calCE (1545±20 BP, PSUAMS-13193)	1240k	1240k	none	none	12	153.0	170.0	17.0	0.0	17.0	0.0
+I14853.AG	I33890.TW	Erfurt	Hvar-Radošević	Balkans	1288-1389 calCE (655±15 BP, PSUAMS-7676)	300-500 CE	1240k	Twist1.4M	warning	none	17	89.5	106.0	16.5	0.0	16.5	0.0
+ROQ3	I28392.AG	Tarrega	Nuštar	Balkans	1348 CE (July pogrom mass grave)	700-900 CE	TW_WGS	1240k	none	none	4	129.5	146.0	16.5	0.0	16.5	0.0
+I14903.AG	I2525.AG	Erfurt	Samovodene	Balkans	1250-1400 CE	889-989 calCE (1120±20 BP, PSUAMS-2222)	1240k	1240k	none	none	11	42.0	58.5	16.5	0.0	16.0	0.0
+I14850.AG	R3685.SG	Erfurt	Velić	Balkans	1297-1395 calCE (630±15 BP, PSUAMS-9124)	434-565 calCE (1560±15 BP, UCIAMS-237594)	1240k	Shotgun	warning	mt_unknown,damage_unknown	6	98.0	113.5	15.5	0.0	15.5	0.0
+I14897.AG.TW	I33886.TW	Erfurt	Hvar-Radošević	Balkans	1295-1394 calCE (640±15 BP, PSUAMS-7677)	300-500 CE	1240k,Twist1.4M	Twist1.4M	none	none	11	34.0	60.0	26.0	0.0	15.0	0.0
+I14904.AG	I32299.TW	Erfurt	Viminacium-Svetinja	Balkans	1296-1390 calCE (643±11 BP) [R_combine: (655±15 BP, PSUAMS-9127), (630±15 BP, PSUAMS-10333)]	1100-1300 CE	1240k	Twist1.4M	none	none	10	115.5	130.0	14.5	0.0	14.5	0.0
+I13864.AG	I4529.SG	Erfurt	Cedit	Anatolia	1250-1400 CE	203-319 calCE (1820±15 BP, PSUAMS-3109)	1240k	Shotgun	none	mt_unknown,damage_unknown	4	90.0	104.0	14.0	0.0	14.0	0.0
+I14904.AG	I15527.AG	Erfurt	Viminacium-Pécine	Balkans	1296-1390 calCE (643±11 BP) [R_combine: (655±15 BP, PSUAMS-9127), (630±15 BP, PSUAMS-10333)]	70-208 calCE (1910±20 BP, PSUAMS-8553)	1240k	1240k	none	none	7	60.0	73.5	13.5	0.0	13.5	0.0
+ROQ2	I35010.TW	Tarrega	Sveta-Ana	Balkans	1348 CE (July pogrom mass grave)	1000-1250 CE	TW_WGS	Twist1.4M	X_unknown	none	10	152.5	166.0	13.5	0.0	13.5	0.0
+I13861.AG	I8373.AG	Erfurt	İznik-Basilica	Anatolia	1250-1400 CE	500-700 CE	1240k	1240k	none	mt_unknown,damage_unknown	8	130.0	146.5	16.5	0.0	13.0	0.0
+I13862.AG	R3743.SG	Erfurt	Zadar-Relja	Balkans	1250-1400 CE	81-210 calCE (1900±15 BP, UCIAMS-237599)	1240k	Shotgun	warning	mt_unknown,damage_unknown	5	188.0	201.0	13.0	0.0	13.0	0.0
+I14904.AG	I8372.AG	Erfurt	İznik-Basilica	Anatolia	1296-1390 calCE (643±11 BP) [R_combine: (655±15 BP, PSUAMS-9127), (630±15 BP, PSUAMS-10333)]	262-425 calCE (1670±20 BP, PSUAMS-5520)	1240k	1240k	none	none	14	77.0	102.0	25.0	0.0	12.5	0.0
+I14738.SG	I15527.AG	Erfurt	Viminacium-Pécine	Balkans	1250-1400 CE	70-208 calCE (1910±20 BP, PSUAMS-8553)	Shotgun	1240k	mt_unknown,damage_unknown	none	6	102.0	114.0	12.0	0.0	12.0	0.0
+I14852.AG.TW	R3655.SG	Erfurt	Mursa	Balkans	1250-1400 CE	133-306 calCE (1830±15 BP, UCIAMS-237567)	1240k,Twist1.4M	Shotgun	warning	mt_unknown,damage_unknown	10	73.0	84.5	11.5	0.0	11.5	0.0
+ROQ2	I26751.AG	Tarrega	Osijek	Balkans	1348 CE (July pogrom mass grave)	200-300 CE	TW_WGS	1240k	X_unknown	none	11	138.0	149.0	11.0	0.0	11.0	0.0
+I14904.AG	I28400.AG	Erfurt	Nuštar	Balkans	1296-1390 calCE (643±11 BP) [R_combine: (655±15 BP, PSUAMS-9127), (630±15 BP, PSUAMS-10333)]	700-900 CE	1240k	1240k	none	none	4	26.0	37.0	11.0	0.0	10.5	0.0
+I14741.AG.TW	R6769.SG	Erfurt	Jagodin Mala-Naissus	Balkans	1285-1389 calCE (660±15 BP, PSUAMS-7670)	26-126 calCE (1940±15 BP, UCIAMS-237797)	1240k,Twist1.4M	Shotgun	none	mt_unknown,damage_unknown	8	89.0	99.5	10.5	0.0	10.5	0.0
+I14847.SG	I19561.AG	Erfurt	Klakar	Balkans	1250-1400 CE	1223-1273 calCE (790±20 BP, PSUAMS-10739)	Shotgun	1240k	mt_unknown,damage_unknown	warning	5	116.0	126.5	10.5	0.0	10.5	0.0
+ROQ4	I8372.AG	Tarrega	İznik-Basilica	Anatolia	1348 CE (July pogrom mass grave)	262-425 calCE (1670±20 BP, PSUAMS-5520)	TW_WGS	1240k	X_unknown	none	18	48.0	58.5	10.5	0.0	10.5	0.0
+I13863.AG.TW	I26764.AG	Erfurt	Sisak-Pogorelec	Balkans	1250-1400 CE	300-450 CE	1240k,Twist1.4M	1240k	warning	none	6	118.0	128.0	10.0	0.0	10.0	0.0
+I14740.SG	I10495.AG	Erfurt	Ploieşti-Triaj	Balkans	1304-1398 calCE (610±15 BP, PSUAMS-9123)	991-1025 calCE (1045±15 BP, PSUAMS-7904)	Shotgun	1240k	mt_unknown,damage_unknown	none	1	245.0	255.0	10.0	0.0	10.0	0.0
+I14738.SG	I34800.TW	Erfurt	Nuštar	Balkans	1250-1400 CE	700-900 CE	Shotgun	Twist1.4M	mt_unknown,damage_unknown	none	1	123.0	132.5	9.5	0.0	9.5	0.0
+I14740.SG	I33810.TW	Erfurt	Hvar-Radošević	Balkans	1304-1398 calCE (610±15 BP, PSUAMS-9123)	300-400 CE	Shotgun	Twist1.4M	mt_unknown,damage_unknown	none	3	16.5	25.0	8.5	0.0	8.5	0.0
+I13865.AG	I34299.TW	Erfurt	Hvar-Radošević	Balkans	1250-1400 CE	300-500 CE	1240k	Twist1.4M	warning	none	7	20.0	28.0	8.0	0.0	8.0	0.0
+I13864.AG	I15533.AG	Erfurt	Viminacium-Pécine	Balkans	1250-1400 CE	246-365 calCE (1745±15 BP, PSUAMS-8591)	1240k	1240k	none	none	3	10.5	85.0	74.5	0.0	0.0	0.0
+I14852.AG.TW	I26897.AG	Erfurt	Gardun	Balkans	1250-1400 CE	597-652 calCE (1435±20 BP, PSUAMS-13178)	1240k,Twist1.4M	1240k	warning	warning	11	3.5	44.5	41.0	0.0	0.0	0.0
+ROQ2	R9662.SG	Tarrega	Sirmium-77	Balkans	1348 CE (July pogrom mass grave)	1461-1630 calCE (360±15 BP, UCIAMS-235939)	TW_WGS	Shotgun	X_unknown	mt_unknown,damage_unknown	10	118.5	158.0	39.5	0.0	0.0	0.0
+ROQ13	I26753.AG	Tarrega	Osijek	Balkans	1348 CE (July pogrom mass grave)	200-300 CE	TW_WGS	1240k	none	none	3	137.0	174.5	37.5	0.0	0.0	0.0
+ROQ2	I20574.AG	Tarrega	Stratonikeia-West-Church	Anatolia	1348 CE (July pogrom mass grave)	1200-1400 CE	TW_WGS	1240k	X_unknown	none	4	120.5	157.0	36.5	0.0	0.0	0.0
+I13864.AG	R9918.SG	Erfurt	Doclea Bjelovine	Balkans	1250-1400 CE	996-1150 calCE (990±15 BP, UCIAMS-237784)	1240k	Shotgun	none	mt_unknown,damage_unknown	9	67.5	102.5	35.0	0.0	0.0	0.0
+I14738.SG	I8368.AG	Erfurt	İznik-Basilica	Anatolia	1250-1400 CE	500-700 CE	Shotgun	1240k	mt_unknown,damage_unknown	mt_unknown,damage_unknown	1	176.0	210.5	34.5	0.0	0.0	0.0
+I14851.AG	I28446.AG	Erfurt	Sisak-Pogorelec	Balkans	1301-1397 calCE (620±15 BP, PSUAMS-7675)	300-450 CE	1240k	1240k	warning	warning	7	136.5	169.0	32.5	0.0	0.0	0.0
+I13865.AG	I14822.AG	Erfurt	Zeytinliada	Anatolia	1250-1400 CE	600-1000 CE	1240k	1240k	warning	none	10	99.0	130.0	31.0	0.0	0.0	0.0
+I13870.AG	I4533.SG	Erfurt	Dara	Anatolia	1250-1400 CE	774-884 calCE (1200±15 BP, PSUAMS-4142)	1240k	Shotgun	none	mt_unknown,damage_unknown	15	71.5	101.0	29.5	0.0	0.0	0.0
+I13864.AG	R6681.SG	Erfurt	Beška-Brest	Balkans	1250-1400 CE	257-404 calCE (1715±15 BP, UCIAMS-237796)	1240k	Shotgun	none	mt_unknown,damage_unknown	8	84.5	113.5	29.0	0.0	0.0	0.0
+I13869.AG	I26745.AG	Erfurt	Jagodnjak-Krčevine	Balkans	1276-1377 calCE (699±13 BP) [R_combine: (725±20 BP, PSUAMS-9126), (685±15 BP, PSUAMS-10329)]	670-775 calCE (1275±20 BP, PSUAMS-12035)	1240k	1240k	none	none	19	39.5	68.5	29.0	0.0	0.0	0.0
+I14852.AG.TW	R3361.SG	Erfurt	Tell Masaikh	Levant	1250-1400 CE	1176-1264 calCE (835±15 BP, UCIAMS-235903)	1240k,Twist1.4M	Shotgun	warning	mt_unknown,damage_unknown	6	137.0	165.0	28.0	0.0	0.0	0.0
+ROQ1	I4534.AG	Tarrega	Dara	Anatolia	1348 CE (July pogrom mass grave)	600-900 CE	TW_WGS	1240k	X_unknown	none	4	31.5	59.0	27.5	0.0	0.0	0.0
+I13864.AG	R3744.SG	Erfurt	Zadar-Relja	Balkans	1250-1400 CE	50-250 CE	1240k	Shotgun	none	mt_unknown,damage_unknown	3	36.0	62.5	26.5	0.0	0.0	0.0
+I14852.AG.TW	I28446.AG	Erfurt	Sisak-Pogorelec	Balkans	1250-1400 CE	300-450 CE	1240k,Twist1.4M	1240k	warning	warning	8	47.5	73.5	26.0	0.0	0.0	0.0
+I13865.AG	I13833.AG.TW	Erfurt	Barç	Balkans	1250-1400 CE	1450-1800 CE	1240k	1240k,Twist1.4M	warning	warning	6	62.0	87.5	25.5	0.0	0.0	0.0
+I14738.SG	I15707.AG	Erfurt	Bardhoc	Balkans	1250-1400 CE	1472-1632 calCE (355±15 BP, PSUAMS-7161)	Shotgun	1240k	mt_unknown,damage_unknown	none	17	95.0	120.5	25.5	0.0	0.0	0.0
+I14847.SG	I14687.AG	Erfurt	Bardhoc	Balkans	1250-1400 CE	1400-1700 CE	Shotgun	1240k	mt_unknown,damage_unknown	none	6	142.0	167.5	25.5	0.0	0.0	0.0
+I14903.AG	I20266.AG	Erfurt	Samantaş	Anatolia	1250-1400 CE	450-750 CE	1240k	1240k	none	warning	13	37.5	62.5	25.0	0.0	0.0	0.0
+I14736.AG	I20571.AG	Erfurt	Çapalıbağ	Anatolia	1250-1400 CE	1444-1618 calCE (400±20 BP, PSUAMS-8836)	1240k	1240k	warning	none	7	133.0	157.5	24.5	0.0	0.0	0.0
+I14740.SG	I20145.AG	Erfurt	Stratonikeia-West-Church	Anatolia	1304-1398 calCE (610±15 BP, PSUAMS-9123)	1200-1400 CE	Shotgun	1240k	mt_unknown,damage_unknown	none	3	148.0	172.5	24.5	0.0	0.0	0.0
+SB671.SG	I26765.AG	Norwich	Sipar	Balkans	1045-1261 calCE (875±34 BP, Wk-16920)	600-800 CE	Shotgun	1240k	mt_unknown,damage_unknown	none	4	55.5	80.0	24.5	0.0	0.0	0.0
+I13864.AG	I14843.AG	Erfurt	İznik-Yenişehirkapı	Anatolia	1250-1400 CE	400-700 CE	1240k	1240k	none	none	8	126.0	150.0	24.0	0.0	0.0	0.0
+ROQ2	BOG020.SG	Tarrega	Boğazköy-Ḫattuša	Anatolia	1348 CE (July pogrom mass grave)	100-200 CE	TW_WGS	Shotgun	X_unknown	none	8	111.5	135.5	24.0	0.0	0.0	0.0
+ROQ2	R10473.SG	Tarrega	Emona	Balkans	1348 CE (July pogrom mass grave)	248-378 calCE (1740±15 BP, UCIAMS-237816)	TW_WGS	Shotgun	X_unknown	mt_unknown,damage_unknown	9	24.5	48.5	24.0	0.0	0.0	0.0
+I14741.AG.TW	I26763.AG	Erfurt	Sisak-Pogorelec	Balkans	1285-1389 calCE (660±15 BP, PSUAMS-7670)	300-450 CE	1240k,Twist1.4M	1240k	none	warning	8	72.5	96.0	23.5	0.0	0.0	0.0
+ROQ5	I20145.AG	Tarrega	Stratonikeia-West-Church	Anatolia	1348 CE (July pogrom mass grave)	1200-1400 CE	TW_WGS	1240k	none	none	2	47.0	70.5	23.5	0.0	0.0	0.0
+I13863.AG.TW	I14822.AG	Erfurt	Zeytinliada	Anatolia	1250-1400 CE	600-1000 CE	1240k,Twist1.4M	1240k	warning	none	11	78.5	101.5	23.0	0.0	0.0	0.0
+I13866.AG	I15521.AG	Erfurt	Viminacium-Vise-Grobalja	Balkans	1250-1400 CE	130-237 calCE (1850±15 BP, PSUAMS-9560)	1240k	1240k	none	none	13	67.5	90.5	23.0	0.0	0.0	0.0
+I13868.AG	POP23.SG	Erfurt	Popova-zemlja	Balkans	1250-1400 CE	261-415 calCE (1692±18 BP) [R_Combine: (1714±25 BP, OxA-38000), (1670±25 BP, OxA-38001)]	1240k	Shotgun	none	mt_unknown	19	0.0	23.0	23.0	0.0	0.0	0.0
+ROQ13	I15462.AG	Tarrega	Trogir	Balkans	1348 CE (July pogrom mass grave)	677-824 calCE (1256±17 BP, MAMS-38379)	TW_WGS	1240k	none	mt_unknown,damage_unknown,warning	15	80.5	103.5	23.0	0.0	0.0	0.0
+I14738.SG	I15743.AG	Erfurt	Trogir	Balkans	1250-1400 CE	774-979 calCE (1141±17 BP, MAMS-38381)	Shotgun	1240k	mt_unknown,damage_unknown	none	4	120.0	142.0	22.0	0.0	0.0	0.0
+I14741.AG.TW	R9674.SG	Erfurt	Viminacium-Pirivoj	Balkans	1285-1389 calCE (660±15 BP, PSUAMS-7670)	63-204 calCE (1920±15 BP, UCIAMS-237810)	1240k,Twist1.4M	Shotgun	none	mt_unknown,damage_unknown	10	122.5	144.5	22.0	0.0	0.0	0.0
+I13869.AG	I13839.AG	Erfurt	Shtikë	Balkans	1276-1377 calCE (699±13 BP) [R_combine: (725±20 BP, PSUAMS-9126), (685±15 BP, PSUAMS-10329)]	889-989 calCE (1120±20 BP, PSUAMS-5943)	1240k	1240k	none	none	2	62.0	83.5	21.5	0.0	0.0	0.0
+I13864.AG	I20260.AG	Erfurt	Samantaş	Anatolia	1250-1400 CE	450-750 CE	1240k	1240k	none	none	15	88.5	109.5	21.0	0.0	0.0	0.0
+I13868.AG	I4613.AG	Erfurt	Aktaş-Mevki	Anatolia	1250-1400 CE	500-700 CE	1240k	1240k	none	none	10	147.5	168.5	21.0	0.0	0.0	0.0
+I14850.AG	I20571.AG	Erfurt	Çapalıbağ	Anatolia	1297-1395 calCE (630±15 BP, PSUAMS-9124)	1444-1618 calCE (400±20 BP, PSUAMS-8836)	1240k	1240k	warning	none	7	116.5	137.5	21.0	0.0	0.0	0.0
+ROQ13	I33886.TW	Tarrega	Hvar-Radošević	Balkans	1348 CE (July pogrom mass grave)	300-500 CE	TW_WGS	Twist1.4M	none	none	6	83.5	104.5	21.0	0.0	0.0	0.0
+ROQ13	R12229.SG	Tarrega	Ej-Jaouze Tombs	Levant	1348 CE (July pogrom mass grave)	431-545 calCE (1580±15 BP, UCIAMS-235934)	TW_WGS	Shotgun	none	mt_unknown,damage_unknown	1	196.0	217.0	21.0	0.0	0.0	0.0
+ROQ4	SFI-24.SG	Tarrega	Beirut	Levant	1348 CE (July pogrom mass grave)	52 calBCE - 107 calCE (2010±26 BP, UBA-41185)	TW_WGS	Shotgun	X_unknown	mt_unknown,damage_unknown	12	41.5	62.0	20.5	0.0	0.0	0.0
+ROQ3	R3359.SG	Tarrega	Tell Masaikh	Levant	1348 CE (July pogrom mass grave)	680-827 calCE (1250±15 BP, UCIAMS-235906)	TW_WGS	Shotgun	none	mt_unknown,damage_unknown	6	53.5	73.5	20.0	0.0	0.0	0.0
+I14740.SG	R6764.SG	Erfurt	Jagodin Mala-Naissus	Balkans	1304-1398 calCE (610±15 BP, PSUAMS-9123)	255-405 calCE (1720±15 BP, UCIAMS-237798)	Shotgun	Shotgun	mt_unknown,damage_unknown	mt_unknown,damage_unknown	2	144.0	163.5	19.5	0.0	0.0	0.0
+I14741.AG.TW	R10471.SG	Erfurt	Emona	Balkans	1285-1389 calCE (660±15 BP, PSUAMS-7670)	241-341 calCE (1765±15 BP, UCIAMS-237813)	1240k,Twist1.4M	Shotgun	none	mt_unknown,damage_unknown	3	153.0	172.5	19.5	0.0	0.0	0.0
+ROQ4	I33809.TW	Tarrega	Hvar-Radošević	Balkans	1348 CE (July pogrom mass grave)	300-500 CE	TW_WGS	Twist1.4M	X_unknown	none	14	52.5	72.0	19.5	0.0	0.0	0.0
+I14737.AG	I26767.AG	Erfurt	Sipar	Balkans	1296-1394 calCE (635±15 BP, PSUAMS-7669)	601-654 calCE (1425±20 BP, PSUAMS-13177)	1240k	1240k	warning	warning	18	50.5	69.5	19.0	0.0	0.0	0.0
+I14738.SG	R3931.SG	Erfurt	Viminacium-Pirivoj	Balkans	1250-1400 CE	129-230 calCE (1860±15 BP, UCIAMS-237807)	Shotgun	Shotgun	mt_unknown,damage_unknown	mt_unknown,damage_unknown	18	53.5	72.5	19.0	0.0	0.0	0.0
+ROQ4	I13837.AG	Tarrega	Barç	Balkans	1348 CE (July pogrom mass grave)	1481-1635 calCE (340±15 BP, PSUAMS-8301)	TW_WGS	1240k	X_unknown	none	10	28.0	46.5	18.5	0.0	0.0	0.0
+I13864.AG	I28398.AG	Erfurt	Nuštar	Balkans	1250-1400 CE	700-900 CE	1240k	1240k	none	none	2	218.0	236.0	18.0	0.0	0.0	0.0
+I13868.AG	I14844.AG	Erfurt	İznik-Yenişehirkapı	Anatolia	1250-1400 CE	1490-1639 calCE (330±20 BP, PSUAMS-6832)	1240k	1240k	none	none	15	40.0	58.0	18.0	0.0	0.0	0.0
+I14737.AG	I26767.AG	Erfurt	Sipar	Balkans	1296-1394 calCE (635±15 BP, PSUAMS-7669)	601-654 calCE (1425±20 BP, PSUAMS-13177)	1240k	1240k	warning	warning	1	223.5	241.5	18.0	0.0	0.0	0.0
+I14897.AG.TW	I14687.AG	Erfurt	Bardhoc	Balkans	1295-1394 calCE (640±15 BP, PSUAMS-7677)	1400-1700 CE	1240k,Twist1.4M	1240k	none	none	7	45.5	63.5	18.0	0.0	0.0	0.0
+I14904.AG	R9662.SG	Erfurt	Sirmium-77	Balkans	1296-1390 calCE (643±11 BP) [R_combine: (655±15 BP, PSUAMS-9127), (630±15 BP, PSUAMS-10333)]	1461-1630 calCE (360±15 BP, UCIAMS-235939)	1240k	Shotgun	none	mt_unknown,damage_unknown	5	48.5	66.5	18.0	0.0	0.0	0.0
+I13862.AG	I15549.AG	Erfurt	Medijana	Balkans	1250-1400 CE	259-409 calCE (1705±15 BP, PSUAMS-8557)	1240k	1240k	warning	none	3	95.5	113.0	17.5	0.0	0.0	0.0
+I14736.AG	NEV020.AG	Erfurt	NevalıÇori	Anatolia	1250-1400 CE	80-227 calCE (1889±25, MAMS-50455)	1240k	1240k	warning	damage_unknown	19	5.5	23.0	17.5	0.0	0.0	0.0
+I14904.AG	I15520.AG	Erfurt	Viminacium-Vise-Grobalja	Balkans	1296-1390 calCE (643±11 BP) [R_combine: (655±15 BP, PSUAMS-9127), (630±15 BP, PSUAMS-10333)]	207-326 calCE (1810±20 BP, PSUAMS-9559)	1240k	1240k	none	none	6	28.5	46.0	17.5	0.0	0.0	0.0
+ROQ2	SI-38.SG	Tarrega	Sidon	Levant	1348 CE (July pogrom mass grave)	1000-1300 CE	TW_WGS	Shotgun	X_unknown	mt_unknown,damage_unknown	13	78.5	96.0	17.5	0.0	0.0	0.0
+I13862.AG	I33812.TW	Erfurt	Hvar-Radošević	Balkans	1250-1400 CE	300-500 CE	1240k	Twist1.4M	warning	none	5	148.5	165.5	17.0	0.0	0.0	0.0
+I13862.AG	I7833.AG	Erfurt	Vranas Marathon	Balkans	1250-1400 CE	252-412 calCE (1715±25 BP, PSUAMS-3469)	1240k	1240k	warning	mt_unknown,damage_unknown	6	78.5	95.5	17.0	0.0	0.0	0.0
+I13868.AG	R6769.SG	Erfurt	Jagodin Mala-Naissus	Balkans	1250-1400 CE	26-126 calCE (1940±15 BP, UCIAMS-237797)	1240k	Shotgun	none	mt_unknown,damage_unknown	1	40.0	57.0	17.0	0.0	0.0	0.0
+I14740.SG	R6701.SG	Erfurt	Sviloš-Kruševlje	Balkans	1304-1398 calCE (610±15 BP, PSUAMS-9123)	236-331 calCE (1780±15 BP, UCIAMS-237801)	Shotgun	Shotgun	mt_unknown,damage_unknown	mt_unknown,damage_unknown	17	66.0	83.0	17.0	0.0	0.0	0.0
+ROQ1	I32301.TW	Tarrega	Viminacium-Rudine	Balkans	1348 CE (July pogrom mass grave)	1100-1300 CE	TW_WGS	Twist1.4M	X_unknown	none	3	51.0	68.0	17.0	0.0	0.0	0.0
+ROQ4	I33812.TW	Tarrega	Hvar-Radošević	Balkans	1348 CE (July pogrom mass grave)	300-500 CE	TW_WGS	Twist1.4M	X_unknown	none	1	231.5	248.5	17.0	0.0	0.0	0.0
+I14852.AG.TW	R6701.SG	Erfurt	Sviloš-Kruševlje	Balkans	1250-1400 CE	236-331 calCE (1780±15 BP, UCIAMS-237801)	1240k,Twist1.4M	Shotgun	warning	mt_unknown,damage_unknown	18	22.0	38.5	16.5	0.0	0.0	0.0
+I14904.AG	I26894.AG	Erfurt	Gardun	Balkans	1296-1390 calCE (643±11 BP) [R_combine: (655±15 BP, PSUAMS-9127), (630±15 BP, PSUAMS-10333)]	350-600 CE	1240k	1240k	none	none	10	79.0	95.5	16.5	0.0	0.0	0.0
+I14737.AG	NEV020.AG	Erfurt	NevalıÇori	Anatolia	1296-1394 calCE (635±15 BP, PSUAMS-7669)	80-227 calCE (1889±25, MAMS-50455)	1240k	1240k	warning	damage_unknown	4	76.5	92.5	16.0	0.0	0.0	0.0
+I14738.SG	I15544.AG	Erfurt	Timacum-Minus-Slog	Balkans	1250-1400 CE	261-418 calCE (1685±20 BP, PSUAMS-8725)	Shotgun	1240k	mt_unknown,damage_unknown	none	1	77.5	93.0	15.5	0.0	0.0	0.0
+I14740.SG	QED-7.SG	Erfurt	Qornet ed-Deir	Levant	1304-1398 calCE (610±15 BP, PSUAMS-9123)	246-405 calCE (1734±33 BP)	Shotgun	Shotgun	mt_unknown,damage_unknown	mt_unknown,damage_unknown	19	85.0	100.0	15.0	0.0	0.0	0.0
+ROQ2	I20571.AG	Tarrega	Çapalıbağ	Anatolia	1348 CE (July pogrom mass grave)	1444-1618 calCE (400±20 BP, PSUAMS-8836)	TW_WGS	1240k	X_unknown	none	22	38.5	53.5	15.0	0.0	0.0	0.0
+I13866.AG	I20573.AG	Erfurt	Çapalıbağ	Anatolia	1250-1400 CE	1404-1440 calCE (510±20 BP, PSUAMS-8792)	1240k	1240k	none	none	9	23.0	37.5	14.5	0.0	0.0	0.0
+I14739.AG	BOG028.SG	Erfurt	Boğazköy-Ḫattuša	Anatolia	1250-1400 CE	1000-1900 CE	1240k	Shotgun	warning	none	16	106.5	121.0	14.5	0.0	0.0	0.0
+I14853.AG	NEV020.AG	Erfurt	NevalıÇori	Anatolia	1288-1389 calCE (655±15 BP, PSUAMS-7676)	80-227 calCE (1889±25, MAMS-50455)	1240k	1240k	warning	damage_unknown	7	32.0	46.5	14.5	0.0	0.0	0.0
+ROQ2	SI-41.SG	Tarrega	Sidon	Levant	1348 CE (July pogrom mass grave)	1184-1273 calCE (812±22 BP)	TW_WGS	Shotgun	X_unknown	mt_unknown,damage_unknown	14	48.0	62.5	14.5	0.0	0.0	0.0
+I13867.AG	I14840.AG	Erfurt	İznik-Yenişehirkapı	Anatolia	1250-1400 CE	411-538 calCE (1620±20 BP, PSUAMS-7849)	1240k	1240k	none	none	8	80.0	94.0	14.0	0.0	0.0	0.0
+I14741.AG.TW	R2053.SG	Erfurt	Mirine-Fulfinum	Balkans	1285-1389 calCE (660±15 BP, PSUAMS-7670)	402-533 calCE (1640±15 BP, UCIAMS-235960)	1240k,Twist1.4M	Shotgun	none	mt_unknown,damage_unknown	2	47.0	61.0	14.0	0.0	0.0	0.0
+I14847.SG	R10469.SG	Erfurt	Emona	Balkans	1250-1400 CE	242-350 calCE (1755±15 BP, UCIAMS-237812)	Shotgun	Shotgun	mt_unknown,damage_unknown	mt_unknown,damage_unknown	6	69.0	83.0	14.0	0.0	0.0	0.0
+I13868.AG	I28398.AG	Erfurt	Nuštar	Balkans	1250-1400 CE	700-900 CE	1240k	1240k	none	none	6	33.0	46.5	13.5	0.0	0.0	0.0
+I14736.AG	I26895.AG	Erfurt	Gardun	Balkans	1250-1400 CE	350-600 CE	1240k	1240k	warning	warning	20	62.5	76.0	13.5	0.0	0.0	0.0
+I14852.AG.TW	I28388.AG.TW	Erfurt	Nuštar	Balkans	1250-1400 CE	600-800 CE	1240k,Twist1.4M	1240k,Twist1.4M	warning	none	7	147.5	161.0	13.5	0.0	0.0	0.0
+ROQ3	I26707.AG	Tarrega	Trogir-Dragulin	Balkans	1348 CE (July pogrom mass grave)	1-200 CE	TW_WGS	1240k	none	none	7	123.0	136.5	13.5	0.0	0.0	0.0
+ROQ3	R10467.SG	Tarrega	Emona	Balkans	1348 CE (July pogrom mass grave)	252-402 calCE (1730±15 BP, UCIAMS-237811)	TW_WGS	Shotgun	none	mt_unknown,damage_unknown	5	152.5	166.0	13.5	0.0	0.0	0.0
+ROQ4	I13833.AG.TW	Tarrega	Barç	Balkans	1348 CE (July pogrom mass grave)	1450-1800 CE	TW_WGS	1240k,Twist1.4M	X_unknown	warning	3	129.0	142.5	13.5	0.0	0.0	0.0
+I13865.AG	I14685.AG	Erfurt	Bardhoc	Balkans	1250-1400 CE	1400-1700 CE	1240k	1240k	warning	warning	9	122.0	135.0	13.0	0.0	0.0	0.0
+I14740.SG	I33809.TW	Erfurt	Hvar-Radošević	Balkans	1304-1398 calCE (610±15 BP, PSUAMS-9123)	300-500 CE	Shotgun	Twist1.4M	mt_unknown,damage_unknown	none	10	142.5	155.5	13.0	0.0	0.0	0.0
+I14852.AG.TW	R3361.SG	Erfurt	Tell Masaikh	Levant	1250-1400 CE	1176-1264 calCE (835±15 BP, UCIAMS-235903)	1240k,Twist1.4M	Shotgun	warning	mt_unknown,damage_unknown	6	70.5	83.5	13.0	0.0	0.0	0.0
+I14740.SG	I20139.AG	Erfurt	Camandras-and-Dalagöz	Anatolia	1304-1398 calCE (610±15 BP, PSUAMS-9123)	27 BCE - 476 CE	Shotgun	1240k	mt_unknown,damage_unknown	warning	12	157.0	169.5	12.5	0.0	0.0	0.0
+I14740.SG	I20260.AG	Erfurt	Samantaş	Anatolia	1304-1398 calCE (610±15 BP, PSUAMS-9123)	450-750 CE	Shotgun	1240k	mt_unknown,damage_unknown	none	2	218.5	231.0	12.5	0.0	0.0	0.0
+I14903.AG	I14622.AG	Erfurt	Kënetë	Balkans	1250-1400 CE	773-885 calCE (1205±20 BP, PSUAMS-7198)	1240k	1240k	none	none	17	102.5	115.0	12.5	0.0	0.0	0.0
+I13862.AG	I34294.TW	Erfurt	Hvar-Radošević	Balkans	1250-1400 CE	300-500 CE	1240k	Twist1.4M	warning	none	20	43.0	55.0	12.0	0.0	0.0	0.0
+I13864.AG	I26765.AG	Erfurt	Sipar	Balkans	1250-1400 CE	600-800 CE	1240k	1240k	none	none	5	31.5	43.5	12.0	0.0	0.0	0.0
+I13865.AG	I2525.AG	Erfurt	Samovodene	Balkans	1250-1400 CE	889-989 calCE (1120±20 BP, PSUAMS-2222)	1240k	1240k	warning	none	12	94.5	106.5	12.0	0.0	0.0	0.0
+I14736.AG	I15543.AG	Erfurt	Timacum-Minus-Kuline	Balkans	1250-1400 CE	800-1000 CE	1240k	1240k	warning	warning	2	31.5	43.5	12.0	0.0	0.0	0.0
+I14739.AG	I26765.AG	Erfurt	Sipar	Balkans	1250-1400 CE	600-800 CE	1240k	1240k	warning	none	12	6.5	18.5	12.0	0.0	0.0	0.0
+I14847.SG	R10474.SG	Erfurt	Emona	Balkans	1250-1400 CE	257-404 calCE (1715±15 BP, UCIAMS-237817)	Shotgun	Shotgun	mt_unknown,damage_unknown	mt_unknown,damage_unknown	5	129.5	141.5	12.0	0.0	0.0	0.0
+I13863.AG.TW	I34294.TW	Erfurt	Hvar-Radošević	Balkans	1250-1400 CE	300-500 CE	1240k,Twist1.4M	Twist1.4M	warning	none	11	133.5	145.0	11.5	0.0	0.0	0.0
+I13864.AG	I33809.TW	Erfurt	Hvar-Radošević	Balkans	1250-1400 CE	300-500 CE	1240k	Twist1.4M	none	none	10	112.5	124.0	11.5	0.0	0.0	0.0
+I13867.AG	I26709.AG	Erfurt	Trogir-Dobrić	Balkans	1250-1400 CE	300-600 CE	1240k	1240k	none	none	9	34.5	46.0	11.5	0.0	0.0	0.0
+I14852.AG.TW	I33885.TW	Erfurt	Hvar-Radošević	Balkans	1250-1400 CE	300-500 CE	1240k,Twist1.4M	Twist1.4M	warning	warning	15	70.0	81.5	11.5	0.0	0.0	0.0
+ROQ3	SI-44.SG	Tarrega	Sidon	Levant	1348 CE (July pogrom mass grave)	1000-1300 CE	TW_WGS	Shotgun	none	mt_unknown,damage_unknown	12	66.5	78.0	11.5	0.0	0.0	0.0
+ROQ4	SI-53.SG	Tarrega	Sidon	Levant	1348 CE (July pogrom mass grave)	1030-1161 calCE (949±29 BP)	TW_WGS	Shotgun	X_unknown	mt_unknown,damage_unknown	10	73.5	84.5	11.0	0.0	0.0	0.0
+I13865.AG	I4529.SG	Erfurt	Cedit	Anatolia	1250-1400 CE	203-319 calCE (1820±15 BP, PSUAMS-3109)	1240k	Shotgun	warning	mt_unknown,damage_unknown	9	104.5	115.0	10.5	0.0	0.0	0.0
+ROQ7	I20265.AG	Tarrega	Samantaş	Anatolia	1348 CE (July pogrom mass grave)	450-750 CE	TW_WGS	1240k	X_unknown	warning	14	53.5	64.0	10.5	0.0	0.0	0.0
+I13862.AG	I33889.TW	Erfurt	Hvar-Radošević	Balkans	1250-1400 CE	300-500 CE	1240k	Twist1.4M	warning	none	7	53.5	63.5	10.0	0.0	0.0	0.0
+I13866.AG	I28394.AG.TW	Erfurt	Nuštar	Balkans	1250-1400 CE	700-900 CE	1240k	1240k,Twist1.4M	none	none	8	91.5	101.5	10.0	0.0	0.0	0.0
+I14903.AG	I26702.AG	Erfurt	Trogir-Dragulin	Balkans	1250-1400 CE	1-200 CE	1240k	1240k	none	warning	1	80.0	90.0	10.0	0.0	0.0	0.0
+I13864.AG	I33888.TW	Erfurt	Hvar-Radošević	Balkans	1250-1400 CE	300-500 CE	1240k	Twist1.4M	none	none	7	136.5	146.0	9.5	0.0	0.0	0.0
+I14847.SG	I27295.AG	Erfurt	Jakovo-Kormadin	Balkans	1250-1400 CE	450-600 CE	Shotgun	1240k	mt_unknown,damage_unknown	none	15	89.5	99.0	9.5	0.0	0.0	0.0
+ROQ4	I26753.AG	Tarrega	Osijek	Balkans	1348 CE (July pogrom mass grave)	200-300 CE	TW_WGS	1240k	X_unknown	none	2	95.5	105.0	9.5	0.0	0.0	0.0
+I13866.AG	I26764.AG	Erfurt	Sisak-Pogorelec	Balkans	1250-1400 CE	300-450 CE	1240k	1240k	none	none	10	110.5	119.5	9.0	0.0	0.0	0.0
+I14738.SG	I26709.AG	Erfurt	Trogir-Dobrić	Balkans	1250-1400 CE	300-600 CE	Shotgun	1240k	mt_unknown,damage_unknown	none	14	55.0	63.5	8.5	0.0	0.0	0.0
+ROQ3	I15741.AG	Tarrega	Trogir	Balkans	1348 CE (July pogrom mass grave)	771-952 calCE (1171±17 BP, MAMS-38383)	TW_WGS	1240k	none	none	2	56.0	64.5	8.5	0.0	0.0	0.0
+ROQ4	I15537.AG	Tarrega	Timacum-Minus-Kuline	Balkans	1348 CE (July pogrom mass grave)	800-1000 CE	TW_WGS	1240k	X_unknown	none	15	73.5	82.0	8.5	0.0	0.0	0.0
+ROQ7	ASZK-1.SG	Tarrega	Marosszentgyörgy-Kerekdomb	Balkans	1348 CE (July pogrom mass grave)	406-534 calCE (1648±18 BP) [R_Combine: (1648±18 BP, DeA-26539), (1616±19 BP, DeA-26559)]	TW_WGS	Shotgun	X_unknown	mt_unknown,X_unknown	1	240.0	248.5	8.5	0.0	0.0	0.0
+ROQ7	I35009.TW	Tarrega	Hvar-Radošević	Balkans	1348 CE (July pogrom mass grave)	200-400 CE	TW_WGS	Twist1.4M	X_unknown	none	2	78.5	87.0	8.5	0.0	0.0	0.0
+I13865.AG	I26895.AG	Erfurt	Gardun	Balkans	1250-1400 CE	350-600 CE	1240k	1240k	warning	warning	2	251.5	259.5	8.0	0.0	0.0	0.0
+I14903.AG	I20001.AG	Erfurt	Camandras-and-Dalagöz	Anatolia	1250-1400 CE	27 BCE - 476 CE	1240k	1240k	none	none	11	66.5	74.5	8.0	0.0	0.0	0.0

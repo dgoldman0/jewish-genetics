@@ -1,0 +1,5 @@
+west	east	chrom	start_cm	end_cm	reference	reads_cm	tv_cm	permissive_cm	core_sites	core_between_per_million	core_between_tv_per_million	outside_sites	outside_between_per_million	outside_between_tv_per_million	simulated	recovered_half	recovered_full	observed_loglr	lower_or_equal	decision
+I13867.AG	I26766.AG	3	105	117	croatia	0.0	0.0	0.0	662641	3266.88	1045.9	7028239	3576.05	1062.01	2048	1924	1104	-0.163065	3	no_network_admission
+I14903.AG	I35081.TW	4	37	49	croatia	0.0	0.0	0.0	254061	2989.93	984.49	4131929	3273.3	1083.17	2048	1417	544	-3.774972	1	no_network_admission
+I13866.AG	I20572.AG	3	85.5	117.0	mixed	0.0	0.0	0.0	898706	3083.68	1079.58	4627951	3298.54	1113.11	2048	2038	463	-4.743724	0	no_network_admission
+I14737.AG	I20571.AG	10	111.5	150.0	mixed	0.0	0.0	11.5	608402	3247.4	947.29	1349456	3548.26	970.76	2048	2029	499	5.416573	3	no_network_admission
