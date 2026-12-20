@@ -1,0 +1,7 @@
+# A same-position comparison on chromosome 3
+
+The archived Sipar–Erfurt window of 105–117 centimorgans (cM) falls inside the later Çapalıbağ–Erfurt selection of 85.5–117 cM. Neither read reconstruction returned a segment. This coincidence permits a check of local diversity with all four people observed at exactly the same positions. This check follows the other results.
+
+At sites called in all four individuals, estimate the probability that a random read from each person differs for each of the four eastern–western combinations. Compare the sum for the two proposed pairs against the sum after exchanging the two Erfurt people. Use all differences and transversions separately. Report the 105–117 cM window, both halves, 85.5–105 cM, the two adjacent 12 cM flanks to the wider discovery, and the exterior chromosome. Separate positions outside the 2M map from discovery markers and the remaining archive sites. The off-panel contrast over 105–117 cM is primary. Check the computation in reverse physical block order.
+
+Lower rates in both original pairings than after exchange would favor pair-specific resemblance. Agreement across all four combinations or a reversal after excluding discovery positions would weaken that interpretation. Four libraries cannot resolve common ancestry within the quartet, background diversity or laboratory effects. Keep the earlier interval decisions unchanged.
