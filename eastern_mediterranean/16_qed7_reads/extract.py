@@ -113,7 +113,7 @@ def extract(name, old, wide):
         require({g['SM'] for g in h['RG']}=={sm} and {g['LB'] for g in h['RG']}==expected, 'Libraries')
         mat, totals = count(path, panel)
         require(totals[0]==bam.get_index_statistics()[2].mapped, 'Mapped reads')
-        for start in (40000000,53000000):
+        for start in (40000000,53000000,190000000):
             recount(bam, start, panel, mat)
     if qed:
         identity(wide/'panel.npz',m,mat)

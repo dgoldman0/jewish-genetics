@@ -1,0 +1,2 @@
+run	sample	group	library_code	pairs	merged	prefix	prefix_mapped	fastq_bytes	sai_bytes	sorted_bytes	sorted_sha256	deduplicated
+ERR3210477	lbancient7252122	24765_2#9	20625865	9177414	7407585	100000	2207	971345297	233876120	9518434	b4c60e86d32dd683a4e2731524b20c2a29e3cbbb26a5795dc543e02c09ddf3b3	154641

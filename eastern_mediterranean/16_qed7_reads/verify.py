@@ -5,7 +5,7 @@ from tempfile import TemporaryDirectory
 import re
 
 from archive import HERE, OUT, rows, save, require
-from evidence import manifest
+from evidence import manifest, network
 from readout import check_scores, budget
 from transfer import selection
 
@@ -19,6 +19,10 @@ def compare(filename, data):
 
 def inputs():
     compare('inputs.tsv',manifest())
+    compare('network.tsv',network())
+    links=list(network())
+    require(len(links)==14 and len({r['other'] for r in links})==7 and
+            not any(r['overlaps_proposals'] for r in links),'Earlier Erfurt links')
     for r in rows(OUT/'inputs.tsv'):
         require(int(r['bytes'])>0 and re.fullmatch('[a-f0-9]{64}',r['sha256']),r)
     runs = rows(OUT/'archive.tsv')
@@ -87,6 +91,35 @@ def scores():
             require(int(l[k])+int(r[k])==int(core[k]),k)
         value = lambda x: float(x['observed']) if x['sites']!='0' else 0.
         require(abs(value(l)+value(r)-value(core))<2e-8,arm)
+    parts = rows(OUT/'filters.tsv')
+    require(len(parts)==8 and {(int(t['start_cm']),t['subgroup']) for t in parts}==
+            set(product(range(57,73,4),('transition','transversion'))),'Filter accounting')
+    for t in parts:
+        require(int(t['end_cm'])==int(t['start_cm'])+4 and
+                int(t['sites'])==int(t['kept'])+int(t['lost']) and
+                int(t['lost'])==sum(int(t[k]) for k in ('erfurt_only','qed_only','both')) and
+                float(t['largest_positive_lost'])>=0,t)
+    biggest = {(t['start_cm'],t['subgroup']):t['largest_positive_lost'] for t in parts
+               if float(t['largest_positive_lost'])>0}
+    effects = rows(OUT/'influence.tsv')
+    require(len(effects)==len(biggest) and
+            {(t['start_cm'],t['subgroup']):t['score'] for t in effects}==biggest,'Influence scores')
+    for t in effects:
+        info = list(zip(map(int,t['qed_end_bases'].split(',')),
+                        map(int,t['qed_mapping_quality'].split(',')),strict=True))
+        require(int(t['start_cm'])<=float(t['cm'])<int(t['start_cm'])+4 and
+                0<=int(t['strict_erfurt'])<=int(t['erfurt']) and int(t['erfurt'])>0 and
+                int(t['strict_erfurt'])*int(t['strict_qed'])==0 and
+                len(info)==int(t['qed'])>0 and all(x>=5 and 30<=m<255 for x,m in info) and
+                sum(x>=8 and m>=35 for x,m in info)==int(t['strict_qed']),t)
+    for key,(lo,hi) in spans.items():
+        for arm in ('primary','transversions','strict'):
+            chunk = [t for t in parts if lo<=int(t['start_cm'])<hi and
+                     (arm!='transversions' or t['subgroup']=='transversion')]
+            fields = ('strict',) if arm=='strict' else ('original_kept','original_lost')
+            require(abs(sum(float(t[k]) for t in chunk for k in fields)-value(z[arm,key]))<2e-8
+                    and sum(int(t['kept' if arm=='strict' else 'sites']) for t in chunk)==
+                    int(z[arm,key]['sites']),('Filter totals',key,arm))
     prior, = rows(OUT/'overlap.tsv')
     totals = [int(prior[k]) for k in ('shared','outside','unique','common_frequency','clean','transversions')]
     require(totals==sorted(totals,reverse=True) and totals[-1]>0,prior)
@@ -98,12 +131,29 @@ def scores():
                 abs(float(r['observed'])/int(r['sites'])-float(r['per_site']))<1e-8),r)
     compare('interpretation.tsv',check_scores())
     compare('budget.tsv',budget())
+    coverage = rows(OUT/'supply.tsv')
+    for t,r in zip(coverage,[z['primary','core'],*controls],strict=True):
+        require(all(t[k]==r[k] for k in ('start_cm','end_cm')) and t['joint']==r['sites']
+                and int(t['joint'])<=min(int(t['qed_reads']),int(t['possible'])),t)
+    require(coverage[0]['possible']=='1961' and coverage[0]['qed_reads']=='74' and
+            max(int(t['possible']) for t in coverage[1:])==1812,coverage[0])
+    forecast_windows=rows(OUT/'availability.tsv')
+    require(len(forecast_windows)==8 and
+            {(t['scenario'],t['efficiency'],t['fit']) for t in forecast_windows}==
+            set(product(('six_small','all_seven'),('0.5','1.0'),('shared','per_window'))),
+            'Control coverage projections')
+    for t in forecast_windows:
+        require(int(t['profiles'])==4096 and 0<=int(t['minimum'])<=float(t['median'])<=
+                int(t['maximum'])<10 and t['ten_or_more']=='0',t)
     forecast = rows(OUT/'projection.tsv')
     require(len(forecast)==8 and len({(r['scenario'],r['efficiency'],r['subset']) for r in forecast})==8,
             'Projection scenarios')
     for r in forecast:
         arm = 'primary' if r['subset']=='all' else 'transversions'
-        require(r['observed_sites']==z[arm,'core']['sites'] and int(r['trials'])==512 and int(r['profiles'])==32,r)
+        require(r['observed_sites']==z[arm,'core']['sites'] and
+                r['observed_reads']==z[arm,'core']['lebanon_reads'] and
+                r['depth_fit_reads_all']==z['primary','core']['lebanon_reads'] and
+                int(r['trials'])==512 and int(r['profiles'])==32,r)
         for key,lo,hi in [('sites',int(r['observed_sites']),int(r['erfurt_sites'])),('recovered',0,512)]:
             require(lo<=int(r[key+'_min'])<=float(r[key+'_median'])<=int(r[key+'_max'])<=hi,r)
     print('Seven runs, one pilot, two verified count sets, 25 score comparisons and eight planning scenarios.')

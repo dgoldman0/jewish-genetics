@@ -26,7 +26,9 @@ def main(name):
     for row in selection(name):
         start = monotonic()
         require(urlsplit(row['url']).hostname=='ftp.sra.ebi.ac.uk', row)
-        checked = prepare.transfer(row)
+        # The transfer routine inserts its computed digest. Retain the older
+        # digest separately for the comparison with the prior Erfurt file.
+        checked = prepare.transfer({k:v for k,v in row.items() if k!='sha256'})
         if 'sha256' in row:
             require(checked['sha256']==row['sha256'], 'Earlier Erfurt digest')
         print(row['run'], row['size_bytes'], round(monotonic()-start,2), checked['sha256'], flush=True)

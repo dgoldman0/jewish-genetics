@@ -40,7 +40,8 @@ extern "C" int count3(const char *file, int tid, int length, const uint8_t *pane
                 const int a=bam_seqi(seq,b);
                 const int ix=a==1 ? 0 : a==2 ? 1 : a==4 ? 2 : a==8 ? 3 : -1;
                 if (ix<0) continue;
-                auto *base = out+12*(p+j)+ix;
+                // Chromosome 3 has more than INT_MAX / 12 positions.
+                auto *base = out+12ULL*(p+j)+ix;
                 if (*base==UINT16_MAX) { err=-6; break; }
                 ++*base;
                 ++totals[4];

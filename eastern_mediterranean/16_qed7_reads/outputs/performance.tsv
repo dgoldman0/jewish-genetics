@@ -1,0 +1,12 @@
+step	seconds	peak_kib
+pilot_download	314.52	NA
+merge	17.84	58796
+100k	8.57	4642392
+align	496.46	5195136
+aln_only	433.50	5195136
+samse_only	62.13	4717124
+qed_counts	5.46	5218624
+erfurt_download	123.72	24260
+erfurt_counts	7.08	5390392
+score	10.71	687908
+projection	27.16	610432

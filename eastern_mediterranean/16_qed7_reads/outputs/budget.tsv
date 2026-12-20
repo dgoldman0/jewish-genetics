@@ -1,0 +1,3 @@
+scope	files	bytes	largest_bytes	read_ratio	transfer_h	merge_h	alignment_h	temporary_bytes	peak_measured_kib
+five_other_small	5	3952822659	865439140	6.3683	0.599	0.032	0.878	2281063781	5390392
+all_remaining	6	22185686037	18232863378	48.5172	3.362	0.24	6.691	20852062485	5390392

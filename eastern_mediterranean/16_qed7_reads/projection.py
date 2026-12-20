@@ -86,7 +86,8 @@ def estimate(dep,tv,copies):
                     recovery.append(int((one>np.quantile(null,.95)).sum()))
                 yield dict(scenario=group, efficiency=fraction, subset=subset, seed=seed, profiles=PROFILES,
                            trials=PER_PROFILE, read_ends=total, erfurt_sites=int(mask.sum()),
-                           observed_sites=int((mask & (dep[1]>0)).sum()), observed_reads=int(dep[1].sum()),
+                           observed_sites=int((mask & (dep[1]>0)).sum()), observed_reads=int(dep[1,mask].sum()),
+                           depth_fit_reads_all=int(dep[1].sum()),
                            added_depth=round(float(extra),8), sites_min=min(n),sites_median=np.median(n),
                            sites_max=max(n), recovered_min=min(recovery), recovered_median=np.median(recovery),
                            recovered_max=max(recovery))

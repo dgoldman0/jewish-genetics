@@ -28,6 +28,31 @@ FILES = (
      'f6fa61929f5ec0660fa833d1f1218829ba878f9115a77f315923fce1d87d2160'),
 )
 
+TRACK = HERE.parents[1]/'modern_placement'
+NETWORK = [TRACK/'06_replay/outputs'/name for name in ('people.tsv','check.tsv','audit.tsv')]
+NETWORK += [TRACK/'10_network_update/network/admitted.tsv', HERE.parent/'11_marmara_network/outputs/network.tsv']
+
+
+def network():
+    """Audit the accepted intervals anchored at I14741, without adding any edges."""
+    target = 'I14741.AG.TW'
+    profiles = {r['id']:r['root'] for r in rows(NETWORK[4])}
+    require(profiles[target]=='1' and profiles['QED-7.SG']=='0', 'Network roles')
+    aliases = {r['person']:r['direct'] for r in rows(NETWORK[0]) if r['panel']=='medieval'}
+    tests = []
+    for r,t in zip(rows(NETWORK[1]),rows(NETWORK[2]),strict=True):
+        require(all(r[k]==t[k] for k in ('a','b','chrom','start_bp','end_bp','source_row')), 'Network checks')
+        if r['result']==t['result']=='pass':
+            tests.append((aliases[r['a']],aliases[r['b']],r))
+    tests += [(r['a'],r['b'],r) for r in rows(NETWORK[3]) if r['tier']=='main']
+    require(len(tests)==139 and all('QED-7.SG' not in (a,b) for a,b,r in tests),'Earlier network')
+    for a,b,r in tests:
+        if target in (a,b):
+            overlap = r['chrom']=='3' and int(r['start_bp'])<=55735226 and int(r['end_bp'])>=32919191
+            yield dict(person=target, other=b if a==target else a,
+                       **{k:r[k] for k in ('chrom','start_bp','end_bp','start_cm','end_cm')},
+                       overlaps_proposals=int(overlap))
+
 
 def archive_links():
     documents = {}
@@ -58,7 +83,8 @@ def manifest():
         '08_iznik_infant/prepare.py','10_marmara_reads/counter.cpp','14_independent_search/outputs/lebanon.tsv',
         '15_qed7_erfurt/outputs/inputs.tsv','15_qed7_erfurt/outputs/proposals.tsv',
         '15_qed7_erfurt/outputs/recovery.tsv']
-    for path,rev in [*((HERE.parent/f,BASE) for f in sources), (HERE/'DESIGN.md',PLAN),
+    for path,rev in [*((HERE.parent/f,BASE) for f in sources), *((f,BASE) for f in NETWORK),
+                     (HERE/'DESIGN.md',PLAN),
                      (HERE/'PROJECTION.md',BUDGET)]:
         yield entry('jewish-genetics',rev,path.relative_to(HERE.parents[1]),path.stat().st_size,
                     sha256(path.read_bytes()).hexdigest())
@@ -81,4 +107,5 @@ if __name__=='__main__':
     if args.metadata:
         archive_links()
     else:
+        save(OUT/'network.tsv',network())
         save(OUT/'inputs.tsv',manifest())

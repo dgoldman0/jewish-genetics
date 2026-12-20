@@ -30,7 +30,7 @@ def check_scores():
         yield dict(span=name,start_cm=lower,end_cm=upper,sites=row['sites'],
                    sensitivity=round(above,6) if eligible else 'NA',
                    control_windows=len(pool) if same else 'NA',
-                   control_ge=sum(x>=float(row['per_site']) for x in pool) if same and eligible else 'NA',
+                   control_ge=sum(x>=float(row['per_site']) for x in pool) if pool else 'NA',
                    control95=round(ref95,10) if ref95 is not None else 'NA',
                    **{k:int(v) if v is not None else 'NA' for k,v in cases.items()},
                    outcome=answer if same else 'sensitivity_only')
@@ -62,6 +62,10 @@ def budget():
 def timing(work):
     def measure(label,key):
         t,peak = (work/(key+'.time')).read_text().strip().split()
+        if key=='erfurt_fetch' and (work/'first_fetch.time').exists():
+            t0,peak0 = (work/'first_fetch.time').read_text().splitlines()[-1].split()
+            t = f'{float(t)+float(t0):.2f}'
+            peak = str(max(int(peak),int(peak0)))
         return dict(step=label,seconds=t,peak_kib=peak)
     text = (work/'pilot_fetch.log').read_text()
     line, = [x for x in text.splitlines() if x.startswith('ERR3210477 576453749 ')]

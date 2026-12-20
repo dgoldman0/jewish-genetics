@@ -1,0 +1,9 @@
+scenario	efficiency	fit	seed	profiles	minimum	median	maximum	ten_or_more
+six_small	0.5	shared	55000	4096	0	0.0	2	0
+six_small	0.5	per_window	55001	4096	0	0.0	0	0
+six_small	1.0	shared	55002	4096	0	0.0	2	0
+six_small	1.0	per_window	55003	4096	0	0.0	0	0
+all_seven	0.5	shared	55004	4096	0	0.0	1	0
+all_seven	0.5	per_window	55005	4096	0	0.0	0	0
+all_seven	1.0	shared	55006	4096	0	0.0	0	0
+all_seven	1.0	per_window	55007	4096	0	0.0	0	0

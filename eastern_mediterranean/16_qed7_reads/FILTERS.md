@@ -1,0 +1,7 @@
+# Accounting for the change under stricter filtering
+
+The pilot returned a positive score in the common region and a higher score in the 61–73 cM proposal. Both scores became negative under stricter filtering. This descriptive check follows those observations. It leaves the [original decision rule](DESIGN.md), spans and simulations fixed.
+
+Two mechanisms can change the score. A site can lose all passing observations in one person. A site that remains can lose some observations, changing the likelihood. Separate these contributions without changing allele frequencies. Use each original 4 cM part bounded by 57, 61, 65, 69 and 73 cM and report transversions and transitions separately. Require the sums to reproduce both original windows, the common region and its halves, including each transversion score. Record the largest single positive contribution among lost positions to assess concentration. This accounting cannot distinguish sampling loss from a misalignment or damage. It generates no additional tests of inheritance.
+
+After identifying one large contribution in the final 4 cM, distinguish loss of coverage in Erfurt, Qornet ed-Deir or both. Report the coordinates and counts before and after trimming for the largest lost positive contribution in each group. Recheck the QED-7 depth, distance to the nearest fragment end and mapping quality at those sites directly in the saved alignment. Further QED-7 sequencing can restore joint coverage only where the Erfurt sample retains usable reads.
