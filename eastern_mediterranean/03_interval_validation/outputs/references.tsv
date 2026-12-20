@@ -1,0 +1,80 @@
+id	family	country	site	mean_ce	snps	croatian	balkan	cemetery	focal
+I10495.AG	92	Romania	Ploieşti-Triaj (Prahova County, Ploiești)	1007.0	792885	0	1	0	0
+I10548.AG	94	Bulgaria	Ryahovets (Veliko Tarnovo Province, Lyaskovets Municipality, Gorna Oryahovitsa)	1125.0	830998	0	1	0	0
+I1116.SG	95	Serbia	Gomolava (Srem District, Sremska Mitrovica Municipality, Hrtkovci)	931.0	1137542	0	1	0	0
+I13834.AG	97	Albania	Barç (Korçë County, Korçë Municipality)	1419.0	889652	0	1	0	0
+I13836.AG.TW	99	Albania	Barç (Korçë County, Korçë Municipality)	1502.0	1040953	0	1	0	0
+I13839.AG	100	Albania	Shtikë (Korçë County, Kolonjë District)	936.0	824155	0	1	0	0
+I14622.AG	101	Albania	Kënetë (Northeastern, Durrës County, Shtrazë)	829.0	688192	0	1	0	0
+I15462.AG	118	Croatia	Trogir (Split-Dalmatia County, Grad Trogir, Matije Gupca 15)	734.0	874677	1	1	0	0
+I15537.AG	161	Serbia	Timacum-Minus-Kuline (Zaječar District, Knjaževac Municipality, Ravna)	900.0	442442	0	1	0	0
+I15540.AG	162	Serbia	Timacum-Minus-Kuline (Zaječar District, Knjaževac Municipality, Ravna)	924.0	625604	0	1	0	0
+I15541.AG	163	Serbia	Timacum-Minus-Kuline (Zaječar District, Knjaževac Municipality, Ravna)	900.0	430591	0	1	0	0
+I15542.AG	164	Serbia	Timacum-Minus-Kuline (Zaječar District, Knjaževac Municipality, Ravna)	970.0	569325	0	1	0	0
+I15543.AG	165	Serbia	Timacum-Minus-Kuline (Zaječar District, Knjaževac Municipality, Ravna)	900.0	602070	0	1	0	0
+I15742.AG	181	Croatia	Trogir (Split-Dalmatia County, Grad Trogir, Matije Gupca 15)	718.0	801220	1	0	0	0
+I15743.AG	119	Croatia	Trogir (Split-Dalmatia County, Grad Trogir, Matije Gupca 15)	921.0	826913	1	1	0	0
+I16251.AG	183	Albania	Çinamak (Northern Albania, Kukës County, Kukës Municipality, Surroj)	1425.0	436513	0	1	0	0
+I17642.AG	185	Romania	Brăiliţa (Brăila, Vidin)	997.0	40055	0	1	0	0
+I17980.AG	186	Bulgaria	Ryahovets (Veliko Tarnovo Province, Lyaskovets Municipality, Gorna Oryahovitsa)	1153.0	752004	0	1	0	0
+I18719.AG	187	Croatia	Bezdanjača Cave (Lika-Senj County, Općina Vrhovine)	1500.0	834358	1	1	0	0
+I18721.AG	188	Croatia	Bezdanjača Cave (Lika-Senj County, Općina Vrhovine)	1761.0	634374	1	0	0	0
+I18723.AG	189	Croatia	Bezdanjača Cave (Lika-Senj County, Općina Vrhovine)	1500.0	600708	1	1	0	0
+I19561.AG	191	Bosnia-Herzegovina	Klakar (Republika Srpska, Donji Klakar)	1248.0	502245	0	1	0	0
+I2525.AG	200	Bulgaria	Samovodene (Veliko Tarnovo Province, Gorna Oryahovitsa Municipality)	936.0	848640	0	1	0	0
+I2530.AG	201	North Macedonia	Tumba S Opticari (Bitola, Opticari)	1035.0	690646	0	1	0	0
+I26709.AG	207	Croatia	Trogir-Dobrić (Split-Dalmatia County, Općina Marina)	450.0	891528	1	0	0	0
+I26745.AG	211	Croatia	Jagodnjak-Krčevine (Osijek-Baranja County, Općina Jagodnjak)	724.0	870596	1	1	0	0
+I26746.AG	212	Croatia	Jagodnjak-Krčevine (Osijek-Baranja County, Općina Jagodnjak)	701.0	899242	1	0	0	0
+I26747.AG	213	Croatia	Jagodnjak-Krčevine (Osijek-Baranja County, Općina Jagodnjak)	723.0	894259	1	0	0	0
+I26748.AG	214	Croatia	Glina (Sisak-Moslavina County, Grad Glina)	838.0	856369	1	1	0	0
+I26749.AG	215	Croatia	Glina (Sisak-Moslavina County, Grad Glina)	832.0	760668	1	1	0	0
+I26765.AG	225	Croatia	Sipar (Istria County, Umag Municipality, Zambratija)	700.0	894404	1	0	0	0
+I26766.AG	226	Croatia	Sipar (Istria County, Umag Municipality, Zambratija)	700.0	911583	1	0	0	0
+I26767.AG	227	Croatia	Sipar (Istria County, Umag Municipality, Zambratija)	626.0	818876	1	0	0	0
+I26895.AG	230	Croatia	Gardun (Split-Dalmatia County, Grad Trilj, Novo Naselje)	475.0	848001	1	0	0	0
+I26897.AG	231	Croatia	Gardun (Split-Dalmatia County, Grad Trilj, Novo Naselje)	623.0	954751	1	0	0	0
+I28388.AG.TW	236	Croatia	Nuštar (Vukovar-Syrmia County, Općina Nuštar, Dvorac)	700.0	1102562	1	0	0	0
+I28390.AG	237	Croatia	Nuštar (Vukovar-Syrmia County, Općina Nuštar, Dvorac)	847.0	842643	1	1	0	0
+I28392.AG	238	Croatia	Nuštar (Vukovar-Syrmia County, Općina Nuštar, Dvorac)	800.0	851760	1	1	0	0
+I28393.AG	239	Croatia	Nuštar (Vukovar-Syrmia County, Općina Nuštar, Dvorac)	800.0	834311	1	1	0	0
+I28394.AG.TW	240	Croatia	Nuštar (Vukovar-Syrmia County, Općina Nuštar, Dvorac)	800.0	859886	1	1	0	0
+I28397.AG	241	Croatia	Nuštar (Vukovar-Syrmia County, Općina Nuštar, Dvorac)	800.0	835203	1	1	0	0
+I28398.AG	242	Croatia	Nuštar (Vukovar-Syrmia County, Općina Nuštar, Dvorac)	800.0	852640	1	1	0	0
+I28400.AG	243	Croatia	Nuštar (Vukovar-Syrmia County, Općina Nuštar, Dvorac)	800.0	856242	1	1	0	0
+I32299.TW	247	Serbia	Viminacium-Svetinja (Braničevo District, Požarevac Municipality, Kostolac)	1200.0	475571	0	1	0	0
+I32300.TW	248	Serbia	Viminacium-Rudine (Braničevo District, Požarevac Municipality, Kostolac)	1200.0	486603	0	1	0	0
+I32301.TW	249	Serbia	Viminacium-Rudine (Braničevo District, Požarevac Municipality, Kostolac)	1200.0	302116	0	1	0	0
+I33885.TW	252	Croatia	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	400.0	1090896	1	0	0	0
+I33889.TW	257	Croatia	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	400.0	1086410	1	0	0	0
+I33891.TW	259	Croatia	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	400.0	1113712	1	0	0	0
+I34294.TW	262	Croatia	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	400.0	1120816	1	0	0	0
+I34296.TW	263	Croatia	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	400.0	1119194	1	0	0	0
+I34297.TW	261	Croatia	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	400.0	1127448	1	0	0	0
+I34980.TW	265	Croatia	Sveta-Ana (Lika-Senj County, Općina Perušić, Gornji Kosinj)	1166.0	1105338	0	0	1	0
+I35008.TW	266	Croatia	Sveta-Ana (Lika-Senj County, Općina Perušić, Gornji Kosinj)	1125.0	1103571	0	0	1	0
+I35010.TW	268	Croatia	Sveta-Ana (Lika-Senj County, Općina Perušić, Gornji Kosinj)	1125.0	1103669	0	0	1	1
+I35012.TW	265	Croatia	Sveta-Ana (Lika-Senj County, Općina Perušić, Gornji Kosinj)	1125.0	1070463	0	0	1	0
+I35014.TW	269	Croatia	Sveta-Ana (Lika-Senj County, Općina Perušić, Gornji Kosinj)	1125.0	823983	0	0	1	0
+I35081.TW	270	Croatia	Cepinski-Martinci (Osijek-Baranja County, Općina Čepin)	775.0	1113769	1	1	0	0
+I35095.TW	272	Croatia	Sveta-Ana (Lika-Senj County, Općina Perušić, Gornji Kosinj)	1125.0	1101902	0	0	1	1
+I37184.TW	75	Greece	St. Isidor Cathedral (Chios, Lechena)	1299.0	605897	0	1	0	0
+R2045.SG	311	Croatia	Sipar (Istria County, Umag Municipality, Zambratija)	579.0	492452	1	0	0	0
+R2050.SG	312	Croatia	Mirine-Fulfinum (Primorje-Gorski Kotar County, Općina Omišalj, Omišalj)	475.0	685683	1	0	0	0
+R2051.SG	313	Croatia	Mirine-Fulfinum (Primorje-Gorski Kotar County, Općina Omišalj, Omišalj)	475.0	565159	1	0	0	0
+R2053.SG	314	Croatia	Mirine-Fulfinum (Primorje-Gorski Kotar County, Općina Omišalj, Omišalj)	438.0	757492	1	0	0	0
+R3478.SG	317	Montenegro	Doclea Bjelovine (Podgorica)	817.0	723123	0	1	0	0
+R3482.SG	319	Montenegro	Doclea Bjelovine (Podgorica)	1086.0	793608	0	1	0	0
+R3543.SG	229	Croatia	Gardun-Tilurium (Split-Dalmatia County, Grad Trilj)	525.0	702354	1	0	0	0
+R3544.SG	322	Croatia	Gardun-Tilurium (Split-Dalmatia County, Grad Trilj)	576.0	709845	1	0	0	0
+R3545.SG	323	Croatia	Gardun-Tilurium (Split-Dalmatia County, Grad Trilj)	484.0	651480	1	0	0	0
+R3547.SG	324	Croatia	Buje-Novo-Selo (Istria County, Grad Buje)	569.0	662454	1	0	0	0
+R3660.SG	329	Croatia	Ščitarjevo (Zagreb County, Grad Velika Gorica)	494.0	573773	1	0	0	0
+R3662.SG	330	Croatia	Sipar (Istria County, Umag Municipality, Zambratija)	590.0	562733	1	0	0	0
+R3663.SG	331	Croatia	Sipar (Istria County, Umag Municipality, Zambratija)	770.0	483189	1	1	0	0
+R3664.SG	332	Croatia	Sipar (Istria County, Umag Municipality, Zambratija)	732.0	649440	1	1	0	0
+R3685.SG	335	Croatia	Velić (Split-Dalmatia County, Grad Trilj)	500.0	655953	1	0	0	0
+R3918.SG	343	Serbia	Sirmium-55 (Srem District, Sremska Mitrovica Municipality, Sremska Mitrovica)	1046.0	540798	0	1	0	0
+R9918.SG	360	Montenegro	Doclea Bjelovine (Podgorica)	1058.0	656970	0	1	0	0
+R9919.SG	361	Montenegro	Doclea Bjelovine (Podgorica)	990.0	761241	0	1	0	0
+R9920.SG	362	Montenegro	Doclea Bjelovine (Podgorica)	1100.0	614143	0	1	0	0

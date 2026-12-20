@@ -1,5 +1,7 @@
 # Historical kinship around the eastern Mediterranean
 
+The subsequent [read and pedigree study](../03_interval_validation/README.md) supports distant kinship at Sveta Ana and finds local similarity on chromosome 9 at Tell Qarassa North. The account below preserves the evidence available from the initial search.
+
 **Two local pairs merit further study. Neither extends the medieval Jewish network.** In Syria the original investigators had already noticed how similar two people buried at Tell Qarassa North were. In Croatia an earlier genome-wide test classed two women at Sveta Ana as unrelated. Both pairs repeatedly shared stretches of DNA under our test. More distant kinship could account for this combination of results. The available comparisons leave room for background sharing, especially in Syria.
 
 The geographic result is clearest for 1000–1850 CE. We tested shared segments directly in all 8,154 eligible pairs, including 3,562 between eastern burials and the medieval Jewish samples and 3,607 between distinct eastern settlements. No pair in either group passed. Bypassing the initial screen recovered a known local pair in Anatolia and brought the two Croatian women to attention. It left the geographic result unchanged.
