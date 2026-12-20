@@ -1,0 +1,4 @@
+span	start_cm	end_cm	sites	sensitivity	control_windows	control_ge	control95	primary	halves	transversions	global_panel	strict	controls	outcome
+core	61	69	400	0.98291	0	NA	NA	1	0	1	1	1	NA	open
+first	57	69	586	0.999756	NA	NA	NA	1	NA	1	1	0	NA	sensitivity_only
+second	61	73	517	0.996338	NA	NA	NA	1	NA	1	1	0	NA	sensitivity_only

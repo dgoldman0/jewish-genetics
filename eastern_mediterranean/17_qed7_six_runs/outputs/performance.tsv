@@ -1,0 +1,12 @@
+run	stage	seconds	peak_kib	attempts	stalled_connections	recovered
+ERR3210471	failed_digest	279.03	24268	1	1	1
+ERR3210471	partial_preserved	240.58	23596	3	11	1
+ERR3210471	verified	1.03	24416	0	0	1
+ERR3210471	restore	18.0	25560	NA	NA	1
+ERR3210483	verified	423.45	24312	1	2	0
+ERR3210489	verified	878.19	24272	4	9	0
+ERR3210495	verified	566.07	24640	2	4	0
+ERR3210501	verified	640.32	24604	5	8	0
+six	count	31.94	7311468	NA	NA	NA
+six	evaluate	34.39	2116020	NA	NA	NA
+six	replay	33.46	2116484	NA	NA	NA

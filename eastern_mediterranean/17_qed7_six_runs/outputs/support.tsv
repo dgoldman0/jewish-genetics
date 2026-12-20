@@ -1,0 +1,6 @@
+span	start_cm	end_cm	joint	earlier	new	new_tv
+core	61	69	400	70	330	72
+first	57	69	586	104	482	112
+second	61	73	517	91	426	96
+left	61	65	156	27	129	26
+right	65	69	244	43	201	46

@@ -1,0 +1,2 @@
+files	additional_bytes	pairs	merged	mapped	removed	kept	fetch_calls_s	recovery_s	merge_s	align_s	counts_s	score_s	replay_s	largest_lane_bytes	peak_worker_kib
+6	3952822659	67621680	54784495	1172587	54309	1118278	3028.67	18.0	114.71	3188.18	31.94	34.39	33.46	2539266815	5423112
