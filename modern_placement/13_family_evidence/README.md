@@ -33,6 +33,10 @@ Of [31 nominations](outputs/reviews.tsv) examined in the regional study, three a
 
 For QED-7 at Qornet ed-Deir and I14741 at Erfurt, the [six-run review](../../eastern_mediterranean/17_qed7_six_runs/README.md) adds one [common test](outputs/intersection.tsv) of two overlapping proposals. The chromosome 3 interval at 61–69 centimorgans scored +1.81 over 400 sites. The first half scored below zero and none of 24 comparison windows matched the target density. The two original windows remain open. Reusing that intersection twice would overstate the evidence. The earlier Tàrrega comparison with ROQ3 and the unreplicated chromosome 19 window with I14740 concern different pairs.
 
+## What the new searches recover
+
+The [search replay](search/README.md) found an indirect route for 68 of 70 hidden measured pairs using up to two intermediaries. Only three routes recovered the same stretch of DNA, all in one chromosome 10 trio. In a separate comparison with the two Qornet ed-Deir relatives, I14741 at Erfurt supplied both highest all-marker scores among 52 pairs. Neither passed the genome-wide screen. QED-7 fell to 24th on transversions.
+
 ## Using and verifying the update
 
 Use [the main evidence](outputs/pedigrees.jsonl) or [the exploratory evidence](outputs/exploratory.jsonl) with the matching public panel. The files carry 28 broad birth ranges and 57 comparisons. Nine of those comparisons also have measured intervals in the main panel. The 912 proposals and six outstanding measurement requests stay in the source workflow. A changed panel digest requires another identity and evidence review.

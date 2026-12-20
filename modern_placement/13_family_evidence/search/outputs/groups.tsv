@@ -1,0 +1,5 @@
+context	score	other_fit_scored	focal	at_least_focal	left	right	cells	a	b	maximum	mean_without_max	mean_without_people	substitutes
+segments	z	25	0.881555	1	25	2	50	I14741.AG.TW	QED-7.SG	0.881555	-0.07178528571428572	-0.025976708333333334	0
+segments	z_tv	25	-0.097902	22	25	2	50	I13865.AG	QED-2.SG	1.070962	-0.27061248979591834	-0.35975425	0
+families	z	26	0.881555	1	26	2	52	I14741.AG.TW	QED-7.SG	0.881555	-0.06137541176470588	-0.03535824	0
+families	z_tv	26	-0.097902	24	26	2	52	I13865.AG	QED-2.SG	1.070962	-0.25140366666666664	-0.32727388	0

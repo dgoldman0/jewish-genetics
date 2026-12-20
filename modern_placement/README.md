@@ -8,7 +8,7 @@ The model can start from an eligible dated burial or from one of 1,916 public mo
 
 The [family evidence update](13_family_evidence/README.md) makes 72 pairs among the 28 medieval starting people available to a family search. The measured segments cover 69 of those pairs. The additional comparisons connect the daughter buried in Erfurt grave 51 to her mother and brother, and bring the earlier read evidence for ROQ7 at Tàrrega and I14736 at Erfurt into view. That cross-site comparison passed one of the two placement checks. All 110 main modern extensions remain unchanged.
 
-Across the wider panel, the family search can use 118 pairs, including families in the comparison populations. The [review of 31 eastern nominations](13_family_evidence/outputs/reviews.tsv) keeps the two overlapping Qornet ed-Deir and Erfurt proposals open. They share one chromosome 3 test and supply no accepted route between the two sites.
+Across the wider panel, the family search can use 118 pairs, including families in the comparison populations. The [review of 31 eastern nominations](13_family_evidence/outputs/reviews.tsv) keeps the two overlapping Qornet ed-Deir and Erfurt proposals open. They share one chromosome 3 test and supply no accepted route between the two sites. In the [comparison between the two groups](13_family_evidence/search/README.md), the same Erfurt woman ranked highest against both Qornet ed-Deir relatives across all markers. Neither score met the genome-wide threshold.
 
 ## What the placement counts mean
 
