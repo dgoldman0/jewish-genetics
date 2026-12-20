@@ -1,0 +1,5 @@
+# Recurrence after adding people
+
+The late direct check identified one additional recurrent comparison, I35010.TW with I35095.TW at Sveta Ana in Croatia. It passed the priority criterion in 15 selections and the density comparison in five. Check every recurrent pair from the smaller panels in each larger fit in which both people occur, reusing completed measurements. For any pair still unexamined, run the same two-arm regional segment check directly and repeat in reverse order. Preserve its original genome-wide decision.
+
+Compare each pair's first reported 12 centimorgan priority window with the intervals recovered in each subsequent fit. Report the number of draws covering that exact window alongside the best window in the new fit. Count a repeat of the original window only where the new baseline covers it and at least 11 of 20 priority draws contain it. This test uses the same underlying genomes and a revised marker mask and reference group. Repetition indicates sensitivity to panel composition. It supplies no independent pedigree evidence.
