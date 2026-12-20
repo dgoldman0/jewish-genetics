@@ -1,0 +1,5 @@
+panel	mode	pairs	people	pairs_with_start	within_starts	reachable_from_starts	external_people	segments	proposals	participants_with_extension
+main	segments	70	27	69	69	28	none	139	912	122
+main	families	118	65	72	72	28	none	139	912	122
+exploratory	segments	74	32	73	69	32	I12991.AG,I7833.AG,R32.SG,R51.SG	144	912	125
+exploratory	families	122	70	76	72	32	I12991.AG,I7833.AG,R32.SG,R51.SG	144	912	125

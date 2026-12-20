@@ -4,6 +4,12 @@
 
 The model can start from an eligible dated burial or from one of 1,916 public modern participants. For a modern search it finds possible partners, identifies stretches they may share and looks for those patterns in historical DNA. Each historical starting person sets the latest mean date for a new genome-wide search. Repeated matches can point to a particular sampled community. The genetic comparisons leave individual lines of descent unresolved.
 
+## What a family search adds
+
+The [family evidence update](13_family_evidence/README.md) makes 72 pairs among the 28 medieval starting people available to a family search. The measured segments cover 69 of those pairs. The additional comparisons connect the daughter buried in Erfurt grave 51 to her mother and brother, and bring the earlier read evidence for ROQ7 at Tàrrega and I14736 at Erfurt into view. That cross-site comparison passed one of the two placement checks. All 110 main modern extensions remain unchanged.
+
+Across the wider panel, the family search can use 118 pairs, including families in the comparison populations. The [review of 31 eastern nominations](13_family_evidence/outputs/reviews.tsv) keeps the two overlapping Qornet ed-Deir and Erfurt proposals open. They share one chromosome 3 test and supply no accepted route between the two sites.
+
 ## What the placement counts mean
 
 The [calibration study](11_calibration/README.md) found a substantial excess of repeated historical matches even below 12 centimorgans. For medieval stretches from 8 to under 12 centimorgans, the pair-weighted rate of passing both marker checks was 42.7%, compared with 6.1% using other people from the same site, population stratum and assay. The cross-era sample had only ten intervals with measurable substitutes.

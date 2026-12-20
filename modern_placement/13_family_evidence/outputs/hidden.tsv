@@ -1,0 +1,17 @@
+panel	mode	a	b	role	intermediaries	via	longest_common_cm
+main	segments	I13869.AG	I14904.AG	1.0d daughter-father	5	I13862.AG,I13868.AG,I14740.SG,I14847.SG,I14897.AG.TW	31.9991
+main	segments	I14850.AG	I14853.AG	1.0d mother-son	0	none	0
+main	segments	I14850.AG	I14898.AG	1.0d mother-daughter	0	none	0
+main	segments	I14853.AG	I14898.AG	1.0d siblings	0	none	0
+main	families	I13869.AG	I14904.AG	1.0d daughter-father	5	I13862.AG,I13868.AG,I14740.SG,I14847.SG,I14897.AG.TW	31.9991
+main	families	I14850.AG	I14853.AG	1.0d mother-son	1	I14898.AG	0
+main	families	I14850.AG	I14898.AG	1.0d mother-daughter	1	I14853.AG	0
+main	families	I14853.AG	I14898.AG	1.0d siblings	1	I14850.AG	0
+exploratory	segments	I13869.AG	I14904.AG	1.0d daughter-father	5	I13862.AG,I13868.AG,I14740.SG,I14847.SG,I14897.AG.TW	31.9991
+exploratory	segments	I14850.AG	I14853.AG	1.0d mother-son	0	none	0
+exploratory	segments	I14850.AG	I14898.AG	1.0d mother-daughter	0	none	0
+exploratory	segments	I14853.AG	I14898.AG	1.0d siblings	0	none	0
+exploratory	families	I13869.AG	I14904.AG	1.0d daughter-father	5	I13862.AG,I13868.AG,I14740.SG,I14847.SG,I14897.AG.TW	31.9991
+exploratory	families	I14850.AG	I14853.AG	1.0d mother-son	1	I14898.AG	0
+exploratory	families	I14850.AG	I14898.AG	1.0d mother-daughter	1	I14853.AG	0
+exploratory	families	I14853.AG	I14898.AG	1.0d siblings	1	I14850.AG	0
