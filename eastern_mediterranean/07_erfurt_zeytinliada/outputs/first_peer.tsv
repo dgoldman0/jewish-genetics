@@ -1,0 +1,2 @@
+id	site	row	burial	age	date	sex	assay	release	review	mt	x	hapcon	damage_estimate	build	all_sites	all_scaled	all_ll	all_tv_ll	left_ll	right_ll
+I14844.AG	Yenişehirkapı (Marmara, İznik)	777	M3b	Infant	1490-1639 calCE (330±20 BP, PSUAMS-6832)	M	1240k	Pass	none	[0.995,1.000]	[0.004,0.008]	[0.004,0.007]	0.101	GRCh37	823	0.563443166	2.598400088	-0.429995042	5.35729184	-2.758891752

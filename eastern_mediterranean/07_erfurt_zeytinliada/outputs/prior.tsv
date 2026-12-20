@@ -1,0 +1,2 @@
+west	east	western_site	eastern_site	region	west_date	east_date	west_assay	east_assay	west_review	east_review	chrom	start	end	cm	tv_cm	alternative_cm	all_cm	survey_km	survey_gap_years	survey_central_gap	survey_overlap	survey_tv	survey_original	survey_joint	survey_intervals
+I13870.AG	I14820.AG	Erfurt	Zeytinliada	Anatolia	1250-1400 CE	1479-1635 calCE (340±20 BP, PSUAMS-6789)	1240k	1240k	none	none	19	53.5	83.5	30.0	0.0	30.0	0.0	1747.64	79	235.0	178057	33332	asymmetric	0	none

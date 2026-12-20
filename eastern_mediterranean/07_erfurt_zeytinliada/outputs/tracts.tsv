@@ -1,0 +1,4 @@
+arm	chrom	start	end	cm	sites	conflicts	tv_sites	tv_conflicts
+single	19	53.5	83.5	30.0	0	0	0	0
+single_regional	19	51.0	83.5	32.5	0	0	0	0
+single_without_third	19	53.5	83.5	30.0	0	0	0	0
