@@ -1,0 +1,7 @@
+# Do the fixed intervals depend on marker selection?
+
+The first reconstruction left a positive read score on chromosome 15 and showed a marked difference between retained and skipped markers at the incidental chromosome 18 call. Before inspecting that split in the four original intervals, register the same comparison for all four and recount the incidental interval with the same procedure.
+
+Use the exact interval endpoints and primary mixed frequency panel for each comparison. Keep the original genome-wide spacing at 0.02 centimorgans (cM). From the remaining scoreable positions take a second genome-wide set at the same spacing. Show both halves and transversions separately. Also report the aggregate for all skipped positions. Require exact reproduction of the primary likelihood sum. Treat concordant direction in both spaced selections as evidence for stability. Correlation between alleles, position selection and reuse of the same molecules prevent a formal replication claim.
+
+Measure how much of the change in the infant's rank against the Erfurt copy comes from the typed positions by applying both scoring methods to the intersection of positions observed in the archive and reads. Keep the earlier allele, prior and frequency rules. Report totals and transversions on those same sites. Compare scores only. The other regional representatives lack read counts on the same basis. These are exploratory checks and leave all registered decisions unchanged.
