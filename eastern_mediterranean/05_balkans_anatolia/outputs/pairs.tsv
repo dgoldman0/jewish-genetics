@@ -1,0 +1,391 @@
+balkan	anatolian	balkan_site	anatolian_site	previous_late	background	same_west	direct	mixed	tv	Balkans	Anatolia	either_cm	both_cm	all_cm	western_cm
+I10495.AG	I10546.AG	Ploieşti-Triaj	Ilıpınar	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I10495.AG	I14820.AG	Ploieşti-Triaj	Zeytinliada	1	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I10495.AG	I14839.AG	Ploieşti-Triaj	İznik-Yenişehirkapı	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I10495.AG	I20265.AG	Ploieşti-Triaj	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I10495.AG	I20571.AG	Ploieşti-Triaj	Çapalıbağ	1	0	0	asymmetric	2	0	2	1	23.0	21.0	0.0	0.0
+I10495.AG	I20572.AG	Ploieşti-Triaj	Çapalıbağ	1	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I10495.AG	I4529.SG	Ploieşti-Triaj	Cedit	0	0	0	asymmetric	1	0	0	2	28.5	0.0	0.0	0.0
+I10495.AG	I8370.AG	Ploieşti-Triaj	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I10495.AG	I8372.AG	Ploieşti-Triaj	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I10495.AG	I8373.AG	Ploieşti-Triaj	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I13833.AG.TW	I10546.AG	Barç	Ilıpınar	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I13833.AG.TW	I14820.AG	Barç	Zeytinliada	1	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I13833.AG.TW	I14839.AG	Barç	İznik-Yenişehirkapı	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I13833.AG.TW	I20265.AG	Barç	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I13833.AG.TW	I20571.AG	Barç	Çapalıbağ	1	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I13833.AG.TW	I20572.AG	Barç	Çapalıbağ	1	1	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I13833.AG.TW	I4529.SG	Barç	Cedit	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I13833.AG.TW	I8370.AG	Barç	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I13833.AG.TW	I8372.AG	Barç	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I13833.AG.TW	I8373.AG	Barç	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I13839.AG	I10546.AG	Shtikë	Ilıpınar	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I13839.AG	I14820.AG	Shtikë	Zeytinliada	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I13839.AG	I14839.AG	Shtikë	İznik-Yenişehirkapı	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I13839.AG	I20265.AG	Shtikë	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I13839.AG	I20571.AG	Shtikë	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I13839.AG	I20572.AG	Shtikë	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I13839.AG	I4529.SG	Shtikë	Cedit	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I13839.AG	I8370.AG	Shtikë	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I13839.AG	I8372.AG	Shtikë	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I13839.AG	I8373.AG	Shtikë	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I14687.AG	I10546.AG	Bardhoc	Ilıpınar	0	0	0	genome	0	0	0	0	0.0	0.0	0.0	0.0
+I14687.AG	I14820.AG	Bardhoc	Zeytinliada	1	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I14687.AG	I14839.AG	Bardhoc	İznik-Yenişehirkapı	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I14687.AG	I20265.AG	Bardhoc	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I14687.AG	I20571.AG	Bardhoc	Çapalıbağ	1	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I14687.AG	I20572.AG	Bardhoc	Çapalıbağ	1	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I14687.AG	I4529.SG	Bardhoc	Cedit	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I14687.AG	I8370.AG	Bardhoc	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I14687.AG	I8372.AG	Bardhoc	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I14687.AG	I8373.AG	Bardhoc	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I15527.AG	I10546.AG	Viminacium-Pécine	Ilıpınar	0	0	0	asymmetric	0	0	0	1	0.0	0.0	0.0	0.0
+I15527.AG	I14820.AG	Viminacium-Pécine	Zeytinliada	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I15527.AG	I14839.AG	Viminacium-Pécine	İznik-Yenişehirkapı	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I15527.AG	I20265.AG	Viminacium-Pécine	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I15527.AG	I20571.AG	Viminacium-Pécine	Çapalıbağ	0	0	0	asymmetric	1	0	0	0	0.0	0.0	0.0	0.0
+I15527.AG	I20572.AG	Viminacium-Pécine	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I15527.AG	I4529.SG	Viminacium-Pécine	Cedit	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I15527.AG	I8370.AG	Viminacium-Pécine	İznik-Basilica	0	0	0	genome	0	0	0	0	0.0	0.0	0.0	0.0
+I15527.AG	I8372.AG	Viminacium-Pécine	İznik-Basilica	0	0	1	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I15527.AG	I8373.AG	Viminacium-Pécine	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I15555.AG	I10546.AG	Timacum-Minus-Slog	Ilıpınar	0	0	0	genome	0	0	0	0	0.0	0.0	0.0	0.0
+I15555.AG	I14820.AG	Timacum-Minus-Slog	Zeytinliada	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I15555.AG	I14839.AG	Timacum-Minus-Slog	İznik-Yenişehirkapı	0	1	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I15555.AG	I20265.AG	Timacum-Minus-Slog	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I15555.AG	I20571.AG	Timacum-Minus-Slog	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I15555.AG	I20572.AG	Timacum-Minus-Slog	Çapalıbağ	0	0	0	genome	0	0	0	0	0.0	0.0	0.0	0.0
+I15555.AG	I4529.SG	Timacum-Minus-Slog	Cedit	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I15555.AG	I8370.AG	Timacum-Minus-Slog	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I15555.AG	I8372.AG	Timacum-Minus-Slog	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I15555.AG	I8373.AG	Timacum-Minus-Slog	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I19561.AG	I10546.AG	Klakar	Ilıpınar	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I19561.AG	I14820.AG	Klakar	Zeytinliada	1	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I19561.AG	I14839.AG	Klakar	İznik-Yenişehirkapı	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I19561.AG	I20265.AG	Klakar	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I19561.AG	I20571.AG	Klakar	Çapalıbağ	1	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I19561.AG	I20572.AG	Klakar	Çapalıbağ	1	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I19561.AG	I4529.SG	Klakar	Cedit	0	0	0	asymmetric	0	0	0	1	0.0	0.0	0.0	0.0
+I19561.AG	I8370.AG	Klakar	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I19561.AG	I8372.AG	Klakar	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I19561.AG	I8373.AG	Klakar	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I2525.AG	I10546.AG	Samovodene	Ilıpınar	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I2525.AG	I14820.AG	Samovodene	Zeytinliada	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I2525.AG	I14839.AG	Samovodene	İznik-Yenişehirkapı	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I2525.AG	I20265.AG	Samovodene	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I2525.AG	I20571.AG	Samovodene	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I2525.AG	I20572.AG	Samovodene	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I2525.AG	I4529.SG	Samovodene	Cedit	0	0	0	asymmetric	1	0	1	1	10.5	10.5	0.0	0.0
+I2525.AG	I8370.AG	Samovodene	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I2525.AG	I8372.AG	Samovodene	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I2525.AG	I8373.AG	Samovodene	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26746.AG	I10546.AG	Jagodnjak-Krčevine	Ilıpınar	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26746.AG	I14820.AG	Jagodnjak-Krčevine	Zeytinliada	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26746.AG	I14839.AG	Jagodnjak-Krčevine	İznik-Yenişehirkapı	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26746.AG	I20265.AG	Jagodnjak-Krčevine	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26746.AG	I20571.AG	Jagodnjak-Krčevine	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26746.AG	I20572.AG	Jagodnjak-Krčevine	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26746.AG	I4529.SG	Jagodnjak-Krčevine	Cedit	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26746.AG	I8370.AG	Jagodnjak-Krčevine	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26746.AG	I8372.AG	Jagodnjak-Krčevine	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26746.AG	I8373.AG	Jagodnjak-Krčevine	İznik-Basilica	0	0	0	genome	0	0	0	0	0.0	0.0	0.0	0.0
+I26751.AG	I10546.AG	Osijek	Ilıpınar	0	0	0	genome	0	0	0	0	0.0	0.0	0.0	0.0
+I26751.AG	I14820.AG	Osijek	Zeytinliada	0	0	0	asymmetric	1	0	0	0	0.0	0.0	0.0	0.0
+I26751.AG	I14839.AG	Osijek	İznik-Yenişehirkapı	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26751.AG	I20265.AG	Osijek	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26751.AG	I20571.AG	Osijek	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26751.AG	I20572.AG	Osijek	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26751.AG	I4529.SG	Osijek	Cedit	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26751.AG	I8370.AG	Osijek	İznik-Basilica	0	0	0	genome	0	0	0	0	0.0	0.0	0.0	0.0
+I26751.AG	I8372.AG	Osijek	İznik-Basilica	0	0	0	asymmetric	0	0	1	0	0.0	0.0	0.0	0.0
+I26751.AG	I8373.AG	Osijek	İznik-Basilica	0	0	0	genome	1	0	0	0	0.0	0.0	0.0	0.0
+I26762.AG	I10546.AG	Sisak-Pogorelec	Ilıpınar	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26762.AG	I14820.AG	Sisak-Pogorelec	Zeytinliada	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26762.AG	I14839.AG	Sisak-Pogorelec	İznik-Yenişehirkapı	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26762.AG	I20265.AG	Sisak-Pogorelec	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26762.AG	I20571.AG	Sisak-Pogorelec	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26762.AG	I20572.AG	Sisak-Pogorelec	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26762.AG	I4529.SG	Sisak-Pogorelec	Cedit	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26762.AG	I8370.AG	Sisak-Pogorelec	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26762.AG	I8372.AG	Sisak-Pogorelec	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26762.AG	I8373.AG	Sisak-Pogorelec	İznik-Basilica	0	0	0	genome	0	0	0	0	0.0	0.0	0.0	0.0
+I26764.AG	I10546.AG	Sisak-Pogorelec	Ilıpınar	0	0	0	genome	0	0	0	0	0.0	0.0	0.0	0.0
+I26764.AG	I14820.AG	Sisak-Pogorelec	Zeytinliada	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26764.AG	I14839.AG	Sisak-Pogorelec	İznik-Yenişehirkapı	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26764.AG	I20265.AG	Sisak-Pogorelec	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26764.AG	I20571.AG	Sisak-Pogorelec	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26764.AG	I20572.AG	Sisak-Pogorelec	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26764.AG	I4529.SG	Sisak-Pogorelec	Cedit	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26764.AG	I8370.AG	Sisak-Pogorelec	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26764.AG	I8372.AG	Sisak-Pogorelec	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26764.AG	I8373.AG	Sisak-Pogorelec	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26895.AG	I10546.AG	Gardun	Ilıpınar	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26895.AG	I14820.AG	Gardun	Zeytinliada	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26895.AG	I14839.AG	Gardun	İznik-Yenişehirkapı	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26895.AG	I20265.AG	Gardun	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26895.AG	I20571.AG	Gardun	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26895.AG	I20572.AG	Gardun	Çapalıbağ	0	0	0	asymmetric	1	0	0	0	0.0	0.0	0.0	0.0
+I26895.AG	I4529.SG	Gardun	Cedit	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26895.AG	I8370.AG	Gardun	İznik-Basilica	0	0	0	genome	0	0	0	0	0.0	0.0	0.0	0.0
+I26895.AG	I8372.AG	Gardun	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26895.AG	I8373.AG	Gardun	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26897.AG	I10546.AG	Gardun	Ilıpınar	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26897.AG	I14820.AG	Gardun	Zeytinliada	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26897.AG	I14839.AG	Gardun	İznik-Yenişehirkapı	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26897.AG	I20265.AG	Gardun	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26897.AG	I20571.AG	Gardun	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26897.AG	I20572.AG	Gardun	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26897.AG	I4529.SG	Gardun	Cedit	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26897.AG	I8370.AG	Gardun	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26897.AG	I8372.AG	Gardun	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I26897.AG	I8373.AG	Gardun	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I27296.AG	I10546.AG	Jakovo-Kormadin	Ilıpınar	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I27296.AG	I14820.AG	Jakovo-Kormadin	Zeytinliada	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I27296.AG	I14839.AG	Jakovo-Kormadin	İznik-Yenişehirkapı	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I27296.AG	I20265.AG	Jakovo-Kormadin	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I27296.AG	I20571.AG	Jakovo-Kormadin	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I27296.AG	I20572.AG	Jakovo-Kormadin	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I27296.AG	I4529.SG	Jakovo-Kormadin	Cedit	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I27296.AG	I8370.AG	Jakovo-Kormadin	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I27296.AG	I8372.AG	Jakovo-Kormadin	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I27296.AG	I8373.AG	Jakovo-Kormadin	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I28392.AG	I10546.AG	Nuštar	Ilıpınar	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I28392.AG	I14820.AG	Nuštar	Zeytinliada	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I28392.AG	I14839.AG	Nuštar	İznik-Yenişehirkapı	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I28392.AG	I20265.AG	Nuštar	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I28392.AG	I20571.AG	Nuštar	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I28392.AG	I20572.AG	Nuštar	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I28392.AG	I4529.SG	Nuštar	Cedit	0	0	1	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I28392.AG	I8370.AG	Nuštar	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I28392.AG	I8372.AG	Nuštar	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I28392.AG	I8373.AG	Nuštar	İznik-Basilica	0	0	0	genome	0	0	0	1	0.0	0.0	0.0	0.0
+I28400.AG	I10546.AG	Nuštar	Ilıpınar	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I28400.AG	I14820.AG	Nuštar	Zeytinliada	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I28400.AG	I14839.AG	Nuštar	İznik-Yenişehirkapı	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I28400.AG	I20265.AG	Nuštar	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I28400.AG	I20571.AG	Nuštar	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I28400.AG	I20572.AG	Nuštar	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I28400.AG	I4529.SG	Nuštar	Cedit	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I28400.AG	I8370.AG	Nuštar	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I28400.AG	I8372.AG	Nuštar	İznik-Basilica	0	0	1	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I28400.AG	I8373.AG	Nuštar	İznik-Basilica	0	0	0	genome	0	0	0	0	0.0	0.0	0.0	0.0
+I32299.TW	I10546.AG	Viminacium-Svetinja	Ilıpınar	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I32299.TW	I14820.AG	Viminacium-Svetinja	Zeytinliada	1	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I32299.TW	I14839.AG	Viminacium-Svetinja	İznik-Yenişehirkapı	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I32299.TW	I20265.AG	Viminacium-Svetinja	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I32299.TW	I20571.AG	Viminacium-Svetinja	Çapalıbağ	1	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I32299.TW	I20572.AG	Viminacium-Svetinja	Çapalıbağ	1	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I32299.TW	I4529.SG	Viminacium-Svetinja	Cedit	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I32299.TW	I8370.AG	Viminacium-Svetinja	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I32299.TW	I8372.AG	Viminacium-Svetinja	İznik-Basilica	0	0	1	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I32299.TW	I8373.AG	Viminacium-Svetinja	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I33810.TW	I10546.AG	Hvar-Radošević	Ilıpınar	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I33810.TW	I14820.AG	Hvar-Radošević	Zeytinliada	0	0	0	asymmetric	0	0	0	1	0.0	0.0	0.0	0.0
+I33810.TW	I14839.AG	Hvar-Radošević	İznik-Yenişehirkapı	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I33810.TW	I20265.AG	Hvar-Radošević	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I33810.TW	I20571.AG	Hvar-Radošević	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I33810.TW	I20572.AG	Hvar-Radošević	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I33810.TW	I4529.SG	Hvar-Radošević	Cedit	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I33810.TW	I8370.AG	Hvar-Radošević	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I33810.TW	I8372.AG	Hvar-Radošević	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I33810.TW	I8373.AG	Hvar-Radošević	İznik-Basilica	0	0	0	asymmetric	1	0	0	0	0.0	0.0	0.0	0.0
+I33811.TW	I10546.AG	Hvar-Radošević	Ilıpınar	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I33811.TW	I14820.AG	Hvar-Radošević	Zeytinliada	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I33811.TW	I14839.AG	Hvar-Radošević	İznik-Yenişehirkapı	0	0	0	asymmetric	1	0	1	1	10.5	10.5	0.0	0.0
+I33811.TW	I20265.AG	Hvar-Radošević	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I33811.TW	I20571.AG	Hvar-Radošević	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I33811.TW	I20572.AG	Hvar-Radošević	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I33811.TW	I4529.SG	Hvar-Radošević	Cedit	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I33811.TW	I8370.AG	Hvar-Radošević	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I33811.TW	I8372.AG	Hvar-Radošević	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I33811.TW	I8373.AG	Hvar-Radošević	İznik-Basilica	0	0	0	asymmetric	0	0	0	1	0.0	0.0	0.0	0.0
+I33886.TW	I10546.AG	Hvar-Radošević	Ilıpınar	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I33886.TW	I14820.AG	Hvar-Radošević	Zeytinliada	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I33886.TW	I14839.AG	Hvar-Radošević	İznik-Yenişehirkapı	0	0	0	asymmetric	0	0	0	1	0.0	0.0	0.0	0.0
+I33886.TW	I20265.AG	Hvar-Radošević	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I33886.TW	I20571.AG	Hvar-Radošević	Çapalıbağ	0	0	0	asymmetric	1	0	0	0	0.0	0.0	0.0	0.0
+I33886.TW	I20572.AG	Hvar-Radošević	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I33886.TW	I4529.SG	Hvar-Radošević	Cedit	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I33886.TW	I8370.AG	Hvar-Radošević	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I33886.TW	I8372.AG	Hvar-Radošević	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I33886.TW	I8373.AG	Hvar-Radošević	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I33890.TW	I10546.AG	Hvar-Radošević	Ilıpınar	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I33890.TW	I14820.AG	Hvar-Radošević	Zeytinliada	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I33890.TW	I14839.AG	Hvar-Radošević	İznik-Yenişehirkapı	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I33890.TW	I20265.AG	Hvar-Radošević	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I33890.TW	I20571.AG	Hvar-Radošević	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I33890.TW	I20572.AG	Hvar-Radošević	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I33890.TW	I4529.SG	Hvar-Radošević	Cedit	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I33890.TW	I8370.AG	Hvar-Radošević	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I33890.TW	I8372.AG	Hvar-Radošević	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I33890.TW	I8373.AG	Hvar-Radošević	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I34297.TW	I10546.AG	Hvar-Radošević	Ilıpınar	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I34297.TW	I14820.AG	Hvar-Radošević	Zeytinliada	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I34297.TW	I14839.AG	Hvar-Radošević	İznik-Yenişehirkapı	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I34297.TW	I20265.AG	Hvar-Radošević	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I34297.TW	I20571.AG	Hvar-Radošević	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I34297.TW	I20572.AG	Hvar-Radošević	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I34297.TW	I4529.SG	Hvar-Radošević	Cedit	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I34297.TW	I8370.AG	Hvar-Radošević	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I34297.TW	I8372.AG	Hvar-Radošević	İznik-Basilica	0	0	0	asymmetric	0	0	1	0	0.0	0.0	0.0	0.0
+I34297.TW	I8373.AG	Hvar-Radošević	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I34299.TW	I10546.AG	Hvar-Radošević	Ilıpınar	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I34299.TW	I14820.AG	Hvar-Radošević	Zeytinliada	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I34299.TW	I14839.AG	Hvar-Radošević	İznik-Yenişehirkapı	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I34299.TW	I20265.AG	Hvar-Radošević	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I34299.TW	I20571.AG	Hvar-Radošević	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I34299.TW	I20572.AG	Hvar-Radošević	Çapalıbağ	0	0	0	asymmetric	0	0	1	0	0.0	0.0	0.0	0.0
+I34299.TW	I4529.SG	Hvar-Radošević	Cedit	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I34299.TW	I8370.AG	Hvar-Radošević	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I34299.TW	I8372.AG	Hvar-Radošević	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I34299.TW	I8373.AG	Hvar-Radošević	İznik-Basilica	0	0	0	genome	0	0	0	0	0.0	0.0	0.0	0.0
+I34800.TW	I10546.AG	Nuštar	Ilıpınar	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I34800.TW	I14820.AG	Nuštar	Zeytinliada	0	0	0	asymmetric	0	0	1	1	0.0	0.0	0.0	0.0
+I34800.TW	I14839.AG	Nuštar	İznik-Yenişehirkapı	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I34800.TW	I20265.AG	Nuštar	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I34800.TW	I20571.AG	Nuštar	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I34800.TW	I20572.AG	Nuštar	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I34800.TW	I4529.SG	Nuštar	Cedit	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I34800.TW	I8370.AG	Nuštar	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I34800.TW	I8372.AG	Nuštar	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I34800.TW	I8373.AG	Nuštar	İznik-Basilica	0	0	0	asymmetric	0	0	1	1	0.0	0.0	0.0	0.0
+I35010.TW	I10546.AG	Sveta-Ana	Ilıpınar	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I35010.TW	I14820.AG	Sveta-Ana	Zeytinliada	1	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I35010.TW	I14839.AG	Sveta-Ana	İznik-Yenişehirkapı	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I35010.TW	I20265.AG	Sveta-Ana	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I35010.TW	I20571.AG	Sveta-Ana	Çapalıbağ	1	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I35010.TW	I20572.AG	Sveta-Ana	Çapalıbağ	1	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I35010.TW	I4529.SG	Sveta-Ana	Cedit	0	0	0	asymmetric	1	0	0	0	0.0	0.0	0.0	0.0
+I35010.TW	I8370.AG	Sveta-Ana	İznik-Basilica	0	0	0	genome	0	0	0	0	0.0	0.0	0.0	0.0
+I35010.TW	I8372.AG	Sveta-Ana	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I35010.TW	I8373.AG	Sveta-Ana	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I35014.TW	I10546.AG	Sveta-Ana	Ilıpınar	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I35014.TW	I14820.AG	Sveta-Ana	Zeytinliada	1	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I35014.TW	I14839.AG	Sveta-Ana	İznik-Yenişehirkapı	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I35014.TW	I20265.AG	Sveta-Ana	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I35014.TW	I20571.AG	Sveta-Ana	Çapalıbağ	1	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I35014.TW	I20572.AG	Sveta-Ana	Çapalıbağ	1	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I35014.TW	I4529.SG	Sveta-Ana	Cedit	0	1	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I35014.TW	I8370.AG	Sveta-Ana	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I35014.TW	I8372.AG	Sveta-Ana	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I35014.TW	I8373.AG	Sveta-Ana	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I7833.AG	I10546.AG	Vranas Marathon	Ilıpınar	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I7833.AG	I14820.AG	Vranas Marathon	Zeytinliada	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I7833.AG	I14839.AG	Vranas Marathon	İznik-Yenişehirkapı	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I7833.AG	I20265.AG	Vranas Marathon	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I7833.AG	I20571.AG	Vranas Marathon	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I7833.AG	I20572.AG	Vranas Marathon	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I7833.AG	I4529.SG	Vranas Marathon	Cedit	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I7833.AG	I8370.AG	Vranas Marathon	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I7833.AG	I8372.AG	Vranas Marathon	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+I7833.AG	I8373.AG	Vranas Marathon	İznik-Basilica	0	0	0	asymmetric	0	0	0	1	0.0	0.0	0.0	0.0
+R10477.SG	I10546.AG	Emona	Ilıpınar	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R10477.SG	I14820.AG	Emona	Zeytinliada	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R10477.SG	I14839.AG	Emona	İznik-Yenişehirkapı	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R10477.SG	I20265.AG	Emona	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R10477.SG	I20571.AG	Emona	Çapalıbağ	0	0	0	asymmetric	0	1	0	0	0.0	0.0	0.0	0.0
+R10477.SG	I20572.AG	Emona	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R10477.SG	I4529.SG	Emona	Cedit	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R10477.SG	I8370.AG	Emona	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R10477.SG	I8372.AG	Emona	İznik-Basilica	0	0	1	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R10477.SG	I8373.AG	Emona	İznik-Basilica	0	0	1	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R2042.SG	I10546.AG	Sisak-Pogorelec-West	Ilıpınar	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R2042.SG	I14820.AG	Sisak-Pogorelec-West	Zeytinliada	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R2042.SG	I14839.AG	Sisak-Pogorelec-West	İznik-Yenişehirkapı	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R2042.SG	I20265.AG	Sisak-Pogorelec-West	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R2042.SG	I20571.AG	Sisak-Pogorelec-West	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R2042.SG	I20572.AG	Sisak-Pogorelec-West	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R2042.SG	I4529.SG	Sisak-Pogorelec-West	Cedit	0	0	0	asymmetric	1	0	0	0	0.0	0.0	0.0	0.0
+R2042.SG	I8370.AG	Sisak-Pogorelec-West	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R2042.SG	I8372.AG	Sisak-Pogorelec-West	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R2042.SG	I8373.AG	Sisak-Pogorelec-West	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R3482.SG	I10546.AG	Doclea Bjelovine	Ilıpınar	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R3482.SG	I14820.AG	Doclea Bjelovine	Zeytinliada	1	0	0	asymmetric	0	0	0	1	0.0	0.0	0.0	0.0
+R3482.SG	I14839.AG	Doclea Bjelovine	İznik-Yenişehirkapı	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R3482.SG	I20265.AG	Doclea Bjelovine	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R3482.SG	I20571.AG	Doclea Bjelovine	Çapalıbağ	1	0	1	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R3482.SG	I20572.AG	Doclea Bjelovine	Çapalıbağ	1	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R3482.SG	I4529.SG	Doclea Bjelovine	Cedit	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R3482.SG	I8370.AG	Doclea Bjelovine	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R3482.SG	I8372.AG	Doclea Bjelovine	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R3482.SG	I8373.AG	Doclea Bjelovine	İznik-Basilica	0	0	0	genome	0	0	0	0	0.0	0.0	0.0	0.0
+R3655.SG	I10546.AG	Mursa	Ilıpınar	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R3655.SG	I14820.AG	Mursa	Zeytinliada	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R3655.SG	I14839.AG	Mursa	İznik-Yenişehirkapı	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R3655.SG	I20265.AG	Mursa	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R3655.SG	I20571.AG	Mursa	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R3655.SG	I20572.AG	Mursa	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R3655.SG	I4529.SG	Mursa	Cedit	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R3655.SG	I8370.AG	Mursa	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R3655.SG	I8372.AG	Mursa	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R3655.SG	I8373.AG	Mursa	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R3685.SG	I10546.AG	Velić	Ilıpınar	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R3685.SG	I14820.AG	Velić	Zeytinliada	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R3685.SG	I14839.AG	Velić	İznik-Yenişehirkapı	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R3685.SG	I20265.AG	Velić	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R3685.SG	I20571.AG	Velić	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R3685.SG	I20572.AG	Velić	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R3685.SG	I4529.SG	Velić	Cedit	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R3685.SG	I8370.AG	Velić	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R3685.SG	I8372.AG	Velić	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R3685.SG	I8373.AG	Velić	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R3743.SG	I10546.AG	Zadar-Relja	Ilıpınar	0	0	0	asymmetric	0	0	1	0	0.0	0.0	0.0	0.0
+R3743.SG	I14820.AG	Zadar-Relja	Zeytinliada	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R3743.SG	I14839.AG	Zadar-Relja	İznik-Yenişehirkapı	0	0	1	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R3743.SG	I20265.AG	Zadar-Relja	Samantaş	0	0	0	genome	0	0	0	0	0.0	0.0	0.0	0.0
+R3743.SG	I20571.AG	Zadar-Relja	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R3743.SG	I20572.AG	Zadar-Relja	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R3743.SG	I4529.SG	Zadar-Relja	Cedit	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R3743.SG	I8370.AG	Zadar-Relja	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R3743.SG	I8372.AG	Zadar-Relja	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R3743.SG	I8373.AG	Zadar-Relja	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6688.SG	I10546.AG	Beška-Brest	Ilıpınar	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6688.SG	I14820.AG	Beška-Brest	Zeytinliada	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6688.SG	I14839.AG	Beška-Brest	İznik-Yenişehirkapı	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6688.SG	I20265.AG	Beška-Brest	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6688.SG	I20571.AG	Beška-Brest	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6688.SG	I20572.AG	Beška-Brest	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6688.SG	I4529.SG	Beška-Brest	Cedit	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6688.SG	I8370.AG	Beška-Brest	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6688.SG	I8372.AG	Beška-Brest	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6688.SG	I8373.AG	Beška-Brest	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6701.SG	I10546.AG	Sviloš-Kruševlje	Ilıpınar	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6701.SG	I14820.AG	Sviloš-Kruševlje	Zeytinliada	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6701.SG	I14839.AG	Sviloš-Kruševlje	İznik-Yenişehirkapı	0	0	1	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6701.SG	I20265.AG	Sviloš-Kruševlje	Samantaş	0	0	0	asymmetric	1	0	0	0	0.0	0.0	0.0	0.0
+R6701.SG	I20571.AG	Sviloš-Kruševlje	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6701.SG	I20572.AG	Sviloš-Kruševlje	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6701.SG	I4529.SG	Sviloš-Kruševlje	Cedit	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6701.SG	I8370.AG	Sviloš-Kruševlje	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6701.SG	I8372.AG	Sviloš-Kruševlje	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6701.SG	I8373.AG	Sviloš-Kruševlje	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6750.SG	I10546.AG	Viminacium-Pirivoj	Ilıpınar	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6750.SG	I14820.AG	Viminacium-Pirivoj	Zeytinliada	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6750.SG	I14839.AG	Viminacium-Pirivoj	İznik-Yenişehirkapı	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6750.SG	I20265.AG	Viminacium-Pirivoj	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6750.SG	I20571.AG	Viminacium-Pirivoj	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6750.SG	I20572.AG	Viminacium-Pirivoj	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6750.SG	I4529.SG	Viminacium-Pirivoj	Cedit	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6750.SG	I8370.AG	Viminacium-Pirivoj	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6750.SG	I8372.AG	Viminacium-Pirivoj	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6750.SG	I8373.AG	Viminacium-Pirivoj	İznik-Basilica	0	0	0	asymmetric	0	0	1	0	0.0	0.0	0.0	0.0
+R6769.SG	I10546.AG	Jagodin Mala-Naissus	Ilıpınar	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6769.SG	I14820.AG	Jagodin Mala-Naissus	Zeytinliada	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6769.SG	I14839.AG	Jagodin Mala-Naissus	İznik-Yenişehirkapı	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6769.SG	I20265.AG	Jagodin Mala-Naissus	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6769.SG	I20571.AG	Jagodin Mala-Naissus	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6769.SG	I20572.AG	Jagodin Mala-Naissus	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6769.SG	I4529.SG	Jagodin Mala-Naissus	Cedit	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6769.SG	I8370.AG	Jagodin Mala-Naissus	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6769.SG	I8372.AG	Jagodin Mala-Naissus	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R6769.SG	I8373.AG	Jagodin Mala-Naissus	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R9919.SG	I10546.AG	Doclea Bjelovine	Ilıpınar	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R9919.SG	I14820.AG	Doclea Bjelovine	Zeytinliada	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R9919.SG	I14839.AG	Doclea Bjelovine	İznik-Yenişehirkapı	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R9919.SG	I20265.AG	Doclea Bjelovine	Samantaş	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R9919.SG	I20571.AG	Doclea Bjelovine	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R9919.SG	I20572.AG	Doclea Bjelovine	Çapalıbağ	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R9919.SG	I4529.SG	Doclea Bjelovine	Cedit	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R9919.SG	I8370.AG	Doclea Bjelovine	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R9919.SG	I8372.AG	Doclea Bjelovine	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0
+R9919.SG	I8373.AG	Doclea Bjelovine	İznik-Basilica	0	0	0	asymmetric	0	0	0	0	0.0	0.0	0.0	0.0

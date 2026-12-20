@@ -1,0 +1,11 @@
+group	control	id1	id2	direct_votes	mixed_cm	tv_cm	Balkans_cm	Anatolia_cm	common_cm
+original	Hesi_sisters	I11094.AG	I11095.AG	20	122.0	28.0	122.0	120.5	28.0
+original	Erfurt_first	I13869.AG	I14904.AG	20	217.5	105.0	217.5	217.5	105.0
+original	Erfurt_second	I14850.AG	I14853.AG	20	204.0	33.5	204.5	181.0	33.5
+original	Tarrega_Erfurt	I14852.AG.TW	ROQ7	20	107.5	0.0	111.0	116.5	0.0
+original	Hvar	I33809.TW	I33893.TW	20	116.0	82.0	116.0	116.0	71.0
+restricted	Hesi_sisters	I11094.AG	I11095.AG	NA	122.0	28.0	122.0	120.5	28.0
+restricted	Erfurt_first	I13869.AG	I14904.AG	NA	217.5	105.0	217.5	217.5	105.0
+restricted	Erfurt_second	I14850.AG	I14853.AG	NA	204.0	33.5	204.5	181.0	33.5
+restricted	Tarrega_Erfurt	I14852.AG.TW	ROQ7	NA	107.5	0.0	111.0	116.5	0.0
+restricted	Hvar	I33809.TW	I33893.TW	NA	116.0	82.0	116.0	116.0	71.0

@@ -1,0 +1,15 @@
+balkan	anatolian	balkan_site	anatolian_site	chrom	start	end	cm	balkan_cm	anatolian_cm	both_cm	tv_cm	all_cm	balkan_west_cm	anatolian_west_cm	capture_cm
+I10495.AG	I20571.AG	Ploieşti-Triaj	Çapalıbağ	2	46.5	69.5	23.0	21.0	23.0	21.0	0.0	0.0	0.0	0.0	NA
+I10495.AG	I20571.AG	Ploieşti-Triaj	Çapalıbağ	17	10.0	23.5	13.5	13.0	0.0	0.0	0.0	0.0	0.0	0.0	NA
+I10495.AG	I4529.SG	Ploieşti-Triaj	Cedit	1	162.0	190.5	28.5	0.0	28.5	0.0	0.0	0.0	0.0	0.0	0.0
+I15527.AG	I20571.AG	Viminacium-Pécine	Çapalıbağ	6	141.5	158.5	17.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	NA
+I2525.AG	I4529.SG	Samovodene	Cedit	3	172.5	183.0	10.5	10.5	10.5	10.5	0.0	0.0	0.0	0.0	0.0
+I26751.AG	I14820.AG	Osijek	Zeytinliada	2	49.0	61.0	12.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	NA
+I26751.AG	I8373.AG	Osijek	İznik-Basilica	15	76.5	86.0	9.5	0.0	0.0	0.0	0.0	0.0	0.0	0.0	NA
+I26895.AG	I20572.AG	Gardun	Çapalıbağ	7	147.5	178.0	30.5	0.0	0.0	0.0	0.0	0.0	0.0	0.0	NA
+I33810.TW	I8373.AG	Hvar-Radošević	İznik-Basilica	18	31.0	59.5	28.5	0.0	0.0	0.0	0.0	0.0	0.0	0.0	NA
+I33811.TW	I14839.AG	Hvar-Radošević	İznik-Yenişehirkapı	14	71.5	82.0	10.5	10.5	10.5	10.5	0.0	0.0	0.0	0.0	NA
+I33886.TW	I20571.AG	Hvar-Radošević	Çapalıbağ	18	30.5	55.5	25.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	NA
+I35010.TW	I4529.SG	Sveta-Ana	Cedit	18	47.5	60.0	12.5	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+R2042.SG	I4529.SG	Sisak-Pogorelec-West	Cedit	19	32.5	48.0	15.5	0.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0
+R6701.SG	I20265.AG	Sviloš-Kruševlje	Samantaş	16	68.5	80.5	12.0	0.0	0.0	0.0	0.0	0.0	0.0	0.0	NA
