@@ -1,0 +1,9 @@
+selection	part	sites	called	conflicts	ll
+included	all	234	49	0	12.835289
+included	tv	37	5	0	1.985014
+included	left	103	20	0	8.427113
+included	right	131	29	0	4.408176
+unused	all	930	216	10	-38.551542
+unused	tv	174	40	1	-7.207307
+unused	left	353	79	1	18.004386
+unused	right	577	137	9	-56.555928

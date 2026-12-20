@@ -1,0 +1,4 @@
+arm	chrom	start	end	cm	sites	conflicts	tv_sites	tv_conflicts
+cost8	15	40.5	50.5	10.0	7	0	1	0
+single	15	40.0	58.0	18.0	14	0	1	0
+single_four	15	40.0	58.0	18.0	14	0	1	0

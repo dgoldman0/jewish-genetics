@@ -1,0 +1,5 @@
+arm	chrom	start	end	cm	sites	conflicts	tv_sites	tv_conflicts
+reads	18	49.0	59.5	10.5	527	10	96	1
+cost8	18	49.0	59.5	10.5	527	10	96	1
+cost12	18	49.0	59.5	10.5	527	10	96	1
+four	18	49.0	59.5	10.5	527	10	96	1

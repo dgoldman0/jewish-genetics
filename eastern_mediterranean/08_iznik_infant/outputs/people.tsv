@@ -1,0 +1,3 @@
+id	site	table	row	code	age	basis	radiocarbon	master_id	full_date	assay	snps1240k	build	release	mt	x	hapcon	review	sex	damage	library	source
+I14844.AG	İznik-Yenişehirkapı (Bursa, İznik)	Lazaridis S1	777	M3b	Infant	direct	1490-1639 calCE (330±20 BP, PSUAMS-6832)	I14844	1490-1639 calCE (330±20 BP, PSUAMS-6832)	1240k	847262	GRCh37	Pass	[0.995,1.000]	[0.004,0.008]	[0.004,0.007]	none	M	0.101	ds.half	https://doi.org/10.1126/science.abm4247
+I13868.AG	Erfurt (Thuringia, Erfurt, Ackerhof)	Waldman Data S2	11	grave 7; tooth 13	30-40	context	-	I13868	1250-1400 CE	1240k	624874	GRCh37	Pass	[0.991,1.000]	[0,0.008]	[0.001,0.005]	none	M	0.035	ds.half	https://doi.org/10.1016/j.cell.2022.11.002
