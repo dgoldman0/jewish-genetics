@@ -1,0 +1,6 @@
+arm	chrom	start	end	cm	sites	conflicts	tv_sites	tv_conflicts
+single	14	71.5	82.0	10.5	24	1	2	0
+single_Balkans	14	71.5	82.0	10.5	24	1	2	0
+single_Anatolia	14	71.5	82.0	10.5	24	1	2	0
+single_restricted	14	71.5	82.0	10.5	24	1	2	0
+S35031	14	74.5	82.5	8.0	18	1	1	0
