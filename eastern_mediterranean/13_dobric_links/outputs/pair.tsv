@@ -1,0 +1,11 @@
+arm	region	n	tv_n	score	tv
+primary	all	278	39	1.6708661	1.4530556
+primary	left	143	18	2.1427065	0.4819671
+primary	right	135	21	-0.4718403	0.9710886
+primary	outside_grid	46	13	2.2406667	1.4637534
+primary	outside_both	40	11	1.3140571	1.3990484
+strict	all	238	30	2.1515502	0.8977095
+strict	left	122	15	3.0084498	0.3634077
+strict	right	116	15	-0.8568997	0.5343018
+strict	outside_grid	35	6	1.2038031	0.6679417
+strict	outside_both	31	6	0.4767256	0.6679417

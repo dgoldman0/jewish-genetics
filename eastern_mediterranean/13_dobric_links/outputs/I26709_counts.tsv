@@ -1,0 +1,2 @@
+name	chrom	first	last	libraries	groups	fetched	passing	covered	bases	strict	size_bytes	sha256
+I26709	1	244056489	245776322	S26709.Y1.E1.L1	6	17796	12462	221225	605515	476122	5309900	c675b3afa250f2eb6e2201174e62abfd675ca5cabadbe63b3ef6996cb1ad95dc

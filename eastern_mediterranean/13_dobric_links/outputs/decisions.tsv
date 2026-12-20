@@ -1,0 +1,7 @@
+test	criteria_met	criteria	failed	decision
+chr1_shared	3	8	positive,right,tv,strict,above	no_nomination
+chr1_other	1	8	positive,left,right,tv,strict,anchors,above	no_nomination
+chr18_selection	0	2	winner_half,any_half	sensitive_to_selection
+chr18_common	5	5	none	best_conditional_model
+chr18_search	0	1	qualified	no_qualified_fourth
+chr18_VEN015_exploratory	5	5	none	short_read_supported_lead

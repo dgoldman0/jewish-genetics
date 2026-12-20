@@ -1,0 +1,6 @@
+id	country	site	full_date	build	assay	damage	mt	x	hapcon	review	warning	source
+I26709.AG	Croatia	Trogir-Dobrić (Split-Dalmatia County, Općina Marina)	300-600 CE	GRCh37	1240k	0.188	[0.986,0.999]	n/a (female)	n/a (female)	none	..	https://doi.org/10.1016/j.cell.2023.10.018
+ROQ7	Spain	Tarrega_LesRoquetes_FS164	1348 CE (July pogrom mass grave)	GRCh37	TW_WGS	0.0707	[0.9488629,0.9986307]	NA	NA	X_unknown	NA	PRJEB107193
+I14852.AG.TW	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	1250-1400 CE	GRCh37	1240k,Twist1.4M	0.076	[0.954,0.978]	n/a (female)	n/a (female)	warning	mtcontam=[0.954,0.978]	..
+I14820.AG	Turkey	Zeytinliada (Balikesir, Erdek)	1479-1635 calCE (340±20 BP, PSUAMS-6789)	GRCh37	1240k	0.103	[0.981,0.996]	n/a (female)	n/a (female)	none	..	https://doi.org/10.1126/science.abm4247
+I14844.AG	Turkey	İznik-Yenişehirkapı (Bursa, İznik)	1490-1639 calCE (330±20 BP, PSUAMS-6832)	GRCh37	1240k	0.101	[0.995,1.000]	[0.004,0.008]	[0.004,0.007]	none	..	https://doi.org/10.1126/science.abm4247

@@ -1,0 +1,2 @@
+name	chrom	first	last	libraries	groups	fetched	passing	covered	bases	strict	size_bytes	sha256
+ROQ7	1	244056489	245776322	ROQ7,ROQ7_c	2	987	987	56916	69461	57297	1366484	e45ca0b4bcb866fa3d327eaa59dc7c1718f7c5cacf58ce2838bf79ae031132ad

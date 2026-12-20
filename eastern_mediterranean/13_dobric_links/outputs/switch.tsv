@@ -1,0 +1,13 @@
+arm	region	kind	n	copy1	copy2	one_switch	either
+primary	right	all	58	3	19	0	0
+primary	right	tv	18	2	6	0	0
+primary	quarter3	all	16	3	1	0	0
+primary	quarter3	tv	7	2	0	0	0
+primary	quarter4	all	42	0	18	0	0
+primary	quarter4	tv	11	0	6	0	0
+strict	right	all	44	3	14	0	0
+strict	right	tv	14	2	5	0	0
+strict	quarter3	all	14	3	1	0	0
+strict	quarter3	tv	6	2	0	0	0
+strict	quarter4	all	30	0	13	0	0
+strict	quarter4	tv	8	0	5	0	0

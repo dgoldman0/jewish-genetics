@@ -1,0 +1,3 @@
+copy	n_trial	observed	median	cut	ge	above	carrier_median	carrier_above	wins
+shared	4096	-17.6614847	-25.4006292	8.3831871	1535	0	29.7214760	3839	4094
+other	4096	-44.1380738	-25.4006292	8.3831871	3069	0	23.7050652	3630	4094
