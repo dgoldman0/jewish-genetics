@@ -1,0 +1,7 @@
+# How much of the score comes from the original markers?
+
+The [registered comparison](DESIGN.md) yielded a positive score for the intersection with all three reconstructions on the original grid. The extra positions gave a small positive score with the mixed reference and a negative score with the Levantine reference. We can decompose the three existing scores to see how much additional evidence the original grid supplied.
+
+For each original scan and span, partition the retained sites into the positions used to score the historical pair, other positions on at least one of the two modern arrays and remaining positions. The last group falls outside the frequency limits of the historical comparison. Keep reference estimates, marker spacing and bin membership fixed. Sum contributions to the log likelihood ratio and check that counts and scores add back to the saved result. Report empty groups. The modern-array category describes potential exposure to selection, including sites unused by the specific modern pairs.
+
+A positive score confined to reused positions would offer little evidence beyond selection. A positive contribution elsewhere could still reflect array ascertainment, linkage and repeated use of the same libraries. This is a retrospective accounting of one score. It has no promotion rule and changes neither the original comparison nor its interpretation as exploratory evidence.
