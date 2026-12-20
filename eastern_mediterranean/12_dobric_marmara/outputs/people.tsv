@@ -1,0 +1,4 @@
+master_id	full_date	sex	assay	library	build	release	mt	x	hapcon	review	source	site	age	row	code	damage	basis
+I14820	1479-1635 calCE (340±20 BP, PSUAMS-6789)	F	1240k	ds.half	GRCh37	Pass	[0.981,0.996]	n/a (female)	n/a (female)	none	https://doi.org/10.1126/science.abm4247	Zeytinliada (Balikesir, Erdek)	Adult; 30-35 yrs.	776	ZK-77	0.103	direct
+I14844	1490-1639 calCE (330±20 BP, PSUAMS-6832)	M	1240k	ds.half	GRCh37	Pass	[0.995,1.000]	[0.004,0.008]	[0.004,0.007]	none	https://doi.org/10.1126/science.abm4247	İznik-Yenişehirkapı (Bursa, İznik)	Infant	777	M3b	0.101	direct
+I26709	300-600 CE	F	1240k	ds.half	GRCh37	Pass	[0.986,0.999]	n/a (female)	n/a (female)	none	https://doi.org/10.1016/j.cell.2023.10.018	Dobrić necropolis, Trogir	Fetus; 34-40 wks.	85	G 8	0.188	context

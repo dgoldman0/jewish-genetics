@@ -1,0 +1,9 @@
+arm	bp	cm	tv	ref	alt	predicted_alt	copy1	copy2	ref_reads	alt_reads	other	support	opposite	called_alt	conflict
+primary	29558592	51.2609100	0	G	A	0	1	0	8	6	0	8	6	1	0
+primary	31656361	52.8046405	0	T	C	0	1	0	7	1	0	7	1	-1	0
+primary	31660115	52.8056793	1	T	G	1	0	1	2	3	0	3	2	-1	0
+primary	31679549	52.8099174	1	G	T	1	0	1	10	5	0	5	10	1	0
+strict	29558592	51.2609100	0	G	A	0	1	0	8	5	0	8	5	1	0
+strict	31656361	52.8046405	0	T	C	0	1	0	4	1	0	4	1	-1	0
+strict	31660115	52.8056793	1	T	G	1	0	1	2	2	0	2	2	-1	0
+strict	31679549	52.8099174	1	G	T	1	0	1	9	5	0	5	9	1	0

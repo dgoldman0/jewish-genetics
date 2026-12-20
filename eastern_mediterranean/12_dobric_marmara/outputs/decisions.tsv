@@ -1,0 +1,4 @@
+region	common_sites	above_null	above_conditional	direct_strict	direct_tv	woman_coverage	woman_rank	woman_strict	woman_tv	infant_coverage	infant_rank	infant_strict	infant_tv	passed	missing
+right	1	1	1	1	1	1	1	1	1	1	1	1	1	1	none
+left	1	0	0	0	1	1	1	1	1	1	1	1	1	0	above_null,above_conditional,direct_strict
+full	1	1	1	1	1	1	1	1	1	1	1	1	1	1	none
