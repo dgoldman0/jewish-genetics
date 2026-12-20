@@ -12,6 +12,7 @@ ARMS = ("mixed", "tv", "regional", "extra_mixed", "extra_regional")
 RUNS = 8192
 BASE = "c6c98e61573c994ef32a46864ffa9e2212659e7d"
 PLAN = "7b803ca4fb0a085818876c2068c8a9c86e71aec8"
+REUSE = "4dc016f0d116cc95c914fa2d829d96bd4abb2b47"
 OLD = "eastern_mediterranean/04_erfurt_connections/"
 START = "modern_placement/08_single_seed/outputs/"
 QUALITY = "modern_placement/04_backward/"
@@ -24,7 +25,8 @@ SOURCES = {
     SURVEY: ["inputs.tsv", "people.tsv", "status.tsv", "alignment.tsv"],
     OLD: ["short.py", "diagnostics.py", "outputs/inputs.tsv", "outputs/short.tsv",
           "outputs/short_checks.tsv", "outputs/short_references.tsv", "outputs/families.tsv",
-          "outputs/backward.tsv", "outputs/direct/pairs.tsv"],
+          "outputs/backward.tsv", "outputs/direct/pairs.tsv", "outputs/intervals.tsv"],
+    "medieval_jewish_kinship/outputs/": ["stage2_jewish_vs_historical_hits.tsv"],
     EAST + "07_erfurt_zeytinliada/outputs/": ["burials.tsv", "inputs.tsv"],
     EAST + "14_independent_search/outputs/": ["first.tsv", "lebanon.tsv", "inputs.tsv"],
 }
@@ -60,9 +62,10 @@ def manifest():
             path = ROOT / prefix / name
             yield dict(scope="repo", source="jewish-genetics", version=BASE,
                        file=prefix+name, size_bytes=path.stat().st_size, sha256=digest(path))
-    plan = HERE / "DESIGN.md"
-    yield dict(scope="repo", source="jewish-genetics", version=PLAN, file=plan.relative_to(ROOT),
-               size_bytes=plan.stat().st_size, sha256=digest(plan))
+    for name, version in (("DESIGN.md", PLAN), ("REUSE.md", REUSE)):
+        plan = HERE / name
+        yield dict(scope="repo", source="jewish-genetics", version=version, file=plan.relative_to(ROOT),
+                   size_bytes=plan.stat().st_size, sha256=digest(plan))
     for r in rows(OLD + "outputs/inputs.tsv"):
         name = Path(r["file"]).name
         if name in ("pedigree.cpp", "pedigree_model.py", "panel.npz", "pilot.snp"):
@@ -120,6 +123,15 @@ def trace():
                    original=q["n"], transversions=q["tv"], z=q["z"], z_tv=q["ztv"],
                    read_follow_up=old["read_follow_up"], decision=q["review"])
     check(len(observed) == 6, "Distinct modern participants")
+    direct, = pair(OLD+"outputs/direct/pairs.tsv", ("id1", "id2"))
+    check(direct["trigger"] == direct["joint"] == "0" and direct["evidence"] == "asymmetric", direct)
+    other, = [r for r in rows(OLD+"outputs/intervals.tsv")
+              if r["west"] == "I14740.SG" and r["east"] == B]
+    check(other["chrom"] == "19" and other["cm"] == "15.0"
+          and other["tv_cm"] == other["alternative_cm"] == "0.0", other)
+    early, = [r for r in rows("medieval_jewish_kinship/outputs/stage2_jewish_vs_historical_hits.tsv")
+              if r["jewish_id"] == "ROQ3" and r["hist_id"] == B]
+    check(early["trigger"] == "ZALL4_ZTV2", early)
     roster = rows(SURVEY+"people.tsv")
     lookup = [r["genetic_id"] for r in roster]
     i, j = sorted((lookup.index(A), lookup.index(B)))

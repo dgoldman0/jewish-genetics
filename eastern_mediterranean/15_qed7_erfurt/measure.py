@@ -116,6 +116,17 @@ def coverage(arm, key, data, calls, orig, obs):
                 genome=len(obs.idx))
 
 
+def decompose(arm, key, data, orig, aligned, obs):
+    lo, hi = SPANS[key]
+    idx = obs.idx
+    within = (data.chrom[idx] == 3) & (data.cm[idx] >= lo) & (data.cm[idx] < hi)
+    for group, use in (("historical", orig[idx]), ("array", aligned[idx]),
+                       ("outside_frequency", ~(orig[idx] | aligned[idx]))):
+        sub = use & within
+        yield dict(arm=arm, span=key, group=group, sites=int(sub.sum()),
+                   transversions=int(data.tv[idx[sub]].sum()), score=round(float(obs.loglr[sub].sum()), 10))
+
+
 def overlap(mod, lib, g, obs, block, sims):
     # The original engine keeps only calls of 16 half-cM bins or more.
     # Two such calls cannot each overlap at least half of one contiguous span.
@@ -185,7 +196,10 @@ def run(args):
     print("Public panels aligned", round(monotonic()-t, 2), flush=True)
     prior = {r["arm"]: r for name in ("short", "short_checks")
              for r in pair(OLD+"outputs/"+name+".tsv", ("id1", "id2"))}
-    sites, trials, controls = [], [], []
+    sites, trials, controls, contributions = [], [], [], []
+    aligned = np.zeros(len(old[0]), bool)
+    aligned[np.load(files["both_arrays.npy"])] = True
+    check(not (aligned & old[2]).any(), "Discovery marker separation")
     work = HERE / "work"
     work.mkdir(exist_ok=True)
     with TemporaryDirectory(dir=work) as tmp:
@@ -204,9 +218,11 @@ def run(args):
             for key in SPANS:
                 row = coverage(arm, key, data, gt, orig, obs)
                 sites.append(row)
-                if auxiliary and key == "core":
-                    controls.extend(background(arm, snps, obs, row["retained"]))
                 if not args.count_only:
+                    if not auxiliary:
+                        contributions.extend(decompose(arm, key, data, orig, aligned, obs))
+                    elif key == "core":
+                        controls.extend(background(arm, snps, obs, row["retained"]))
                     results = list(evaluate(mod, lib, arm, key, g, obs))
                     check(row["retained"] == results[0]["sites"], "Position count")
                     trials.extend(results)
@@ -215,6 +231,7 @@ def run(args):
     if not args.count_only:
         write(args.out / "recovery.tsv", trials)
         write(args.out / "background.tsv", controls)
+        write(args.out / "contributions.tsv", contributions)
 
 
 if __name__ == "__main__":
