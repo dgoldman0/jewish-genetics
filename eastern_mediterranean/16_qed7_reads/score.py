@@ -102,14 +102,14 @@ def condition(h, arm):
     return cm, copies, dep, p, actual
 
 
-def simulate(copies, dep, p, seed):
+def simulate(copies, dep, p, seed, trials=TRIALS):
     rng = np.random.default_rng(seed)
     n = len(copies)//2
     # One chromosome from each of four distinct reference individuals.
     picks = np.array([2*rng.choice(n,4,replace=False)+rng.integers(2,size=4)
-                      for _ in range(TRIALS)])
+                      for _ in range(trials)])
     values = []
-    for i in range(0,TRIALS,128):
+    for i in range(0,trials,128):
         a,b,c,d = copies[picks[i:i+128].T]
         obs1 = rng.binomial(dep[0],.01+.49*(a+b))
         other = [rng.binomial(dep[1],.01+.49*(z+d)) for z in (c,a)]
