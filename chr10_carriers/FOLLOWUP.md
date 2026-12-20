@@ -1,0 +1,17 @@
+# Checking the leads and the background rate
+
+The registered test recovered the three omitted people and nominated no further full match. Three of the 1,649 eligible additional people passed the transition screen. Six others passed a half test. One low-coverage person, PCA0334, led the combined score and placed third on transitions among matched comparisons. These observations motivated the following secondary checks. They cannot promote a near miss to a primary result.
+
+## Observations outside the original marker set
+
+The original chromosome 10 imputation retained a larger set of variants than its exported marker panel. There are 387 additional positions with the same unambiguous pair of alleles in the survey, reference frequency 0.05–0.95 and no position in the original regional panel. Before examining their genotypes, fix the following checks.
+
+* Rebuild each of the four templates from the larger imputation file at those extra positions only. Use its reference frequency, the same probability and homozygote rules and the same raw survey observations. Interpolate genetic coordinates from the original map. Check that the two representations agree on genotype probabilities at common positions. Reuse the original matched controls for each template and person.
+* Report all three withheld trials. For other eligible people, inspect everyone with a positive transition or whole-interval log likelihood ratio or either half nomination. Include any aliases for context. For each region record the typed counts, signed support and rank among eligible backgrounds. Evaluate a half lead on the same half. Show transversions separately. A negative sign counts as lack of corroboration. Report missing data separately. Few markers, particularly transversions, may leave little power.
+* Identify any alternative assays in the public archive and any existing diploid checks. Record dates, warnings, prior comparisons and relationships. The extra positions share samples, linkage and imputation with the original test. Even favorable scores require separate confirmation.
+
+## How often do other chromosome copies produce similar leads?
+
+Use 100 groups of four different donors, drawn without replacement from the 1000 Genomes European reference subset with NumPy seed 101641. Take a random phased chromosome from each. Pair the first with each of the other three in turn to form three simulated diploid carriers. Limit the input to the original trio's jointly confident polymorphic sites. Reconstruct wherever at least one simulated carrier is homozygous. Repeat the full screen with fresh matching for each template. Count additional eligible representatives, transition passes, full passes, half passes and the highest combined score for each search. These are comparison searches on real linked chromosomes. They measure how unusual the yield is under this choice of templates. Reference chromosomes can share ancestry with the survey, and their allele spectrum can differ from the medieval template.
+
+To complement the inserted copies, thin each real withheld query to 250, 500, 1,000 and 1,500 observations without replacement, 100 times per depth with seed 101642. Recompute coverage and match each thinned query to peers at the new depth, keeping their original scores. Count trials that retain adequate coverage and pass. These resamples measure loss of observations in three particular people. They cannot establish detection rates for arbitrary historical families.
