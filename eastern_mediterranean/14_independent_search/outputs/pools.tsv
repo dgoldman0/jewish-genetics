@@ -1,0 +1,35 @@
+branch	origin	id	distance2	km_max	country	site	mean_ce	full_date	assay	snps1240k	source	review
+D	1	I26709.AG	0.0	0.0	Croatia	Trogir-Dobrić (Split-Dalmatia County, Općina Marina)	450.0	300-600 CE	1240k	891528	https://doi.org/10.1016/j.cell.2023.10.018	none
+D	0	I26894.AG	0.034969	47.56	Croatia	Gardun (Split-Dalmatia County, Grad Trilj, Novo Naselje)	475.0	350-600 CE	1240k	882394	https://doi.org/10.1016/j.cell.2023.10.018	none
+D	0	I26895.AG	0.054946	47.56	Croatia	Gardun (Split-Dalmatia County, Grad Trilj, Novo Naselje)	475.0	350-600 CE	1240k	848001	https://doi.org/10.1016/j.cell.2023.10.018	warning
+D	0	I26714.AG	0.304061	0.0	Croatia	Trogir-Dobrić (Split-Dalmatia County, Općina Marina)	350.0	300-400 CE	1240k	966343	https://doi.org/10.1016/j.cell.2023.10.018	warning
+D	0	I26763.AG	0.537014	219.34	Croatia	Sisak-Pogorelec (Sisak-Moslavina County, Grad Sisak)	375.0	300-450 CE	1240k	910447	https://doi.org/10.1016/j.cell.2023.10.018	warning
+D	0	I28447.AG	0.540879	219.34	Croatia	Sisak-Pogorelec (Sisak-Moslavina County, Grad Sisak)	375.0	300-450 CE	1240k	865106	https://doi.org/10.1016/j.cell.2023.10.018	none
+D	0	I26764.AG	0.541437	219.34	Croatia	Sisak-Pogorelec (Sisak-Moslavina County, Grad Sisak)	375.0	300-450 CE	1240k	919764	https://doi.org/10.1016/j.cell.2023.10.018	none
+D	0	I28448.AG	0.542575	219.34	Croatia	Sisak-Pogorelec (Sisak-Moslavina County, Grad Sisak)	375.0	300-450 CE	1240k	862330	https://doi.org/10.1016/j.cell.2023.10.018	none
+D	0	I26762.AG	0.581848	219.34	Croatia	Sisak-Pogorelec (Sisak-Moslavina County, Grad Sisak)	375.0	300-450 CE	1240k	826011	https://doi.org/10.1016/j.cell.2023.10.018	none
+D	0	I28446.AG	0.685639	219.34	Croatia	Sisak-Pogorelec (Sisak-Moslavina County, Grad Sisak)	375.0	300-450 CE	1240k	778747	https://doi.org/10.1016/j.cell.2023.10.018	warning
+D	0	I26897.AG	0.805767	47.56	Croatia	Gardun (Split-Dalmatia County, Grad Trilj, Novo Naselje)	623.0	597-652 calCE (1435±20 BP, PSUAMS-13178)	1240k	954751	https://doi.org/10.1016/j.cell.2023.10.018	warning
+V	1	VEN015.AG	0.0	0.0	Italy	Venosa (Basilicata, Potenza)	700.0	600-800 CE	1240k	867610	https://doi.org/10.1126/sciadv.abi7673	mt_unknown,damage_unknown
+V	0	VEN013.AG	1.668012	0.0	Italy	Venosa (Basilicata, Potenza)	700.0	600-800 CE	1240k	554539	https://doi.org/10.1126/sciadv.abi7673	mt_unknown,damage_unknown,warning
+V	0	TAQ003.AG	1.872684	366.29	Italy	Tarquinia (Lazio, Viterbo)	841.0	771-950 calCE (1188±27 BP, MAMS-40625)	1240k	722142	https://doi.org/10.1126/sciadv.abi7673	mt_unknown,damage_unknown
+V	0	I24560.AG	2.190563	457.49	Italy	Lilybaeum (Sicily, Trapani, Marsala)	568.0	539-603 calCE (1515±20 BP, PSUAMS-9230)	1240k	805182	https://doi.org/10.1038/s41586-025-08913-3	none
+V	0	POP001.AG	2.356993	452.79	Italy	Poggio Pelliccia (Tuscany, Grosseto)	861.0	772-972 calCE (1172±27 BP, MAMS-40634)	1240k	812865	https://doi.org/10.1126/sciadv.abi7673	mt_unknown,damage_unknown
+V	0	TAQ011.AG	2.880592	366.29	Italy	Tarquinia (Lazio, Viterbo)	959.0	893-1022 calCE (1081±27 BP, MAMS-40628)	1240k	774087	https://doi.org/10.1126/sciadv.abi7673	mt_unknown,damage_unknown
+V	0	TAQ009.AG	3.028689	366.29	Italy	Tarquinia (Lazio, Viterbo)	978.0	895-1028 calCE (1064±27 BP, MAMS-40627)	1240k	856712	https://doi.org/10.1126/sciadv.abi7673	mt_unknown,damage_unknown
+V	0	ETR010.AG	3.368357	393.19	Italy	Chiusi (Tuscany, Siena)	950.0	700-1200 CE	1240k	671931	https://doi.org/10.1126/sciadv.abi7673	mt_unknown,damage_unknown
+V	0	COR002.AG	3.410669	594.85	Italy	Corona Moltana/ Zarau (Sardinia, Sassari, Bonnanaro)	844.0	772-943 calCE (1182±21 BP, MAMS-38279)	1240k	849442	https://doi.org/10.1038/s41467-020-14523-6	none
+V	0	ETR007.AG	3.635597	393.19	Italy	Chiusi (Tuscany, Siena)	862.0	772-957 calCE (1168±20 BP, MAMS-42828)	1240k	550896	https://doi.org/10.1126/sciadv.abi7673	mt_unknown,damage_unknown
+V	0	ETR013.AG	3.722314	393.19	Italy	Chiusi (Tuscany, Siena)	968.0	896-1023 calCE (1075±19 BP, MAMS-42830)	1240k	654048	https://doi.org/10.1126/sciadv.abi7673	mt_unknown,damage_unknown
+M	1	I14820.AG	0.0	162.75	Turkey	Zeytinliada (Balikesir, Erdek)	1560.0	1479-1635 calCE (340±20 BP, PSUAMS-6789)	1240k	824006	https://doi.org/10.1126/science.abm4247	none
+M	1	I14844.AG	0.0	162.75	Turkey	İznik-Yenişehirkapı (Bursa, İznik)	1564.0	1490-1639 calCE (330±20 BP, PSUAMS-6832)	1240k	847262	https://doi.org/10.1126/science.abm4247	none
+M	0	I14823.AG	0.113075	162.75	Turkey	Zeytinliada (Balikesir, Erdek)	1573.0	1515-1652 calCE (295±20 BP, PSUAMS-6790)	1240k	831214	https://doi.org/10.1126/science.abm4247	none
+M	0	I20328.AG	1.041253	371.72	Turkey	Çapalıbağ (Aegean, Muğla, Yatağan )	1551.0	1472-1632 calCE (355±15 BP, PSUAMS-8726)	1240k	835980	https://doi.org/10.1126/science.abm4247	none
+M	0	I20327.AG	1.045754	371.72	Turkey	Çapalıbağ (Aegean, Muğla, Yatağan )	1550.0	1450-1650 CE	1240k	853901	https://doi.org/10.1126/science.abm4247	none
+M	0	I20570.AG	1.045873	371.72	Turkey	Çapalıbağ (Aegean, Muğla, Yatağan )	1550.0	1465-1633 calCE (355±20 BP, PSUAMS-8790)	1240k	854180	https://doi.org/10.1126/science.abm4247	none
+M	0	I20571.AG	1.195565	371.72	Turkey	Çapalıbağ (Aegean, Muğla, Yatağan )	1486.0	1444-1618 calCE (400±20 BP, PSUAMS-8836)	1240k	869151	https://doi.org/10.1126/science.abm4247	none
+M	0	I20326.AG	1.228596	371.72	Turkey	Çapalıbağ (Aegean, Muğla, Yatağan )	1475.0	1300-1650 CE	1240k	845411	https://doi.org/10.1126/science.abm4247	none
+M	0	I20325.AG	1.229391	371.72	Turkey	Çapalıbağ (Aegean, Muğla, Yatağan )	1475.0	1300-1650 CE	1240k	822895	https://doi.org/10.1126/science.abm4247	warning
+M	0	I20323.AG	1.23114	371.72	Turkey	Çapalıbağ (Aegean, Muğla, Yatağan )	1475.0	1300-1650 CE	1240k	853328	https://doi.org/10.1126/science.abm4247	none
+M	0	I20324.AG	1.235582	371.72	Turkey	Çapalıbağ (Aegean, Muğla, Yatağan )	1475.0	1300-1650 CE	1240k	862077	https://doi.org/10.1126/science.abm4247	none
+M	0	I20573.AG	1.540011	371.72	Turkey	Çapalıbağ (Aegean, Muğla, Yatağan )	1421.0	1404-1440 calCE (510±20 BP, PSUAMS-8792)	1240k	855772	https://doi.org/10.1126/science.abm4247	none
