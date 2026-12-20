@@ -26,6 +26,8 @@ class Region:
         check(len(ids) == 32 and np.all(np.diff(self.pos) > 0) and
               np.all(np.diff(self.cm) >= 0) and np.all(np.isfinite(gp)), "diploid grid")
         self.ids = ids
+        self.gp = gp
+        self.ref, self.alt = ref, alt
         self.tv = np.array([r + a in TV for r, a in zip(ref, alt)])
         self.dosage = gp.argmax(axis=2)
         self.sure = gp.max(axis=2) >= 0.99

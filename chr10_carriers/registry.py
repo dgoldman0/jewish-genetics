@@ -9,6 +9,9 @@ SURVEY = "diaspora_survey/outputs"
 TE = "tarrega_erfurt_kinship/03_diploid_imputation_ancibd/outputs"
 EARLIER = "medieval_jewish_kinship/outputs/stage3c_chr10_haplotype_carriers.tsv"
 SNP = "v66.p1_2M_compatibility.aadr.patch.PUB.snp"
+MJK = "medieval_jewish_kinship/outputs"
+EXTRA = [f"{MJK}/{x}.tsv" for x in ("stage4a_ancestry_profile", "stage4b_imputation_qc",
+                                    "stage4d_imputation_qc")]
 H5_SHA = "63d32b339291d4fd8513627b3938eef88bdaf71cc41d7fd1c6fea6378eacd041"
 TRIO = ("ROQ4", "I13862.AG", "I14738.AG")
 META = [f"{SURVEY}/{x}.tsv" for x in (
@@ -82,7 +85,7 @@ def roster(repo):
     return people
 
 
-def manifest(repo, panel, snp, h5):
+def manifest(repo, panel, snp, h5, bcf=None, ref=None):
     facts = []
 
     def add(path, identifier, source, revision, expected=None):
@@ -103,8 +106,28 @@ def manifest(repo, panel, snp, h5):
     add(snp, SNP, archive, "v66.p1", expected[SNP])
     add(h5, "ch10.h5", "PRJEB107193, PRJEB53475, 1000 Genomes GRCh37", "te32",
         dict(sha256=H5_SHA, size_bytes=5839678))
+    if bcf:
+        for name in EXTRA:
+            add(repo / name, name, "jewish-genetics", REV)
+        archive_inputs = {r["file"]: r for r in read(repo / SURVEY / "inputs.tsv")}
+        ind = snp.with_suffix(".ind")
+        add(ind, ind.name, archive, "v66.p1", archive_inputs[ind.name])
+        poland = repo / "diaspora_survey/work/poland.xlsx"
+        add(poland, poland.name, "doi:10.1186/s13059-023-03013-9 Table S1",
+            "13059_2023_3013_MOESM2_ESM.xlsx", archive_inputs[poland.name])
+        source = "PRJEB107193, PRJEB53475, 1000 Genomes GRCh37"
+        add(bcf, bcf.name, source, "te32", dict(size_bytes=205437252,
+            sha256="3594c654b638afc22cf2257b072812bc58e82b1c8e20ee31a41d8bab9fb52686"))
+        index = bcf.with_suffix(".bcf.csi")
+        add(index, index.name, source, "te32", dict(size_bytes=87630,
+            sha256="7c0aaa22ad20ec5ad8d5bda698ca013d66f9bc5bb244016d33d665fb8e4d7edd"))
+        source = "1000 Genomes Phase 3 GRCh37"
+        add(ref / "chr10.hdf5", "chr10.hdf5", source, "1000g1240khdf5", dict(size_bytes=54371996,
+            sha256="31df16d883c92b7e39629f0c06dac4e9b512f572f5bd9a3cbeadc664edc8f53b"))
+        add(ref / "meta_df_all.csv", "meta_df_all.csv", source, "1000g1240khdf5", dict(size_bytes=40085,
+            sha256="e89714e21c788c22487982468fd5ed3ac19d38d40a8709be165436422f062a72"))
     return facts
 
 
 if __name__ == "__main__":
-    print(*META, sep="\n")
+    print(*(META + EXTRA + ["diaspora_survey/work/poland.xlsx"]), sep="\n")

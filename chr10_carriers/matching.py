@@ -22,13 +22,13 @@ def cover(n, tv, quarters):
     return n >= 200 and tv >= 40 and min(quarters) >= 20
 
 
-def neighbors(people, roots, n, covered):
+def neighbors(people, roots, n, covered, indices=None):
     usable = np.array([p["issues"] == "ok" and p["group"] != "carrier" for p in people]) & covered
     tech = np.array([p["technology"] for p in people])
     families = [p["family"] for p in people]
     depth = np.log2(np.maximum(n, 1))
     peers = []
-    for i, p in enumerate(people):
+    for i in range(len(people)) if indices is None else indices:
         candidates = np.flatnonzero(usable & (tech == tech[i]))
         difference = roots[candidates] - roots[i]
         dist = .5*(difference**2).sum(axis=1) + .25*(depth[i]-depth[candidates])**2

@@ -21,7 +21,7 @@ def decimal(x):
 
 
 class Scores:
-    def __init__(self, region, people, roots, fixed, allele):
+    def __init__(self, region, people, roots, fixed, allele, controls=None):
         self.people = people
         sites = fixed & region.projected
         raw = np.ascontiguousarray(region.raw[:, sites])
@@ -32,11 +32,12 @@ class Scores:
         n = self.size["all"]
         self.covered = np.array([cover(n[i], self.size["tv"][i], [self.size[q][i] for q in QUARTERS])
                                  for i in range(len(people))])
-        self.controls = neighbors(people, roots, n, self.covered)
+        self.controls = neighbors(people, roots, n, self.covered) if controls is None else controls
         self.eligible = self.covered & np.array([p["issues"] == "ok" and len(peers) >= 30
                                                for p, peers in zip(people, self.controls)])
         self.background = self.eligible & np.array([p["group"] != "carrier" for p in people])
         ext = np.where(allele[sites], region.freq[sites], 1-region.freq[sites])
+        self.prior = ext
         self.fit(ext)
         self.score()
 
