@@ -1,0 +1,29 @@
+source	other	positions	check	value
+I13862.AG	I13862.AG	258545	homozygote_agreement	0.99943917
+I13863.AG.TW	I13863.AG.TW	173541	homozygote_agreement	0.99961969
+I13864.AG	I13864.AG	209580	homozygote_agreement	0.99943697
+I13865.AG	I13865.AG	165759	homozygote_agreement	0.99969232
+I13866.AG	I13866.AG	199559	homozygote_agreement	0.99955402
+I13867.AG	I13867.AG	241801	homozygote_agreement	0.99924731
+I13868.AG	I13868.AG	188485	homozygote_agreement	0.99946415
+I13869.AG	I13869.AG	183927	homozygote_agreement	0.99940737
+I14736.AG	I14736.AG	205639	homozygote_agreement	0.99933865
+I14738.SG	I14738.AG	344029	homozygote_agreement	0.99871522
+I14740.SG	I14740.AG	332971	homozygote_agreement	0.99858246
+I14741.AG.TW	I14741.AG.TW	181139	homozygote_agreement	0.99933753
+I14847.SG	I14847.AG	344800	homozygote_agreement	0.99878190
+I14850.AG	I14850.AG	192412	homozygote_agreement	0.99960501
+I14851.AG	I14851.AG	119488	homozygote_agreement	0.99961502
+I14852.AG.TW	I14852.AG.TW	225286	homozygote_agreement	0.99910780
+I14853.AG	I14853.AG	179988	homozygote_agreement	0.99965553
+I14897.AG.TW	I14897.AG.TW	162988	homozygote_agreement	0.99954598
+I14903.AG	I14903.AG	181891	homozygote_agreement	0.99943373
+I14904.AG	I14904.AG	218044	homozygote_agreement	0.99956889
+ROQ13	ROQ13	205805	homozygote_agreement	0.99678336
+ROQ2	ROQ2	325367	homozygote_agreement	0.99762729
+ROQ3	ROQ3	284535	homozygote_agreement	0.99758553
+ROQ4	ROQ4	329107	homozygote_agreement	0.99787911
+ROQ5	ROQ5	159715	homozygote_agreement	0.99907335
+ROQ7	ROQ7	126576	homozygote_agreement	0.99957338
+Behar	European frequencies	125222	correlation	0.96355574
+Bray	European frequencies	95988	correlation	0.96571299

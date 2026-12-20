@@ -1,0 +1,3 @@
+id	master	grave	date	sex	assay	damage	mt	x	hapcon	libraries	release	warning	gp99
+I14852.AG	I14852	grave 41; tooth ?	1250-1400 CE	F	1240k	0.061	[0.954,0.981]	n/a (female)	n/a (female)	S14852.Y1.E1.L1	Pass	damage.ss.USER=0.061	0.4425
+I14852.AG.TW	I14852	grave 41; tooth ?	1250-1400 CE	F	1240k,Twist1.4M	0.076	[0.954,0.978]	n/a (female)	n/a (female)	S14852.Y1.E2.L1,S14852.Y1.E1.L1,S14852.Y1.E3.L1	Pass	mtcontam=[0.954,0.978]	0.8405

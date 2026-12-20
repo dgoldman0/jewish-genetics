@@ -1,0 +1,13 @@
+source	concordant	windows	both_checks	people_both	both_without_conflicts
+search	father	232	20	14	0
+search	mother	275	35	15	6
+search	unresolved	5312	629	312	NA
+prior	father	4	2	2	1
+prior	mother	7	2	2	2
+prior	unresolved	24	6	5	NA
+family	father	0	0	0	0
+family	mother	0	0	0	0
+family	unresolved	36	0	0	NA
+control	father	14	1	1	0
+control	mother	4	1	1	0
+control	unresolved	22	1	1	NA

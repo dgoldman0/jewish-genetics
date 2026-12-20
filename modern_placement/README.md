@@ -12,6 +12,8 @@ Across the wider panel, the family search can use 118 pairs, including families 
 
 The [Erfurt transmission study](15_erfurt_transmissions/README.md) uses two documented parent–child pairs to infer what the other parent transmitted across 22 autosomes. At the boy's 16.28 cM chromosome 11 match with the woman in grave 21, all 57 informative high-confidence imputed positions favor the copy from his father. The woman's direct observations agree less decisively, and the full length of continuous sharing remains uncertain. This gives an existing match a possible parental origin. The inferred contributions remain attached to the children and supply no additional measured route.
 
+The [search with both parental copies](16_erfurt_search/README.md) recovered the grave 21 match and pointed to two older women at Erfurt. Grave 41 stood out in the chromosome 8 scan. An earlier chromosome 5 interval for grave 45 passed both direct checks. The bounds affect both comparisons. On chromosome 6 two other Erfurt burials and three public modern participants could carry the same paternal alleles over eight centimorgans. The stored chromosome copies disagree at multiple positions, leaving continuity open. The search added no new measured route.
+
 ## What the placement counts mean
 
 The [calibration study](11_calibration/README.md) found a substantial excess of repeated historical matches even below 12 centimorgans. For medieval stretches from 8 to under 12 centimorgans, the pair-weighted rate of passing both marker checks was 42.7%, compared with 6.1% using other people from the same site, population stratum and assay. The cross-era sample had only ten intervals with measurable substitutes.

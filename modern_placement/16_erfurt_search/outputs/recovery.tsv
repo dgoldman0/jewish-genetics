@@ -1,0 +1,9 @@
+mode	side	windows	eligible	found	both	only_other	recovered_direction	wrong_direction
+direct	father	6504	6289	5601	729	20	5171	0
+direct	mother	6504	6289	5195	351	8	4558	0
+imputed	father	6504	6352	6258	1707	2	3016	0
+imputed	mother	6504	6352	6111	1209	7	4936	0
+Behar	father	6504	5608	5382	340	0	34	0
+Behar	mother	6504	5608	4924	186	5	526	0
+Bray	father	6504	4830	4539	208	1	25	0
+Bray	mother	6504	4830	4051	140	7	264	0

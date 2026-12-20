@@ -1,0 +1,17 @@
+markers	side	test	opportunities	coordinates	compatible	distinct_coordinates
+all	f	historical	173	61	2	1
+all	f	modern	173	61	3	2
+all	f	both	173	61	2	1
+all	f	joint_sites_only	173	61	3	2
+all	m	historical	173	61	0	0
+all	m	modern	173	61	1	1
+all	m	both	173	61	0	0
+all	m	joint_sites_only	173	61	0	0
+tv	f	historical	173	61	8	2
+tv	f	modern	173	61	6	4
+tv	f	both	173	61	3	2
+tv	f	joint_sites_only	173	61	7	5
+tv	m	historical	173	61	0	0
+tv	m	modern	173	61	9	6
+tv	m	both	173	61	0	0
+tv	m	joint_sites_only	173	61	16	7

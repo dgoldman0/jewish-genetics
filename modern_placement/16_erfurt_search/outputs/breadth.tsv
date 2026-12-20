@@ -1,0 +1,13 @@
+mode	side	people	genome_review	windows	passing	merged_spans	with_pass	window_review	exchange_mean
+direct	father	495	0	388167	2185	1891	465	0	NA
+direct	mother	495	1	388167	2729	2257	466	0	NA
+direct	either	495	1	388167	4777	3918	485	0	4376.47
+imputed	father	23	0	18329	652	461	23	1	NA
+imputed	mother	23	1	18329	828	577	23	0	NA
+imputed	either	23	1	18329	1367	864	23	1	1246.28
+Behar	father	1449	0	1017806	2025	1852	994	1	NA
+Behar	mother	1449	0	1017806	1763	1611	948	0	NA
+Behar	either	1449	0	1017806	3734	3362	1285	1	3502.33
+Bray	father	467	0	281873	826	742	366	1	NA
+Bray	mother	467	0	281873	747	646	358	0	NA
+Bray	either	467	0	281873	1543	1342	443	1	1277.43

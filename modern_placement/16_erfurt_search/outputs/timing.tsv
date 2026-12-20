@@ -1,0 +1,7 @@
+trial	load_s	elapsed_s	rss_KiB
+primary_first	5.889	52.819	1861660
+primary_repeat	5.840	50.935	1861052
+diagnostics_first	5.907	23.744	2569392
+diagnostics_repeat	5.863	23.721	2557204
+overlaps_first	5.949	6.194	1861996
+overlaps_repeat	5.602	5.848	1861304

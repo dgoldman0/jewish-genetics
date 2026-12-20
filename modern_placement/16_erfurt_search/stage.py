@@ -98,8 +98,12 @@ def assemble():
 
 if __name__ == "__main__":
     records, rows = assemble()
+    manifest = OUT/"inputs.tsv"
+    if manifest.exists():
+        require(read(manifest)==rows, "source inventory differs from registration")
+    else:
+        save(manifest,rows)
     REF.mkdir(parents=True)
     for key, data in records.items():
         (REF/key).write_bytes(data)
-    save(OUT/"inputs.tsv",rows)
     print(len(records), "staged sources,", len(rows), "total inputs")
