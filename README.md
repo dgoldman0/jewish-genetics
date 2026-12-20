@@ -4,6 +4,8 @@ Standalone public ancient-DNA and population-genetics research repository invest
 
 ## Active Study Tracks
 
+- **[Historical kinship around the eastern Mediterranean](eastern_mediterranean/02_historical_search/README.md)**. Direct segment tests recovered all 13 archive-listed pairs in the 1000–1850 CE panel. None of 7,169 comparisons between eastern settlements or with the medieval Jewish samples yielded a recurrent interval. Two local pairs in Croatia and Syria merit review after the wider search back to 1 CE. Egyptian nuclear coverage remains a gap.
+
 - **[Ottoman Palestine and the eastern Mediterranean](eastern_mediterranean/01_ottoman_palestine/README.md)**. The historical screen recovered two sisters at Tell el-Hesi and six documented pairs in Anatolia. None of 2,138 comparisons between eastern burials and the medieval Jewish samples reached the segment test. Eighteen initial matches to modern eastern Jewish pairs included twelve with enough markers for a second check. None repeated across both marker sets.
 
 - **[Tàrrega and Erfurt](tarrega_erfurt_kinship/README.md)**. Six studies examine the relationship between a man buried in a July 1348 mass grave at Tàrrega (ROQ7) and a woman buried individually in Erfurt’s Jewish cemetery (I14852). They share 1,183 centimorgans of autosomal DNA. Among the [paternal relationships modeled](tarrega_erfurt_kinship/03_diploid_imputation_ancibd/README.md#sex-specific-recombination-bayesian-pedigree-posterior), the simulations favor third-degree kinship. Second-degree kinship remains possible. The studies place their relationship in the context of medieval Jewish communities at Tàrrega, Erfurt and Norwich.

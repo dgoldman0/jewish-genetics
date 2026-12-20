@@ -1,0 +1,4 @@
+study	id1	id2	trigger	ratio	z	z_tv	original	joint	all_n	tv_n	baseline	priority_passes	priority_votes	priority_window	density_passes	density_votes	density_window	evidence
+direct	I15463.AG	I15743.AG	0	0.9638797	5.473595	3.355691	segment	0	51330	27788	none	NA	NA	NA	NA	NA	NA	genome
+direct	I15743.AG	I15744.AG	0	0.9582199	6.329839	4.897925	segment	1	51375	27830	2:44.88:74.88,8:29.51:100.20,10:123.53:145.24,13:75.30:104.99	20	18	8:58.27:70.27	20	20	2:46.14:58.14	stable
+direct	I33885.TW	I33888.TW	0	0.9660659	5.333645	4.024036	segment	1	56956	34709	2:40.42:52.81,8:128.89:167.98,18:58.80:87.00,21:13.51:47.64	20	17	8:134.43:146.43	17	17	8:129.68:141.68	stable

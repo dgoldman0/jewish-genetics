@@ -1,0 +1,7 @@
+level	held_a	held_b	mean_abs_difference	correlation
+root_split	0	1	0.149228	0.759086
+root_split	0	2	0.151958	0.756572
+root_split	1	2	0.135797	0.81644
+leaf	0	1	0.144588	0.784739
+leaf	0	2	0.145959	0.778166
+leaf	1	2	0.135054	0.814393

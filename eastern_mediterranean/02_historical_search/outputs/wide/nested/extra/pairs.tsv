@@ -1,0 +1,5 @@
+study	id1	id2	trigger	ratio	z	z_tv	original	joint	all_n	tv_n	baseline	priority_passes	priority_votes	priority_window	density_passes	density_votes	density_window	evidence
+diagnostic	MA2195.SG	ASZK-1.SG	0	0.950374	6.354071	6.288463	asymmetric	0	48794	26964	none	NA	NA	NA	NA	NA	NA	asymmetric
+diagnostic	MA2195.SG	I10495.AG	0	0.9789173	2.635786	2.010498	asymmetric	0	46093	23580	none	NA	NA	NA	NA	NA	NA	asymmetric
+diagnostic	ASZK-1.SG	I17642.AG	0	0.9640833	2.515945	1.717821	asymmetric	0	12343	2720	none	NA	NA	NA	NA	NA	NA	asymmetric
+diagnostic	R12229.SG	R12233.SG	0	0.9511915	6.885759	5.362509	segment	1	42597	19163	1:30.82:75.27,2:37.42:62.89,3:9.37:58.69,11:13.96:46.19,11:96.52:140.40,12:90.17:105.57	20	20	3:11.06:23.06	20	20	1:32.55:44.55	stable

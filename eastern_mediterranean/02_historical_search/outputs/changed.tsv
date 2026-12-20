@@ -1,0 +1,9 @@
+before	after	a	b	previous	current	with_diagnostics
+pilot	late	I20327.AG	I20329.AG	stable	absent	stable
+late	wide	I20327.AG	I20329.AG	absent	stable	stable
+late	wide	I13833.AG.TW	I13835.AG	absent	genome	genome
+late	wide	I13833.AG.TW	I13837.AG	absent	unstable	unstable
+wide	nile	ASZK-1.SG	MA2195.SG	absent	genome	genome
+wide	nile	I20327.AG	I20329.AG	stable	absent	stable
+wide	nile	I13833.AG.TW	I13835.AG	genome	absent	genome
+wide	nile	R12245.SG	R12246.SG	stable	genome	genome

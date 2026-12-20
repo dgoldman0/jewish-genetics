@@ -1,0 +1,2 @@
+study	id1	id2	trigger	ratio	z	z_tv	original	joint	all_n	tv_n	baseline	priority_passes	priority_votes	priority_window	density_passes	density_votes	density_window	evidence
+repeat	I35010.TW	I35095.TW	0	0.974555	4.012435	3.929695	segment	1	57627	35554	4:66.70:124.89	11	11	4:79.62:91.62	17	17	4:69.30:81.30	stable
