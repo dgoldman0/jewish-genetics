@@ -1,0 +1,19 @@
+group	recipients	trials	eligible	hits	priority_balanced	split_eligible	split_hits	replicated	injected	injected_split
+eastern+eastern	Tell el-Hesi	740	657	0	0	291	0	0	402	56
+eastern+eastern	medieval_jewish	15170	10788	4	4	6049	0	0	7562	1642
+eastern+eastern	other_east	18870	17338	18	18	11105	0	0	12823	2897
+eastern+other_jewish	Tell el-Hesi	84	74	0	0	29	0	0	45	4
+eastern+other_jewish	medieval_jewish	1722	1176	3	3	620	0	0	772	143
+eastern+other_jewish	other_east	2142	1915	1	1	1177	0	0	1319	276
+eastern+regional	Tell el-Hesi	4	2	0	0	0	0	0	1	0
+eastern+regional	medieval_jewish	82	43	0	0	3	0	0	17	0
+eastern+regional	other_east	102	83	0	0	8	0	0	36	0
+other_jewish+other_jewish	Tell el-Hesi	454	404	0	0	163	0	0	227	21
+other_jewish+other_jewish	medieval_jewish	9307	6600	6	6	3625	0	0	4538	923
+other_jewish+other_jewish	other_east	11577	10669	4	4	6775	0	0	7594	1606
+other_jewish+regional	Tell el-Hesi	2	1	0	0	0	0	0	0	0
+other_jewish+regional	medieval_jewish	41	21	0	0	0	0	0	2	0
+other_jewish+regional	other_east	51	41	0	0	0	0	0	18	0
+regional+regional	Tell el-Hesi	15032	13600	11	10	5789	0	0	8590	1173
+regional+regional	medieval_jewish	308156	222426	90	87	128235	0	0	159727	36214
+regional+regional	other_east	383316	355795	152	149	235081	0	0	266695	64819

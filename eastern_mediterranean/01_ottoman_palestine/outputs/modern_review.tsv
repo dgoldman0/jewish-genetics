@@ -1,0 +1,34 @@
+seed	group	label_a	panel_a	label_b	panel_b	historical	site	date	assay	chrom	start_cm	end_cm	adequate	first	second	replicated
+E00474	eastern+eastern	Yemen_Jews	Middle_East_J	Yemen_Jews	Middle_East_J	I20147.AG	Stratonikeia-West-Church (Muğla, Yatağan)	1200-1400 CE	1240k	20	49	61	1	0	0	0
+E00746	eastern+eastern	Yemen_Jews	Middle_East_J	Yemen_Jews	Middle_East_J	I20145.AG	Stratonikeia-West-Church (Muğla, Yatağan)	1200-1400 CE	1240k	5	93	105	1	0	0	0
+E00852	eastern+eastern	Azerbaijan_Jews	Caucasus_CA_Syria_Jew	Azerbaijan_Jews	Caucasus_CA_Syria_Jew	I20570.AG	Çapalıbağ (Aegean, Muğla, Yatağan )	1465-1633 calCE (355±20 BP, PSUAMS-8790)	1240k	14	58	70	1	1	0	0
+E00898	eastern+eastern	Sephardic_Jews	Turkey	Sephardic_Jews	Bulgaria	I14737.AG	Erfurt (Thuringia, Erfurt, Ackerhof)	1296-1394 calCE (635±15 BP, PSUAMS-7669)	1240k	5	97	109	1	0	0	0
+E02503	regional+regional	Bedouin	Bedouin	Bedouin	Bedouin	I11094.AG	Tell el-Hesi (Southern District, Ashkelon)	1400-1700 CE	1240k	2	53	65	0	0	0	0
+E02620	eastern+eastern	Iraq_Jews	Middle_East_J	Iraq_Jews	Middle_East_J	SI-44.SG	Sidon (Liban-Sud, Saida)	1000-1300 CE	Shotgun	16	81	93	0	1	0	0
+E03024	regional+regional	Bedouin	Bedouin	Bedouin	Bedouin	I11095.AG	Tell el-Hesi (Southern District, Ashkelon)	1400-1700 CE	1240k	16	85	97	1	0	0	0
+E03286	eastern+eastern	IranJew	Middle_East_J	KurdJew	Middle_East_J	MA2196.SG	Kalehöyük (Kırşehir, Kaman)	1400-1600 CE	Shotgun	13	89	101	0	0	0	0
+E03369	regional+regional	Bedouin	Bedouin	Bedouin	Bedouin	I11094.AG	Tell el-Hesi (Southern District, Ashkelon)	1400-1700 CE	1240k	2	129	141	0	0	0	0
+E03624	eastern+eastern	IranJew	Middle_East_J	IranJew	Middle_East_J	R3361.SG	Tell Masaikh (Syrian Middle Euphrates)	1176-1264 calCE (835±15 BP, UCIAMS-235903)	Shotgun	1	243	255	0	0	0	0
+E03853	eastern+eastern	Iraq_Jews	Middle_East_J	Iraq_Jews	Middle_East_J	SI-42.SG	Sidon (Liban-Sud, Saida)	1159-1283 calCE (811±45 BP)	Shotgun	20	49	61	1	0	0	0
+E04071	eastern+eastern	Uzbekistan_Jews	Caucasus_CA_Syria_Jew	KurdJew	Middle_East_J	I20574.AG	Stratonikeia-West-Church (Muğla, Yatağan)	1200-1400 CE	1240k	1	171	183	1	0	0	0
+E04276	regional+regional	Bedouin	Bedouin	Bedouin	Bedouin	I11094.AG	Tell el-Hesi (Southern District, Ashkelon)	1400-1700 CE	1240k	4	101	113	0	0	0	0
+E04466	eastern+eastern	Azerbaijan_Jews	Caucasus_CA_Syria_Jew	Azerbaijan_Jews	Caucasus_CA_Syria_Jew	I14844.AG	İznik-Yenişehirkapı (Bursa, İznik)	1490-1639 calCE (330±20 BP, PSUAMS-6832)	1240k	11	133	145	1	0	0	0
+E04691	eastern+eastern	Sephardic_Jews	Bulgaria	Sephardic_Jews	Bulgaria	I14850.AG	Erfurt (Thuringia, Erfurt, Ackerhof)	1297-1395 calCE (630±15 BP, PSUAMS-9124)	1240k	7	33	45	1	0	0	0
+E04692	eastern+eastern	Azerbaijan_Jews	Caucasus_CA_Syria_Jew	Azerbaijan_Jews	Caucasus_CA_Syria_Jew	I20326.AG	Çapalıbağ (Aegean, Muğla, Yatağan )	1300-1650 CE	1240k	7	121	133	1	0	0	0
+E05034	eastern+eastern	Iraq_Jews	Middle_East_J	IranJew	Middle_East_J	R3361.SG	Tell Masaikh (Syrian Middle Euphrates)	1176-1264 calCE (835±15 BP, UCIAMS-235903)	Shotgun	18	57	69	0	0	0	0
+E05403	eastern+eastern	Yemen_Jews	Middle_East_J	Yemen_Jews	Middle_East_J	MA2196.SG	Kalehöyük (Kırşehir, Kaman)	1400-1600 CE	Shotgun	6	105	117	0	0	0	0
+E05570	regional+regional	Druze	Levant	Druze	Levant	I11095.AG	Tell el-Hesi (Southern District, Ashkelon)	1400-1700 CE	1240k	1	143	155	1	0	0	0
+E05586	eastern+eastern	Uzbekistan_Jews	Caucasus_CA_Syria_Jew	KurdJew	Middle_East_J	I20570.AG	Çapalıbağ (Aegean, Muğla, Yatağan )	1465-1633 calCE (355±20 BP, PSUAMS-8790)	1240k	16	61	73	1	0	0	0
+E05896	eastern+eastern	Iranian_Jews	Middle_East_J	Iranian_Jews	Middle_East_J	SI-47.SG	Sidon (Liban-Sud, Saida)	1000-1300 CE	Shotgun	10	157	169	0	0	0	0
+E06084	eastern+eastern	Iraq_Jews	Middle_East_J	Iraq_Jews	Middle_East_J	SI-53.SG	Sidon (Liban-Sud, Saida)	1030-1161 calCE (949±29 BP)	Shotgun	22	58	70	1	0	0	0
+E06186	eastern+eastern	Azerbaijan_Jews	Caucasus_CA_Syria_Jew	Azerbaijan_Jews	Caucasus_CA_Syria_Jew	I20146.AG	Stratonikeia-West-Church (Muğla, Yatağan)	1200-1400 CE	1240k	5	181	193	1	0	0	0
+E06375	regional+regional	Syrians	Levant	Syrians	Levant	I11095.AG	Tell el-Hesi (Southern District, Ashkelon)	1400-1700 CE	1240k	12	17	29	0	0	0	0
+E06499	regional+regional	Palestinian	Palestinian	Palestinian	Palestinian	I11095.AG	Tell el-Hesi (Southern District, Ashkelon)	1400-1700 CE	1240k	16	117	129	0	0	0	0
+E06835	eastern+eastern	IranJew	Middle_East_J	IranJew	Middle_East_J	I13864.AG	Erfurt (Thuringia, Erfurt, Ackerhof)	1250-1400 CE	1240k	1	195	207	1	0	0	0
+E06914	eastern+eastern	Iraq_Jews	Middle_East_J	KurdJew	Middle_East_J	SI-45.SG	Sidon (Liban-Sud, Saida)	1222-1280 calCE (774±27 BP)	Shotgun	2	145	157	1	0	0	0
+E06980	regional+regional	Palestinian	Palestinian	Palestinian	Palestinian	I11095.AG	Tell el-Hesi (Southern District, Ashkelon)	1400-1700 CE	1240k	16	117	129	0	0	0	0
+E07131	regional+regional	Druze	Levant	Druze	Levant	I11095.AG	Tell el-Hesi (Southern District, Ashkelon)	1400-1700 CE	1240k	14	6	18	1	0	0	0
+E07254	regional+regional	Bedouin	Bedouin	Bedouin	Bedouin	I11095.AG	Tell el-Hesi (Southern District, Ashkelon)	1400-1700 CE	1240k	5	85	97	1	0	0	0
+E07586	regional+regional	Bedouin	Bedouin	Bedouin	Bedouin	I11095.AG	Tell el-Hesi (Southern District, Ashkelon)	1400-1700 CE	1240k	16	1	13	0	0	0	0
+E07683	eastern+eastern	Yemen_Jews	Middle_East_J	Yemen_Jews	Middle_East_J	SI-45.SG	Sidon (Liban-Sud, Saida)	1222-1280 calCE (774±27 BP)	Shotgun	15	21	33	1	0	0	0
+E07956	eastern+eastern	Azerbaijan_Jews	Caucasus_CA_Syria_Jew	Azerbaijan_Jews	Caucasus_CA_Syria_Jew	I13863.AG.TW	Erfurt (Thuringia, Erfurt, Ackerhof)	1250-1400 CE	1240k,Twist1.4M	20	73	85	1	0	0	0

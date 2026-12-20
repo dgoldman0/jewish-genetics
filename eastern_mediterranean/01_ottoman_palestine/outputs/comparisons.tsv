@@ -1,0 +1,12 @@
+scope	pairs	scored	damage	low_overlap	selected	stable
+east_FOCAL_ERFURT	1728	1661	29	38	0	0
+east_FOCAL_NORWICH	108	106	2	0	0	0
+east_FOCAL_TARREGA	378	371	7	0	0	0
+east_between	1264	1222	42	0	0	0
+east_west	2214	2138	38	38	0	0
+east_within	167	156	11	0	7	7
+hesi_FOCAL_ERFURT	64	62	0	2	0	0
+hesi_FOCAL_NORWICH	4	4	0	0	0	0
+hesi_FOCAL_TARREGA	14	14	0	0	0	0
+west_between	313	293	0	20	1	1
+west_within	507	470	0	37	5	4

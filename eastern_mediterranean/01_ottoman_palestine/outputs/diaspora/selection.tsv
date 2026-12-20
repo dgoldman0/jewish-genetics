@@ -1,0 +1,7 @@
+group	eligible	excluded	starts
+eastern+eastern	3002	1	370
+eastern+other_jewish	5460	0	42
+eastern+regional	12246	0	2
+other_jewish+other_jewish	2415	0	227
+other_jewish+regional	10990	0	1
+regional+regional	12246	0	7516
