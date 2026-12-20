@@ -1,0 +1,2 @@
+chrom	original_array	phased_input	aligned	n_people	mismatches	incompatible_map	discarded_crosswalk	original_span	extra_span	prior_sites	flipped	shared	min_cm	max_cm
+6	1025	4243	1025	467	0	1	69	830	2422	2408	218	101	15.177758451798747	46.47822392480613

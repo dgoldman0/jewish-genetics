@@ -1,0 +1,5 @@
+# Locating the phase disagreement
+
+The extended reconstructions disagree in the core, especially for B0210. This follow-up describes the pattern after examining the totals. Keep every registered endpoint, date, copy choice and threshold fixed. Use the same two 4 cM halves as the earlier phase study.
+
+Count disagreements in all nine estimates on the jointly typed modern positions, the earlier additional set, transversions and sites with an inferred paternal allele. Where the other three chosen copies agree and B0210 is heterozygous, record which B0210 copy agrees. Compare both halves with the first full-panel estimate for B0014 in the wider region. Count conflicts against the previously inferred paternal and maternal alleles separately. Summarize transitions between consecutive informative positions. These brackets locate a change in the phase estimate relative to three other estimates. No copy is reassigned. They cannot identify a biological crossover or furnish another independent date.
