@@ -1,0 +1,7 @@
+matching	measure	observed	mean	tail	extreme	total	fraction
+geographic	same_site	3	1.181192	upper	63	7986	0.0078888
+geographic	regions	3	1.151515	upper	43	7986	0.0053844
+geographic	distinct_people	3	3.939394	lower	484	7986	0.0606061
+affinity	same_site	3	1.210641	upper	7	1372	0.005102
+affinity	regions	3	1.210641	upper	7	1372	0.005102
+affinity	distinct_people	3	3.928571	lower	97	1372	0.0706997

@@ -24,10 +24,10 @@ def common_roster(reg, pools, code):
                          and i not in exclude and r["site"] not in sites and status[i]=="none")
 
 
-def rank_lists(reg, pools, ok, scores, out):
+def rank_lists(reg, pools, ok, scores, out, comparisons=COMPARISONS):
     """Higher mismatch z means a closer match. Rank 1 is the highest z."""
     counts, leaders = [], []
-    for code in COMPARISONS:
+    for code in comparisons:
         group = participants(code,pools)
         limit, roster = common_roster(reg,pools,code)
         joint = [b for b in roster if all(ok(a,b) for a in group)]

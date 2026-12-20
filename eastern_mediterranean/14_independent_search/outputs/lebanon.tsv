@@ -1,0 +1,3 @@
+id	sample	site	sex	paper_cal_ce	archive_cal_ce	nuclear_depth	mt_depth	mt_contamination_pct	x_contamination_pct	source
+QED-2.SG	ERS3189333	Qornet ed-Deir	male	244-400	250-416 calCE (1712±36 BP)	1.31	127	0-2	0.2-0.4	10.1016/j.ajhg.2019.03.015 Tables 1, S1, S2
+QED-7.SG	ERS3189338	Qornet ed-Deir	female	237-389	246-405 calCE (1734±33 BP)	1.55	164	0-2	-	10.1016/j.ajhg.2019.03.015 Tables 1, S1, S2

@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 610" role="img">
+<title>Overlap of leading partners in three pairs of regions</title>
+<desc>Removing Qornet ed-Deir reduces the count from nine to six. The six overlaps are common when matching background ancestry.</desc>
+<rect width="1050" height="610" fill="#fff"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="37" y="37" font-size="24" fill="#182f3e" font-weight="700" text-anchor="start">How often did matched groups reach the same earlier people?</text>
+<text x="37" y="70" font-size="17" fill="#45728b" font-weight="400" text-anchor="start">Bars show the percentage of groups at each count.</text>
+<text x="560" y="70" font-size="17" fill="#ab401a" font-weight="700" text-anchor="start">Orange marks the observed count.</text>
+<text x="290" y="112" font-size="18" fill="#182f3e" font-weight="700" text-anchor="middle">Including Qornet ed-Deir</text>
+<text x="795" y="112" font-size="18" fill="#182f3e" font-weight="700" text-anchor="middle">Excluding Qornet ed-Deir</text>
+<text x="55" y="146" font-size="16" fill="#182f3e" font-weight="700" text-anchor="start">Regional controls</text>
+<text x="55" y="170" font-size="15" fill="#ab401a" font-weight="400" text-anchor="start">1.0% reached 9 overlaps or more</text>
+<path d="M75 302.0h415" stroke="#d6dee4" fill="none"/>
+<text x="67" y="307.0" font-size="12" fill="#45728b" font-weight="400" text-anchor="end">0%</text>
+<path d="M75 266.0h415" stroke="#d6dee4" fill="none"/>
+<text x="67" y="271.0" font-size="12" fill="#45728b" font-weight="400" text-anchor="end">10%</text>
+<path d="M75 230.0h415" stroke="#d6dee4" fill="none"/>
+<text x="67" y="235.0" font-size="12" fill="#45728b" font-weight="400" text-anchor="end">20%</text>
+<path d="M75 194.0h415" stroke="#d6dee4" fill="none"/>
+<text x="67" y="199.0" font-size="12" fill="#45728b" font-weight="400" text-anchor="end">30%</text>
+<rect x="78.04" y="265.53" width="21.58" height="36.47" fill="#45728b"/>
+<text x="88.83333333333333" y="321" font-size="14" fill="#45728b" font-weight="400" text-anchor="middle">0</text>
+<rect x="105.71" y="232.98" width="21.58" height="69.02" fill="#45728b"/>
+<rect x="133.38" y="222.12" width="21.58" height="79.88" fill="#45728b"/>
+<text x="144.16666666666669" y="321" font-size="14" fill="#45728b" font-weight="400" text-anchor="middle">2</text>
+<rect x="161.04" y="236.32" width="21.58" height="65.68" fill="#45728b"/>
+<rect x="188.71" y="256.15" width="21.58" height="45.85" fill="#45728b"/>
+<text x="199.5" y="321" font-size="14" fill="#45728b" font-weight="400" text-anchor="middle">4</text>
+<rect x="216.38" y="271.98" width="21.58" height="30.02" fill="#45728b"/>
+<rect x="244.04" y="285.68" width="21.58" height="16.32" fill="#45728b"/>
+<text x="254.83333333333334" y="321" font-size="14" fill="#45728b" font-weight="400" text-anchor="middle">6</text>
+<rect x="271.71" y="293.34" width="21.58" height="8.66" fill="#45728b"/>
+<rect x="299.38" y="297.58" width="21.58" height="4.42" fill="#45728b"/>
+<text x="310.1666666666667" y="321" font-size="14" fill="#45728b" font-weight="400" text-anchor="middle">8</text>
+<rect x="327.04" y="299.88" width="21.58" height="2.12" fill="#ab401a"/>
+<text x="337.83333333333337" y="321" font-size="14" fill="#ab401a" font-weight="700" text-anchor="middle">9</text>
+<path d="M332.83333333333337 287.88129226145753h10l-5 8z" fill="#ab401a"/>
+<rect x="354.71" y="301.10" width="21.58" height="0.90" fill="#45728b"/>
+<text x="365.5" y="321" font-size="14" fill="#45728b" font-weight="400" text-anchor="middle">10</text>
+<rect x="382.38" y="301.41" width="21.58" height="0.59" fill="#45728b"/>
+<rect x="410.04" y="301.91" width="21.58" height="0.09" fill="#45728b"/>
+<text x="420.83333333333337" y="321" font-size="14" fill="#45728b" font-weight="400" text-anchor="middle">12</text>
+<rect x="437.71" y="302.00" width="21.58" height="0.00" fill="#45728b"/>
+<rect x="465.38" y="302.00" width="21.58" height="0.00" fill="#45728b"/>
+<text x="476.1666666666667" y="321" font-size="14" fill="#45728b" font-weight="400" text-anchor="middle">14</text>
+<text x="560" y="146" font-size="16" fill="#182f3e" font-weight="700" text-anchor="start">Regional controls</text>
+<text x="560" y="170" font-size="15" fill="#ab401a" font-weight="400" text-anchor="start">7.3% reached 6 overlaps or more</text>
+<path d="M580 302.0h415" stroke="#d6dee4" fill="none"/>
+<text x="572" y="307.0" font-size="12" fill="#45728b" font-weight="400" text-anchor="end">0%</text>
+<path d="M580 266.0h415" stroke="#d6dee4" fill="none"/>
+<text x="572" y="271.0" font-size="12" fill="#45728b" font-weight="400" text-anchor="end">10%</text>
+<path d="M580 230.0h415" stroke="#d6dee4" fill="none"/>
+<text x="572" y="235.0" font-size="12" fill="#45728b" font-weight="400" text-anchor="end">20%</text>
+<path d="M580 194.0h415" stroke="#d6dee4" fill="none"/>
+<text x="572" y="199.0" font-size="12" fill="#45728b" font-weight="400" text-anchor="end">30%</text>
+<rect x="583.04" y="265.94" width="21.58" height="36.06" fill="#45728b"/>
+<text x="593.8333333333334" y="321" font-size="14" fill="#45728b" font-weight="400" text-anchor="middle">0</text>
+<rect x="610.71" y="231.14" width="21.58" height="70.86" fill="#45728b"/>
+<rect x="638.38" y="217.61" width="21.58" height="84.39" fill="#45728b"/>
+<text x="649.1666666666666" y="321" font-size="14" fill="#45728b" font-weight="400" text-anchor="middle">2</text>
+<rect x="666.04" y="234.61" width="21.58" height="67.39" fill="#45728b"/>
+<rect x="693.71" y="256.15" width="21.58" height="45.85" fill="#45728b"/>
+<text x="704.5" y="321" font-size="14" fill="#45728b" font-weight="400" text-anchor="middle">4</text>
+<rect x="721.38" y="272.92" width="21.58" height="29.08" fill="#45728b"/>
+<rect x="749.04" y="288.25" width="21.58" height="13.75" fill="#ab401a"/>
+<text x="759.8333333333334" y="321" font-size="14" fill="#ab401a" font-weight="700" text-anchor="middle">6</text>
+<path d="M754.8333333333334 276.2509391435011h10l-5 8z" fill="#ab401a"/>
+<rect x="776.71" y="294.52" width="21.58" height="7.48" fill="#45728b"/>
+<rect x="804.38" y="298.89" width="21.58" height="3.11" fill="#45728b"/>
+<text x="815.1666666666667" y="321" font-size="14" fill="#45728b" font-weight="400" text-anchor="middle">8</text>
+<rect x="832.04" y="300.69" width="21.58" height="1.31" fill="#45728b"/>
+<rect x="859.71" y="301.50" width="21.58" height="0.50" fill="#45728b"/>
+<text x="870.5" y="321" font-size="14" fill="#45728b" font-weight="400" text-anchor="middle">10</text>
+<rect x="887.38" y="301.82" width="21.58" height="0.18" fill="#45728b"/>
+<rect x="915.04" y="301.95" width="21.58" height="0.05" fill="#45728b"/>
+<text x="925.8333333333334" y="321" font-size="14" fill="#45728b" font-weight="400" text-anchor="middle">12</text>
+<rect x="942.71" y="302.00" width="21.58" height="0.00" fill="#45728b"/>
+<rect x="970.38" y="302.00" width="21.58" height="0.00" fill="#45728b"/>
+<text x="981.1666666666667" y="321" font-size="14" fill="#45728b" font-weight="400" text-anchor="middle">14</text>
+<text x="55" y="365" font-size="16" fill="#182f3e" font-weight="700" text-anchor="start">Controls matched on genetic background</text>
+<text x="55" y="389" font-size="15" fill="#ab401a" font-weight="400" text-anchor="start">7.7% reached 9 overlaps or more</text>
+<path d="M75 521.0h415" stroke="#d6dee4" fill="none"/>
+<text x="67" y="526.0" font-size="12" fill="#45728b" font-weight="400" text-anchor="end">0%</text>
+<path d="M75 485.0h415" stroke="#d6dee4" fill="none"/>
+<text x="67" y="490.0" font-size="12" fill="#45728b" font-weight="400" text-anchor="end">10%</text>
+<path d="M75 449.0h415" stroke="#d6dee4" fill="none"/>
+<text x="67" y="454.0" font-size="12" fill="#45728b" font-weight="400" text-anchor="end">20%</text>
+<path d="M75 413.0h415" stroke="#d6dee4" fill="none"/>
+<text x="67" y="418.0" font-size="12" fill="#45728b" font-weight="400" text-anchor="end">30%</text>
+<rect x="78.04" y="518.90" width="21.58" height="2.10" fill="#45728b"/>
+<text x="88.83333333333333" y="540" font-size="14" fill="#45728b" font-weight="400" text-anchor="middle">0</text>
+<rect x="105.71" y="511.55" width="21.58" height="9.45" fill="#45728b"/>
+<rect x="133.38" y="493.45" width="21.58" height="27.55" fill="#45728b"/>
+<text x="144.16666666666669" y="540" font-size="14" fill="#45728b" font-weight="400" text-anchor="middle">2</text>
+<rect x="161.04" y="471.67" width="21.58" height="49.33" fill="#45728b"/>
+<rect x="188.71" y="457.50" width="21.58" height="63.50" fill="#45728b"/>
+<text x="199.5" y="540" font-size="14" fill="#45728b" font-weight="400" text-anchor="middle">4</text>
+<rect x="216.38" y="457.24" width="21.58" height="63.76" fill="#45728b"/>
+<rect x="244.04" y="469.05" width="21.58" height="51.95" fill="#45728b"/>
+<text x="254.83333333333334" y="540" font-size="14" fill="#45728b" font-weight="400" text-anchor="middle">6</text>
+<rect x="271.71" y="479.54" width="21.58" height="41.46" fill="#45728b"/>
+<rect x="299.38" y="497.65" width="21.58" height="23.35" fill="#45728b"/>
+<text x="310.1666666666667" y="540" font-size="14" fill="#45728b" font-weight="400" text-anchor="middle">8</text>
+<rect x="327.04" y="503.16" width="21.58" height="17.84" fill="#ab401a"/>
+<text x="337.83333333333337" y="540" font-size="14" fill="#ab401a" font-weight="700" text-anchor="middle">9</text>
+<path d="M332.83333333333337 491.15743440233234h10l-5 8z" fill="#ab401a"/>
+<rect x="354.71" y="514.70" width="21.58" height="6.30" fill="#45728b"/>
+<text x="365.5" y="540" font-size="14" fill="#45728b" font-weight="400" text-anchor="middle">10</text>
+<rect x="382.38" y="518.38" width="21.58" height="2.62" fill="#45728b"/>
+<rect x="410.04" y="520.74" width="21.58" height="0.26" fill="#45728b"/>
+<text x="420.83333333333337" y="540" font-size="14" fill="#45728b" font-weight="400" text-anchor="middle">12</text>
+<rect x="437.71" y="520.74" width="21.58" height="0.26" fill="#45728b"/>
+<rect x="465.38" y="520.74" width="21.58" height="0.26" fill="#45728b"/>
+<text x="476.1666666666667" y="540" font-size="14" fill="#45728b" font-weight="400" text-anchor="middle">14</text>
+<text x="560" y="365" font-size="16" fill="#182f3e" font-weight="700" text-anchor="start">Controls matched on genetic background</text>
+<text x="560" y="389" font-size="15" fill="#ab401a" font-weight="400" text-anchor="start">40.6% reached 6 overlaps or more</text>
+<path d="M580 521.0h415" stroke="#d6dee4" fill="none"/>
+<text x="572" y="526.0" font-size="12" fill="#45728b" font-weight="400" text-anchor="end">0%</text>
+<path d="M580 485.0h415" stroke="#d6dee4" fill="none"/>
+<text x="572" y="490.0" font-size="12" fill="#45728b" font-weight="400" text-anchor="end">10%</text>
+<path d="M580 449.0h415" stroke="#d6dee4" fill="none"/>
+<text x="572" y="454.0" font-size="12" fill="#45728b" font-weight="400" text-anchor="end">20%</text>
+<path d="M580 413.0h415" stroke="#d6dee4" fill="none"/>
+<text x="572" y="418.0" font-size="12" fill="#45728b" font-weight="400" text-anchor="end">30%</text>
+<rect x="583.04" y="518.64" width="21.58" height="2.36" fill="#45728b"/>
+<text x="593.8333333333334" y="540" font-size="14" fill="#45728b" font-weight="400" text-anchor="middle">0</text>
+<rect x="610.71" y="511.03" width="21.58" height="9.97" fill="#45728b"/>
+<rect x="638.38" y="493.45" width="21.58" height="27.55" fill="#45728b"/>
+<text x="649.1666666666666" y="540" font-size="14" fill="#45728b" font-weight="400" text-anchor="middle">2</text>
+<rect x="666.04" y="471.93" width="21.58" height="49.07" fill="#45728b"/>
+<rect x="693.71" y="456.71" width="21.58" height="64.29" fill="#45728b"/>
+<text x="704.5" y="540" font-size="14" fill="#45728b" font-weight="400" text-anchor="middle">4</text>
+<rect x="721.38" y="460.39" width="21.58" height="60.61" fill="#45728b"/>
+<rect x="749.04" y="463.80" width="21.58" height="57.20" fill="#ab401a"/>
+<text x="759.8333333333334" y="540" font-size="14" fill="#ab401a" font-weight="700" text-anchor="middle">6</text>
+<path d="M754.8333333333334 451.79883381924196h10l-5 8z" fill="#ab401a"/>
+<rect x="776.71" y="482.69" width="21.58" height="38.31" fill="#45728b"/>
+<rect x="804.38" y="496.60" width="21.58" height="24.40" fill="#45728b"/>
+<text x="815.1666666666667" y="540" font-size="14" fill="#45728b" font-weight="400" text-anchor="middle">8</text>
+<rect x="832.04" y="503.94" width="21.58" height="17.06" fill="#45728b"/>
+<rect x="859.71" y="514.70" width="21.58" height="6.30" fill="#45728b"/>
+<text x="870.5" y="540" font-size="14" fill="#45728b" font-weight="400" text-anchor="middle">10</text>
+<rect x="887.38" y="518.38" width="21.58" height="2.62" fill="#45728b"/>
+<rect x="915.04" y="520.74" width="21.58" height="0.26" fill="#45728b"/>
+<text x="925.8333333333334" y="540" font-size="14" fill="#45728b" font-weight="400" text-anchor="middle">12</text>
+<rect x="942.71" y="521.00" width="21.58" height="0.00" fill="#45728b"/>
+<rect x="970.38" y="521.00" width="21.58" height="0.00" fill="#45728b"/>
+<text x="981.1666666666667" y="540" font-size="14" fill="#45728b" font-weight="400" text-anchor="middle">14</text>
+<text x="525" y="590" font-size="17" fill="#182f3e" font-weight="400" text-anchor="middle">Overlaps between the top 1% lists, summed across three pairs of regions</text>
+</g>
+</svg>

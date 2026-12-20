@@ -202,6 +202,9 @@ def run(cache,out,starts):
         require(len(venus.pairs)==984,"additional layer comparisons")
         (out/"late").mkdir()
         segment_tests(venus,panel,files,batch,set(),out/"late",False)
+        del batch
+        import affinity
+        affinity.run(panel,cal,out/"alternative",files,segment_tests,Batch)
 
 
 if __name__=="__main__":

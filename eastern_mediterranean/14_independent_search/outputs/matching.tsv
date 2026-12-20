@@ -1,0 +1,7 @@
+matching	region	controls	sites	mean_distance	median_years	first	last
+geographic	D	10	3	0.001407068	75.0	350.0	623.0
+geographic	V	10	6	0.001358505	161.5	568.0	978.0
+geographic	M	10	2	0.003278855	83.5	1421.0	1573.0
+affinity	D	6	4	0.000482629	228.5	350.0	800.0
+affinity	V	6	4	0.000791162	100.0	600.0	950.0
+affinity	M	6	4	0.001327402	314.0	1099.0	1573.0

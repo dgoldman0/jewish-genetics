@@ -1,0 +1,14 @@
+scope	pairs	available	fit	both	supported	segment	passed	flagged	outside_survey	prior_edge
+I26709.AG	1389	1389	133	0	0	0	0	8	775	0
+VEN015.AG	2197	2197	272	0	0	0	0	13	1441	0
+I14820.AG	4950	4950	511	1	0	0	0	56	3037	0
+I14844.AG	4957	4957	612	9	0	0	0	56	3038	0
+total	13493	13493	1528	10	0	0	0	133	8291	0
+among_starts	6	6	6	0	0	0	0	0	0	0
+historical_profiles	1211	1211	109	3	0	0	0	4	705	0
+reachable_from_medieval	56	56	8	0	0	0	0	0	0	0
+medieval_roots	56	56	8	0	0	0	0	0	0	0
+outside_survey	8291	8291	685	1	0	0	0	45	8291	0
+Venosa_670	1998	1998	258	0	0	0	0	12	1257	0
+Venosa_700	2197	2197	272	0	0	0	0	13	1441	0
+Venosa_775	3181	3181	502	0	0	0	0	21	2376	0

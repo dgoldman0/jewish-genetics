@@ -1,0 +1,92 @@
+assay	per_thousand	comparison	other	starts	site	country	date	method	review
+all	5	VM	I26753.AG	VEN015.AG,I14820.AG	Osijek (Osijek-Baranja County, Grad Osijek, Trg B Josipa Jelačića)	Croatia	200-300 CE	1240k	none
+all	5	VM	QED-7.SG	VEN015.AG,I14844.AG	Qornet ed-Deir (Keserwan-Jbeil, Kesrouan)	Lebanon	246-405 calCE (1734±33 BP)	Shotgun	mt_unknown,damage_unknown
+all	5	MM	I4533.SG	I14820.AG,I14844.AG	Dara (Mardin, Artuklu)	Turkey	774-884 calCE (1200±15 BP, PSUAMS-4142)	Shotgun	mt_unknown,damage_unknown
+all	5	MM	I6573.AG	I14820.AG,I14844.AG	Gordion (Central, Ankara)	Turkey	350-1 BCE	1240k	none
+all	5	MM	I8373.AG	I14820.AG,I14844.AG	İznik-Basilica (Marmara, Bursa, İznik)	Turkey	500-700 CE	1240k	mt_unknown,damage_unknown
+all	5	MM	SFI-20.SG	I14820.AG,I14844.AG	Beirut	Lebanon	175 calBCE - 8 calCE (2080±30 BP, UBA-40969)	Shotgun	mt_unknown,damage_unknown
+all	5	MM	syr013.SG	I14820.AG,I14844.AG	TellQarassa (Al-Hasakah Governorate, Al Qamisil, Hasawiyah Fawgani)	Syria	665-766 calCE (1302±15cal BP, Wk-46475)	Shotgun	mt_unknown,damage_unknown
+all	10	DV	I35325.TW	I26709.AG,VEN015.AG	Carthage (Tunis)	Tunisia	398-228 calBCE (2275±20 BP, PSUAMS-14120)	Twist1.4M	warning
+all	10	DV	QED-7.SG	I26709.AG,VEN015.AG	Qornet ed-Deir (Keserwan-Jbeil, Kesrouan)	Lebanon	246-405 calCE (1734±33 BP)	Shotgun	mt_unknown,damage_unknown
+all	10	DV	R68.SG	I26709.AG,VEN015.AG	ANAS necropolis (Lazio, Rome, Acilia)	Italy	100-300 CE	Shotgun	mt_unknown,damage_unknown
+all	10	DM	3DT26.SG	I26709.AG,I14844.AG	Driffield Terrace (England, Yorkshire)	United Kingdom	50-350 CE	Shotgun	mt_unknown,damage_unknown
+all	10	DM	QED-7.SG	I26709.AG,I14844.AG	Qornet ed-Deir (Keserwan-Jbeil, Kesrouan)	Lebanon	246-405 calCE (1734±33 BP)	Shotgun	mt_unknown,damage_unknown
+all	10	VM	I24558.AG	VEN015.AG,I14844.AG	Lilybaeum (Sicily, Trapani, Marsala)	Italy	20-302 calCE (1886±49 BP, RTD-11185)	1240k	none
+all	10	VM	I26753.AG	VEN015.AG,I14820.AG	Osijek (Osijek-Baranja County, Grad Osijek, Trg B Josipa Jelačića)	Croatia	200-300 CE	1240k	none
+all	10	VM	I7221.SG	VEN015.AG,I14820.AG	Himera (Sicily, Palermo, Termini Imerese)	Italy	480 BCE	Shotgun	mt_unknown,damage_unknown,warning
+all	10	VM	NEV021.AG	VEN015.AG,I14820.AG	NevalıÇori (Şanlıurfa Province)	Turkey	66-332 calCE (1850±50, OxA-8246)	1240k	damage_unknown
+all	10	VM	QED-7.SG	VEN015.AG,I14844.AG	Qornet ed-Deir (Keserwan-Jbeil, Kesrouan)	Lebanon	246-405 calCE (1734±33 BP)	Shotgun	mt_unknown,damage_unknown
+all	10	MM	I10392.AG	I14820.AG,I14844.AG	Marvinci Lisičin Dol (Tikveš, Valandovo)	North Macedonia	500-100 BCE	1240k	none
+all	10	MM	I20705.AG	I14820.AG,I14844.AG	Zaflah (Soqotra, Momi)	Yemen	900-1150 CE	1240k	none
+all	10	MM	I4030.AG	I14820.AG,I14844.AG	Gordion (Central, Ankara)	Turkey	350-1 BCE	1240k	damage_unknown
+all	10	MM	I4533.SG	I14820.AG,I14844.AG	Dara (Mardin, Artuklu)	Turkey	774-884 calCE (1200±15 BP, PSUAMS-4142)	Shotgun	mt_unknown,damage_unknown
+all	10	MM	I6573.AG	I14820.AG,I14844.AG	Gordion (Central, Ankara)	Turkey	350-1 BCE	1240k	none
+all	10	MM	I8373.AG	I14820.AG,I14844.AG	İznik-Basilica (Marmara, Bursa, İznik)	Turkey	500-700 CE	1240k	mt_unknown,damage_unknown
+all	10	MM	QED-7.SG	I14820.AG,I14844.AG	Qornet ed-Deir (Keserwan-Jbeil, Kesrouan)	Lebanon	246-405 calCE (1734±33 BP)	Shotgun	mt_unknown,damage_unknown
+all	10	MM	R6750.SG	I14820.AG,I14844.AG	Viminacium-Pirivoj (Branicevo District, Požarevac Municipality, Kostolac)	Serbia	80-215 calCE (1895±20 BP, UCIAMS-237804)	Shotgun	mt_unknown,damage_unknown
+all	10	MM	SFI-20.SG	I14820.AG,I14844.AG	Beirut	Lebanon	175 calBCE - 8 calCE (2080±30 BP, UBA-40969)	Shotgun	mt_unknown,damage_unknown
+all	10	MM	syr013.SG	I14820.AG,I14844.AG	TellQarassa (Al-Hasakah Governorate, Al Qamisil, Hasawiyah Fawgani)	Syria	665-766 calCE (1302±15cal BP, Wk-46475)	Shotgun	mt_unknown,damage_unknown
+all	20	DV	3DT26.SG	I26709.AG,VEN015.AG	Driffield Terrace (England, Yorkshire)	United Kingdom	50-350 CE	Shotgun	mt_unknown,damage_unknown
+all	20	DV	I35325.TW	I26709.AG,VEN015.AG	Carthage (Tunis)	Tunisia	398-228 calBCE (2275±20 BP, PSUAMS-14120)	Twist1.4M	warning
+all	20	DV	QED-7.SG	I26709.AG,VEN015.AG	Qornet ed-Deir (Keserwan-Jbeil, Kesrouan)	Lebanon	246-405 calCE (1734±33 BP)	Shotgun	mt_unknown,damage_unknown
+all	20	DV	R68.SG	I26709.AG,VEN015.AG	ANAS necropolis (Lazio, Rome, Acilia)	Italy	100-300 CE	Shotgun	mt_unknown,damage_unknown
+all	20	DM	3DT26.SG	I26709.AG,I14844.AG	Driffield Terrace (England, Yorkshire)	United Kingdom	50-350 CE	Shotgun	mt_unknown,damage_unknown
+all	20	DM	I1636.AG	I26709.AG,I14844.AG	Aghitu (Syunik Province, Sisian Municipality)	Armenia	72 BCE - 60 CE	1240k	none
+all	20	DM	I17866.AG.TW	I26709.AG,I14844.AG	Himera (Sicily, Palermo, Termini Imerese)	Italy	409 BCE	1240k,Twist1.4M	none
+all	20	DM	I19327.AG	I26709.AG,I14844.AG	Noratus (Gegharkunik Province, Gavar Municipality)	Armenia	370-197 calBCE (2210±20 BP, PSUAMS-9005)	1240k	none
+all	20	DM	I22000.AG	I26709.AG,I14844.AG	Lilybaeum-Necropoli Monumentale (Sicily, Trapani, Marsala)	Italy	208-404 calCE (1775±41 BP, RTD-11160)	1240k	none
+all	20	DM	QED-7.SG	I26709.AG,I14820.AG,I14844.AG	Qornet ed-Deir (Keserwan-Jbeil, Kesrouan)	Lebanon	246-405 calCE (1734±33 BP)	Shotgun	mt_unknown,damage_unknown
+all	20	DM	R10766.SG	I26709.AG,I14820.AG	Sitifis (Necropole Orientale)	Algeria	63-204 calCE (1920±15 BP, UCIAMS-235947)	Shotgun	mt_unknown,damage_unknown
+all	20	DM	R132.SG	I26709.AG,I14820.AG	Marcellino & Pietro (Lazio, Rome)	Italy	215-338 calCE (1790±25 BP, UCIAMS-213630)	Shotgun	mt_unknown,damage_unknown
+all	20	VM	3DT26.SG	VEN015.AG,I14844.AG	Driffield Terrace (England, Yorkshire)	United Kingdom	50-350 CE	Shotgun	mt_unknown,damage_unknown
+all	20	VM	I24558.AG	VEN015.AG,I14844.AG	Lilybaeum (Sicily, Trapani, Marsala)	Italy	20-302 calCE (1886±49 BP, RTD-11185)	1240k	none
+all	20	VM	I26753.AG	VEN015.AG,I14820.AG,I14844.AG	Osijek (Osijek-Baranja County, Grad Osijek, Trg B Josipa Jelačića)	Croatia	200-300 CE	1240k	none
+all	20	VM	I7221.SG	VEN015.AG,I14820.AG	Himera (Sicily, Palermo, Termini Imerese)	Italy	480 BCE	Shotgun	mt_unknown,damage_unknown,warning
+all	20	VM	I8373.AG	VEN015.AG,I14820.AG,I14844.AG	İznik-Basilica (Marmara, Bursa, İznik)	Turkey	500-700 CE	1240k	mt_unknown,damage_unknown
+all	20	VM	NEV020.AG	VEN015.AG,I14820.AG	NevalıÇori (Şanlıurfa Province)	Turkey	80-227 calCE (1889±25, MAMS-50455)	1240k	damage_unknown
+all	20	VM	NEV021.AG	VEN015.AG,I14820.AG	NevalıÇori (Şanlıurfa Province)	Turkey	66-332 calCE (1850±50, OxA-8246)	1240k	damage_unknown
+all	20	VM	QED-7.SG	VEN015.AG,I14820.AG,I14844.AG	Qornet ed-Deir (Keserwan-Jbeil, Kesrouan)	Lebanon	246-405 calCE (1734±33 BP)	Shotgun	mt_unknown,damage_unknown
+all	20	VM	R1550.SG	VEN015.AG,I14820.AG	Monterotondo (Lazio, Rome)	Italy	27 BCE - 300 CE	Shotgun	mt_unknown,damage_unknown
+all	20	VM	R78.SG	VEN015.AG,I14820.AG	Viale Rossini (Necropoli Salaria) (Lazio, Metropolitan City of Rome)	Italy	1-200 CE	Shotgun	mt_unknown,damage_unknown
+all	20	MM	3DT26.SG	I14820.AG,I14844.AG	Driffield Terrace (England, Yorkshire)	United Kingdom	50-350 CE	Shotgun	mt_unknown,damage_unknown
+all	20	MM	I10392.AG	I14820.AG,I14844.AG	Marvinci Lisičin Dol (Tikveš, Valandovo)	North Macedonia	500-100 BCE	1240k	none
+all	20	MM	I12848.AG	I14820.AG,I14844.AG	Lilybaeum-Tribunale (Sicily, Trapani, Marsala)	Italy	396-232 calBCE (2277±16 BP) [R_combine: (2255±20 BP, PSUAMS-6371), (2310±25 BP, 75.01±0.24 pMC, RTD-10617)]	1240k	none
+all	20	MM	I15510.AG	I14820.AG,I14844.AG	Viminacium-Pirivoj (Branicevo District, Požarevac Municipality, Kostolac)	Serbia	1-400 CE	1240k	none
+all	20	MM	I20705.AG	I14820.AG,I14844.AG	Zaflah (Soqotra, Momi)	Yemen	900-1150 CE	1240k	none
+all	20	MM	I26707.AG	I14820.AG,I14844.AG	Trogir-Dragulin (Split-Dalmatia County, Grad Trogir)	Croatia	1-200 CE	1240k	none
+all	20	MM	I26753.AG	I14820.AG,I14844.AG	Osijek (Osijek-Baranja County, Grad Osijek, Trg B Josipa Jelačića)	Croatia	200-300 CE	1240k	none
+all	20	MM	I33893.TW	I14820.AG,I14844.AG	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	Croatia	300-500 CE	Twist1.4M	none
+all	20	MM	I4030.AG	I14820.AG,I14844.AG	Gordion (Central, Ankara)	Turkey	350-1 BCE	1240k	damage_unknown
+all	20	MM	I4472.AG	I14820.AG,I14844.AG	Cedit (Samsun, İlkadım)	Turkey	350-1 BCE	1240k	none
+all	20	MM	I4474.AG	I14820.AG,I14844.AG	Dara (Mardin, Artuklu)	Turkey	605-665 calCE (1395±20 BP, PSUAMS-4210)	1240k	warning
+all	20	MM	I4533.SG	I14820.AG,I14844.AG	Dara (Mardin, Artuklu)	Turkey	774-884 calCE (1200±15 BP, PSUAMS-4142)	Shotgun	mt_unknown,damage_unknown
+all	20	MM	I4534.AG	I14820.AG,I14844.AG	Dara (Mardin, Artuklu)	Turkey	600-900 CE	1240k	none
+all	20	MM	I6573.AG	I14820.AG,I14844.AG	Gordion (Central, Ankara)	Turkey	350-1 BCE	1240k	none
+all	20	MM	I8372.AG	I14820.AG,I14844.AG	İznik-Basilica (Marmara, Bursa, İznik)	Turkey	262-425 calCE (1670±20 BP, PSUAMS-5520)	1240k	none
+all	20	MM	I8373.AG	I14820.AG,I14844.AG	İznik-Basilica (Marmara, Bursa, İznik)	Turkey	500-700 CE	1240k	mt_unknown,damage_unknown
+all	20	MM	NEV021.AG	I14820.AG,I14844.AG	NevalıÇori (Şanlıurfa Province)	Turkey	66-332 calCE (1850±50, OxA-8246)	1240k	damage_unknown
+all	20	MM	QED-7.SG	I14820.AG,I14844.AG	Qornet ed-Deir (Keserwan-Jbeil, Kesrouan)	Lebanon	246-405 calCE (1734±33 BP)	Shotgun	mt_unknown,damage_unknown
+all	20	MM	R11543.SG	I14820.AG,I14844.AG	Beniamin (Shirak Province, Akhuryan Municipality)	Armenia	421-538 calCE (1600±15 BP, UCIAMS-237826)	Shotgun	mt_unknown,damage_unknown
+all	20	MM	R1547.SG	I14820.AG,I14844.AG	Monterotondo (Lazio, Rome)	Italy	27 BCE - 300 CE	Shotgun	mt_unknown,damage_unknown
+all	20	MM	R3359.SG	I14820.AG,I14844.AG	Tell Masaikh (Syrian Middle Euphrates)	Syria	680-827 calCE (1250±15 BP, UCIAMS-235906)	Shotgun	mt_unknown,damage_unknown
+all	20	MM	R3473.SG	I14820.AG,I14844.AG	Chhim (Mount Lebanon, Chouf, Iqlim el-Kharrub)	Lebanon	650-759 calCE (1345±15 BP, UCIAMS-235935)	Shotgun	mt_unknown,damage_unknown
+all	20	MM	R38.SG	I14820.AG,I14844.AG	Isola Sacra (Lazio, Rome)	Italy	1-400 CE	Shotgun	mt_unknown,damage_unknown
+all	20	MM	R6750.SG	I14820.AG,I14844.AG	Viminacium-Pirivoj (Branicevo District, Požarevac Municipality, Kostolac)	Serbia	80-215 calCE (1895±20 BP, UCIAMS-237804)	Shotgun	mt_unknown,damage_unknown
+all	20	MM	R68.SG	I14820.AG,I14844.AG	ANAS necropolis (Lazio, Rome, Acilia)	Italy	100-300 CE	Shotgun	mt_unknown,damage_unknown
+all	20	MM	R71.SG	I14820.AG,I14844.AG	ANAS necropolis (Lazio, Rome, Acilia)	Italy	100-300 CE	Shotgun	mt_unknown,damage_unknown
+all	20	MM	SFI-20.SG	I14820.AG,I14844.AG	Beirut	Lebanon	175 calBCE - 8 calCE (2080±30 BP, UBA-40969)	Shotgun	mt_unknown,damage_unknown
+all	20	MM	SFI-50.SG	I14820.AG,I14844.AG	Beirut	Lebanon	550-300 BCE	Shotgun	mt_unknown,damage_unknown
+all	20	MM	syr013.SG	I14820.AG,I14844.AG	TellQarassa (Al-Hasakah Governorate, Al Qamisil, Hasawiyah Fawgani)	Syria	665-766 calCE (1302±15cal BP, Wk-46475)	Shotgun	mt_unknown,damage_unknown
+1240k	10	DM	I1636.AG	I26709.AG,I14844.AG	Aghitu (Syunik Province, Sisian Municipality)	Armenia	72 BCE - 60 CE	1240k	none
+1240k	10	DM	I19327.AG	I26709.AG,I14844.AG	Noratus (Gegharkunik Province, Gavar Municipality)	Armenia	370-197 calBCE (2210±20 BP, PSUAMS-9005)	1240k	none
+1240k	10	VM	I24558.AG	VEN015.AG,I14844.AG	Lilybaeum (Sicily, Trapani, Marsala)	Italy	20-302 calCE (1886±49 BP, RTD-11185)	1240k	none
+1240k	10	VM	I26753.AG	VEN015.AG,I14820.AG	Osijek (Osijek-Baranja County, Grad Osijek, Trg B Josipa Jelačića)	Croatia	200-300 CE	1240k	none
+1240k	10	VM	NEV020.AG	VEN015.AG,I14820.AG	NevalıÇori (Şanlıurfa Province)	Turkey	80-227 calCE (1889±25, MAMS-50455)	1240k	damage_unknown
+1240k	10	VM	NEV021.AG	VEN015.AG,I14820.AG	NevalıÇori (Şanlıurfa Province)	Turkey	66-332 calCE (1850±50, OxA-8246)	1240k	damage_unknown
+1240k	10	MM	I10392.AG	I14820.AG,I14844.AG	Marvinci Lisičin Dol (Tikveš, Valandovo)	North Macedonia	500-100 BCE	1240k	none
+1240k	10	MM	I20705.AG	I14820.AG,I14844.AG	Zaflah (Soqotra, Momi)	Yemen	900-1150 CE	1240k	none
+1240k	10	MM	I26753.AG	I14820.AG,I14844.AG	Osijek (Osijek-Baranja County, Grad Osijek, Trg B Josipa Jelačića)	Croatia	200-300 CE	1240k	none
+1240k	10	MM	I4030.AG	I14820.AG,I14844.AG	Gordion (Central, Ankara)	Turkey	350-1 BCE	1240k	damage_unknown
+1240k	10	MM	I4534.AG	I14820.AG,I14844.AG	Dara (Mardin, Artuklu)	Turkey	600-900 CE	1240k	none
+1240k	10	MM	I6573.AG	I14820.AG,I14844.AG	Gordion (Central, Ankara)	Turkey	350-1 BCE	1240k	none
+1240k	10	MM	I8373.AG	I14820.AG,I14844.AG	İznik-Basilica (Marmara, Bursa, İznik)	Turkey	500-700 CE	1240k	mt_unknown,damage_unknown

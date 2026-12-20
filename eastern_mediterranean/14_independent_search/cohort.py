@@ -24,6 +24,11 @@ EXTRA = {
     "edges": "modern_placement/10_network_update/network/admitted.tsv",
     **{"base_"+k: "modern_placement/06_replay/outputs/"+k+".tsv" for k in ("people","check","audit")},
     "design": str((HERE/"DESIGN.md").relative_to(ROOT)),
+    "sensitivity": str((HERE/"SENSITIVITY.md").relative_to(ROOT)),
+    "common": str((HERE/"COMMON.md").relative_to(ROOT)),
+    "recurring": "diaspora_survey/outputs/recurring.tsv",
+    "original_locus": "eastern_mediterranean/13_dobric_links/outputs/outward.tsv",
+    "ancestry": "medieval_jewish_kinship/outputs/stage4a_ancestry_profile.tsv",
     "discovery_inputs": str((METHOD/"outputs/inputs.tsv").relative_to(ROOT)),
     **{f: str((METHOD/(f+".py")).relative_to(ROOT)) for f in ("records","measure","discovery")},
 }
@@ -100,6 +105,16 @@ def prepare(out):
         f = ROOT/filename
         manifest.append(dict(key=k, location="repo", source=filename, accession="jewish-genetics",
                              size_bytes=f.stat().st_size, sha256=digest(f)))
+    for name,size,sha in (
+        ("PMC6506814.1.xml",91745,"7a5debb9de77915db7a5d27eced43c0aac33c1272ed57162445cba72cc89c3b7"),
+        ("mmc1.pdf",2085051,"bd1e7dee6bcd34003772afdfe771b417457f1553495dbf5c1be1fadf88fde00f")):
+        manifest.append(dict(key=name, location="publication",
+                             source="https://pmc-oa-opendata.s3.amazonaws.com/PMC6506814.1/"+name,
+                             accession="10.1016/j.ajhg.2019.03.015 ERP114192",size_bytes=size,sha256=sha))
+    manifest.append(dict(key="balkans.xlsx", location="publication",
+                         source="https://pmc-oa-opendata.s3.amazonaws.com/PMC10752003.1/NIHMS1944038-supplement-Data_S2.xlsx",
+                         accession="10.1016/j.cell.2023.10.018 PRJEB66422",size_bytes=343436,
+                         sha256="0e9b6176057a4dfdb9f86282a9b82fed0bb57fdabb2425d1c1eb486d6fbd432c"))
     save(out,"inputs",manifest)
     r = registry()
     require(len(r.pairs)==13493 and len(r.people)==5137,"search denominator")
@@ -109,7 +124,7 @@ def prepare(out):
 
 def validate(cache=None):
     for m in saved("inputs"):
-        if m["location"] == "method" or (cache is None and m["location"]=="cache"):
+        if m["location"] in ("method","publication") or (cache is None and m["location"]=="cache"):
             continue
         p = (cache if m["location"]=="cache" else ROOT)/m["source"]
         require(p.stat().st_size==int(m["size_bytes"]) and digest(p)==m["sha256"],m["key"])
