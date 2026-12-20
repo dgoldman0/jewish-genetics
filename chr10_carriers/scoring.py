@@ -67,10 +67,15 @@ class Scores:
         for k in ("ts", "left_ts", "right_ts"):
             self.cut[k] = np.array([np.max(self.scaled[k][pool], initial=-np.inf)
                                     for pool in self.controls])
-        self.discover = self.eligible & (self.ll["ts"] > 0) & (self.scaled["ts"] > self.cut["ts"])
-        self.whole = self.discover.copy()
+        transition = (self.ll["ts"] > 0) & (self.scaled["ts"] > self.cut["ts"])
+        self.discover = self.eligible & transition
+        signal = transition.copy()
         for k in ("tv", "left", "right", "all"):
-            self.whole &= self.ll[k] > 0
+            signal &= self.ll[k] > 0
+        self.whole = self.eligible & signal
+        self.low = ~self.covered & np.array([p["issues"] == "ok" and len(pool) >= 30
+                                            for p, pool in zip(self.people, self.controls)])
+        self.low_signal = self.low & signal
         self.half = {}
         for side in ("left", "right"):
             ts = side + "_ts"

@@ -47,7 +47,8 @@ def comparisons(region, ref, people, roots, out):
                          whole=(eligible & score.whole).sum(),
                          left=(eligible & left).sum(), right=(eligible & right).sum(),
                          either=(eligible & (left | right)).sum(),
-                         best=decimal(np.max(score.scaled["all"][eligible]))))
+                         best=decimal(np.max(score.scaled["all"][eligible])),
+                         low_n=(extra & score.low).sum(), low_signal=(extra & score.low_signal).sum()))
         del score
         if n % 20 == 0:
             print(n, "of 100 reference searches")

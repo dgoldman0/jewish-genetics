@@ -51,8 +51,13 @@ class Supplement(Region):
 
 
 def selection(row):
-    if row["eligible"] != "1" or row["group"] == "carrier":
+    if row["group"] == "carrier":
         return False
+    if row["eligible"] != "1":
+        return (row["group"] == "additional" and row["issues"] == "ok" and
+                int(row["peers"]) >= 30 and row["coverage"] == "0" and
+                float(row["s_ts"]) > float(row["top_ts"]) and
+                all(float(row["ll_"+k]) > 0 for k in ("ts", "tv", "left", "right", "all")))
     return (float(row["ll_ts"]) > 0 or float(row["ll_all"]) > 0 or
             row["left_only_test"] == "1" or row["right_only_test"] == "1")
 
@@ -60,6 +65,8 @@ def selection(row):
 def label(row):
     if row["issues"] == "alias":
         return "alias"
+    if row["coverage"] == "0":
+        return "sparse"
     if row["discovery"] == "1":
         return "transition"
     if row["left_only_test"] == "1":
@@ -147,6 +154,9 @@ def check_extra(opt, out, people, region, digest):
             controls.extend(thin(primary_scores, roots, i, rng))
             checks.append(signs(i, secondary, primary_scores.background, "withheld"))
         else:
+            check({i for i, kind in selected.items() if kind == "sparse"} ==
+                  {i for i in np.flatnonzero(primary_scores.low_signal) if people[i]["group"] == "additional"},
+                  "coverage diagnostic")
             for i, kind in selected.items():
                 checks.append(signs(i, secondary, primary_scores.background, kind))
         del primary_scores, secondary
