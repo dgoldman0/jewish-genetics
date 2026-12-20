@@ -1,0 +1,5 @@
+part	start	end	stable	joint	conflicts	deep_conflicts	assessed	adequate	both_references	follow_up
+first	49.0	54.25	1	210	1	1	39	34	34	0
+second	54.25	59.5	0	342	9	4	39	33	NA	NA
+full	49.0	59.5	0	552	10	5	39	37	NA	NA
+best	51.25	54.25	0	128	0	0	39	18	18	0

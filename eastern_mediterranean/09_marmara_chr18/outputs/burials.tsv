@@ -1,0 +1,4 @@
+id	row	code	age	date	sex	assessment	study_kinship	mt_lineage	source
+I14820.AG	776	ZK-77	Adult; 30-35 yrs.	1479-1635 calCE (340±20 BP, PSUAMS-6789)	F	PASS	n/a (no relatives detected)	U5b1b1+@16192	https://doi.org/10.1126/science.abm4247
+I14844.AG	777	M3b	Infant	1490-1639 calCE (330±20 BP, PSUAMS-6832)	M	PASS	n/a (no relatives detected)	H47a	https://doi.org/10.1126/science.abm4247
+I14823.AG	778	ZK-59	Juvenile; 9 yrs.	1515-1652 calCE (295±20 BP, PSUAMS-6790)	M	PASS	n/a (no relatives detected)	T1a2	https://doi.org/10.1126/science.abm4247

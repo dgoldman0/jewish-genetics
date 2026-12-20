@@ -1,0 +1,9 @@
+reference	part	start	end	joint	opposite	ambiguous	third_base	no_reference	assigned	tv	rare
+earlier	first	49.0	54.25	197	1	22	3	103	68	16	1
+earlier	second	54.25	59.5	330	9	29	2	185	105	15	0
+earlier	full	49.0	59.5	527	10	51	5	288	173	31	1
+earlier	best	51.25	54.25	119	0	15	3	61	40	11	1
+expanded	first	49.0	54.25	197	1	22	3	95	76	18	1
+expanded	second	54.25	59.5	330	9	29	2	165	125	18	0
+expanded	full	49.0	59.5	527	10	51	5	260	201	36	1
+expanded	best	51.25	54.25	119	0	15	3	58	43	12	1

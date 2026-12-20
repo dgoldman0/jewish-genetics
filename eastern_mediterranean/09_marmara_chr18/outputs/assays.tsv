@@ -1,0 +1,17 @@
+reference	part	assay	tested	adequate	clear_adequate	total_positive	positive_parts	clear_positive_parts
+earlier	first	1240k	36	32	28	9	0	0
+earlier	first	Shotgun	3	2	1	1	0	0
+earlier	second	1240k	36	31	27	8	1	1
+earlier	second	Shotgun	3	2	1	0	0	0
+earlier	full	1240k	36	35	30	6	3	3
+earlier	full	Shotgun	3	2	1	0	0	0
+earlier	best	1240k	36	18	15	1	0	0
+earlier	best	Shotgun	3	0	0	0	0	0
+expanded	first	1240k	36	33	28	6	0	0
+expanded	first	Shotgun	3	2	1	1	0	0
+expanded	second	1240k	36	35	30	7	1	1
+expanded	second	Shotgun	3	2	1	0	0	0
+expanded	full	1240k	36	35	30	5	3	3
+expanded	full	Shotgun	3	3	1	0	0	0
+expanded	best	1240k	36	26	23	4	0	0
+expanded	best	Shotgun	3	0	0	0	0	0
