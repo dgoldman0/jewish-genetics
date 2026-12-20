@@ -1,0 +1,3 @@
+id	role	family	site	date_basis	lo	hi	master_id	full_date	assay	sex	snps1240k	review	build	release	mt	x	hapcon	source	damage	library	warning	accession	earlier	expanded	code	age	row
+I14820.AG	source	36	Zeytinliada (Balikesir, Erdek)	direct	1479	1635	I14820	1479-1635 calCE (340±20 BP, PSUAMS-6789)	1240k	F	824006	none	GRCh37	Pass	[0.981,0.996]	n/a (female)	n/a (female)	https://doi.org/10.1126/science.abm4247	0.103	ds.half	..	ENA:PRJEB54831	0	0	ZK-77	Adult; 30-35 yrs.	776
+I14844.AG	source	38	İznik-Yenişehirkapı (Bursa, İznik)	direct	1490	1639	I14844	1490-1639 calCE (330±20 BP, PSUAMS-6832)	1240k	M	847262	none	GRCh37	Pass	[0.995,1.000]	[0.004,0.008]	[0.004,0.007]	https://doi.org/10.1126/science.abm4247	0.101	ds.half	..	ENA:PRJEB54831	0	0	M3b	Infant	777
