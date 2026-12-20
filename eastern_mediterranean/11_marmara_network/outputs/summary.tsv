@@ -1,0 +1,6 @@
+cohort	rows	included	covered	positive	stable	stable_clear	top	top_score	consistent	consistent_score	clear	clear_score	cohort_cutoff	search_cutoff	above_cohort	above_search	follow_up
+direct	5135	5127	4175	71	55	14	SZ9.AG	28.4418658	SI-45.SG	21.0650969	I26707.AG	19.9570101	25.1039471	31.7745167	1	0	0
+AA	1449	1449	1449	4	3	3	A0221	14.9941364	A0221	14.9941364	A0221	14.9941364	17.4362629	31.7745167	0	0	0
+BB	467	467	467	3	2	2	B0439	15.0706258	B0439	15.0706258	B0439	15.0706258	16.6837969	31.7745167	0	0	0
+imputed	32	26	26	0	0	0	I14740.AG	-36.4191731	none	NA	none	NA	28.0795551	31.7745167	0	0	0
+extra	24	23	23	0	0	0	I26709.AG	27.8756656	none	NA	none	NA	20.6667096	31.7745167	1	0	0
