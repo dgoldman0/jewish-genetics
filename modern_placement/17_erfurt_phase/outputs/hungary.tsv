@@ -1,0 +1,12 @@
+grid	span	n	tv_n	distinct	tv_distinct	father	mother	tv_father	tv_mother	left_father	left_mother	right_father	right_mother
+all	full	924	147	70	13	143	137	35	26	68	74	75	63
+all	left	512	78	56	7	68	74	16	13	68	74	0	0
+all	right	412	69	14	6	75	63	19	13	0	0	75	63
+off_arrays	full	656	106	44	9	84	78	21	14	44	46	40	32
+off_arrays	left	368	55	36	5	44	46	10	7	44	46	0	0
+off_arrays	right	288	51	8	4	40	32	11	7	0	0	40	32
+matched	full	640	105	42	9	84	76	21	14	44	44	40	32
+matched	left	357	54	34	5	44	44	10	7	44	44	0	0
+matched	right	283	51	8	4	40	32	11	7	0	0	40	32
+flank	full	406	78	53	7	58	69	11	10	0	0	58	69
+flank_off	full	287	59	31	4	36	37	7	7	0	0	36	37

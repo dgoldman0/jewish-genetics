@@ -1,0 +1,11 @@
+chrom	query	markers	requested	aligned	copies	exact	minimum	median
+6	all_resolved	all	1466	1466	5008	0	150	329.0
+6	all_resolved	tv	256	256	5008	0	24	63.0
+6	typed_resolved	all	224	224	5008	0	31	73.0
+6	typed_resolved	tv	39	39	5008	0	3	13.0
+6	quartet	all	760	760	5008	0	157	246.0
+6	quartet	tv	138	138	5008	0	23	43.0
+3	all_resolved	all	3439	3439	5008	0	214	817.5
+3	all_resolved	tv	688	688	5008	0	42	172.0
+3	typed_resolved	all	451	451	5008	0	33	158.0
+3	typed_resolved	tv	82	82	5008	0	6	29.0

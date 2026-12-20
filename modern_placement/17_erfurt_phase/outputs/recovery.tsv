@@ -1,0 +1,5 @@
+model	n	tv_n	peers	filled	cells	draws	median_f	median_m	median_tv_f	median_tv_m	no_more_than_target	pooled_pass	both_halves
+background	640	105	46	782785	3200000	5000	84.0	67.0	17.0	13.0	2665	27	0
+paternal	640	105	46	782785	3200000	5000	45.0	57.0	9.0	12.0	5000	4692	3119
+maternal	640	105	46	782785	3200000	5000	66.0	37.0	13.0	7.0	4996	0	0
+observed	640	105	46	782785	3200000	1	84.0	76.0	21.0	14.0	1	0	0
