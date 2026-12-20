@@ -1,0 +1,2 @@
+check_seconds	export_seconds	replay_seconds	overall_seconds	retained_bytes	signature	schedule	cpu	python	numpy	scipy
+2.785	5.797	5.764	14.546	1250123412	dcfecb36ec0294e0392180cffff8be572c73def8f6d3acb307bab5fa04781253	e72d1d343d99b7ff8d5eb1274eb9300d1e9da6f91ad826be3137aa1eb5f929bb	AMD RYZEN AI MAX+ 395 w/ Radeon 8060S	3.13.18	2.5.5	1.18.1

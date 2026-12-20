@@ -1,0 +1,13 @@
+study	panel	held	train	validate	markers	pairs	flat_rmse	adaptive_rmse	leaves	stable
+sweep	all	0	1	2	all	308038	0.0233601	0.0192944	23	1
+sweep	all	0	1	2	tv	306417	0.0404291	0.0380351	23	1
+sweep	all	1	2	0	all	307008	0.0235658	0.0195443	22	1
+sweep	all	1	2	0	tv	305378	0.0408691	0.0384749	22	1
+sweep	all	2	0	1	all	305096	0.0240772	0.0202054	27	1
+sweep	all	2	0	1	tv	303178	0.0423924	0.0400867	27	1
+continent	all	0	1	2	all	722520	0.028431	0.0193222	28	1
+continent	all	0	1	2	tv	719800	0.0429134	0.0370945	28	1
+continent	all	1	2	0	all	720936	0.0285233	0.0205383	24	1
+continent	all	1	2	0	tv	718291	0.0432251	0.0382199	24	1
+continent	all	2	0	1	all	717198	0.0288351	0.020188	23	1
+continent	all	2	0	1	tv	713886	0.04474	0.0392799	23	1

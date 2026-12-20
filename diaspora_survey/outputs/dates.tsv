@@ -1,0 +1,12 @@
+master_id	archive_year	archive_date	file	sheet	row	columns	source_date	basis	timing
+I16251	1425.0	500-50 BCE	arc.xlsx	1	11	K	500-50 BCE	context	unresolved
+I27297	410.0	426-539 calCE (1593±15 BP) [R_Combine: (1655±20 BP, PSUAMS-14624), (1530±20 BP, PSUAMS-13194)]	balkans.xlsx	1	117	E	440-599 calCE (1530±20 BP, PSUAMS-13194)	one of two assays	unresolved
+I6184	-275.0	1900-1450 BCE	arc.xlsx	1	514	K	6000-5300 BCE	context	unresolved
+PCA0155	950.0	850-1050 BCE	poland.xlsx	1	154	N,O	1000AD-1200AD / 884AD - 1013AD	archaeology and radiocarbon	unresolved
+PCA0156	950.0	850-1050 BCE	poland.xlsx	1	155	N,O	1000AD-1200AD / 884AD - 1013AD	archaeology and radiocarbon	unresolved
+PCA0159	950.0	850-1050 BCE	poland.xlsx	1	158	N,O	1000AD-1200AD / 989AD - 1153AD	archaeology and radiocarbon	unresolved
+PCA0426	1100.0	1000-1200 BCE	poland.xlsx	1	368	N,O	1000AD-1200AD / 1028-1184 AD (95.4%)	archaeology and radiocarbon	unresolved
+VK200	891.0	892-1021 calCE (1085±30 BP, Poz-68711)	viking.xlsx	1	132	L	1050-1200 CE	one sigma	unresolved
+ldo039	750.0	600-700 CE	gobas.zip	1	4	L	601-666 CE (100%)	two sigma	unresolved
+ldo057	750.0	550-700 CE	gobas.zip	1	20	L	566-648 CE (100%)	two sigma	unresolved
+ldo062	750.0	550-700 CE	gobas.zip	1	25	L	566-648 CE (100%)	two sigma	unresolved

@@ -1,0 +1,337 @@
+source	line	a	b	archive	route	original	joint	votes	recurrent	automatic
+previous	2	I14852	ROQ7	none	ordinary	segment	1	20	1	1
+previous	3	ROQ13	ROQ2	none	wider_only	asymmetric	0	0	0	0
+previous	4	I13863	I14851	none	wider_only	segment	0	0	0	0
+previous	5	I14741	I14903	none	wider_only	asymmetric	0	0	0	0
+previous	6	I33810	I33886	2.0d	ordinary	segment	1	20	1	1
+previous	7	I33809	I33893	2.5d	ordinary	segment	1	20	1	1
+previous	8	I11094	I11095	1.0d sisters	ordinary	segment	1	20	1	1
+previous	9	I35010	I35095	none	wider_only	segment	1	13	1	1
+previous	10	I14839	I33811	none	direct	asymmetric	0	0	0	0
+previous	11	SB606	SB671	none	identity	check_identity	0	0	0	0
+controls	2	AHPS139	AHPS154	2.0d	ordinary	segment	1	20	1	1
+controls	3	AHPS143	AHPS144	1.0d	ordinary	segment	1	20	1	1
+controls	4	AHPS190W	AHPS195W	1.0d	ordinary	segment	1	20	1	1
+controls	5	AHPS194W	AHPS202W	2.0d	ordinary	segment	1	20	1	1
+controls	6	ATT27	ATT3	2.0d	ordinary	segment	1	19	1	1
+controls	7	ATT27	ATT52-2	2.0d	ordinary	genome	0	0	0	0
+controls	8	ATT3	ATT52-2	2.5d	ordinary	genome	0	0	0	0
+controls	9	CL102	CL83	2.5d	ordinary	segment	1	20	1	1
+controls	10	CL102	CL84	2.5d	ordinary	segment	1	20	1	1
+controls	11	CL102	CL87	1.0d mother-daughter	ordinary	segment	1	20	1	1
+controls	12	CL110	CL121	2.5d	ordinary	genome	0	0	0	0
+controls	13	CL145	CL146	1.0d brothers	ordinary	segment	1	20	1	1
+controls	14	CL145	CL151	1.0d son-mother	ordinary	segment	1	20	1	1
+controls	15	CL145	CL92	2.5d	wider_only	segment	1	19	1	1
+controls	16	CL145	CL93	2.5d	ordinary	segment	1	20	1	1
+controls	17	CL146	CL151	1.0d son-mother	ordinary	segment	1	20	1	1
+controls	18	CL146	CL92	2.5d	wider_only	segment	1	20	1	1
+controls	19	CL146	CL93	2.5d	ordinary	segment	1	20	1	1
+controls	20	CL47	CL53	1.0d siblings	ordinary	segment	1	20	1	1
+controls	21	CL47	CL57	2.5d	ordinary	segment	1	20	1	1
+controls	22	CL53	CL57	2.5d	ordinary	segment	1	20	1	1
+controls	23	CL83	CL84	1.0d siblings	ordinary	segment	1	20	1	1
+controls	24	CL83	CL87	1.0d daughter-mother	ordinary	segment	1	20	1	1
+controls	25	CL83	CL97	2.5d	ordinary	segment	1	20	1	1
+controls	26	CL84	CL87	1.0d son-mother	ordinary	segment	1	20	1	1
+controls	27	CL84	CL97	2.5d	ordinary	segment	1	20	1	1
+controls	28	CL92	CL93	1.0d son-father	ordinary	segment	1	20	1	1
+controls	29	COR001	COR002	1.0d	ordinary	segment	1	20	1	1
+controls	30	CSN002	CSN009	1.0d	ordinary	genome	0	0	0	0
+controls	31	CSN002	CSN010	2.0d	ordinary	genome	0	0	0	0
+controls	32	CSN003	CSN010	2.0d	ordinary	segment	1	18	1	1
+controls	33	CSN003	CSN012	2.0d	ordinary	genome	0	0	0	0
+controls	34	CSN009	CSN010	2.0d	ordinary	genome	0	0	0	0
+controls	35	CSN010	CSN012	1.0d father-son(orderUnknown)	ordinary	genome	0	0	0	0
+controls	36	GRO015	GRO016	1.0d|1.0d brothers|1.0d siblings	ordinary	segment	1	20	1	1
+controls	37	I11094	I11095	1.0d sisters	ordinary	segment	1	20	1	1
+controls	38	I12032	I12164	1.0d	ordinary	genome	0	0	0	0
+controls	39	I12514	I12515	2.5d	ordinary	segment	1	20	1	1
+controls	40	I13835	I13837	1.0d daughter-mother	ordinary	segment	1	20	1	1
+controls	41	I13869	I14904	1.0d daughter-father	ordinary	segment	1	20	1	1
+controls	42	I14650	I14651	1.0d father-son	ordinary	segment	1	20	1	1
+controls	43	I14790	I14791	1.0d mother-daughter	ordinary	segment	1	20	1	1
+controls	44	I14850	I14853	1.0d mother-son	ordinary	segment	1	20	1	1
+controls	45	I14850	I14898	1.0d mother-daughter	ordinary	segment	1	20	1	1
+controls	46	I14853	I14898	1.0d siblings	ordinary	segment	1	20	1	1
+controls	47	I15463	I15741	2.5d	ordinary	segment	1	20	1	1
+controls	48	I15463	I15743	2.5d	wider_only	segment	0	0	0	0
+controls	49	I15463	I15744	1.0d sisters	ordinary	segment	1	20	1	1
+controls	50	I15490	I15491	2.5d	ordinary	genome	0	0	0	0
+controls	51	I15741	I15743	2.5d	ordinary	segment	1	20	1	1
+controls	52	I15741	I15744	2.5d	ordinary	segment	1	20	1	1
+controls	53	I15743	I15744	2.5d	wider_only	segment	1	20	1	1
+controls	54	I18199	I18202	2.5d	ordinary	genome	0	0	0	0
+controls	55	I18199	I18203	2.5d	ordinary	segment	1	20	1	1
+controls	56	I18202	I18203	2.5d	ordinary	genome	0	0	0	0
+controls	57	I18830	I18831	1.0d brothers	ordinary	segment	1	20	1	1
+controls	58	I19358	I19360	1.0d father-son	ordinary	segment	1	20	1	1
+controls	59	I19358	I19363	1.0d father-son	ordinary	segment	1	20	1	1
+controls	60	I19360	I19362	1.0d son-mother	ordinary	segment	1	20	1	1
+controls	61	I19360	I19363	1.0d brothers	ordinary	segment	1	20	1	1
+controls	62	I19362	I19363	1.0d mother-son	ordinary	segment	1	20	1	1
+controls	63	I20140	I20141	1.0d sisters	ordinary	segment	1	20	1	1
+controls	64	I20142	I20143	2.5d	ordinary	segment	1	20	1	1
+controls	65	I20264	I20265	1.0d	ordinary	segment	1	20	1	1
+controls	66	I20327	I20329	2.5d	ordinary	segment	1	19	1	1
+controls	67	I20329	I20570	2.5d	ordinary	segment	1	20	1	1
+controls	68	I20812	I20813	1.5d	low_overlap	NA	0	NA	0	0
+controls	69	I20815	I21399	3.0d	ordinary	segment	1	20	1	1
+controls	70	I20815	I21400	2.0d	wider_only	genome	0	0	0	0
+controls	71	I20815	I21403	3.0d	wider_only	genome	0	0	0	0
+controls	72	I21399	I21400	2.0d	ordinary	genome	0	0	0	0
+controls	73	I21399	I21403	1.0d father-son(orderUnknown)	ordinary	segment	1	20	1	1
+controls	74	I21400	I21403	2.0d	low_overlap	NA	0	NA	0	0
+controls	75	I22000	I22001	3.0d	ordinary	segment	1	20	1	1
+controls	76	I24199	I24200	1.0d	ordinary	segment	1	20	1	1
+controls	77	I26702	I26708	1.0d siblings	ordinary	segment	1	20	1	1
+controls	78	I26894	R3543	2.5d	ordinary	segment	1	20	1	1
+controls	79	I26932	I27075	1.0d	ordinary	segment	1	20	1	1
+controls	80	I28390	I34800	1.0d mother-son	ordinary	segment	1	20	1	1
+controls	81	I33808	I33885	1.0d siblings	ordinary	segment	1	20	1	1
+controls	82	I33808	I33888	2.5d	ordinary	segment	1	19	1	1
+controls	83	I33809	I33893	2.5d	ordinary	segment	1	20	1	1
+controls	84	I33810	I33886	2.0d	ordinary	segment	1	20	1	1
+controls	85	I33885	I33888	2.5d	wider_only	segment	1	15	1	1
+controls	86	I33886	I33888	2.0d	ordinary	segment	1	20	1	1
+controls	87	I34290	I35082	2.5d	ordinary	segment	0	0	0	0
+controls	88	I34292	I34297	1.0d	ordinary	segment	1	20	1	1
+controls	89	I34980	I35012	1.0d	ordinary	segment	1	20	1	1
+controls	90	I3983	I4054	1.0d brothers	ordinary	segment	1	20	1	1
+controls	91	I8366	I8367	1.0d brothers	ordinary	segment	1	20	1	1
+controls	92	I8366	I8368	2.5d	ordinary	segment	1	20	1	1
+controls	93	I8367	I8368	2.5d	ordinary	genome	0	0	0	0
+controls	94	K1-3286	K2-61	1.0d father-son(orderUnknown)	damage	NA	0	NA	0	0
+controls	95	KBS18	TCS-18	1.0d	ordinary	segment	1	20	1	1
+controls	96	ORD004	SAL007	1.0d	low_overlap	NA	0	NA	0	0
+controls	97	QED-2	QED-7	2.5d	ordinary	segment	1	20	1	1
+controls	98	R10499	R10501	2.5d	ordinary	segment	1	20	1	1
+controls	99	R10501	R10508	2.5d	ordinary	segment	1	20	1	1
+controls	100	R11833	R11836	2.5d	ordinary	segment	1	20	1	1
+controls	101	R11834	R11836	2.5d	ordinary	segment	1	20	1	1
+controls	102	R12229	R12233	2.5d	wider_only	segment	1	20	1	1
+controls	103	R12245	R12246	2.5d	ordinary	segment	1	18	1	1
+controls	104	SH-103	SO-5	1.0d	ordinary	segment	1	20	1	0
+controls	105	SH-106	SH-41	1.0d	damage	NA	0	NA	0	0
+controls	106	ST0008	ST0141	3.0d	ordinary	segment	1	20	1	1
+controls	107	ST0011	ST0103	3.0d	ordinary	segment	1	20	1	1
+controls	108	ST0032	ST0037	1.0d Parent-offspring(orderUnknown)	ordinary	segment	1	20	1	1
+controls	109	ST0070	ST0141	2.0d	ordinary	segment	1	20	1	1
+controls	110	ST0083	ST0140	2.0d	ordinary	segment	1	20	1	1
+controls	111	ST0186	ST0348	2.0d	ordinary	segment	1	20	1	1
+controls	112	ST0287	ST1248	2.0d	ordinary	segment	1	20	1	1
+controls	113	ST0657	ST1319	2.0d	ordinary	segment	1	20	1	1
+controls	114	ST1279	ST1334	1.0d siblings	ordinary	segment	1	20	1	1
+controls	115	ST2000	ST2228	3.0d	ordinary	segment	1	20	1	1
+controls	116	ST2257	ST2435	1.0d Parent-offspring(orderUnknown)	ordinary	segment	1	20	1	1
+controls	117	TAQ001	TAQ017	1.0d siblings	ordinary	segment	1	20	1	1
+controls	118	TAQ001	TAQ024	1.0d siblings	ordinary	segment	1	20	1	1
+controls	119	TAQ005	TAQ015	1.0d father-daughter	ordinary	segment	1	20	1	1
+controls	120	TAQ005	TAQ018	1.0d father-son	ordinary	segment	1	20	1	1
+controls	121	TAQ015	TAQ018	2.0d	ordinary	segment	1	20	1	1
+controls	122	TAQ017	TAQ024	1.0d siblings	ordinary	segment	1	20	1	1
+controls	123	VEN005	VEN009	2.0d	ordinary	genome	0	0	0	0
+controls	124	VEN008	VEN017	1.0d	low_overlap	NA	0	NA	0	0
+controls	125	VK153	VK154	2.0d	ordinary	segment	1	1	0	0
+controls	126	VK153	VK156	1.0d father-son(orderUnknown)	ordinary	segment	1	20	1	1
+controls	127	VK154	VK156	2.0d	ordinary	segment	1	20	1	1
+controls	128	VK155	VK157	1.0d	ordinary	segment	1	20	1	1
+controls	129	VK167	VK168	2.0d	ordinary	segment	1	20	1	1
+controls	130	VK539	VK540	1.0d	ordinary	segment	1	20	1	1
+controls	131	cambridgeshire702	cambridgeshire734	1.0d	ordinary	genome	0	0	0	0
+controls	132	cambridgeshire702	cambridgeshire794	2.0d	ordinary	segment	1	14	1	1
+controls	133	cambridgeshire732	cambridgeshire741	2.0d	ordinary	genome	0	0	0	0
+controls	134	cambridgeshire734	cambridgeshire794	1.0d	ordinary	genome	0	0	0	0
+controls	135	cambridgeshire911	cambridgeshire945	2.0d	ordinary	segment	1	20	1	1
+controls	136	cambridgeshire914	cambridgeshire923	2.0d	ordinary	segment	1	17	1	1
+controls	137	cambridgeshire916	cambridgeshire943	1.0d	ordinary	segment	1	5	0	0
+controls	138	cambridgeshire919	cambridgeshire947	1.0d	ordinary	genome	0	0	0	0
+controls	139	cambridgeshire934	cambridgeshire952	1.0d sibUNKlings	ordinary	genome	0	0	0	0
+controls	140	cambridgeshire936	cambridgeshire942	2.0d	ordinary	genome	0	0	0	0
+controls	141	cambridgeshire937	cambridgeshire951	1.0d	ordinary	genome	0	0	0	0
+controls	142	cambridgeshire942	cambridgeshire952	1.0d	ordinary	genome	0	0	0	0
+controls	143	ldo037	ldo057	3.0d	ordinary	segment	1	20	1	1
+controls	144	ldo037	ldo062	1.0d brothers	ordinary	segment	1	20	1	1
+controls	145	ldo038	ldo048	1.0d siblings	ordinary	segment	1	20	1	1
+controls	146	ldo038	ldo160	1.0d siblings	ordinary	segment	1	20	1	1
+controls	147	ldo038	ldo242	2.0d	ordinary	genome	0	0	0	0
+controls	148	ldo038	ldo249	2.0d	ordinary	segment	1	20	1	1
+controls	149	ldo039	ldo066	3.0d	ordinary	segment	1	20	1	1
+controls	150	ldo041	ldo049	1.0d	ordinary	genome	0	0	0	0
+controls	151	ldo044	ldo059	2.5d	ordinary	segment	1	18	1	1
+controls	152	ldo044	ldo242	2.0d	ordinary	genome	0	0	0	0
+controls	153	ldo044	ldo254	2.0d	ordinary	segment	1	20	1	1
+controls	154	ldo048	ldo160	1.0d brothers	ordinary	segment	1	20	1	1
+controls	155	ldo048	ldo242	2.0d	ordinary	genome	0	0	0	0
+controls	156	ldo048	ldo249	1.0d son-mother	ordinary	segment	1	20	1	1
+controls	157	ldo057	ldo060	3.0d	ordinary	segment	1	20	1	1
+controls	158	ldo057	ldo062	2.5d	ordinary	segment	1	20	1	1
+controls	159	ldo058	ldo263	1.0d father-son(orderUnknown)	ordinary	segment	1	20	1	1
+controls	160	ldo160	ldo249	2.0d	ordinary	segment	1	20	1	1
+earlier	2	I14737	I20571	none	direct	asymmetric	0	0	0	0
+earlier	3	I13866	I8370	none	direct	genome	0	0	0	0
+earlier	4	I13866	I20572	none	direct	asymmetric	0	0	0	0
+earlier	5	I13870	I14820	none	direct	asymmetric	0	0	0	0
+earlier	6	I14737	R3482	none	direct	asymmetric	0	0	0	0
+earlier	7	R2042	ROQ13	none	direct	asymmetric	0	0	0	0
+earlier	8	I13862	I14839	none	direct	asymmetric	0	0	0	0
+earlier	9	I13861	R10477	none	direct	asymmetric	0	0	0	0
+earlier	10	I14687	I14739	none	direct	asymmetric	0	0	0	0
+earlier	11	I13833	I14851	none	direct	asymmetric	0	0	0	0
+earlier	12	I33811	ROQ13	none	direct	asymmetric	0	0	0	0
+earlier	13	I13862	R6701	none	direct	asymmetric	0	0	0	0
+earlier	14	I14851	I26762	none	direct	asymmetric	0	0	0	0
+earlier	15	I14897	I34297	none	direct	asymmetric	0	0	0	0
+earlier	16	I13864	I28392	none	direct	asymmetric	0	0	0	0
+earlier	17	I7833	ROQ7	none	direct	asymmetric	0	0	0	0
+earlier	18	I10546	ROQ4	none	direct	asymmetric	0	0	0	0
+earlier	19	I26895	ROQ7	none	direct	asymmetric	0	0	0	0
+earlier	20	I14736	I26897	none	direct	asymmetric	0	0	0	0
+earlier	21	I14853	I15555	none	direct	asymmetric	0	0	0	0
+earlier	22	I35014	ROQ3	none	direct	asymmetric	0	0	0	0
+earlier	23	I10495	I13869	none	direct	asymmetric	0	0	0	0
+earlier	24	I14847	R6688	none	direct	asymmetric	0	0	0	0
+earlier	25	I13867	R6750	none	direct	asymmetric	0	0	0	0
+earlier	26	I14904	R10477	none	direct	asymmetric	0	0	0	0
+earlier	27	I13839	ROQ7	none	direct	asymmetric	0	0	0	0
+earlier	28	I13868	I20265	none	direct	asymmetric	0	0	0	0
+earlier	29	I14740	R9919	none	direct	asymmetric	0	0	0	0
+earlier	30	I14897	I26746	none	direct	asymmetric	0	0	0	0
+earlier	31	I13869	I27296	none	direct	asymmetric	0	0	0	0
+earlier	32	I14853	I33890	none	direct	asymmetric	0	0	0	0
+earlier	33	I28392	ROQ3	none	direct	asymmetric	0	0	0	0
+earlier	34	I14903	I2525	none	direct	asymmetric	0	0	0	0
+earlier	35	I14850	R3685	none	direct	genome	0	0	0	0
+earlier	36	I14897	I33886	none	direct	asymmetric	0	0	0	0
+earlier	37	I14904	I32299	none	direct	asymmetric	0	0	0	0
+earlier	38	I13864	I4529	none	direct	asymmetric	0	0	0	0
+earlier	39	I14904	I15527	none	direct	asymmetric	0	0	0	0
+earlier	40	I35010	ROQ2	none	direct	asymmetric	0	0	0	0
+earlier	41	I13861	I8373	none	direct	asymmetric	0	0	0	0
+earlier	42	I13862	R3743	none	direct	asymmetric	0	0	0	0
+earlier	43	I14904	I8372	none	direct	asymmetric	0	0	0	0
+earlier	44	I14738	I15527	none	direct	asymmetric	0	0	0	0
+earlier	45	I14852	R3655	none	direct	asymmetric	0	0	0	0
+earlier	46	I26751	ROQ2	none	direct	asymmetric	0	0	0	0
+earlier	47	I14904	I28400	none	direct	asymmetric	0	0	0	0
+earlier	48	I14741	R6769	none	direct	asymmetric	0	0	0	0
+earlier	49	I14847	NA	NA	absent	NA	NA	NA	0	NA
+earlier	50	I8372	ROQ4	none	wider_only	asymmetric	0	0	0	0
+earlier	51	I13863	I26764	none	direct	asymmetric	0	0	0	0
+earlier	52	I10495	I14740	none	direct	asymmetric	0	0	0	0
+earlier	53	I14738	I34800	none	direct	asymmetric	0	0	0	0
+earlier	54	I14740	I33810	none	direct	asymmetric	0	0	0	0
+earlier	55	I13865	NA	NA	absent	NA	NA	NA	0	NA
+earlier	56	I13867	I26766	none	direct	asymmetric	0	0	0	0
+earlier	57	I14903	I35081	none	direct	asymmetric	0	0	0	0
+sint	2	ST0945	ST1039	NA	absent	NA	NA	NA	0	NA
+sint	3	ST2257	ST2435	1.0d Parent-offspring(orderUnknown)	ordinary	segment	1	20	1	1
+sint	4	ST1279	ST1334	1.0d siblings	ordinary	segment	1	20	1	1
+sint	5	ST0027	ST2101	none	ordinary	segment	1	20	1	1
+sint	6	ST0039	ST2101	NA	absent	NA	NA	NA	0	NA
+sint	7	ST0032	ST0037	1.0d Parent-offspring(orderUnknown)	ordinary	segment	1	20	1	1
+sint	8	ST0657	ST1319	2.0d	ordinary	segment	1	20	1	1
+sint	9	ST0287	ST1248	2.0d	ordinary	segment	1	20	1	1
+sint	10	ST0070	ST0141	2.0d	ordinary	segment	1	20	1	1
+sint	11	ST0083	ST0140	2.0d	ordinary	segment	1	20	1	1
+sint	12	ST0186	ST0348	2.0d	ordinary	segment	1	20	1	1
+sint	13	ST0404	ST1635	NA	absent	NA	NA	NA	0	NA
+sint	14	ST0280	ST0323	NA	absent	NA	NA	NA	0	NA
+sint	15	ST0008	ST0141	3.0d	ordinary	segment	1	20	1	1
+sint	16	ST1532	ST2969	NA	absent	NA	NA	NA	0	NA
+sint	17	ST0011	ST0103	3.0d	ordinary	segment	1	20	1	1
+sint	18	ST2000	ST2228	3.0d	ordinary	segment	1	20	1	1
+sint	19	ST0027	ST2101	none	ordinary	segment	1	20	1	1
+sint	20	ST0032	ST0037	1.0d Parent-offspring(orderUnknown)	ordinary	segment	1	20	1	1
+sint	21	ST1279	ST1334	1.0d siblings	ordinary	segment	1	20	1	1
+sint	22	ST2257	ST2435	1.0d Parent-offspring(orderUnknown)	ordinary	segment	1	20	1	1
+sint	23	ST0186	ST0348	2.0d	ordinary	segment	1	20	1	1
+sint	24	ST0287	ST1248	2.0d	ordinary	segment	1	20	1	1
+sint	25	ST0657	ST1319	2.0d	ordinary	segment	1	20	1	1
+sint	26	ST0070	ST0141	2.0d	ordinary	segment	1	20	1	1
+sint	27	ST0083	ST0140	2.0d	ordinary	segment	1	20	1	1
+sint	28	ST0008	ST0141	3.0d	ordinary	segment	1	20	1	1
+sint	29	ST0011	ST0103	3.0d	ordinary	segment	1	20	1	1
+sint	30	ST2000	ST2228	3.0d	ordinary	segment	1	20	1	1
+sint	31	ST0019	ST2542	none	wider_only	segment	1	19	1	1
+sint	32	ST0292	ST1246	none	wider_only	segment	1	1	0	0
+sint	33	ST0832	ST0837	none	wider_only	segment	1	6	0	0
+sint	34	ST0946	ST2087	none	wider_only	segment	1	8	0	0
+sint	35	ST0119	ST1334	none	wider_only	segment	1	18	1	1
+sint	36	ST2666	ST2701	none	wider_only	segment	1	2	0	0
+sint	37	ST0008	ST0070	none	wider_only	segment	1	6	0	0
+sint	38	ST0008	ST0071	none	direct	asymmetric	0	0	0	0
+sint	39	ST0019	ST2171	none	direct	genome	0	0	0	0
+sint	40	ST0020	ST2213	none	direct	genome	0	0	0	0
+sint	41	ST1179	ST1806	none	wider_only	segment	1	13	1	1
+sint	42	ST0032	ST0036	none	wider_only	genome	0	0	0	0
+sint	43	ST0299	ST0632	none	wider_only	segment	1	8	0	0
+sint	44	ST1287	ST1450	none	wider_only	genome	0	0	0	0
+sint	45	ST1289	ST1307	none	wider_only	segment	1	17	1	1
+sint	46	ST0070	ST0071	none	wider_only	segment	1	1	0	0
+sint	47	ST0071	ST0141	none	wider_only	segment	1	16	1	1
+sint	48	ST0071	ST2913	none	direct	asymmetric	0	0	0	0
+sint	49	ST0119	ST1279	none	wider_only	segment	0	0	0	0
+sint	50	ST1020	ST2814	NA	absent	NA	NA	NA	0	NA
+sint	51	ST0186	ST1334	none	direct	asymmetric	0	0	0	0
+sint	52	ST0006	ST1626	none	direct	asymmetric	0	0	0	0
+sint	53	ST0008	ST0946	none	direct	asymmetric	0	0	0	0
+sint	54	ST0011	ST0141	none	direct	genome	0	0	0	0
+sint	55	ST0246	ST0303	none	wider_only	asymmetric	0	0	0	0
+sint	56	ST0251	ST0632	none	wider_only	genome	0	0	0	0
+sint	57	ST0036	ST0048	none	wider_only	genome	0	0	0	0
+sint	58	ST1201	ST2835	none	direct	asymmetric	0	0	0	0
+sint	59	ST0036	ST1688	none	wider_only	asymmetric	0	0	0	0
+sint	60	ST0036	ST2087	none	direct	asymmetric	0	0	0	0
+sint	61	ST0036	ST2439	none	wider_only	asymmetric	0	0	0	0
+sint	62	ST0037	ST2439	none	wider_only	genome	0	0	0	0
+sint	63	ST0040	ST0064	none	direct	asymmetric	0	0	0	0
+sint	64	ST0041	ST0046	none	wider_only	segment	1	12	1	1
+sint	65	ST0340	ST1800	none	wider_only	genome	0	0	0	0
+sint	66	ST0042	ST2101	none	wider_only	genome	0	0	0	0
+sint	67	ST1318	ST1378	none	direct	asymmetric	0	0	0	0
+sint	68	ST0046	ST1031	none	direct	asymmetric	0	0	0	0
+sint	69	ST0049	ST1044	none	direct	asymmetric	0	0	0	0
+sint	70	ST0049	ST2913	none	wider_only	genome	0	0	0	0
+sint	71	ST0052	ST1016	none	direct	genome	0	0	0	0
+sint	72	ST0062	ST0080	none	direct	asymmetric	0	0	0	0
+sint	73	ST1567	ST1615	none	direct	asymmetric	0	0	0	0
+sint	74	ST0063	ST2439	none	direct	asymmetric	0	0	0	0
+sint	75	ST1615	ST1774	none	wider_only	genome	0	0	0	0
+sint	76	ST0070	ST2000	none	direct	genome	0	0	0	0
+sint	77	ST1788	ST3013	NA	absent	NA	NA	NA	0	NA
+sint	78	ST0083	ST2142	none	direct	asymmetric	0	0	0	0
+sint	79	ST1806	ST2169	none	wider_only	genome	0	0	0	0
+sint	80	ST0871	ST2261	none	direct	genome	0	0	0	0
+sint	81	ST0892	ST1378	none	direct	genome	0	0	0	0
+sint	82	ST0092	ST2913	none	direct	genome	0	0	0	0
+sint	83	ST1857	ST2666	none	direct	genome	0	0	0	0
+sint	84	ST0103	ST2000	none	direct	asymmetric	0	0	0	0
+sint	85	ST2171	ST2638	none	wider_only	genome	0	0	0	0
+sint	86	ST2000	ST2689	none	direct	genome	0	0	0	0
+sint	87	ST2014	ST2428	none	direct	asymmetric	0	0	0	0
+sint	88	ST0129	ST2439	NA	absent	NA	NA	NA	0	NA
+sint	89	ST2071	ST3019	NA	absent	NA	NA	NA	0	NA
+sint	90	ST2124	ST2516	none	direct	asymmetric	0	0	0	0
+sint	91	OLV055	ST2913	none	direct	asymmetric	0	0	0	0
+supplement	2	PCA0155	PCA0156	none	low_overlap	NA	0	NA	0	0
+supplement	3	PCA0255	PCA0558	none	low_overlap	NA	0	NA	0	0
+supplement	4	ldo037	ldo057	3.0d	ordinary	segment	1	20	1	1
+supplement	5	ldo037	ldo062	1.0d brothers	ordinary	segment	1	20	1	1
+supplement	6	ldo038	ldo048	1.0d siblings	ordinary	segment	1	20	1	1
+supplement	7	ldo038	ldo160	1.0d siblings	ordinary	segment	1	20	1	1
+supplement	8	ldo038	ldo242	2.0d	ordinary	genome	0	0	0	0
+supplement	9	ldo038	ldo249	2.0d	ordinary	segment	1	20	1	1
+supplement	10	ldo039	ldo066	3.0d	ordinary	segment	1	20	1	1
+supplement	11	ldo041	ldo049	1.0d	ordinary	genome	0	0	0	0
+supplement	12	ldo044	ldo059	2.5d	ordinary	segment	1	18	1	1
+supplement	13	ldo044	ldo242	2.0d	ordinary	genome	0	0	0	0
+supplement	14	ldo044	ldo254	2.0d	ordinary	segment	1	20	1	1
+supplement	15	ldo048	ldo160	1.0d brothers	ordinary	segment	1	20	1	1
+supplement	16	ldo048	ldo242	2.0d	ordinary	genome	0	0	0	0
+supplement	17	ldo048	ldo249	1.0d son-mother	ordinary	segment	1	20	1	1
+supplement	18	ldo057	ldo060	3.0d	ordinary	segment	1	20	1	1
+supplement	19	ldo057	ldo062	2.5d	ordinary	segment	1	20	1	1
+supplement	20	ldo058	ldo263	1.0d father-son(orderUnknown)	ordinary	segment	1	20	1	1
+supplement	21	ldo160	ldo242	none	ordinary	genome	0	0	0	0
+supplement	22	ldo160	ldo249	2.0d	ordinary	segment	1	20	1	1
