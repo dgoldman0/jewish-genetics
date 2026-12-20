@@ -24,3 +24,7 @@ Standalone public ancient-DNA and population-genetics research repository invest
 - **Public data only:** Every analysis uses strictly public ancient and modern genomic datasets cited by accession and verified via SHA-256 manifests (`outputs/inputs.tsv`).
 - **Pre-registered studies:** Each study directory records its competing hypotheses, controls, validation gates, and identifiability limits before scoring.
 - **Tracked vs. gitignored artifacts:** Scripts, design/plan documents, provenance manifests, compact TSV results (`outputs/*.tsv`), figures, and verification scripts (`verify.py`) are tracked in Git. Raw alignments, genotype matrices, and large intermediates stay inside gitignored `work/` directories.
+
+## License
+
+Code in this repository is licensed under the [MIT License](LICENSE). Derived tables, figures, reports, and documentation are licensed under [CC BY 4.0](LICENSE-DATA). Upstream public genomic archives cited in each study's provenance manifest remain governed by their original terms and citation requirements.
