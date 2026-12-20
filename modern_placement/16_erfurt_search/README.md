@@ -34,6 +34,8 @@ At the 716 positions where both historical genotypes and the boy's transmissions
 
 We looked for comparable intersections after seeing this one. Across [173 opportunities at 61 distinct coordinates](outputs/intersections.tsv), chromosome 6 was the only location where both a historical pair and a linked modern pair separately permitted the full observed paternal copy and distinguished it from the maternal copy. Two entries at the same location reflect one pattern. Requiring agreement only on sites common to all four people would admit a second location on chromosome 10, where the two historical people also have five contradictions on their denser grid.
 
+A [subsequent review of all modern pairs](MODERN_PAIRS.md) found a fourth compatible participant, B0136. A window covering 33–45 cM paired this person with B0019, the participant common to both Erfurt entries. All three pairs cover the same eight centimorgans. The third pair had an earlier match in Hungary and falls outside the Erfurt intersection count.
+
 The distinction between a possible copy and a measured one is especially important here. At successive positions a person may carry the matching alleles on different chromosomes. Even the closer of the [two stored chromosome copies](outputs/strings.tsv) differs from the boy's paternal alleles at 64 of 923 positions in I14741 and 42 of 755 in I14851. Errors in the statistical phase could contribute. The known grave 21 match also has mismatches on either stored copy. At the common eight-centimorgan interval the boy passed both direct tests with I14851 and neither with I14741. The observations justify further investigation of a shared fragment. Continuous inheritance and modern descent remain unresolved.
 
 ## How often the search finds a lead
