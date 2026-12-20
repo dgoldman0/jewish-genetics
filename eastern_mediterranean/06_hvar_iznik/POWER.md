@@ -1,0 +1,7 @@
+# Resolution of the chromosome 14 check
+
+The single-allele scan reproduced the original 10.5 cM result. Before comparing reads between the two individuals, specify the [previous local simulation check](../04_erfurt_connections/RESOLUTION.md) to measure how much this interval could reveal at their actual coverage. The full genome pedigree comparison remains as specified in the [design](DESIGN.md).
+
+Replace only the 21 half-centimorgan bins of the previously selected position. Preserve observed flanks, spacing, observed read depths and reference counts. Simulate either background or one shared copy at every position within that interval, with 1% read error and 2,048 draws per condition. Apply the same primary inference cost. Use the mixed, Balkan and Anatolian references for all markers and separately for transversions. Use the seed 20261219 plus 14,000 for chromosome 14, 100, 200 or 300 for those respective references, ten for transversions and one for an inserted copy. Record how much of the interval is recovered and where the observed unpenalized log likelihood ratio falls in each distribution.
+
+These are diagnostic simulations of an intact copy with endpoints exactly at the original boundaries. The initial selection, unmodeled linkage and population history prevent an interpretation as a probability of kinship. A failure to call a tract when recovery is uncommon leaves more room for missed sharing than a failure under near-complete recovery.
