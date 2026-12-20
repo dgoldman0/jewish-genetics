@@ -1,0 +1,7 @@
+gp	sites	opposes_father	start_bp	end_bp	ag_called	ag_maternal	tw_called	tw_maternal	combined_called	combined_maternal
+0.95	all	1	95830567	95830567	1	1	0	0	1	1
+0.95	tv	0	NA	NA	0	0	0	0	0	0
+0.99	all	0	NA	NA	0	0	0	0	0	0
+0.99	tv	0	NA	NA	0	0	0	0	0	0
+0.999	all	0	NA	NA	0	0	0	0	0	0
+0.999	tv	0	NA	NA	0	0	0	0	0	0

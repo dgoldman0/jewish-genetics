@@ -10,6 +10,8 @@ The [family evidence update](13_family_evidence/README.md) makes 72 pairs among 
 
 Across the wider panel, the family search can use 118 pairs, including families in the comparison populations. The [review of 31 eastern nominations](13_family_evidence/outputs/reviews.tsv) keeps the two overlapping Qornet ed-Deir and Erfurt proposals open. They share one chromosome 3 test and supply no accepted route between the two sites. In the [comparison between the two groups](13_family_evidence/search/README.md), the same Erfurt woman ranked highest against both Qornet ed-Deir relatives across all markers. Neither score met the genome-wide threshold.
 
+The [Erfurt transmission study](15_erfurt_transmissions/README.md) uses two documented parent–child pairs to infer what the other parent transmitted across 22 autosomes. At the boy's 16.28 cM chromosome 11 match with the woman in grave 21, all 57 informative high-confidence imputed positions favor the copy from his father. The woman's direct observations agree less decisively, and the full length of continuous sharing remains uncertain. This gives an existing match a possible parental origin. The inferred contributions remain attached to the children and supply no additional measured route.
+
 ## What the placement counts mean
 
 The [calibration study](11_calibration/README.md) found a substantial excess of repeated historical matches even below 12 centimorgans. For medieval stretches from 8 to under 12 centimorgans, the pair-weighted rate of passing both marker checks was 42.7%, compared with 6.1% using other people from the same site, population stratum and assay. The cross-era sample had only ten intervals with measurable substitutes.

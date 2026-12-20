@@ -1,0 +1,7 @@
+person	against	partition	in_n	in_tv	in_diff	in_diff_tv	out_n	out_tv	out_diff	out_diff_tv	result
+I14853.AG	I13863.AG.TW	check	160	38	32.0	7.0	31736	5172	7864.0	1323.0	pass
+I14850.AG	I13863.AG.TW	check	168	28	41.0	8.0	33656	5492	8314.0	1444.0	fail
+I14898.AG	I13863.AG.TW	check	28	1	6.0	0.0	7298	1145	1801.0	306.0	sparse
+I14853.AG	I13863.AG.TW	audit	150	33	30.0	6.0	31641	4965	7666.0	1303.0	pass
+I14850.AG	I13863.AG.TW	audit	162	36	43.0	10.0	33220	5376	8313.0	1484.0	fail
+I14898.AG	I13863.AG.TW	audit	35	3	7.0	0.0	7425	1108	1781.0	298.0	sparse

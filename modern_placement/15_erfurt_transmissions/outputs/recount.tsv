@@ -1,0 +1,5 @@
+mode	sites	comparable	opposite_maternal	opposite_paternal	raw_maternal	raw_paternal	maternal	paternal	expected_numerator	expected_denominator
+imputed	all	2230	57	0	0	57	0	56	1183	30
+imputed	tv	440	10	0	0	10	0	10	191	30
+direct	all	1305	126	101	40	65	35	61	2428	35
+direct	tv	264	28	18	6	16	5	15	871	56

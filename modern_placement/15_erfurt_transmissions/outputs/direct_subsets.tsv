@@ -1,0 +1,7 @@
+sites	partition	n	maternal	paternal	expected_maternal	difference
+all	check	16	5	11	9.80238095	-0.30014881
+all	audit	22	7	15	16.56666667	-0.43484848
+all	remainder	58	23	35	43.00238095	-0.34486864
+tv	check	4	0	4	2.15476190	-0.53869048
+tv	audit	6	1	5	5.71428571	-0.78571429
+tv	remainder	10	4	6	7.68452381	-0.36845238

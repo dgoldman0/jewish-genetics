@@ -1,0 +1,10 @@
+sample	primary	stable	checks	all_with_extra_tv	maternal	paternal	ties	sparse
+I13863.AG.TW	father	father	36	40	0	40	0	0
+I14741.AG.TW	mixed	unresolved	36	40	28	12	0	0
+I14852.AG.TW	mother	unresolved	36	40	38	2	0	0
+I13864.AG	mixed	unresolved	36	40	28	12	0	0
+I13865.AG	mother	mother	36	40	39	1	0	0
+I13867.AG	mixed	unresolved	36	40	22	18	0	0
+I14736.AG	mixed	unresolved	36	40	20	20	0	0
+I14851.AG	mixed	unresolved	36	40	27	13	0	0
+I14903.AG	mother	unresolved	36	40	35	5	0	0

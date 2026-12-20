@@ -1,0 +1,13 @@
+mode	sites	truth	trials	maternal	paternal	ties	sparse
+imputed	all	mother	16	16	0	0	0
+imputed	all	father	16	0	15	0	1
+imputed	all	background	8	5	3	0	0
+imputed	tv	mother	16	16	0	0	0
+imputed	tv	father	16	0	13	0	3
+imputed	tv	background	8	4	4	0	0
+direct	all	mother	8000	8000	0	0	0
+direct	all	father	8000	0	8000	0	0
+direct	all	background	4000	1868	2132	0	0
+direct	tv	mother	8000	7656	344	0	0
+direct	tv	father	8000	34	7966	0	0
+direct	tv	background	4000	2426	1574	0	0

@@ -1,0 +1,4 @@
+sample	master	skeletal	date	age	sex	capture	assay	libraries	mt	damage	x	hapcon	release	warning
+I13863.AG	I13863	grave 21; tooth 28	1250-1400 CE	adult (young); 18-25 yrs	F	AG	1240k	S13863.Y1.E1.L1	[0.987,0.998]	0.034	n/a (female)	n/a (female)	Pass	..
+I13863.TW	I13863	grave 21; tooth 28	1250-1400 CE	adult (young); 18-25 yrs	F	TW	1240k,Twist1.4M	S13863.Y1.E1.L1,S13863.Y1.E2.L1	[0.979,0.994]	0.025	n/a (female)	n/a (female)	MERGE_PASS	damage.ds.half=0.025
+I13863.AG.TW	I13863	grave 21; tooth 28	1250-1400 CE	adult (young); 18-25 yrs	F	AG.TW	1240k,Twist1.4M	S13863.Y1.E1.L1,S13863.Y1.E2.L1	[0.979,0.994]	0.025	n/a (female)	n/a (female)	Pass	damage.ds.half=0.025

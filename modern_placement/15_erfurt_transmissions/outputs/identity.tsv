@@ -1,0 +1,15 @@
+sample	grave	age	family	stratum	date	sex	build	assay	damage	mt	x	hapcon	review	warning	accession	run	coverage	gp99
+I14853.AG	50	14-17	A: Son of I14850 and brother of I14898	Erfurt-EU	1288-1389 calCE (655±15 BP, PSUAMS-7676)	M	GRCh37	1240k	0.05	[0.980,0.993]	[0,0.005]	[0,0.001]	warning	damage.ss.USER=0.05	PRJEB53475	ERR9847107	0.0827	0.7403
+I14850.AG	19	40-50	A: Mother of I14853 and I14898	Erfurt-EU	1297-1395 calCE (630±15 BP, PSUAMS-9124)	F	GRCh37	1240k	0.032	[0.970,0.987]	n/a (female)	n/a (female)	warning	damage.ss.USER=0.032	PRJEB53475	ERR9847090	0.0984	0.7824
+I13869.AG	48	40-55	B: Daughter of I14904	Erfurt-EU	1276-1377 calCE (699±13 BP) [R_combine: (725±20 BP, PSUAMS-9126), (685±15 BP, PSUAMS-10329)]	F	GRCh37	1240k	0.061	[0.986,0.998]	n/a (female)	n/a (female)	none	..	PRJEB53475	ERR9842990	0.1451	0.8181
+I14904.AG	53	40-60	B: Father of I13869	Erfurt-EU	1296-1390 calCE (643±11 BP) [R_combine: (655±15 BP, PSUAMS-9127), (630±15 BP, PSUAMS-10333)]	M	GRCh37	1240k	0.03	[0.994,1.000]	[0,0.002]	[0,0.002]	none	..	PRJEB53475	ERR9836413	0.1864	0.8804
+I13863.AG.TW	21	18-25	No	Erfurt-ME	1250-1400 CE	F	GRCh37	1240k,Twist1.4M	0.025	[0.979,0.994]	n/a (female)	n/a (female)	warning	damage.ds.half=0.025	PRJEB106907	ERR16136672	0.1304	0.7916
+I14741.AG.TW	13/133-140  (Grave marked as possible stray find)	16-20	No	Erfurt-ME	1285-1389 calCE (660±15 BP, PSUAMS-7670)	F	GRCh37	1240k,Twist1.4M	0.064	[0.973,0.989]	n/a (female)	n/a (female)	none	..	PRJEB106907	ERR16136697	0.1244	0.7744
+I14852.AG.TW	41	60+	No	Erfurt-ME	1250-1400 CE	F	GRCh37	1240k,Twist1.4M	0.076	[0.954,0.978]	n/a (female)	n/a (female)	warning	mtcontam=[0.954,0.978]	PRJEB106907	ERR16134621	0.2347	0.8405
+I13864.AG	36	35-50	No	Erfurt-ME	1250-1400 CE	M	GRCh37	1240k	0.037	[0.986,0.998]	[0,0]	[0,0.002]	none	..	PRJEB53475	ERR9837044	0.21	0.8735
+I13865.AG	44	18-25	No	Erfurt-ME	1250-1400 CE	M	GRCh37	1240k	0.027	[0.996,1.000]	[0,0.009]	[0,0.004]	warning	damage.ds.half=0.027	PRJEB53475	ERR9837046	0.1334	0.8019
+I13867.AG	45	50+	No	Erfurt-ME	1250-1400 CE	F	GRCh37	1240k	0.049	[0.984,0.996]	n/a (female)	n/a (female)	none	..	PRJEB53475	ERR9842892	0.2985	0.9217
+I14736.AG	68	-	No	Erfurt-ME	1250-1400 CE	F	GRCh37	1240k	0.045	[0.971,0.989]	n/a (female)	n/a (female)	warning	damage.ss.USER=0.045	PRJEB53475	ERR9842992	0.133	0.842
+I14851.AG	20	12-15	No	Erfurt-ME	1301-1397 calCE (620±15 BP, PSUAMS-7675)	F	GRCh37	1240k	0.032	[0.989,0.998]	n/a (female)	n/a (female)	warning	damage.ss.USER=0.032	PRJEB53475	ERR9847105	0.0591	0.672
+I14903.AG	47	35-50	No	Erfurt-ME	1250-1400 CE	F	GRCh37	1240k	0.045	[0.986,0.997]	n/a (female)	n/a (female)	none	..	PRJEB53475	ERR9847115	0.1108	0.8076
+I14898.AG	51	10-13	A: Daughter of I14850 and sister of I14853	Erfurt-EU	1282-1389 calCE (665±20 BP, PSUAMS-9125)	F	GRCh37	1240k	0.095	[0.983,0.994]	n/a (female)	n/a (female)	none	..	AADR v66.p1	NA	NA	NA
