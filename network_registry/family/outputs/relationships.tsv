@@ -1,0 +1,124 @@
+a	b	medieval_starts	mean_gap_years	family	parent	genome	dated	omitted_chromosomes	eastern	survey	regional_direct_trigger	marker_source	markers	transversions	recurring_screen	read_ratio	read_ratio_tv	replay	main_segments	exploratory_segments	replicated	evidence	source
+ASZK-1.SG	PTL013.AG	0	25.0	3.0d	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 3.0d
+ASZK-1.SG	TGH058.AG	0	50.0	3.0d	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 3.0d
+CSK025.AG	MGS292.AG	0	25.0	none	unknown	1	score	score	NA	NA	NA	dated	401846	67997	0	NA	NA	NA	0	0	0	lead	05_discovery score
+HUN001.SG	TGH058.AG	0	116.0	3.0d	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 3.0d
+I12991.AG	I13869.AG	1	474.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	1	1	measured_only	10_network_update
+I13862.AG	I13866.AG	2	0.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	1	1	measured_only	10_network_update
+I13862.AG	I13869.AG	2	34.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	1	1	measured_only	10_network_update
+I13862.AG	I14738.SG	2	0.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	2	2	1	measured_only	10_network_update
+I13862.AG	I14740.SG	2	22.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	1	1	1	measured_only	10_network_update
+I13862.AG	I14847.SG	2	0.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	1	1	1	measured_only	10_network_update
+I13862.AG	I14904.AG	2	19.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	2	2	1	measured_only	10_network_update
+I13862.AG	ROQ4	2	23.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	1	1	measured_only	10_network_update
+I13863.AG.TW	I13864.AG	2	0.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	1	1	measured_only	10_network_update
+I13863.AG.TW	I13865.AG	2	0.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	2	2	1	measured_only	10_network_update
+I13863.AG.TW	I13867.AG	2	0.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	1	1	measured_only	10_network_update
+I13863.AG.TW	I14741.AG.TW	2	16.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	2	2	1	measured_only	10_network_update
+I13863.AG.TW	I14851.AG	2	21.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	0.7864	0.8048	pass	5	5	1	screen_segment	medieval_jewish_kinship stage3b autosomal read check
+I13863.AG.TW	I14853.AG	2	19.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	1	1	measured_only	10_network_update
+I13863.AG.TW	I14903.AG	2	0.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	3	3	1	measured_only	10_network_update
+I13863.AG.TW	ROQ7	2	23.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	1	1	measured_only	10_network_update
+I13864.AG	I13867.AG	2	0.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	1	1	measured_only	10_network_update
+I13864.AG	I14736.AG	2	0.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	1	1	measured_only	10_network_update
+I13864.AG	I14738.SG	2	0.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	1	1	1	measured_only	10_network_update
+I13864.AG	I14852.AG.TW	2	0.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	1	1	measured_only	10_network_update
+I13864.AG	I14903.AG	2	0.0	none	unknown	1	score	score	NA	NA	NA	dated	243439	38670	0	NA	NA	pass	1	1	1	lead	05_discovery score
+I13864.AG	ROQ13	2	23.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	1	1	measured_only	10_network_update
+I13865.AG	I14736.AG	2	0.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	1	1	measured_only	10_network_update
+I13865.AG	I14741.AG.TW	2	16.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	1	1	measured_only	10_network_update
+I13865.AG	I14851.AG	2	21.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	2	2	1	measured_only	10_network_update
+I13865.AG	I14897.AG.TW	2	22.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	1	1	measured_only	10_network_update
+I13865.AG	I14903.AG	2	0.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	1	1	measured_only	10_network_update
+I13865.AG	I14904.AG	2	19.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	1	1	measured_only	10_network_update
+I13866.AG	I14736.AG	2	0.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	1	1	measured_only	10_network_update
+I13866.AG	I14738.SG	2	0.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	1	1	1	measured_only	10_network_update
+I13866.AG	I14740.SG	2	22.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	1	1	1	measured_only	10_network_update
+I13866.AG	I14850.AG	2	21.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	1	1	measured_only	10_network_update
+I13867.AG	I14736.AG	2	0.0	none	unknown	1	score	none	NA	NA	NA	dated	296128	48113	0	NA	NA	pass	2	2	1	lead	05_discovery score
+I13867.AG	I14738.SG	2	0.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	2	2	1	measured_only	10_network_update
+I13867.AG	I14740.SG	2	22.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	1	1	1	measured_only	10_network_update
+I13867.AG	I14741.AG.TW	2	16.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	1	1	measured_only	10_network_update
+I13868.AG	I13869.AG	2	34.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	1	1	measured_only	10_network_update
+I13868.AG	I14738.SG	2	0.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	3	3	1	measured_only	10_network_update
+I13868.AG	I14903.AG	2	0.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	2	2	1	measured_only	10_network_update
+I13868.AG	I14904.AG	2	19.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	1	1	measured_only	10_network_update
+I13869.AG	I14738.SG	2	34.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	4	4	1	measured_only	10_network_update
+I13869.AG	I14740.SG	2	56.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	1	1	1	measured_only	10_network_update
+I13869.AG	I14847.SG	2	34.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	1	1	1	measured_only	10_network_update
+I13869.AG	I14897.AG.TW	2	56.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	1	1	measured_only	10_network_update
+I13869.AG	I14904.AG	2	53.0	1.0d daughter-father	I14904.AG	1	NA	NA	stable	stable	1	survey	250608	46895	1	NA	NA	pass	1	1	1	parent_child	AADR v66.p1 1.0d daughter-father + 02_historical_search stable + diaspora_survey stable
+I14736.AG	I14741.AG.TW	2	16.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	1	1	measured_only	10_network_update
+I14736.AG	I14897.AG.TW	2	22.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	1	1	measured_only	10_network_update
+I14736.AG	I14903.AG	2	0.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	1	1	measured_only	10_network_update
+I14736.AG	ROQ7	2	23.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	0.7498	0.6819	fail	0	0	1	screen_segment	medieval_jewish_kinship stage3b autosomal read check + 06_replay fail
+I14738.SG	I14740.SG	2	22.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	1	1	1	measured_only	10_network_update
+I14738.SG	I14850.AG	2	21.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	1	1	1	measured_only	10_network_update
+I14738.SG	ROQ4	2	23.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	1	1	1	measured_only	10_network_update
+I14740.SG	I14847.SG	2	22.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	1	1	1	measured_only	10_network_update
+I14740.SG	I14850.AG	2	1.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	1	1	1	measured_only	10_network_update
+I14740.SG	I14904.AG	2	3.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	1	1	1	measured_only	10_network_update
+I14740.SG	ROQ5	2	1.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	1	1	1	measured_only	10_network_update
+I14741.AG.TW	I14847.SG	2	16.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	1	1	1	measured_only	10_network_update
+I14741.AG.TW	I14851.AG	2	5.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	3	3	1	measured_only	10_network_update
+I14741.AG.TW	I14903.AG	2	16.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	0.7359	0.7427	pass	5	5	1	screen_segment	medieval_jewish_kinship stage3b autosomal read check
+I14741.AG.TW	R51.SG	1	1141.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	1	1	measured_only	10_network_update
+I14847.SG	I14850.AG	2	21.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	1	1	1	measured_only	10_network_update
+I14847.SG	I14904.AG	2	19.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	2	2	1	measured_only	10_network_update
+I14850.AG	I14853.AG	2	2.0	1.0d mother-son	I14850.AG	1	NA	NA	stable	stable	1	survey	166357	31412	1	NA	NA	pass	6	6	1	parent_child	AADR v66.p1 1.0d mother-son + 02_historical_search stable + diaspora_survey stable
+I14850.AG	I14897.AG.TW	2	1.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	1	1	measured_only	10_network_update
+I14850.AG	I14898.AG	2	11.0	1.0d mother-daughter	I14850.AG	1	NA	NA	stable	stable	NA	survey	37362	6734	1	NA	NA	NA	0	0	1	parent_child	AADR v66.p1 1.0d mother-daughter + 02_historical_search stable + diaspora_survey stable
+I14850.AG	ROQ7	2	2.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	1	1	measured_only	10_network_update
+I14851.AG	I14903.AG	2	21.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	3	3	1	measured_only	10_network_update
+I14851.AG	ROQ4	2	2.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	1	1	measured_only	10_network_update
+I14852.AG.TW	I7833.AG	1	985.0	none	unknown	0	NA	NA	NA	NA	0	NA	NA	NA	0	NA	NA	NA	0	1	1	measured_only	10_network_update
+I14852.AG.TW	ROQ2	2	23.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	1	1	measured_only	10_network_update
+I14852.AG.TW	ROQ7	2	23.0	none	unknown	1	NA	NA	stable	stable	1	survey	160896	27282	1	NA	NA	pass	16	16	1	screen_segment	02_historical_search stable + diaspora_survey stable
+I14853.AG	I14898.AG	2	9.0	1.0d siblings	unknown	1	NA	NA	stable	stable	NA	survey	36785	6556	1	NA	NA	NA	0	0	1	recorded	AADR v66.p1 1.0d siblings + 02_historical_search stable + diaspora_survey stable
+I14897.AG.TW	I14904.AG	2	3.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	2	2	1	measured_only	10_network_update
+I14903.AG	I4613.AG	1	725.0	none	unknown	1	score	unfitted	NA	NA	0	dated	285245	45330	0	NA	NA	NA	0	0	0	time_review	05_discovery score
+I14904.AG	ROQ4	2	4.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	1	1	measured_only	10_network_update
+I33809.TW	I33893.TW	0	0.0	2.5d	unknown	1	NA	NA	stable	stable	1	survey	538434	108316	1	NA	NA	NA	17	18	1	recorded	AADR v66.p1 2.5d + 02_historical_search stable + diaspora_survey stable
+I33810.TW	I33886.TW	0	50.0	2.0d	unknown	1	segment	segment	stable	stable	NA	survey	539423	110261	1	NA	NA	NA	0	0	1	recorded	AADR v66.p1 2.0d + 05_discovery segment + 02_historical_search stable + diaspora_survey stable
+I33886.TW	I33888.TW	0	0.0	2.0d	unknown	1	segment	segment	stable	stable	NA	survey	506980	102722	1	NA	NA	NA	0	0	1	recorded	AADR v66.p1 2.0d + 05_discovery segment + 02_historical_search stable + diaspora_survey stable
+KFJ033.AG	KFJ036.AG	0	150.0	2.0d	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 2.0d
+KFJ033.AG	KFJ043.AG	0	100.0	2.5d	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 2.5d
+KFJ033.AG	KUP026.AG	0	25.0	2.0d	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 2.0d
+KFJ033.AG	LEO098.AG	0	125.0	none	unknown	1	segment	segment	NA	NA	NA	dated	412034	67838	1	NA	NA	NA	0	0	1	screen_segment	05_discovery segment
+KFJ036.AG	KFJ043.AG	0	50.0	2.5d	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 2.5d
+KFJ036.AG	KUP026.AG	0	125.0	2.5d	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 2.5d
+KFJ043.AG	KUP026.AG	0	75.0	2.5d	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 2.5d
+LEO020.AG	LEO039.AG	0	0.0	3.0d	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 3.0d
+LEO020.AG	LEO067.AG	0	0.0	3.0d	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 3.0d
+LEO020.AG	LEO087.AG	0	0.0	3.0d	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 3.0d
+LEO020.AG	LEO098.AG	0	0.0	3.0d	unknown	1	segment	segment	NA	NA	NA	dated	177426	29147	1	NA	NA	NA	0	0	1	recorded	AADR v66.p1 3.0d + 05_discovery segment
+LEO020.AG	LEO104.AG	0	0.0	3.0d	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 3.0d
+LEO020.AG	LEO139.AG	0	0.0	1.0d brothers	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 1.0d brothers
+LEO020.AG	LEO153.AG	0	0.0	3.0d	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 3.0d
+LEO039.AG	LEO098.AG	0	0.0	none	unknown	1	segment	segment	NA	NA	NA	dated	343260	56443	1	NA	NA	NA	0	0	1	screen_segment	05_discovery segment
+LEO039.AG	LEO104.AG	0	0.0	3.0d	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 3.0d
+LEO039.AG	LEO139.AG	0	0.0	3.0d	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 3.0d
+LEO067.AG	LEO087.AG	0	0.0	3.0d	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 3.0d
+LEO067.AG	LEO098.AG	0	0.0	3.0d	unknown	1	segment	segment	NA	NA	NA	dated	144979	23765	1	NA	NA	NA	0	0	1	recorded	AADR v66.p1 3.0d + 05_discovery segment
+LEO067.AG	LEO139.AG	0	0.0	3.0d	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 3.0d
+LEO087.AG	LEO098.AG	0	0.0	2.0d	unknown	1	segment	segment	NA	NA	NA	dated	335711	55654	1	NA	NA	NA	0	0	1	recorded	AADR v66.p1 2.0d + 05_discovery segment
+LEO087.AG	LEO139.AG	0	0.0	3.0d	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 3.0d
+LEO098.AG	LEO139.AG	0	0.0	none	unknown	1	segment	segment	NA	NA	NA	dated	177488	30141	1	NA	NA	NA	0	0	1	screen_segment	05_discovery segment
+LEO139.AG	LEO153.AG	0	0.0	3.0d	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 3.0d
+MGS039.AG	MGS307.AG	0	0.0	3.0d	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 3.0d
+MGS039.AG	MGS315.AG	0	0.0	3.0d	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 3.0d
+MGS039.AG	MGS316.AG	0	0.0	3.0d	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 3.0d
+MGS110.AG	MGS115.AG	0	0.0	1.0d father-daughter	MGS110.AG	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	parent_child	AADR v66.p1 1.0d father-daughter
+MGS248.AG	MGS315.AG	0	0.0	3.0d	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 3.0d
+MGS248.AG	MGS316.AG	0	0.0	3.0d	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 3.0d
+MGS307.AG	MGS315.AG	0	0.0	2.0d	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 2.0d
+MGS307.AG	MGS316.AG	0	0.0	2.0d	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 2.0d
+MGS315.AG	MGS316.AG	0	0.0	1.0d brothers	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 1.0d brothers
+OBT-3.SG	OBT-56.SG	0	0.0	1.0d	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 1.0d
+PTL013.AG	TGH058.AG	0	25.0	3.0d	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 3.0d
+R10499.SG	R10501.SG	0	9.0	2.5d	unknown	1	NA	NA	NA	stable	NA	survey	409552	84294	1	NA	NA	NA	0	0	1	recorded	AADR v66.p1 2.5d + diaspora_survey stable
+R32.SG	ROQ3	1	848.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	1	1	measured_only	10_network_update
+ROQ13	ROQ2	2	0.0	none	unknown	1	segment	none	NA	NA	NA	dated	412683	70628	0	0.7411	0.7182	pass	5	5	1	screen_segment	medieval_jewish_kinship stage3b autosomal read check + 05_discovery segment
+TGB023.AG	TGH015.AG	0	0.0	1.0d siblings	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 1.0d siblings
+TGH015.AG	TGH016.AG	0	0.0	3.0d	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 3.0d
+WBK105.SG	WBK40.SG	0	4.0	3.0d	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 3.0d
