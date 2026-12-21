@@ -99,6 +99,11 @@ def stage():
         ref = 'AADR v66.p1 GRCh37 doi:10.7910/DVN/FFIDCW' if number else 'Yleaf eaf7b30 hg19'
         rows.append(dict(key=k,source=src,accession=ref,size_bytes=str(n),sha256=h))
     rows.append(dict(key='tree',source=TREE,accession='YFull v14.08.00',size_bytes='888586',sha256=YSHA))
+    # The final two inputs belong to the original-read supplement.
+    for person in (S,G):
+        r, = read(OUT/(person+'_file.tsv'))
+        rows.append(dict(key='bam_'+person,source=r['url'],accession=r['study']+' '+r['run']+' '+r['md5'],
+                         size_bytes=r['bytes'],sha256=r['sha256']))
     check(len({r['key'] for r in rows})==len(rows),'source keys')
     return rows
 

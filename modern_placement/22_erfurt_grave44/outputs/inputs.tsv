@@ -66,3 +66,5 @@ a/I13865.AG	https://dataverse.harvard.edu/api/access/datafile/13994829	AADR v66.
 a/I14904.AG	https://dataverse.harvard.edu/api/access/datafile/13994829	AADR v66.p1 GRCh37 doi:10.7910/DVN/FFIDCW	308254	b8eb0e3dad1cecd6e55d6531624ad365d117697cb3ab991c2f6556ea240bdf9d
 new_positions.txt	https://raw.githubusercontent.com/genid/Yleaf/eaf7b30fd50ec015360f2e0d64b23be7e0929d2f/yleaf/data/hg19/new_positions.txt	Yleaf eaf7b30 hg19	9548973	1c259a8a093fbe11a604ad971c5002d5bf1e7b579fec9fa0b641c2979ef96af0
 tree	https://www.yfull.com/tree/R-Z2103/	YFull v14.08.00	888586	ac90cda4de31922cee6955052c4397b492a912d19395a5cace062dc82b4f4bc0
+bam_I14853.AG	https://ftp.sra.ebi.ac.uk/vol1/run/ERR984/ERR9847107/I14853.bam	PRJEB53475 ERR9847107 ac40afea55decd1e850db0414f3d1fb8	222336024	d6dddf00a0121af5f55ed6d3bafe3f9002d801279136d79b1cb2c1a67111d705
+bam_I13865.AG	https://ftp.sra.ebi.ac.uk/vol1/run/ERR983/ERR9837046/I13865.bam	PRJEB53475 ERR9837046 3feaa36b77113e2f5011c6322bf2d051	366208297	efe6989f492aab324b17f486aac5583945ebf19486e04dfebd8e5e66e23cd682

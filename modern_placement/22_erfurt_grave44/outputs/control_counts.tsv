@@ -1,0 +1,13 @@
+gp	markers	measure	comparisons	peer_better	tie	man_better
+0.99	all	opposed	16	3	0	13
+0.99	all	phase	16	7	0	9
+0.99	all	boy_opposed	16	3	0	13
+0.99	tv	opposed	16	7	1	8
+0.99	tv	phase	16	6	2	8
+0.99	tv	boy_opposed	16	8	3	5
+0.999	all	opposed	16	4	0	12
+0.999	all	phase	16	7	0	9
+0.999	all	boy_opposed	16	4	0	12
+0.999	tv	opposed	16	9	1	6
+0.999	tv	phase	16	6	1	9
+0.999	tv	boy_opposed	16	10	1	5
