@@ -1,0 +1,9 @@
+# Check the second recorded relative among the references
+
+This is a sensitivity check specified after viewing the primary scores, controls and simulation summaries. It leaves the [registered comparison](DESIGN.md) and its decision rule intact.
+
+The [Erfurt family register](../../tarrega_erfurt_kinship/06_historical_archival_cross_check/outputs/erfurt_bioarchaeology_isotopes.tsv) records **two** second-degree relationships for I14855. The original exclusion covered I14854. Remove I14848 as well and retain I14855, who has the most observations of the three. Recompute the counts, eligibility and spacing with 25 references and with 18 tested solely by 1240k capture. Removing a reference can only remove eligible sites, so the original unspaced eligible observations suffice. Repeat the comparison on the 19 training chromosomes. Evaluate the original frozen predictions on the three reserved chromosomes together using the 25 references. Repeat the matched comparisons with each of the nine controls excluded in turn from these 25.
+
+Chromosome 12 made the largest contribution to the leading maternal history in the original all-marker fit. To see which observations explain this, keep the original positions on that chromosome fixed. Report the same history with each family member hidden in turn and with both children hidden, alongside the corresponding paternal history. Sites with fewer than two observations after masking supply no evidence. This is an examination of an observed score. The chromosome was selected after viewing its contribution and supplies no independent test of inheritance.
+
+Report whether these checks change the apparent side or the evidence relative to the family with no recent link to grave 45. Keep the simulations tied to the registered maps. No new search, relationship assignment or revision of earlier windows follows from these diagnostics.
