@@ -1,0 +1,3 @@
+panel	maps	templates	views	scores	max_error	winners_equal	joint_status
+erfurt	2	70	3	420	0.0	1	consistent_rank_only
+capture	2	70	3	420	0.0	1	marker_disagreement

@@ -1,0 +1,7 @@
+map	truth	n	first	correct	ambiguous	wrong
+all	full	256	233	206	44	6
+all	half	256	249	214	41	1
+legacy	full	256	193	61	191	4
+legacy	half	256	190	47	207	2
+revised	full	256	198	73	180	3
+revised	half	256	189	53	200	3
