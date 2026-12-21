@@ -1,0 +1,7 @@
+side	markers	primary	omission_leads_of19	restricted	frozen_model	reserved_log_difference	stronger_than_ME_of5	observed_pass	retained_on_either_map	min_correct_of32	min_degree_of32	false_sides_of96	side_pass	assigned_degree
+paternal	all	maternal	0	open	paternal_parent_half_cousin	-0.842833732	4	0	paternal_grandparent_half_cousin	4	0	0	0	open
+paternal	tv	open	0	open	paternal_grandparent_half_cousin	-0.273342016	1	0	paternal_grandparent_half_cousin	4	0	0	0	open
+maternal	all	maternal	19	open	maternal_grandparent_half_cousin	-1.359874527	5	0	maternal_grandparent_half_cousin,maternal_parent_half_cousin	15	0	0	0	open
+maternal	tv	open	0	open	maternal_grandparent_half_cousin	0.419479684	2	0	maternal_grandparent_half_cousin,maternal_parent_half_cousin	15	0	0	0	open
+both	all	maternal	0	open	both_great_grandmother	-11.511231802	5	0	none	NA	NA	0	0	open
+both	tv	open	0	open	both_great_grandmother	-5.260312041	1	0	none	NA	NA	0	0	open
