@@ -5,7 +5,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from statistics import median
 
-from registry import check, rows, verify, ROOT, OUT, REPO, sha, stage, PEOPLE, save
+from registry import current, check, rows, verify, ROOT, OUT, REPO, sha, stage, PEOPLE, save
 from decisions import TABLES, decide
 
 
@@ -18,7 +18,7 @@ def provenance(original):
     check(len(pins)==len(get("inputs")),"Input identity")
     for key,p in pins.items():
         if p["kind"] in ("repo","local"):
-            verify((REPO if p["kind"]=="repo" else ROOT)/p["file"],p)
+            verify(REPO/current(p["file"]) if p["kind"]=="repo" else ROOT/p["file"],p)
     if original:
         with TemporaryDirectory() as tmp:
             stage(Path(tmp))

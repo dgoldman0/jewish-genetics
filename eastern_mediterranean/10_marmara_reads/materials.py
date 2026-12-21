@@ -1,10 +1,14 @@
 """Identify the original nuclear captures, markers and exploratory follow-up decisions."""
+import sys
 import hashlib
 import subprocess
 import csv
 from pathlib import Path
 
 from fetch import ROOT, OUT, SOURCE, PEOPLE
+
+sys.path[:0] = [str(ROOT.parent.parent), str(ROOT / "work/source/study_paths")]
+from study_paths import stage_support, check_revision, registered_metadata
 
 REPO = ROOT.parents[1]
 BASE = "529c4b2f6449a0b02557f749d8ca76257e30916e"
@@ -26,7 +30,7 @@ def sha(path):
 
 
 def verify(path,pin):
-    check(path.stat().st_size==int(pin["size_bytes"]) and sha(path)==pin["sha256"],path)
+    check(registered_metadata(path)==(int(pin["size_bytes"]), pin["sha256"]),path)
 
 
 def rows(path):
@@ -47,12 +51,13 @@ def stage(folder):
     dest = folder/"outputs"
     src = folder/"work/source"
     src.mkdir(exist_ok=True,parents=True)
+    stage_support(src, ROOT)
     pins = []
     def take(path,local=False,revision=BASE):
         key = str(path.relative_to(REPO))
         data = subprocess.check_output(["git","-C",str(REPO),"show",revision+":"+key])
-        check(path.read_bytes()==data,key)
-        pins.append(dict(source="jewish-genetics",revision=revision,file=key,size_bytes=len(data),sha256=sha(path)))
+        digest = check_revision(path, data)
+        pins.append(dict(source="jewish-genetics",revision=revision,file=key,size_bytes=len(data),sha256=digest))
         if local:
             (src/path.name).write_bytes(data)
     take(ROOT/"DESIGN.md",revision=DESIGN)
@@ -82,8 +87,9 @@ def stage(folder):
     save(dest/"people.tsv",records)
     for path in [*sorted(ROOT.glob("*.py")),ROOT/"counter.cpp",ROOT/"acquire.sh",dest/"people.tsv"]:
         name = "outputs/people.tsv" if path.name=="people.tsv" else path.name
+        size, digest = registered_metadata(path)
         pins.append(dict(source="jewish-genetics",revision="deposited",file=name,
-                         size_bytes=path.stat().st_size,sha256=sha(path)))
+                         size_bytes=size,sha256=digest))
     save(dest/"inputs.tsv",pins)
 
 

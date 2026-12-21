@@ -9,7 +9,7 @@ from time import perf_counter as now
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 PRIOR = HERE.parent/"04_backward"
-NETWORK = HERE.parent/"06_replay"
+NETWORK = ROOT/"historical_network/06_replay"
 WORK = HERE/"work"
 OUT = HERE/"outputs"
 TOTAL = 1916

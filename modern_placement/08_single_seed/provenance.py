@@ -1,5 +1,8 @@
 """Identify public data, verified historical measurements and all code used by the search."""
+import sys
 from fileset import HERE, ROOT, PRIOR, NETWORK, OUT, digest, read, require, save
+sys.path.insert(0, str(ROOT))
+from study_paths import original, registered_metadata
 
 
 def inputs():
@@ -21,7 +24,7 @@ def inputs():
             "study.py","replay.py","audit.py","direct.py","checks.py","outputs/screen_lock.tsv",
             "outputs/replay_lock.tsv","outputs/people.tsv","outputs/check.tsv","outputs/requests.tsv",
             "outputs/audit.tsv","outputs/direct.tsv","outputs/updates.tsv"]),
-        (HERE.parent/"07_incremental", "Incremental discovery 304da04", [
+        (NETWORK.parent/"07_incremental", "Incremental discovery 304da04", [
             "engine.py","discover.py","calibration.py","ledger.py","queue_checks.py"]),
         (ROOT/"acceleration/04_reuse", "Replay import support f0f301c", ["reuse.py","shared_run.py"]),
         (ROOT/"acceleration/01_pilot", "Public cache configuration", ["common.py"]),
@@ -29,8 +32,9 @@ def inputs():
             "seed.py","survey.py","build.py","routes.py","focal.py","synthesis.py","provenance.py"])]:
         for name in names:
             p = base/name
-            yield dict(key=base.name+"/"+name, location="repo", source=str(p.relative_to(ROOT)),
-                       accession=source, size_bytes=p.stat().st_size, sha256=digest(p))
+            size, checksum = registered_metadata(p)
+            yield dict(key=base.name+"/"+name, location="repo", source=original(p.relative_to(ROOT)),
+                       accession=source, size_bytes=size, sha256=checksum)
 
 
 if __name__ == "__main__":

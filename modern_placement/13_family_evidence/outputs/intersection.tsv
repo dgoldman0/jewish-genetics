@@ -1,2 +1,0 @@
-a	b	windows	chrom	start_cm	end_cm	sites	log_lr	left_log_lr	right_log_lr	tv_log_lr	null_ge	trials	simulated_sensitivity	controls	as_dense	stronger_by_null_rank	outcome
-I14741.AG.TW	QED-7.SG	W0147,W0148	3	61	69	400	1.809371617	-0.139523064	1.94889468	2.117912435	85	4096	0.98291	24	0	3	open

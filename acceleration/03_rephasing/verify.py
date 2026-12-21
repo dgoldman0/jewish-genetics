@@ -1,10 +1,14 @@
 """Offline verification, using only the committed public summaries and standard library."""
+import sys
 from itertools import product
 from math import isfinite
 from pathlib import Path
 import re
 from tempfile import TemporaryDirectory
 import unittest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from study_paths import current, registered_metadata, original
 
 from offline import HERE, OLD, OUT, REGIONS, generate, read, require
 from common import ROOT, digest, metadata
@@ -20,10 +24,10 @@ def manifest():
         require(re.fullmatch("[0-9a-f]{64}", r["sha256"]) and int(r["bytes"]) > 0 and
                 r["accession"] and not Path(name).is_absolute(), name)
         if r["origin"] == "repo":
-            p = ROOT/name
-            require(digest(p) == r["sha256"] and p.stat().st_size == int(r["bytes"]), name)
+            p = ROOT/current(r["source"])
+            require(registered_metadata(p) == (int(r["bytes"]), r["sha256"]), p)
     for r in metadata():
-        require(rows[r["source"]]["sha256"] == r["sha256"], "public sample metadata")
+        require(rows[original(r["source"])]["sha256"] == r["sha256"], "public sample metadata")
     old = {r["source"]: r for r in read(OLD/"inputs.tsv")}
     for k in (old.keys() & rows.keys()) - {"GLIMPSE2_phase"}:
         require(rows[k]["sha256"] == old[k]["sha256"], k)

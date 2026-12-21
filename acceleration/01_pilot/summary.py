@@ -1,7 +1,11 @@
 """Derive compact comparisons from individual time and accuracy records."""
+import sys
 from collections import defaultdict
+from pathlib import Path
 from statistics import median
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from study_paths import original, registered_metadata
 from common import OUT, REPLAY, ROOT, read, require, source, write
 
 
@@ -115,19 +119,21 @@ def batches():
 
 
 def run(out=OUT):
-    original, profile = regions()
+    baseline, profile = regions()
     comparison, checks, repeats = batches()
     write("batch_summary", checks, out)
     write("repeatability", repeats, out)
-    write("schedules", [original, *comparison], out)
+    write("schedules", [baseline, *comparison], out)
     write("screen_summary", screen(), out)
     write("profile", profile, out)
     manifest = table("regions_inputs") + table("screen_inputs")
     stage3 = ROOT/"tarrega_erfurt_kinship/03_diploid_imputation_ancibd/stage3_glimpse2_impute.py"
     manifest.append(source(stage3, "Medieval batch design at 37ec2e9", "repo"))
     for p in sorted(REPLAY.glob("*.py")) + sorted((REPLAY/"outputs").glob("*.tsv")):
-        if str(p.relative_to(ROOT)) not in {r["source"] for r in manifest}:
-            manifest.append(source(p, "Frozen replay at 37ec2e9", "repo"))
+        if original(p.relative_to(ROOT)) not in {r["source"] for r in manifest}:
+            n, h = registered_metadata(p)
+            manifest.append(dict(origin="repo", source=original(p.relative_to(ROOT)),
+                                 accession="Frozen replay at 37ec2e9", bytes=n, sha256=h))
     write("inputs", manifest, out)
 
 

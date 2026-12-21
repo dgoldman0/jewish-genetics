@@ -1,10 +1,14 @@
 """Pin the prior searches, public genotype inputs, annotation review and named entries."""
+import sys
 from pathlib import Path
 import csv
 import hashlib
 import subprocess
 
 ROOT = Path(__file__).resolve().parent
+sys.path[:0] = [str(ROOT.parent.parent), str(ROOT / "work/source/study_paths")]
+from study_paths import stage_support, check_revision, current, registered_metadata
+
 REPO = ROOT.parents[1]
 OUT,WORK,SRC = ROOT/"outputs",ROOT/"work",ROOT/"work/source"
 BASE = "f7cb9583013994a2686cc9d26ad0516e5e89cfc6"
@@ -79,7 +83,7 @@ def sha(path):
 
 
 def verify(path,r):
-    check(path.stat().st_size==int(r["size_bytes"]) and sha(path)==r["sha256"],path)
+    check(registered_metadata(path)==(int(r["size_bytes"]), r["sha256"]),path)
 
 
 def overlap(entries):
@@ -99,15 +103,16 @@ def overlap(entries):
 def stage(root):
     pins = []
     src = root/"work/source"
+    stage_support(src, ROOT)
     out = root/"outputs"
     src.mkdir(parents=True,exist_ok=True)
     def add(k,kind,source,version,path,size,digest):
         pins.append(dict(key=k,kind=kind,source=source,revision=version,file=path,size_bytes=size,sha256=digest))
     def take(k,name,rev=BASE,copy=False):
-        path = REPO/name
+        path = REPO/current(name)
         data = subprocess.check_output(["git","-C",str(REPO),"show",rev+":"+name])
-        check(path.read_bytes()==data,name)
-        add(k,"repo","jewish-genetics",rev,name,len(data),sha(path))
+        digest = check_revision(path, data)
+        add(k,"repo","jewish-genetics",rev,name,len(data),digest)
         if copy:
             (src/(k+".tsv")).write_bytes(data)
     take("design",str((ROOT/"DESIGN.md").relative_to(REPO)),PLAN)
@@ -131,7 +136,7 @@ def stage(root):
         if r["location"]=="cache":
             add(k,"cache",r["accession"],"pinned",r["source"],r["size_bytes"],r["sha256"])
         elif k in ("roster","people","burials","retained","labels"):
-            verify(REPO/r["source"],r)
+            verify(REPO/current(r["source"]),r)
             take(k,r["source"],copy=True)
     for k,origin,name,n,h in FIXED:
         add(k,"cache" if k in ("donors","donor_idx","meta") else "imputed",origin,"pinned",name,n,h)
@@ -153,7 +158,7 @@ def stage(root):
         add(p["key"],"cache",p["source"],"pinned",p["file"],p["size_bytes"],p["sha256"])
     for f in [*sorted(ROOT.glob("*.py")),ROOT/"extra_pins.tsv",out/"entries.tsv"]:
         name = f.name if f.parent==ROOT else "outputs/entries.tsv"
-        add(name,"local","jewish-genetics","deposited",name,f.stat().st_size,sha(f))
+        add(name,"local","jewish-genetics","deposited",name,*registered_metadata(f))
     check(len(pins)==len({p["key"] for p in pins}),"Manifest keys")
     save(out/"inputs.tsv",pins)
 

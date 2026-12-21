@@ -20,7 +20,7 @@ def anchors():
 def plan(folder):
     # Keep the backward and replay imports in separate interpreters because each
     # has its own module named study.
-    sys.path.insert(0, str(HERE.parent/"07_incremental"))
+    sys.path.insert(0, str(NETWORK.parent/"07_incremental"))
     import discover
     from reuse import audit
     require(digest(ARCHIVE/"screen_lock.tsv") == audit.DIRECT and

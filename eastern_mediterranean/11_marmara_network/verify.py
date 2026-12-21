@@ -5,7 +5,7 @@ from tempfile import TemporaryDirectory
 import network
 
 from decisions import GROUPS, TABLES, report
-from materials import (ROOT, OUT, REPO, LO, HI, NAMES, PAIR, check, verify, stage, save, sha,
+from materials import (current, ROOT, OUT, REPO, LO, HI, NAMES, PAIR, check, verify, stage, save, sha,
                        overlap, rows)
 
 
@@ -18,7 +18,7 @@ def manifest(git):
     check(len(pins)==len(get("inputs")),"Repeated source key")
     for r in pins.values():
         if r["kind"] in ("repo","local"):
-            verify((REPO if r["kind"]=="repo" else ROOT)/r["file"],r)
+            verify(REPO/current(r["file"]) if r["kind"]=="repo" else ROOT/r["file"],r)
     for r in rows(ROOT/"extra_pins.tsv"):
         check(all(pins[r["key"]][k]==v for k,v in r.items()),"Historical genotype provenance")
     if git:
@@ -26,7 +26,7 @@ def manifest(git):
             stage(Path(tmp))
             for name in ("inputs.tsv","entries.tsv"):
                 check(sha(Path(tmp)/"outputs"/name)==sha(OUT/name),name)
-    return lambda k:rows(REPO/pins[k]["file"])
+    return lambda k:rows(REPO/current(pins[k]["file"]))
 
 
 def scores(r):

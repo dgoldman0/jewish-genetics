@@ -4,14 +4,14 @@
 
 This retrospective diagnostic separates two ways a living participant's screened interval can connect to the medieval Erfurt and Tàrrega network:
 
-1. **Single-hop placement** ([Study 11](../11_calibration/README.md)). A modern pair's 12-centimorgan (cM) window matches one medieval burial $A$ directly, and the search steps along a measured medieval segment $A \to B$ overlapping that window by at least 4 cM without requiring the modern seed to match $B$ independently.
+1. **Single-hop placement** ([Study 11](../../historical_network/11_calibration/README.md)). A modern pair's 12-centimorgan (cM) window matches one medieval burial $A$ directly, and the search steps along a measured medieval segment $A \to B$ overlapping that window by at least 4 cM without requiring the modern seed to match $B$ independently.
 2. **Dual-carrier same-locus concordance.** The same frozen modern seed matches both medieval burials $A$ and $B$ independently, and $A$ and $B$ also share a measured medieval segment overlapping that same window by at least 4 cM.
 
 Single-hop placement under monotone burial-mean ordering (`mean_ce(B) <= mean_ce(A)`) previously yielded 122 extended participants against a matched-reassignment mean of 110.3 (`p = 0.2254`). Study 10 in the sibling toolkit showed that monotone burial-mean ordering drops contemporaneous medieval links whenever radiocarbon midpoints differ slightly. Here we test whether (a) undirected calendar-compatible traversal rescues single-hop placement, (b) dual-carrier same-locus concordance separates real shared haplotypes from matched reassignments, (c) both survive holding out each individual medieval burial in turn (especially `I14903.AG`), and (d) diploid imputed genotypes on the concordant loci favor one transmitted chromosome copy over opposite copies in the middle person.
 
 ## Reassignment tests and controls
 
-Use the canonical primary panel `panel.jsonl` (`sha256: 1d1d1467c24e5b0c23fbb3c11ea58d5002daaccfb5bf2b55ecd263216daf9c5a`) and the 10 site/stratum/assay reassignment blocks from [Study 11](../11_calibration/outputs/blocks.tsv) with seed `1348` and `9,999` draws.
+Use the canonical primary panel `panel.jsonl` (`sha256: 1d1d1467c24e5b0c23fbb3c11ea58d5002daaccfb5bf2b55ecd263216daf9c5a`) and the 10 site/stratum/assay reassignment blocks from [Study 11](../../historical_network/11_calibration/outputs/blocks.tsv) with seed `1348` and `9,999` draws.
 
 - **Undirected single-hop placement:** Traverse all measured non-reserved historical segments in both directions carrying physical and genetic intersection of at least `4, 6, 7, 8, 10, 12 cM`. Repeat after holding out `I14903.AG` symmetrically from entries, links, and its reassignment block.
 - **Dual-carrier same-locus concordance:** For every modern seed directly matching at least two distinct non-reserved medieval origins, count pairs $(A, B)$ with a measured link overlapping the common modern span by at least `4 cM` (and separately `8 cM`). Collapse overlapping seeds to distinct 10 cM chromosome bins (`(chrom, floor(start_cm / 10))`) and count distinct modern participants.

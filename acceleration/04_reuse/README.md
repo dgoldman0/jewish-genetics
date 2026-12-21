@@ -1,16 +1,16 @@
 # Reusing the search and measuring the neural processor
 
-**A second search can cost a small fraction of the first when the evidence panel stays fixed.** In the [medieval replay](../../modern_placement/06_replay/README.md), adding 78 comparisons to 1,989 already measured took **6.67 seconds**. Computing the same 2,067 comparisons from scratch took **114.28 seconds**. Both runs shared GEEKOM with about 12 logical CPUs occupied by other work. The full search history, forecasts and audits came out the same.
+**A second search can cost a small fraction of the first when the evidence panel stays fixed.** In the [medieval replay](../../historical_network/06_replay/README.md), adding 78 comparisons to 1,989 already measured took **6.67 seconds**. Computing the same 2,067 comparisons from scratch took **114.28 seconds**. Both runs shared GEEKOM with about 12 logical CPUs occupied by other work. The full search history, forecasts and audits came out the same.
 
 That distinction matters for following a historical connection. Several routes through the network can lead back to a pair we have already examined. New information about a neighbor can change which stretch of DNA deserves attention, even if the two people's measured DNA stays exactly the same. Keeping only the previous winner would discard that possibility. Here the cache retained the local scores and segment bonuses for all **843 windows** per request. The replay reconsidered the windows, rankings and decisions in the original order, with the same restrictions on when it could see later evidence.
 
 ![Comparison of fresh and incremental search times on GEEKOM](figures/replay.svg)
 
-The [incremental discovery system](../../modern_placement/07_incremental/README.md) now applies this approach to new combinations and additional people from the registered public matrix. Its [operating guide](../../modern_placement/07_incremental/REPRODUCE.md) covers CPU, Radeon and NPU calibration.
+The [incremental discovery system](../../historical_network/07_incremental/README.md) now applies this approach to new combinations and additional people from the registered public matrix. Its [operating guide](../../historical_network/07_incremental/REPRODUCE.md) covers CPU, Radeon and NPU calibration.
 
 ## What the cache buys
 
-The 26 medieval people and 17 older targets already belonged to the public panel. We withheld the comparisons to the last three older targets in the frozen order, R51.SG, VEN013.AG and VEN015.AG. This left 26 × 3 requests for the extension. The original marker filters, 5,876-person background, 500 calibration references and independent partitions of the DNA remained fixed. The [input records](../../modern_placement/06_replay/outputs/people.tsv) retain each person's dates, assay, genome build, damage and quality information.
+The 26 medieval people and 17 older targets already belonged to the public panel. We withheld the comparisons to the last three older targets in the frozen order, R51.SG, VEN013.AG and VEN015.AG. This left 26 × 3 requests for the extension. The original marker filters, 5,876-person background, 500 calibration references and independent partitions of the DNA remained fixed. The [input records](../../historical_network/06_replay/outputs/people.tsv) retain each person's dates, assay, genome build, damage and quality information.
 
 The [first cache](outputs/reuse.tsv) stored the calibration and measurements for every answered request. Adding the withheld comparisons took 30.75 seconds against 97.61 seconds from scratch during lighter use. Scoring the 78 new pairs took only 1.39 seconds. Most of the remaining cost came from preparing 5,939 rows again.
 

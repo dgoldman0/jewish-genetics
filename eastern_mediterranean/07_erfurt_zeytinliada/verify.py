@@ -3,7 +3,7 @@ import argparse
 from itertools import combinations, product, combinations_with_replacement
 from pathlib import Path
 from tempfile import TemporaryDirectory
-from prepare import ALL, CODES, IDS, PAIR, C, LO, HI, INNER, OUT, ROOT, RUNS, check, rows, save, sha, stage
+from prepare import current, registered_metadata, ALL, CODES, IDS, PAIR, C, LO, HI, INNER, OUT, ROOT, RUNS, check, rows, save, sha, stage
 
 PREVIOUS = ROOT.parent/"04_erfurt_connections/outputs"
 FILES = "single scans tracts markers off_panel power transmission banks fits recovery confusion controls conflicts matched".split()
@@ -34,8 +34,8 @@ def sources(method):
     pins = table("inputs")
     for r in pins:
         if r["source"]=="jewish-genetics":
-            path = (ROOT if r["revision"]=="deposited" else ROOT.parents[1])/r["file"]
-            check(sha(path)==r["sha256"] and path.stat().st_size==int(r["size_bytes"]),path)
+            path = ROOT/r["file"] if r["revision"]=="deposited" else ROOT.parents[1]/current(r["file"])
+            check(registered_metadata(path)==(int(r["size_bytes"]), r["sha256"]),path)
     if method:
         with TemporaryDirectory() as tmp:
             f = Path(tmp)/"manifest.tsv"

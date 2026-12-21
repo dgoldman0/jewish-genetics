@@ -1,4 +1,5 @@
 """Compact checks without an accelerator, sequence data or the FastFlow environment."""
+import sys
 import ast
 from itertools import permutations
 import math
@@ -6,6 +7,9 @@ from pathlib import Path
 import re
 from tempfile import TemporaryDirectory
 import unittest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from study_paths import current, registered_metadata
 
 from shared_run import HERE, OUT, REPLAY, ROOT, digest, read, require
 from tabulate_results import build, table
@@ -21,8 +25,8 @@ def sources():
         require(r["accession"] and not key.startswith("/") and int(r["bytes"]) > 0 and
                 re.fullmatch("[0-9a-f]{64}", r["sha256"]), key)
         if r["origin"] == "repo":
-            f = ROOT/key
-            require(digest(f) == r["sha256"] and f.stat().st_size == int(r["bytes"]), key)
+            f = ROOT/current(r["source"])
+            require(registered_metadata(f) == (int(r["bytes"]), r["sha256"]), f)
     for row in read(REPLAY/"outputs/inputs.tsv"):
         require(identified[row["source"]]["sha256"] == row["sha256"], row["key"])
     pins = (HERE/"requirements.txt").read_text().splitlines()

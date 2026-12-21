@@ -52,7 +52,7 @@ The [six-run medians](outputs/screen_summary.tsv) include loading the selected r
 
 ### A small numerical difference propagated through calibration
 
-We applied the accelerated calculation to the [frozen medieval replay](../../modern_placement/06_replay/README.md), including all 22 autosomes. Calculating the weighted expectations on the GPU changed the order of floating-point additions. The resulting calibration changed all 2,053 numerical scores for scorable comparisons. **Every selected window and all 442 initial forecast ranks stayed the same.** The original verification check detected different bytes and stopped the run before any archived relationship result was revealed.
+We applied the accelerated calculation to the [frozen medieval replay](../../historical_network/06_replay/README.md), including all 22 autosomes. Calculating the weighted expectations on the GPU changed the order of floating-point additions. The resulting calibration changed all 2,053 numerical scores for scorable comparisons. **Every selected window and all 442 initial forecast ranks stayed the same.** The original verification check detected different bytes and stopped the run before any archived relationship result was revealed.
 
 The [mixed version](end_to_end.py) calculates overlap and observed mismatch on the GPU and leaves the weighted expectation in the original CPU arithmetic. Calibration fell from 21.72 to 6.65 seconds. The [full comparison](outputs/reproduction.tsv) took 48.97 seconds against 71.31 seconds on the CPU, including the later decisions and audits. All 33 tables matched byte for byte. These are single runs. Other work and cache state can affect wall time. The mixed version is available as an opt-in replay without changing the archived analysis.
 

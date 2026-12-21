@@ -9,7 +9,7 @@ from tempfile import TemporaryDirectory
 import zlib
 
 from fileset import WORK, OUT, PRIOR, TOTAL, digest, log, participant, read, require, sample, save
-from routes import Network, POLICIES
+from routes import ARCHIVE, Network, POLICIES
 
 INDEX = WORK/"participants.sqlite"
 CODES = {participant(i) for i in range(TOTAL)}
@@ -92,8 +92,8 @@ def materialize(db, who, network, policy, people, records=None):
 def check_sources():
     lock, = read(OUT/"index.tsv")
     for name, ref in (("decision_lock", OUT/"decision_lock.tsv"), ("quality", PRIOR/"outputs/quality.tsv"),
-                      ("anchors", PRIOR.parent/"06_replay/outputs/people.tsv"),
-                      ("segments", PRIOR.parent/"06_replay/outputs/check.tsv")):
+                      ("anchors", ARCHIVE/"people.tsv"),
+                      ("segments", ARCHIVE/"check.tsv")):
         require(digest(ref) == lock[name], name)
     return lock
 

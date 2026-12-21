@@ -3,7 +3,7 @@ import argparse
 from itertools import product, combinations_with_replacement, combinations
 from pathlib import Path
 from tempfile import TemporaryDirectory
-from prepare import NEW, CHROMS, INNER, OUT, ROOT, RUNS, check, rows, save, sha, stage
+from prepare import current, registered_metadata, NEW, CHROMS, INNER, OUT, ROOT, RUNS, check, rows, save, sha, stage
 from study import BABY, MAN, YOUNG, WOMAN, CASES, GRAVE7
 from summary import report
 
@@ -42,8 +42,8 @@ def sources(method):
     pins = table("inputs")
     for r in pins:
         if r["source"]=="jewish-genetics":
-            path = (ROOT if r["revision"]=="deposited" else ROOT.parents[1])/r["file"]
-            check(sha(path)==r["sha256"] and path.stat().st_size==int(r["size_bytes"]),path)
+            path = ROOT/r["file"] if r["revision"]=="deposited" else ROOT.parents[1]/current(r["file"])
+            check(registered_metadata(path)==(int(r["size_bytes"]), r["sha256"]),path)
     if method:
         with TemporaryDirectory() as tmp:
             f = Path(tmp)/"manifest.tsv"

@@ -9,6 +9,9 @@ import sys
 import time
 
 ROOT = Path(__file__).resolve().parent
+sys.path[:0] = [str(ROOT.parent.parent), str(ROOT / "work/stage/study_paths")]
+from study_paths import stage_support, current, registered_metadata
+
 WORK, OUT = ROOT/"work", ROOT/"outputs"
 STAGE = WORK/"stage"
 PRIOR = STAGE/"prior"
@@ -80,13 +83,14 @@ def metadata():
 
 
 def stage(repo, folder, manifest):
+    stage_support(folder, ROOT)
     pins = []
     def take(path, dest, rev=BASE, expected=None):
         own = rev != METH
         name = str((ROOT.parent/path).resolve().relative_to(ROOT.parents[1])) if own else path
         data = subprocess.check_output(["git","-C",str(ROOT if own else repo),"show",rev+":"+name])
         h = hashlib.sha256(data).hexdigest()
-        check(h == (sha(ROOT.parent/path) if own else expected), name)
+        check(h == (registered_metadata(ROOT.parents[1]/current(name))[1] if own else expected), name)
         target = folder/dest
         target.parent.mkdir(exist_ok=True, parents=True)
         target.write_bytes(data)
@@ -136,8 +140,9 @@ def stage(repo, folder, manifest):
     records.append(dict(source="tarrega_erfurt_kinship/03_diploid_imputation_ancibd",
                         revision="32-person imputation",file="ch19.h5",size_bytes=2089071,sha256=H5_SHA))
     for path in [OUT/"archive.tsv", *sorted(ROOT.glob("*.py"))]:
+        size, digest = registered_metadata(path)
         records.append(dict(source="jewish-genetics",revision="deposited",file=str(path.relative_to(ROOT)),
-                            size_bytes=path.stat().st_size,sha256=sha(path)))
+                            size_bytes=size,sha256=digest))
     for person in ALL:
         qc, = rows(folder/("prior/prev_"+person+"_qc.tsv"))
         for suffix,key in (("","counts_sha256"),("_chr19","chr19_sha256")):

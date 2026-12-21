@@ -3,10 +3,13 @@ from pathlib import Path
 from math import isfinite, log2
 import sys
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from study_paths import current, original, registered_metadata
+
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 OUT = HERE / "outputs"
-METHOD = ROOT / "modern_placement/05_discovery"
+METHOD = ROOT / "historical_network/05_discovery"
 sys.path.insert(0, str(METHOD))
 from records import Registry, inputs, read, save, require, pair, digest, restricted
 
@@ -21,8 +24,8 @@ EXTRA = {
     "burials": "eastern_mediterranean/12_dobric_marmara/outputs/people.tsv",
     "venosa": "eastern_mediterranean/13_dobric_links/outputs/context.tsv",
     "profiles": "eastern_mediterranean/11_marmara_network/outputs/network.tsv",
-    "edges": "modern_placement/10_network_update/network/admitted.tsv",
-    **{"base_"+k: "modern_placement/06_replay/outputs/"+k+".tsv" for k in ("people","check","audit")},
+    "edges": "historical_network/10_network_update/network/admitted.tsv",
+    **{"base_"+k: "historical_network/06_replay/outputs/"+k+".tsv" for k in ("people","check","audit")},
     "design": str((HERE/"DESIGN.md").relative_to(ROOT)),
     "sensitivity": str((HERE/"SENSITIVITY.md").relative_to(ROOT)),
     "common": str((HERE/"COMMON.md").relative_to(ROOT)),
@@ -102,9 +105,9 @@ def prepare(out):
     out.mkdir(exist_ok=True,parents=True)
     manifest = [row for row in read(METHOD/"outputs/inputs.tsv") if row["key"] != "focal_paths"]
     for k, filename in EXTRA.items():
-        f = ROOT/filename
-        manifest.append(dict(key=k, location="repo", source=filename, accession="jewish-genetics",
-                             size_bytes=f.stat().st_size, sha256=digest(f)))
+        size, sha = registered_metadata(ROOT/filename)
+        manifest.append(dict(key=k, location="repo", source=original(filename), accession="jewish-genetics",
+                             size_bytes=size, sha256=sha))
     for name,size,sha in (
         ("PMC6506814.1.xml",91745,"7a5debb9de77915db7a5d27eced43c0aac33c1272ed57162445cba72cc89c3b7"),
         ("mmc1.pdf",2085051,"bd1e7dee6bcd34003772afdfe771b417457f1553495dbf5c1be1fadf88fde00f")):
@@ -126,8 +129,8 @@ def validate(cache=None):
     for m in saved("inputs"):
         if m["location"] in ("method","publication") or (cache is None and m["location"]=="cache"):
             continue
-        p = (cache if m["location"]=="cache" else ROOT)/m["source"]
-        require(p.stat().st_size==int(m["size_bytes"]) and digest(p)==m["sha256"],m["key"])
+        p = cache/m["source"] if m["location"]=="cache" else ROOT/current(m["source"])
+        require(registered_metadata(p)==(int(m["size_bytes"]), m["sha256"]),m["key"])
 
 
 if __name__ == "__main__":

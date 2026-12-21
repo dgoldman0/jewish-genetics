@@ -1,9 +1,13 @@
 """Bind the ENA identifiers, software sources and GRCh37 references to the analysis."""
+import sys
 from hashlib import sha256
 from pathlib import Path
 from xml.etree import ElementTree as ET
 import argparse
 from archive import HERE, OUT, WORK, rows, save, require, small
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from study_paths import original, registered_metadata
 
 BASE = 'f105bcd598dd5bc3912836b2537c09587b02de7b'
 PLAN = '0cb76b07b1ae68644659e04d511d5b182f7fe0f8'
@@ -28,7 +32,7 @@ FILES = (
      'f6fa61929f5ec0660fa833d1f1218829ba878f9115a77f315923fce1d87d2160'),
 )
 
-TRACK = HERE.parents[1]/'modern_placement'
+TRACK = HERE.parents[1]/'historical_network'
 NETWORK = [TRACK/'06_replay/outputs'/name for name in ('people.tsv','check.tsv','audit.tsv')]
 NETWORK += [TRACK/'10_network_update/network/admitted.tsv', HERE.parent/'11_marmara_network/outputs/network.tsv']
 
@@ -86,8 +90,7 @@ def manifest():
     for path,rev in [*((HERE.parent/f,BASE) for f in sources), *((f,BASE) for f in NETWORK),
                      (HERE/'DESIGN.md',PLAN),
                      (HERE/'PROJECTION.md',BUDGET)]:
-        yield entry('jewish-genetics',rev,path.relative_to(HERE.parents[1]),path.stat().st_size,
-                    sha256(path.read_bytes()).hexdigest())
+        yield entry('jewish-genetics',rev,original(path.relative_to(HERE.parents[1])),*registered_metadata(path))
     for source,name,n,sha in FILES:
         yield entry(source,'public',name,n,sha)
     for r in rows(OUT/'records.tsv'):

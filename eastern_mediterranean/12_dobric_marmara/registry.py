@@ -1,4 +1,5 @@
 """Bind the source publications, public data, analysis versions and earlier result."""
+import sys
 import csv
 from hashlib import file_digest
 from pathlib import Path
@@ -7,6 +8,9 @@ from xml.etree import ElementTree as ET
 from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parent
+sys.path[:0] = [str(ROOT.parent.parent), str(ROOT / "work/source/study_paths")]
+from study_paths import stage_support, check_revision, current, registered_metadata
+
 REPO = ROOT.parents[1]
 OUT,WORK = ROOT/"outputs",ROOT/"work"
 SRC = WORK/"source"
@@ -43,7 +47,7 @@ def sha(path,algorithm="sha256"):
 
 
 def verify(path,r):
-    check(path.stat().st_size==int(r["size_bytes"]) and sha(path)==r["sha256"],path)
+    check(registered_metadata(path)==(int(r["size_bytes"]), r["sha256"]),path)
 
 
 def rows(f):
@@ -103,14 +107,15 @@ def metadata(records,x):
 def stage(root):
     src = root/"work/source"
     out = root/"outputs"
+    stage_support(src, ROOT)
     pins = []
     def add(k,kind,reference,revision,path,n,digest):
         pins.append(dict(key=k,kind=kind,source=reference,revision=revision,file=path,size_bytes=n,sha256=digest))
     def frozen(k,path,rev=BASE,copy=True):
-        f = REPO/path
+        f = REPO/current(path)
         data = subprocess.check_output(["git","-C",str(REPO),"show",rev+":"+path])
-        check(data==f.read_bytes(),path)
-        add(k,"repo","jewish-genetics",rev,path,len(data),sha(f))
+        digest = check_revision(f, data)
+        add(k,"repo","jewish-genetics",rev,path,len(data),digest)
         if copy:
             target = src/filename(k)
             target.parent.mkdir(parents=True,exist_ok=True)
@@ -145,7 +150,7 @@ def stage(root):
             count["size_bytes"],count["sha256"])
     for f in [*sorted(ROOT.glob("*.py")),ROOT/"archive.tsv",out/"people.tsv"]:
         name = "outputs/"+f.name if f==out/"people.tsv" else f.name
-        add(name,"local","jewish-genetics","deposited",name,f.stat().st_size,sha(f))
+        add(name,"local","jewish-genetics","deposited",name,*registered_metadata(f))
     check(len({p["key"] for p in pins})==len(pins),"Identifiers")
     save(out/"inputs.tsv",pins)
 

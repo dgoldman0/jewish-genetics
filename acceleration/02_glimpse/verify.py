@@ -1,9 +1,13 @@
 """Offline audit of the public manifests, paired comparisons and complete trial records."""
+import sys
 from collections import Counter
 import math
 from pathlib import Path
 import re
 from tempfile import TemporaryDirectory
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from study_paths import current, registered_metadata
 
 from report import (CHECKS, MODES, OUT, PILOT, REGIONS, TRIALS, build, table)
 from common import ROOT, digest, metadata, read, require
@@ -27,8 +31,8 @@ def provenance():
         require(not p.is_absolute() and ".." not in p.parts and int(r["bytes"]) > 0
                 and re.fullmatch("[a-f0-9]{64}", r["sha256"]), str(p))
         if r["origin"] == "repo":
-            f = ROOT/p
-            require(f.stat().st_size == int(r["bytes"]) and digest(f) == r["sha256"], str(p))
+            f = ROOT/current(r["source"])
+            require(registered_metadata(f) == (int(r["bytes"]), r["sha256"]), f)
         if r["origin"] in {"cache", "run"}:
             require(r == previous[r["source"]], str(p))
     counts = Counter(r["origin"] for r in rows)

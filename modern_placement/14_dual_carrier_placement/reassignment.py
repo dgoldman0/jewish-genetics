@@ -10,7 +10,7 @@ from random import Random
 from statistics import mean
 
 HERE = Path(__file__).resolve().parent
-DEFAULT_BLOCKS = HERE.parent / "11_calibration/outputs/blocks.tsv"
+DEFAULT_BLOCKS = HERE.parents[1] / "historical_network/11_calibration/outputs/blocks.tsv"
 PANEL_SHA256 = "1d1d1467c24e5b0c23fbb3c11ea58d5002daaccfb5bf2b55ecd263216daf9c5a"
 BLOCKS_SHA256 = "37d8464b06edffd6f3a2ea2ca3d0898ac0c5ce84458aa1c2e2392ac41d4257bd"
 DRAWS = 9999

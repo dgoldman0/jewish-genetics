@@ -6,6 +6,9 @@ import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parent
+sys.path[:0] = [str(ROOT.parent.parent), str(ROOT / "work/source/study_paths")]
+from study_paths import stage_support, check_revision, current, registered_metadata
+
 OUT, WORK = ROOT/"outputs", ROOT/"work"
 SRC = WORK/"source"
 OLD = SRC/"eleven"
@@ -44,11 +47,12 @@ def digest(path,alg="sha256"):
 
 
 def verify(path,r):
-    check(path.stat().st_size==int(r["size_bytes"]) and digest(path)==r["sha256"],path)
+    check(registered_metadata(path)==(int(r["size_bytes"]), r["sha256"]),path)
 
 
 def stage(dest=ROOT):
     repo = ROOT.parents[1]
+    stage_support(dest/"work/source", ROOT)
     pins = []
     def pin(k,t,ref,ver,f,size,sha):
         pins.append(dict(key=k,kind=t,source=ref,revision=ver,file=f,size_bytes=size,sha256=sha))
@@ -58,9 +62,9 @@ def stage(dest=ROOT):
         f.write_bytes(data)
     def prior(k,name,local=None,rev=BASE):
         data = subprocess.check_output(["git","-C",str(repo),"show",rev+":"+name])
-        f = repo/name
-        check(f.read_bytes()==data,name)
-        pin(k,"repo","jewish-genetics",rev,name,len(data),digest(f))
+        f = repo/current(name)
+        h = check_revision(f, data)
+        pin(k,"repo","jewish-genetics",rev,name,len(data),h)
         if local:
             emit("work/source/"+local,data)
     prior("plan",E+"13_dobric_links/DESIGN.md",rev=PLAN)
@@ -78,7 +82,7 @@ def stage(dest=ROOT):
         k,t,f = r["key"],r["kind"],r["file"]
         if t=="repo":
             if f.endswith(".tsv"):
-                verify(repo/f,r)
+                verify(repo/current(f),r)
                 prior("old_"+k,f,"eleven/work/source/"+k+".tsv")
         elif t=="local":
             verify(repo/A/f,r)
@@ -142,7 +146,7 @@ def stage(dest=ROOT):
         for r in rows(OUT/"venosa_files.tsv"):
             pin(Path(r["url"]).name,"transfer",r["project"],r["run"],r["url"],r["size_bytes"],r["sha256"])
     for f in [*sorted(ROOT.glob("*.py")),ROOT/"reference.tsv"]:
-        pin(f.name,"local","jewish-genetics","deposited",f.name,f.stat().st_size,digest(f))
+        pin(f.name,"local","jewish-genetics","deposited",f.name,*registered_metadata(f))
     check(len({p["key"] for p in pins})==len(pins),"Duplicate keys")
     save(dest/"outputs/inputs.tsv",pins)
 

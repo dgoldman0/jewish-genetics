@@ -3,7 +3,7 @@
 Medieval Jewish Kinship Discovery & Pedigree Validation — Stage 3c (Zero-Download Audit on geekom):
 Forensic 3-Way Single-Copy Haplotype Audit of ROQ4 (1348 CE Tàrrega West), I13862.AG (Erfurt-EU),
 and I14738 (Erfurt-EU, both .AG capture & .SG shotgun) across chr10: 79,258,451-92,472,343
-(102.03-118.43 cM, 16.40 cM overlap flagged by modern_placement/06_replay).
+(102.03-118.43 cM, 16.40 cM overlap flagged by historical_network/06_replay).
 
 Tests all 8 exact 3-individual Mendelian diploid sharing configurations (unrelated, 1-pair only,
 2-pair opposite-copy hubs, cyclic 3-haplotype triangle with no common copy, and single shared

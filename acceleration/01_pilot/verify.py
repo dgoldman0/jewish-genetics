@@ -1,7 +1,11 @@
 """Check saved pilot sources, raw agreement counts, benchmark designs and derived tables."""
+import sys
 from pathlib import Path
 import re
 from tempfile import TemporaryDirectory
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from study_paths import current, registered_metadata
 
 import numpy as np
 
@@ -19,8 +23,8 @@ def provenance():
                 re.fullmatch("[0-9a-f]{64}", r["sha256"]), r["source"])
         require(not Path(r["source"]).is_absolute() and ".." not in Path(r["source"]).parts, "public source")
         if r["origin"] == "repo":
-            p = ROOT/r["source"]
-            require(p.stat().st_size == int(r["bytes"]) and digest(p) == r["sha256"], p)
+            p = ROOT/current(r["source"])
+            require(registered_metadata(p) == (int(r["bytes"]), r["sha256"]), p)
     require(len([r for r in sources if r["source"].endswith(".bin")]) == 15, "15 reference files")
     require(len([r for r in sources if r["origin"] == "run"]) == 1, "single biological input")
 

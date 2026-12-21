@@ -43,7 +43,7 @@ We separately simulated background scores at [each window's own coverage](output
 
 ## Implications for the Jewish network
 
-The woman from Erfurt has [14 accepted segments with seven other people buried there](../16_qed7_reads/outputs/network.tsv). Her only accepted chromosome 3 segment, shared with I13867, runs from 85.29 to 102.52 cM. It lies beyond both original proposals. Even the 80–88 cM comparison window meets it for only 2.71 cM by the recorded map, short of the [4 cM needed to carry an interval through the network](../../modern_placement/10_network_update/README.md). The strongest control window lies farther along the chromosome.
+The woman from Erfurt has [14 accepted segments with seven other people buried there](../16_qed7_reads/outputs/network.tsv). Her only accepted chromosome 3 segment, shared with I13867, runs from 85.29 to 102.52 cM. It lies beyond both original proposals. Even the 80–88 cM comparison window meets it for only 2.71 cM by the recorded map, short of the [4 cM needed to carry an interval through the network](../../historical_network/10_network_update/README.md). The strongest control window lies farther along the chromosome.
 
 The additional data give us a better reason to study what the two women shared. The recurrence of agreement elsewhere on chromosome 3 also makes it harder to assign that agreement to a single family connection. Multiple communities could have drawn ancestry from some of the same populations over the intervening centuries. The present comparison cannot establish how widely the pattern circulated, a migration route, a pedigree or the religious affiliation of the family at Qornet ed-Deir. No segment enters the accepted Jewish network from this study.
 
