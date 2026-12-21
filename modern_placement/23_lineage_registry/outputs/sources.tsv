@@ -1,0 +1,10 @@
+name	role	repository	path	file
+jewish	context	jewish-genetics	modern_placement/23_lineage_registry/outputs/annotations.tsv	context/jewish/lineage_annotations.tsv
+jewish	context	jewish-genetics	modern_placement/23_lineage_registry/outputs/inputs.tsv	context/jewish/lineage_inputs.tsv
+jewish	context	jewish-genetics	modern_placement/23_lineage_registry/outputs/observations.tsv	context/jewish/lineage_observations.tsv
+jewish	context	jewish-genetics	modern_placement/23_lineage_registry/outputs/bindings.tsv	context/jewish/lineage_bindings.tsv
+jewish	context	jewish-genetics	modern_placement/23_lineage_registry/outputs/counts.tsv	context/jewish/lineage_counts.tsv
+jewish	context	jewish-genetics	modern_placement/23_lineage_registry/outputs/connections.tsv	context/jewish/lineage_connections.tsv
+jewish	context	jewish-genetics	modern_placement/23_lineage_registry/outputs/erfurt_reviews.tsv	context/jewish/erfurt_reviews.tsv
+jewish	context	jewish-genetics	modern_placement/23_lineage_registry/outputs/erfurt_labels.tsv	context/jewish/erfurt_labels.tsv
+jewish	context	jewish-genetics	modern_placement/23_lineage_registry/outputs/erfurt_overlap.tsv	context/jewish/erfurt_overlap.tsv

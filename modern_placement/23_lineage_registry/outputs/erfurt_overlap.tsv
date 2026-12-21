@@ -1,0 +1,5 @@
+a	via	b	chrom	start_bp	end_bp	start_cm	end_cm	gp	markers	positions	opposed	same_copy_disagreements	separate_copy_disagreements	direct_pass_of6	continuous	both_observed	opposing_reads
+I14853.AG	I13867.AG	I13865.AG	5	77606215	85766263	88.8264	98.1795	0.99	all	1026	26	193	118	4	0	4	4
+I14853.AG	I13867.AG	I13865.AG	5	77606215	85766263	88.8264	98.1795	0.99	tv	170	7	27	19	4	0	1	1
+I14853.AG	I13867.AG	I13865.AG	5	77606215	85766263	88.8264	98.1795	0.999	all	746	17	119	80	4	0	1	1
+I14853.AG	I13867.AG	I13865.AG	5	77606215	85766263	88.8264	98.1795	0.999	tv	132	6	16	12	4	0	1	1

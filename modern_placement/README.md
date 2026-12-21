@@ -26,6 +26,12 @@ The [four-person comparison with grave 45](21_erfurt_grave45/README.md) weighs a
 
 The [comparison with grave 44](22_erfurt_grave44/README.md) shows why following an overlapping interval through a third person requires a check of both chromosome copies. The man in grave 44 and the boy each matched the woman in grave 45 across [the same 9.35 centimorgans](22_erfurt_grave44/overlap.svg). At 26 positions the woman appears to carry both alleles and the males appear to carry opposite ones. Direct reads at four of these positions support the differences. The two males share a broad Y label, with separate reported branches at finer resolution. The five-person pedigree comparison leaves distant kinship open. The evidence still favors a paternal contribution to the boy’s match with the woman.
 
+## Searching the historical lineage records
+
+The [lineage registry](23_lineage_registry/README.md) adds Y and mitochondrial searches to both historical panels. Of 379 people, 300 have at least one unflagged label. Only nine of the 46 documented pairs share an eligible exact label. The mother and children at Erfurt illustrate why the family records matter. All three carry U1b1, yet damage warnings on the mother and son keep these comparisons out of automatic matching. Their family ties remain available alongside the [lineage results for each reviewed pair](23_lineage_registry/outputs/connections.tsv).
+
+The [five-panel preview](23_lineage_registry/HANDOFF.md) gives 606 people with a searchable label among the same 763 historical people. The five shared burials contribute seven repeated records. The search counts each record once and retains both sources.
+
 ## What the placement counts mean
 
 The [calibration study](11_calibration/README.md) found a substantial excess of repeated historical matches even below 12 centimorgans. For medieval stretches from 8 to under 12 centimorgans, the pair-weighted rate of passing both marker checks was 42.7%, compared with 6.1% using other people from the same site, population stratum and assay. The cross-era sample had only ten intervals with measurable substitutes.

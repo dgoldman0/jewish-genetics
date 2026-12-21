@@ -1,0 +1,380 @@
+genetic_id	master_id	assay	sex	y	y_isogg	y_manual	mt	assessment	warnings	input_id	mt_quality	y_quality
+A1806.AG	A1806	1240k	F	n/a (female)	n/a (female)	n/a (female)	D4i2	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+A1810.AG	A1810	1240k	F	n/a (female)	n/a (female)	n/a (female)	U5b1b	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+A181015.AG	A181015	1240k	M	I-S2202	I1a2a1a1a1b2~	..	U2e1h	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+A181024.AG	A181024	1240k	F	n/a (female)	n/a (female)	n/a (female)	J1c3	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+A181025.AG	A181025	1240k	M	G-FGC1053	G2a1a1a1a1a1	..	T2b	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+A181029.AG	A181029	1240k	M	R-FGC4547	R1a1a1b2a2b2b~	..	H5	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+A1812.AG	A1812	1240k	M	N-Y16313	N1a1a1a1a3a2	..	F1b1f	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+A1814.AG	A1814	1240k	M	N-F22331	N1a1a1a1a3a2	..	T1a1+@152	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+A1824.AG	A1824	1240k	M	R-Z283	R1a1a1	..	K1a17a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+ADN001.AG	ADN001	1240k	M	J-FGC53823	J2b2a1a1a1a1a1a1f~	..	H56	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+AHPS206W.SG	AHPS206W	Shotgun	U	n/a (sex unknown)	n/a (sex unknown)	n/a (sex unknown)	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+ALT-369.SG	ALT-369	Shotgun	U	E-FT5101	C1a1a1a2~	..	T2a1b1a	Pass	sex.ratio.shotgun=0.184, saved by hapConX=[0.003,0.005]	v66.p1_1240K.aadr.PUB.anno	NA	NA
+ALT-442.SG	ALT-442	Shotgun	U	E-BY6375	E1b1b1a1b1	..	K2a6	Pass	sex.ratio.shotgun=0.202, saved by hapConX=[0.001,0.004]	v66.p1_1240K.aadr.PUB.anno	NA	NA
+ALT-596.SG	ALT-596	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	T1a1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+ARK-38.SG	ARK-38	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	U5a2b	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+ASZK-1.SG	ASZK-1	Shotgun	M	R-CTS11616	R1a1a1b2a2a3c2~	..	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+BOL002_antiquity.AG	BOL002_antiquity	1240k	F	n/a (female)	n/a (female)	n/a (female)	U4c1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+BOL007.AG	BOL007	1240k	F	n/a (female)	n/a (female)	n/a (female)	H5	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+BOL008.AG	BOL008	1240k	F	n/a (female)	n/a (female)	n/a (female)	H13a2b2a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+CL102.AG	CL102	1240k	F	n/a (female)	n/a (female)	n/a (female)	H1i2	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+CL121.AG	CL121	1240k	M	R-BY125315	S1a1b1d	..	T2b	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+COR002.AG	COR002	1240k	M	I-Y3104	I2a1a2	..	K1b1a1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+CSK009.AG	CSK009	1240k	F	n/a (female)	n/a (female)	n/a (female)	C4b1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+CSK025.AG	CSK025	1240k	F	n/a (female)	n/a (female)	n/a (female)	H11a1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+CSN013.AG	CSN013	1240k	F	n/a (female)	n/a (female)	n/a (female)	H4a1a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+CSPF-182.SG	CSPF-182	Shotgun	U	N-L1026	N1a1a1a1a	..	C4a2c	Pass	sex.ratio.shotgun=0.204, saved by hapConX=[0.001,0.005]	v66.p1_1240K.aadr.PUB.anno	NA	NA
+DA134.SG	DA134	Shotgun	M	R-Y2631	R1a1a1b2a2b2b1~	..	I1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+DA136.SG	DA136	Shotgun	M	R-M417	R1a1a1	..	A+152+16362	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+DA143.SG	DA143	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	U4b1a4	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+DA27_d.SG	DA27	Shotgun	M	R-FTC96347	R1a1a1	..	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+GRO021.TW	GRO021	Twist1.4M	M	I-BY35255	I1a1b1a1d3b~	..	J1c2	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+HAD012.AG	HAD012	1240k	F	n/a (female)	n/a (female)	n/a (female)	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+HNJ003.AG	HNJ003	1240k	F	n/a (female)	n/a (female)	n/a (female)	H1ba	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+HNJ015.AG	HNJ015	1240k	F	n/a (female)	n/a (female)	n/a (female)	H2a1+146	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+HUN001.SG	HUN001	Shotgun	M	R-FGC56425	R1a1a1b2a2a3c2a~	..	D4j12	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I0574.AG	I0574	1240k	F	n/a (female)	n/a (female)	n/a (female)	U2e2a1a2	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I0773.AG	I0773	1240k	F	n/a (female)	n/a (female)	n/a (female)	H1g1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I10430.AG	I10430	1240k	M	I-Y3120	I2a1a2b1a1	..	W6	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I10944.AG	I10944	1240k	M	N-Y147969	N	..	N1a1a1a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I10947.AG	I10947	1240k	M	R-Y46008	R1a1a1b2a2a1d6~	..	A6a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I11153.AG	I11153	1240k	M	R-L21	R1b1a1b1a1a2c1	..	H3b	Pass	ANGSD=[0.005,0.01], hapConX=[0.005,0.008]	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I11675.AG	I11675	1240k	U	n/a (sex unknown)	n/a (sex unknown)	n/a (sex unknown)	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I11716.AG	I11716	1240k	F	n/a (female)	n/a (female)	n/a (female)	H55+153	Pass	f4(All,Damage;CEU,CHB)=2.212	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I11991.AG	I11991	1240k	M	R-L21	R1b1a1b1a1a2c1	..	H3b+16129	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I12031.AG	I12031	1240k	M	E-PF6784	E1b1b1a1b1	..	H1e2	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I12778.AG	I12778	1240k	M	R-L21	R1b1a1b1a1a2c1	..	H4a1a2	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I12793.AG	I12793	1240k	M	R-L21	R1b1a1b1a1a2c1	..	H2a1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I12844.AG	I12844	1240k	M	R-Z93	R1a1a1	..	HV0+195	Pass	ANGSD=[0.005,0.009], hapConX=[0.006,0.009]	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I12848.AG	I12848	1240k	M	E-V13	E1b1b1a1b1	..	R0a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I12927.AG	I12927	1240k	M	R-S1088	R1b1a1b1a1a2c1a6a1	..	U5b3b1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I12991.AG	I12991	1240k	F	n/a (female)	n/a (female)	n/a (female)	H4a1a1a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I13685.AG	I13685	1240k	F	n/a (female)	n/a (female)	n/a (female)	U5a1b1e	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I13862.AG	I13862	1240k	M	T-Y105938	T1a1a1b2b2b1a1a	..	K1a1b1a	Pass	damage.ds.half=0.029	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I13863.AG.TW	I13863	1240k,Twist1.4M	F	n/a (female)	n/a (female)	n/a (female)	K1a9	Pass	damage.ds.half=0.025	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I13864.AG	I13864	1240k	M	J-Y15223	J2a1a1a2b2a2b3a2~	..	H3p	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I13865.AG	I13865	1240k	M	R-Y19847	R1b1a1b1b	..	L2a1l2a	Pass	damage.ds.half=0.027	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I13866.AG	I13866	1240k	M	J-ZS2622	J1a2a1a2d2b~	..	K1a1b1a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I13867.AG	I13867	1240k	F	n/a (female)	n/a (female)	n/a (female)	K1a1b1a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I13868.AG	I13868	1240k	M	R-L4	R1b1a1b1a1a2b3a	..	H1as2	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I13869.AG	I13869	1240k	F	n/a (female)	n/a (female)	n/a (female)	H11b1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I14106.AG	I14106	1240k	F	n/a (female)	n/a (female)	n/a (female)	K1c1a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I14347.AG	I14347	1240k	M	R-L21	R1b1a1b1a1a2c1	..	K2a	Pass	damage.ss.USER=0.096	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I14348.AG	I14348	1240k	F	n/a (female)	n/a (female)	n/a (female)	U3a1c	Pass	damage.ss.USER=0.095	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I14534.AG	I14534	1240k	F	n/a (female)	n/a (female)	n/a (female)	J1c3	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I14542.AG	I14542	1240k	F	n/a (female)	n/a (female)	n/a (female)	W1c	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I14688.AG	I14688	1240k	M	R-PF7563	R1b1a1b	..	T2b	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I14736.AG	I14736	1240k	F	n/a (female)	n/a (female)	n/a (female)	K1a1b1a	Pass	damage.ss.USER=0.045	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I14738.SG	I14738	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I14740.SG	I14740	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I14741.AG.TW	I14741	1240k,Twist1.4M	F	n/a (female)	n/a (female)	n/a (female)	K1a1b1a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I14824.AG	I14824	1240k	M	J-Z2331	J1a2a1a2d2b~	..	HV4a2b	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I14847.SG	I14847	Shotgun	M	E-Y6923	E1b1b1b2a1a6d2~	..	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I14850.AG	I14850	1240k	F	n/a (female)	n/a (female)	n/a (female)	U1b1	Pass	damage.ss.USER=0.032	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I14851.AG	I14851	1240k	F	n/a (female)	n/a (female)	n/a (female)	K1a1b1a	Pass	damage.ss.USER=0.032	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I14852.AG.TW	I14852	1240k,Twist1.4M	F	n/a (female)	n/a (female)	n/a (female)	H6a1a1a	Pass	mtcontam=[0.954,0.978]	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I14853.AG	I14853	1240k	M	R-FGC14608	R1b1a1b1b	..	U1b1	Pass	damage.ss.USER=0.05	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I14897.AG.TW	I14897	1240k,Twist1.4M	F	n/a (female)	n/a (female)	n/a (female)	J1c1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I14898.AG	I14898	1240k	F	n/a (female)	n/a (female)	n/a (female)	U1b1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I14901.AG	I14901	1240k	F	n/a (female)	n/a (female)	n/a (female)	HV1b2	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I14903.AG	I14903	1240k	F	n/a (female)	n/a (female)	n/a (female)	K1a1b1a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I14904.AG	I14904	1240k	M	R-Y35893	R1b1a1b1b	..	T1a1b	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I14986.AG	I14986	1240k	M	R-L2	R1b1a1b1a1a2b1	..	H73	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I15049.AG	I15049	1240k	M	R-M417	R1a1a1	..	W1+119	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I15520.AG	I15520	1240k	M	R-BY29826	R1a1a1b2a2b1a	..	U5b2b	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I15552.AG	I15552	1240k	M	R-CTS1450	R1b1a1b1b3a1a	..	H1c	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I15742.AG	I15742	1240k	F	n/a (female)	n/a (female)	n/a (female)	H3h6	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I15951.AG	I15951	1240k	M	R-S25234	R1b1a1b1a1a1c1a2b1	..	H13b1+200	Pass	damage.ss.USER=0.092	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I16268.AG	I16268	1240k	F	n/a (female)	n/a (female)	n/a (female)	K2a6	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I1639.AG	I1639	1240k	F	n/a (female)	n/a (female)	n/a (female)	T2h	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I16441.AG	I16441	1240k	F	n/a (female)	n/a (female)	n/a (female)	J1c2e	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I16508.AG	I16508	1240k	M	I-Y6375	I1a3a1b	..	J1c5	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I16641.AG	I16641	1240k	M	N-L1034	N1a1a1a1a2a1c1~	..	H	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I16644.AG	I16644	1240k	F	n/a (female)	n/a (female)	n/a (female)	H2b	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I16645.AG	I16645	1240k	M	N-L1034	N1a1a1a1a2a1c1~	..	K2a9	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I16744.AG	I16744	1240k	F	n/a (female)	n/a (female)	n/a (female)	I4a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I16751.AG	I16751	1240k	F	n/a (female)	n/a (female)	n/a (female)	T2a1a1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I17016.AG	I17016	1240k	M	R-S9294	R1b1a1b1a1a2c1	..	U2e1a1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I17263.AG	I17263	1240k	F	n/a (female)	n/a (female)	n/a (female)	J1c1c	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I18193.AG	I18193	1240k	M	T-Y37311	T1a1a1a1	..	U5b1e	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I18226.AG	I18226	1240k	F	n/a (female)	n/a (female)	n/a (female)	H5a3a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I18743.AG	I18743	1240k	F	n/a (female)	n/a (female)	n/a (female)	G2a2	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I18830.AG	I18830	1240k	M	J-PH1602	J2b2a1a1a1b2~	..	H7	Pass	f4(All,Damage;CEU,CHB)=2.131	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I19104.AG	I19104	1240k	M	J-PF5016	J2a2a1a~	..	C4a1a6	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I19110.AG	I19110	1240k	M	R-Y20993	R1b1a1b1b3	..	U4d2	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I19265.AG	I19265	1240k	M	N-Z1936	N1a1a1a1a2	..	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I19266.AG	I19266	1240k	M	N-Z1936	N1a1a1a1a2	..	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I19327.AG	I19327	1240k	M	G-Z36520	G2a2a2	..	K1a19	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I19500.AG	I19500	1240k	M	E-BY14160	E1b1b1a1b1	..	HV9	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I19910.AG	I19910	1240k	F	n/a (female)	n/a (female)	n/a (female)	U4a2	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I19991.AG.TW	I19991	1240K,Twist1.4M	M	R-Y31393	R1b1a1b1a1a2a	..	U5b1g	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I20000.AG	I20000	1240k	M	R-BY17663	R1b1a1b	..	HV4	Pass	ANGSD=[0.008,0.013], hapConX=[0.006,0.009]	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I20571.AG	I20571	1240k	M	J-Y79228	I1a1b2a~	..	K1a12a1a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I20661.AG	I20661	1240k	M	I-YSC261	I1a2a1a1a	..	T2b4a	Pass	ANGSD=[0.006, 0.011], hapConX=[0.004,0.007]	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I20668.AG	I20668	1240k	F	n/a (female)	n/a (female)	n/a (female)	V+@16298	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I20752.AG	I20752	1240k	F	n/a (female)	n/a (female)	n/a (female)	J1c5	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I20983.AG	I20983	1240k	F	n/a (female)	n/a (female)	n/a (female)	H3b+16129	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I20989.AG	I20989	1240k	M	R-L151	R1b1a1b1a1a	..	K1c1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I21116.AG	I21116	1240k	M	J-Y130510	J2b1	..	R0a2	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I21182.AG	I21182	1240k	M	R-L21	R1b1a1b1a1a2c1	..	J1c2	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I21276.AG	I21276	1240k	F	n/a (female)	n/a (female)	n/a (female)	K1a4a1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I21310.AG	I21310	1240k	F	n/a (female)	n/a (female)	n/a (female)	U4c1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I21850.AG	I21850	1240k	M	G-Z1903	G2a2b2a1a1c1	..	H3w	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I21964.AG	I21964	1240k	M	R-L151	R1b1a1b1a1a	..	H	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I22060.AG	I22060	1240k	M	R-Z2961	R1b1a1b1a1a2c1a1a1a1a	..	H4a1a3a	Pass	ANGSD=[0.005,0.009], hapConX=[0.005,0.007], f4(All,Damage;CEU,CHB)=2.169	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I22119.AG	I22119	1240k	M	J-ZS6056	J1a2a1a2d2b2b2~	..	J1b1a3	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I22122.AG	I22122	1240k	M	E-Y2498	E1b1b1a1b2	..	H30a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I24208.AG	I24208	1240k	M	G-FTA56155	G2a2b2a1a1	..	H1e6	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I24213.AG	I24213	1240k	F	n/a (female)	n/a (female)	n/a (female)	H41a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I24554.AG	I24554	1240k	M	E-Y49668	E1b1b1b2b	..	I1b	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I24555.AG	I24555	1240k	M	R-L2	R1b1a1b1a1a2b1	..	H	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I26707.AG	I26707	1240k	F	n/a (female)	n/a (female)	n/a (female)	H	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I26709.AG	I26709	1240k	F	n/a (female)	n/a (female)	n/a (female)	H15a1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I26752.AG	I26752	1240k	M	J-Y23094	J2b2a1a1a1a1a2a~	..	K1b1a1a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I26753.AG	I26753	1240k	M	G-L13	G2a2b2a1a1a1a	..	H	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I26762.AG	I26762	1240k	F	n/a (female)	n/a (female)	n/a (female)	N1a2	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I26763.AG	I26763	1240k	M	R-BY31957	R1b1a1b1a1a2a2a	..	H1e6	Pass	ANGSD=[0.005,0.007], hapConX=[0.005,0.007]	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I26764.AG	I26764	1240k	F	n/a (female)	n/a (female)	n/a (female)	U1a1a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I26766.AG	I26766	1240k	M	R-Z645	R1a1a1	..	HV1a'b'c	Pass	ANGSD=[0.008,0.011], hapConX=[0.006,0.008]	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I26932.AG	I26932	1240k	M	J-PF5177	J2a1a1b1a1a	..	HV0+195	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I27017.AG	I27017	1240k	M	N-L1034	N1a1a1a1a2a1c1~	..	U5b2b	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I27018.AG	I27018	1240k	M	N-L1034	N1a1a1a1a2a1c1~	..	H2a1e1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I27019.AG	I27019	1240k	M	N-L1034	N1a1a1a1a2a1c1~	..	J1b1a1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I27020.AG	I27020	1240k	M	N-L1034	N1a1a1a1a2a1c1~	..	Z1a1a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I27117.AG	I27117	1240k	M	N-L1034	N1a1a1a1a2a1c1~	..	U4a1d	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I28392.AG	I28392	1240k	F	n/a (female)	n/a (female)	n/a (female)	H7a1a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I28397.AG	I28397	1240k	M	J-FGC62445	J2b2a1a1a1a1a1a	..	J1c1b1a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I28447.AG	I28447	1240k	F	n/a (female)	n/a (female)	n/a (female)	T2c1d1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I28448.AG	I28448	1240k	F	n/a (female)	n/a (female)	n/a (female)	H13b1b	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I28504.AG	I28504	1240k	M	R-M269	R1b1a1b	..	U4b1b1	Pass	ANGSD=[0.006,0.015], hapConX=[0.007,0.012]	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I3014.AG	I3014	1240k	F	n/a (female)	n/a (female)	n/a (female)	H	Pass	batch.flag	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I31735.TW	I31735	Twist1.4M	M	I-Y21971	I2a1a1a1a1b3~	..	J2a2d	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I32376.TW	I32376	Twist1.4M	F	n/a (female)	n/a (female)	n/a (female)	H74	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I32627.TW	I32627	Twist1.4M	M	R-M417	R1a1a1	..	Z1a1	Pass	f4(All,Damage;CEU,CHB)=-2.363	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I32629.TW	I32629	Twist1.4M	F	n/a (female)	n/a (female)	n/a (female)	U4a1a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I3320.AG	I3320	1240k	M	R-L151	R1b1a1b1a1a	..	I1	Pass	hapConX=[0.014,0.019], ANGSD=[0.014,0.021]	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I33809.TW	I33809	Twist1.4M	M	J-M319	J2a1a1a2b1b	..	HV12b1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I33810.TW	I33810	Twist1.4M	F	n/a (female)	n/a (female)	n/a (female)	HV	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I33812.TW	I33812	Twist1.4M	F	n/a (female)	n/a (female)	n/a (female)	U1a3	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I33886.TW	I33886	Twist1.4M	M	G-Z5856	E1b1a1a1a1c1b2a2	..	HV	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I33888.TW	I33888	Twist1.4M	M	J-Y17949	J2a1a4b	..	H9a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I33889.TW	I33889	Twist1.4M	M	J-ZS4452	J1a2a1a1~	..	H35	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I33890.TW	I33890	Twist1.4M	M	G-Y31008	G2a2b2a1a1b2	..	R0a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I33893.TW	I33893	Twist1.4M	F	n/a (female)	n/a (female)	n/a (female)	H5a3a2	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I34292.TW	I34292	Twist1.4M	F	n/a (female)	n/a (female)	n/a (female)	U5b1b	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I34294.TW	I34294	Twist1.4M	M	J-Z631	J2b2a1a1a1a1a1a	..	W3a1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I35081.TW	I35081	Twist1.4M	F	n/a (female)	n/a (female)	n/a (female)	U4a3a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I35285.TW	I35285	Twist1.4M	M	R-Y5141	R1b1a1b1a	..	K1a4	Pass	ANGSD=[0.011,0.021]	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I35327.TW	I35327	Twist1.4M	M	J-L817	J1a2a1a2c1	..	T2b37	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I35344.TW	I35344	Twist1.4M	M	G-Z27264	G2a2b2a1a1b2	..	V15	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I3758.SG	I3758	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	U5b1+16189+@16192	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I3916.AG	I3916	1240k	F	n/a (female)	n/a (female)	n/a (female)	X2n	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I4472.AG	I4472	1240k	F	n/a (female)	n/a (female)	n/a (female)	N1a3	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I4475.AG	I4475	1240k	M	R-Z93	R1a1a1	..	W6	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I4529.SG	I4529	Shotgun	M	R-Y91288	R1b1a1a1b	..	D4e1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I4530.AG	I4530	1240k	M	T-CTS8489	T1a2b1a1	..	U3a2a1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I4532.SG	I4532	Shotgun	M	J-PF5116	J2a1a	..	N1a3a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I4613.AG	I4613	1240k	F	n/a (female)	n/a (female)	n/a (female)	X2+225+@153	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I5505.AG	I5505	1240k	M	R-L21	R1b1a1b1a1a2c1	..	V16	Pass	ANGSD=[0.0051,0.0094], hapConX=[0.005,0.008]	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I5506.AG	I5506	1240k	F	n/a (female)	n/a (female)	n/a (female)	K1c1a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I5696.SG	I5696	Shotgun	M	R-Z49	R1b1a1b1a1a2b1c	..	H4a1c1a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I5726.AG	I5726	1240k	F	n/a (female)	n/a (female)	n/a (female)	T1a2a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I7218.AG	I7218	1240k	M	T-S27463	T1a2b1	..	H5+709	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I7833.AG	I7833	1240k	M	T-CTS3767	T1a2b1a	..	H	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I8208.AG.TW	I8208	1240k,Twist1.4M	M	J-FTB66281	J2a1a1a2b2a1b1~	..	H33	Pass	mtcontam=[0.942,0.968]	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I8211.AG.TW	I8211	1240k,Twist1.4M	M	R-FT177021	R1b1a1b1a1a2a	..	HV0+195	Pass	ANGSD=[0.006,0.016], hapConX=[0.006,0.012]	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I8341.AG.TW	I8341	1240k,Twist1.4M	M	R-Y28950	R1b1a1b1a1a2a1b3	..	H1+16189	Pass	mtcontam=[0.933,0.966]	v66.p1_1240K.aadr.PUB.anno	NA	NA
+I8475.AG	I8475	1240k	F	n/a (female)	n/a (female)	n/a (female)	T2b	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+IND009.AG	IND009	1240k	M	E-BY3880	E1b1b1a1b1	..	n/a (<2x)	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+KBS14.SG	KBS14	Shotgun	U	n/a (sex unknown)	n/a (sex unknown)	n/a (sex unknown)	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+KD-16.SG	KD-16	Shotgun	U	N-Y303259	N1a1a1a1a4a~	..	U1b2	Pass	hapConX=[0.007,0.01], sex.ratio.shotgun=0.202	v66.p1_1240K.aadr.PUB.anno	NA	NA
+KD-29.SG	KD-29	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	T1a1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+KFJ004.AG	KFJ004	1240k	F	n/a (female)	n/a (female)	n/a (female)	Z1a1b	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+KFJ033.AG	KFJ033	1240k	M	N-Y16313	N1a1a1a1a3a2	..	D4j8	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+KFJ036.AG	KFJ036	1240k	F	n/a (female)	n/a (female)	n/a (female)	G2a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+KFJ043.AG	KFJ043	1240k	F	n/a (female)	n/a (female)	n/a (female)	D4e5b	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+KFP-7.SG	KFP-7	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	N	Pass	sex.ratio.shotgun=0.024	v66.p1_1240K.aadr.PUB.anno	NA	NA
+KK1-252.SG	KK1-252	Shotgun	U	E-V13	E1b1b1a1b1	..	HV1b	Pass	sex.ratio.shotgun=0.197, saved by hapConX=[0.004,0.009]	v66.p1_1240K.aadr.PUB.anno	NA	NA
+KK2-429.SG	KK2-429	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	H+152	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+KOS006.SG	KOS006	Shotgun	M	R-Z19	R1b1a1b1a1a	..	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+KOS017.SG	KOS017	Shotgun	M	..	..	..	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+KOS028.SG	KOS028	Shotgun	M	R-P297	R1b1a1	..	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+KOS034.SG	KOS034	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+KRY001.AG	KRY001	1240k	M	R-YP5505	R1a1a1b2a2a3c2~	..	D4j11	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+KUP011.AG	KUP011	1240k	M	I-Y251394	I2a1b1a2a2a2a~	..	H1e2	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+KUP016.AG	KUP016	1240k	F	n/a (female)	n/a (female)	n/a (female)	U5a1b1c1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+KUP026.AG	KUP026	1240k	M	N-F4205	N1a1a1a1a3a	..	B4c1b2	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+LAK002.AG	LAK002	1240k	M	I-Z58	I1	..	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+LEO020.AG	LEO020	1240k	M	C-F3830	C2a1a1b1a	..	D4+195	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+LEO039.AG	LEO039	1240k	M	C-F11330	C2a1a1b1a2a	..	D4m2a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+LEO054.AG	LEO054	1240k	F	n/a (female)	n/a (female)	n/a (female)	H13b1a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+LEO067.AG	LEO067	1240k	M	C-F10085	C2a1a1b1a2	..	G3a3	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+LEO087.AG	LEO087	1240k	M	C-F3830	C2a1a1b1a	..	D4j5a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+LEO098.AG	LEO098	1240k	M	C-F3830	C2a1a1b1a	..	J1c5a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+LEO104.AG	LEO104	1240k	M	C-F9721	C2a1a1b1a2a	..	K1a1a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+LEO139.AG	LEO139	1240k	M	C-F3830	C2a1a1b1a	..	D4+195	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+LEO153.AG	LEO153	1240k	F	n/a (female)	n/a (female)	n/a (female)	B4b1a3a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+MA2198.SG	MA2198	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+MDM002.SG	MDM002	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	J1c3	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+MGS001.AG	MGS001	1240k	F	n/a (female)	n/a (female)	n/a (female)	H13a1b	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+MGS030.AG	MGS030	1240k	M	R-CTS11962	R1a1a1b1a1a	..	W1i	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+MGS039.AG	MGS039	1240k	F	n/a (female)	n/a (female)	n/a (female)	H5e1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+MGS055.AG	MGS055	1240k	F	n/a (female)	n/a (female)	n/a (female)	T1a1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+MGS110.AG	MGS110	1240k	M	R-Y2613	R1a1a1b1a2b3a	..	U2e2a1d	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+MGS115.AG	MGS115	1240k	F	n/a (female)	n/a (female)	n/a (female)	H5	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+MGS142.AG	MGS142	1240k	M	E-CTS9320	E1b1b1a1b1a6a1~	..	U5a1a1b	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+MGS143.AG	MGS143	1240k	M	I-CTS10228	I2a1a2b1a1	..	H1c+152	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+MGS150.AG	MGS150	1240k	F	n/a (female)	n/a (female)	n/a (female)	H36	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+MGS151.AG	MGS151	1240k	M	N-BY72938	N1a1a1a1a1a1a	..	H56	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+MGS174.AG	MGS174	1240k	F	n/a (female)	n/a (female)	n/a (female)	H+152	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+MGS206.AG	MGS206	1240k	M	J-Y537521	J1a2a1a1~	..	I1a1c	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+MGS215.AG	MGS215	1240k	F	n/a (female)	n/a (female)	n/a (female)	H13a2a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+MGS248.AG	MGS248	1240k	F	n/a (female)	n/a (female)	n/a (female)	J2a1a1a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+MGS263.AG	MGS263	1240k	M	J-Z43041	J2a1a1b2a1b2b1c~	..	H2a1c	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+MGS286.AG	MGS286	1240k	M	R-Y14300	R1b1a1b1b3a1a1a	..	H	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+MGS292.AG	MGS292	1240k	M	I-S25733	I2a1b1a2a1a	..	H3h6	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+MGS305.AG	MGS305	1240k	F	n/a (female)	n/a (female)	n/a (female)	H1b2	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+MGS307.AG	MGS307	1240k	M	T-Y4964	T1a1a1b2b2b1a	..	H	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+MGS315.AG	MGS315	1240k	M	T-Y4964	T1a1a1b2b2b1a	..	X2+225+@16223	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+MGS316.AG	MGS316	1240k	M	T-CTS6507	T1a1a1b2b2b1a1a	..	X2+225+@16223	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+MGS407.AG	MGS407	1240k	M	G-P15	G2a	..	U4b	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+MJ-43.SG	MJ-43	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	C1e	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+MJ-44.SG	MJ-44	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	U5b2a1 a1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+MLE001.AG	MLE001	1240k	F	n/a (female)	n/a (female)	n/a (female)	H5a1n	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+MM-61.SG	MM-61	Shotgun	U	Q-L713	Q1a2a1a~	..	H1bn	Pass	sex.ratio.shotgun=0.183, saved by hapConX=[0.002,0.005]	v66.p1_1240K.aadr.PUB.anno	NA	NA
+MT-74.SG	MT-74	Shotgun	U	N-F4205	N1a1a1a1a3a	..	A+152+16362	Pass	sex.ratio.shotgun=0.196, saved by hapConX=[0.003,0.006]	v66.p1_1240K.aadr.PUB.anno	NA	NA
+OAI013.AG	OAI013	1240k	M	R-Z343	R1b1a1b1a1a1c2b	..	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+OBT-3.SG	OBT-3	Shotgun	U	R-Y84739	R1a1a1b1a2a1~	..	H1	Pass	hapConX=[0.006,0.01], sex.ratio.shotgun=0.182	v66.p1_1240K.aadr.PUB.anno	NA	NA
+OBT-56.SG	OBT-56	Shotgun	U	R-Y88962	R1a1a1b1a2a1~	..	H1	Pass	sex.ratio.shotgun=0.188, saved by hapConX=[0.003,0.006]	v66.p1_1240K.aadr.PUB.anno	NA	NA
+PCA0059.SG	PCA0059	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	K2a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+PCA0100.SG	PCA0100	Shotgun	M	I-Y3560	I1a2a2a	..	HV0f	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+POH003.AG	POH003	1240k	M	R-Z209	R1b1a1b1a1a2a1a	..	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+PTL013.AG	PTL013	1240k	U	n/a (sex unknown)	n/a (sex unknown)	n/a (sex unknown)	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+QED-7.SG	QED-7	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	HV1b	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R10338.SG	R10338	Shotgun	M	R-L151	R1b1a1b1a1a	..	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R10341.SG	R10341	Shotgun	M	J-Z1884	J1a2a1a2d2b2b2~	..	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R10477.SG	R10477	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R10499.SG	R10499	Shotgun	M	G-CTS796	G2a2b2a1	..	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R105.SG	R105	Shotgun	M	J-FGC12836	J1a2a1a2d2b2b2c4a1a1~	..	T1a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R10501.SG	R10501	Shotgun	M	R-CTS416	R1b1a1b1a1a2a	..	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R10631.SG	R10631	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R10658.SG	R10658	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R10660.SG	R10660	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R10665.SG	R10665	Shotgun	M	R-FGC12770	R1b1a1b1a1a1c2a1c2	..	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R10667.SG	R10667	Shotgun	M	I-PF692	I2a1b1b	..	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R10766.SG	R10766	Shotgun	M	G-FT54311	G2a2b2a4a3~	..	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R10838.SG	R10838	Shotgun	M	N-VL29	N1a1a1a1a1	..	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R110.SG	R110	Shotgun	M	I-Y7234	I1a3a1~	..	H1e	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R11118.SG	R11118	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R11540.SG	R11540	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R11550.SG	R11550	Shotgun	M	J-S11842	J2a1a1a2b2a2b2~	..	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R11554.SG	R11554	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R11557.SG	R11557	Shotgun	M	I-Y38933	I2a1a1a1a1a1~	..	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R11559.SG	R11559	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R11653.SG	R11653	Shotgun	M	L-Y261585	L1a	..	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R11833.SG	R11833	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R132.SG	R132	Shotgun	M	G-Z6434	G2a2b2a1a1c1a1a2b1	..	R0a2j	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R1545.SG	R1545	Shotgun	M	G-Z2022	G2a2b2a1a1a1a	..	H8c	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R1548.SG	R1548	Shotgun	M	R-F1019	R1a1a1b2a2b1d1~	..	H2a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R1550.SG	R1550	Shotgun	M	J-Z6264	J2a1a1a2b2a1b1b~	..	T2c1c	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R2200.SG	R2200	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R2204.SG	R2204	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R32.SG	R32	Shotgun	M	I-S12195	I2a1b1a2a2a2	..	H2a1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R37.SG	R37	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	U6a6a1	Pass	damage.ds.half=0.006 but likely ds.plus, possible wrong bam	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R3745.SG	R3745	Shotgun	M	E-Y99739	E1b1b1a1b1	..	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R3746.SG	R3746	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R38.SG	R38	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	T2d2	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R42.SG	R42	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	U1a1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R436.SG	R436	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	U5b3a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R437.SG	R437	Shotgun	M	R-L2	R1b1a1b1a1a2b1	..	H10	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R50.SG	R50	Shotgun	M	J-Y134209	J2b1	..	H5	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R51.SG	R51	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	U3b1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R6701.SG	R6701	Shotgun	M	R-S26226	R1b1a1b1a1a2b1c	..	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R69.SG	R69	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	X2l	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R81.SG	R81	Shotgun	M	J-FGC21347	J2a1a1a2b2a2b2~	..	K1b1c	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+R9673.SG	R9673	Shotgun	M	R-Y88926	R1a1a1b1a2a1a3~	..	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+RKC017.AG	RKC017	1240k	F	n/a (female)	n/a (female)	n/a (female)	H3af	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+RKC029.AG	RKC029	1240k	F	n/a (female)	n/a (female)	n/a (female)	U1a1a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+RKF017.AG	RKF017	1240k	F	n/a (female)	n/a (female)	n/a (female)	n/a (<2x)	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+RKF038.AG	RKF038	1240k	M	J-Z2507	J2b2a1a1a1~	..	K1a1a2	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+RKF054.AG	RKF054	1240k	M	I-Y3979	I1a3a1a2	..	T1a4	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+RKF055.AG	RKF055	1240k	F	n/a (female)	n/a (female)	n/a (female)	K1a19	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+RKF062.AG	RKF062	1240k	M	J-Z27682	J1a2a1a2d2b2b2~	..	M8	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+RKF074.AG	RKF074	1240k	M	J-Y332787	J1a2a1a2d2b2b2~	..	n/a (<2x)	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+RKF116.AG	RKF116	1240k	F	n/a (female)	n/a (female)	n/a (female)	G2a3a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+RKF117.AG	RKF117	1240k	M	J-BY78446	J1a2a1a2d2b2b2~	..	U5b1b1+@16192	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+RKF124.AG	RKF124	1240k	M	J-BY78446	J1a2a1a2d2b2b2~	..	D4j+16311	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+RKF134.AG	RKF134	1240k	F	n/a (female)	n/a (female)	n/a (female)	T2b	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+RKF189.AG	RKF189	1240k	F	n/a (female)	n/a (female)	n/a (female)	D4b1a2a1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+RKF222.AG	RKF222	1240k	F	n/a (female)	n/a (female)	n/a (female)	T2c1d1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+RKF226.AG	RKF226	1240k	M	J-BY78446	J1a2a1a2d2b2b2~	..	J2a2a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+RKF247.AG	RKF247	1240k	M	R-S7402	R1b1a1b1a1a2b1c1b	..	U4a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+RKO005.AG	RKO005	1240k	M	G-Z31459	G2a1a1a1a1a1a1a2	..	n/a (<2x)	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+RKO014.AG	RKO014	1240k	F	n/a (female)	n/a (female)	n/a (female)	J1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+RKO018.AG	RKO018	1240k	M	R-Y52	R1a1a1b2a2b2b~	..	n/a (<2x)	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+ROQ13	ROQ13	TW_WGS	F	n/a (female)	-	..	H1bo	PASS	NA	pallares_2026_s1_zip	1	NA
+ROQ2	ROQ2	TW_WGS	M	E-CTS9507	E1b1b1a1a1c1b1a1a~	..	U4a2	PASS	NA	pallares_2026_s1_zip	0.98	1.0
+ROQ3	ROQ3	TW_WGS	F	n/a (female)	-	..	J1c1f	PASS	NA	pallares_2026_s1_zip	0.98	NA
+ROQ4	ROQ4	TW_WGS	M	G-PH1944*(xG-Y286694,G-Y107250)	G1a1a1b2b	..	M1a1b1c	PASS	NA	pallares_2026_s1_zip	0.99	1.0
+ROQ5	ROQ5	TW_WGS	F	n/a (female)	-	..	L2a1c+16129	PASS	NA	pallares_2026_s1_zip	0.99	NA
+ROQ7	ROQ7	TW_WGS	M	E-Y231455	E2a~*	..	R0a4	PASS	NA	pallares_2026_s1_zip	1	1.0
+SBL001.AG	SBL001	1240k	F	n/a (female)	n/a (female)	n/a (female)	X2b4a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+SFI-15.SG	SFI-15	Shotgun	M	G-M3422	G2a2b1a2a	G2a2b1a2a	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+SFI-50.SG	SFI-50	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+SGZ001.AG	SGZ001	1240k	F	n/a (female)	n/a (female)	n/a (female)	K1b1a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+SGZ002.AG	SGZ002	1240k	F	n/a (female)	n/a (female)	n/a (female)	A	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+SHD001.AG	SHD001	1240k	M	Q-Y125584	Q1b1b1~	..	H1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+SMV001.AG	SMV001	1240k	M	N-CTS1678	N1a1a1a1	..	U4b1b1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+SMV002.AG	SMV002	1240k	M	R-Y52	R1a1a1b2a2b2b~	..	T2d1b2	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+SSD-35.SG	SSD-35	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	K1b1a1+199	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+ST3037.SG	ST3037	Shotgun	U	n/a (sex unknown)	n/a (sex unknown)	n/a (sex unknown)	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+SZ15.SG	SZ15	Shotgun	M	R-YP986	R1a1a1b1a3a1b3e5~	..	H1c1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+SZ2.SG	SZ2	Shotgun	M	R-Z8	R1b1a1b1a1a1c2b2a	..	T1a1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+SZ23.AG	SZ23	1240k	M	R-S10271	R1b1a1b1a1a1c2b3b	..	H13a1a2	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+SZ43.SG	SZ43	Shotgun	M	I-Y3672	I2a1b1a1b1a1a~	..	H1e	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+SZF-181.SG	SZF-181	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	X2d	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+SZF-371.SG	SZF-371	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	Y1a1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+SZK-180.SG	SZK-180	Shotgun	U	R-PH2558	R1b1a1b2a2b4	..	H	Pass	sex.ratio.shotgun=0.196, saved by hapConX=[0.003,0.005]	v66.p1_1240K.aadr.PUB.anno	NA	NA
+SZKT-311.SG	SZKT-311	Shotgun	U	E-Y145455	E1b1b1a1b1	..	K1c1e	Pass	hapConX=[0.008,0.012], sex.ratio.shotgun=0.193	v66.p1_1240K.aadr.PUB.anno	NA	NA
+SZRV-147.SG	SZRV-147	Shotgun	U	R-FGC56440	R1a1a1b2a2a3c2~	..	K1a4j	Pass	sex.ratio.shotgun=0.196, saved by hapConX=[0.004,0.006]	v66.p1_1240K.aadr.PUB.anno	NA	NA
+SZRV-67.SG	SZRV-67	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	N1a1a1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+TAQ002.AG	TAQ002	1240k	M	R-L2	R1b1a1b1a1a2b1	..	H	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+TAQ004.AG	TAQ004	1240k	M	R-L151	R1b1a1b1a1a	..	H	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+TAQ018.AG	TAQ018	1240k	M	R-L2	R1b1a1b1a1a2b1	..	W6a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+TGB023.AG	TGB023	1240k	U	n/a (sex unknown)	n/a (sex unknown)	n/a (sex unknown)	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+TGH015.AG	TGH015	1240k	U	n/a (sex unknown)	n/a (sex unknown)	n/a (sex unknown)	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+TGH016.AG	TGH016	1240k	U	n/a (sex unknown)	n/a (sex unknown)	n/a (sex unknown)	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+TGH058.AG	TGH058	1240k	U	n/a (sex unknown)	n/a (sex unknown)	n/a (sex unknown)	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+TGH068.AG	TGH068	1240k	U	n/a (sex unknown)	n/a (sex unknown)	n/a (sex unknown)	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+TMH-509.SG	TMH-509	Shotgun	U	I-FT18362	I1a3a1a2b~	..	A8a1	Pass	sex.ratio.shotgun=0.189, saved by hapConX=[0.003,0.006]	v66.p1_1240K.aadr.PUB.anno	NA	NA
+UKR045.SG	UKR045	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	U4c1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+UKR051.SG	UKR051	Shotgun	U	n/a (sex unknown)	n/a (sex unknown)	n/a (sex unknown)	U7a3a*	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+UKR090-I.SG	UKR090-I	Shotgun	U	E2a1	E1b1b1a1b1-V13	..	H11a1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+UKR132.SG	UKR132	Shotgun	U	R1b11	R1b1a1b1-L23	..	X2f	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+UKR152.SG	UKR152	Shotgun	U	E2a1	E1b1b1a1b1-V13	..	HV1b	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+UKR174-I.SG	UKR174-I	Shotgun	U	n/a (sex unknown)	n/a (sex unknown)	n/a (sex unknown)	HV2	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+UN129.TW	UN129	Twist1.4M	M	R-L151	R1b1a1b1a1a	..	K1a1b1c	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+VEN013.AG	VEN013	1240k	M	J-Y86930	J2b2a1a1a1b2~	..	H14a	Pass	ANGSD=[0.005,0.016], hapConX=[0.006,0.013]	v66.p1_1240K.aadr.PUB.anno	NA	NA
+VEN015.AG	VEN015	1240k	F	n/a (female)	n/a (female)	n/a (female)	H1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+VK291.SG	VK291	Shotgun	M	I-Y20861	I1a1b1a4a2e1a~	..	U5a1a2b	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+VK482.SG	VK482	Shotgun	M	I-Y18311	I1a10b1b~	..	H1a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+VK486.SG	VK486	Shotgun	M	R-YP235	R1a1a1b1a2b3a	..	U4a2a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+VK492.SG	VK492	Shotgun	M	I-L121	I1	..	H1b5	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+VK523.SG	VK523	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	I1a1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+VK529.SG	VK529	Shotgun	M	I-L813	I1a1b1a4a2	..	H7	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+VK532.SG	VK532	Shotgun	M	I-FT273387	I1a2a2a	..	U2e2a1a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+WBK05.SG	WBK05	Shotgun	M	R-Z2534	R1b1a1b1a1a2c1	..	U5b1+16189+@16192+93G+15607G+15928T+16362C	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+WBK105.SG	WBK105	Shotgun	M	R-L151	R1b1a1b1a1a	..	U5b1+16189+@16192+93G+15607G+15928T+16362C	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+WBK19.SG	WBK19	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	U5b1+16189+@16192+93G+15607G+15928T+16362C	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+WBK20.SG	WBK20	Shotgun	M	R-S1051	R1b1a1b1a1a2c1a1i	..	J2a1a1d	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+WBK40.SG	WBK40	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	U5b1+16189+@16192+93G+15607G+15928T+16362C	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+WBK43.SG	WBK43	Shotgun	M	R-FGC59649	R1b1a1b1a1a2c1	..	H2a1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+fra016_France.SG	fra016_France	Shotgun	M	R-DF23	R1b1a1b1a1a2c1a1a1a1	..	..	Pass	ANGSD=[0.012,0.016]	v66.p1_1240K.aadr.PUB.anno	NA	NA
+gun011.SG	gun011	Shotgun	M	E-PF2548	E1b1b1b1a1	..	T2c1d2	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+hvr009.SG	hvr009	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	H3b_G16129A	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+lau001.SG	lau001	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	U5a1b1h	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+ldo054.SG	ldo054	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+ldo060.SG	ldo060	Shotgun	M	R-FGC55782	R1b1a1b1a1a2a1a1a1a1	..	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+ldo254.SG	ldo254	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	..	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
+snb018.SG	snb018	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	J1c7a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA

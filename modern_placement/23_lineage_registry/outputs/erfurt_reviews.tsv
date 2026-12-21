@@ -1,0 +1,6 @@
+a	b	original_b	original_line	chrom	start_bp	end_bp	start_cm	end_cm	check	audit	original_assay_checks	status
+I14853.AG	I13863.AG.TW	I13863.AG.TW	678	11	93627639	110701645	97.7396	114.024	pass	pass	pass/pass	measured
+I14853.AG	I14852.AG.TW	I14852.AG	525	8	99385443	113479400	110.8984	121.8232	pass	pass	fail/pass	alternate_assay_review
+I14853.AG	I13867.AG	I13867.AG	365	5	77606215	89205706	88.8264	99.9117	pass	pass	pass/pass	pair_review
+I13867.AG	I13865.AG	I13865.AG	370	5	76983895	85766263	88.1337	98.1795	fail	pass	fail/pass	pair_review
+I14853.AG	I13865.AG	I13865.AG	1089	22	17278762	19796082	2.1632	10.6961	fail	fail	fail/fail	failed_checks
