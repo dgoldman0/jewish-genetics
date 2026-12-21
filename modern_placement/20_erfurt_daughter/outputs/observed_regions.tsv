@@ -1,0 +1,3 @@
+kind	flagged_hits	flagged_n	other_hits	other_n	directed_difference	least_omission	greatest_omission	shifts_equal_or_better	tail
+different	21	629	38	1902	0.01340736	0.00983188	0.01610837	244	0.245
+repeat	20	101	99	258	0.18570113	0.16635267	0.20820078	9	0.01

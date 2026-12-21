@@ -1,0 +1,3 @@
+query	maximum	distinct_best	distinct_ties	intact_ties	total	below	ties	above	exact_tail
+additional	11.120882377	8.780793671	0	1	261273600	232243200	29030400	0	0.111111111
+repeat	9.006824724	9.006824724	2	1	261273600	130636800	130636800	0	0.5
