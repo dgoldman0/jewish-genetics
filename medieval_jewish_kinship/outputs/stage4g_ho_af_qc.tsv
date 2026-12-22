@@ -1,0 +1,11 @@
+chrom	n_matched	af_corr_ho_vs_h5	hub_id
+22	8012	0.93661	
+4	1334	0.95788	H_chr4p_A
+4	1115	0.95708	H_chr4p_B
+4	1819	0.95392	H_chr4p_D
+9	1225	0.94731	H_chr9_anchor
+10	2975	0.93538	H_chr10
+12	1439	0.95882	H_chr12
+14	2321	0.95015	H_chr14
+18	540	0.95178	H_chr18_MEEU
+22	2681	0.94153	H_chr22_Erf

@@ -1,0 +1,8 @@
+dataset_id	bytes	sha256	public_provenance
+NearEastPublic.tar.gz	231613796	23369e9a2b310aeafe0903446892766bf178c29034954a3a22d1a355149d043f	Reich Lab public archive (Lazaridis et al. 2016, Nature 536:419-424; https://reich.hms.harvard.edu/sites/reich.hms.harvard.edu/files/inline-files/NearEastPublic.tar.gz)
+HumanOriginsPublic2068.geno	321583080	4c9a72d94ca27597189c772ba8740a50cb2bab013710aae9187b8f16cb57371c	Extracted from NearEastPublic.tar.gz (2,068 modern Human Origins Affymetrix genomes x 621,799 GRCh37 SNPs)
+HumanOriginsPublic2068.snp	39491717	ee7ee8a3852d5a432cff69b16457b52142574c4ffb0f421c119a91ebacc781b1	Extracted from NearEastPublic.tar.gz (621,799 GRCh37 SNP manifest)
+HumanOriginsPublic2068.ind	71593	d86871a7ba95bf24174e3aa5abe04dfa9b38e56c28c28302bf526e73ac384f03	Extracted from NearEastPublic.tar.gz (2,068 individual manifest)
+Behar2013_khazar3.bed	120278715	25cd5e2f24d297565b22a26a84dabdfa4863688564885f925133e4cfd74ab6e0	Behar et al. (2013) Human Biology 85(6):859-900 public PLINK binary genotypes (1,774 genomes x 270,898 GRCh37 SNPs)
+Behar2013_khazar3.bim	7522220	14db779480560d75806d38fea3be0bdae9d2f8be4bc4ba8fec3b7a6b9e23fe27	Behar et al. (2013) public PLINK SNP manifest (270,898 GRCh37 SNPs)
+Behar2013_khazar3.fam	51650	6843a2933eab2bda057c8df642df31c3668eb6c7be2d7cbcfbbb4953654c9c26	Behar et al. (2013) public PLINK sample manifest (1,774 samples)

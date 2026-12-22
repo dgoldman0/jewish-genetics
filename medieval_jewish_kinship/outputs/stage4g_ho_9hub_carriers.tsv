@@ -1,0 +1,5 @@
+hub_id	sample_id	group	pop	n_called	n_incomp	incomp_rate	max_compat_cm	max_compat_snps	is_behar_dup
+H_chr4p_A	HGDP00686	NonJew_Levant	HO_Palestinian	1333	95	0.07127	5.09	585	0
+H_chr4p_A	TunisianJew1507	North_African_Jews	HO_Jew_Tunisian	1330	91	0.06842	5.06	539	0
+H_chr18_MEEU	AshkenaziJew5704	Ashkenazi	HO_Jew_Ashkenazi	540	3	0.00556	5.1	419	0
+H_chr18_MEEU	GeorgianJew1577	Mizrahi_Caucasus_Jews	HO_Jew_Georgian	540	5	0.00926	2.71	239	0

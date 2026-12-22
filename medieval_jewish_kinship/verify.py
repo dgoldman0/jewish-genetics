@@ -153,6 +153,7 @@ def check_figures() -> None:
         "fig8_stage4d_discovery_leads_and_chr9_trio",
         "fig9_stage4e_loci_junctions_and_copies",
         "fig10_stage4f_modern_hub_survival",
+        "fig11_stage4g_sepharad_genomewide_and_ho",
     ]
     for stem in expected:
         for ext in ("pdf", "png"):
@@ -408,6 +409,51 @@ def check_stage4f() -> None:
     print("[PASS] Suite 12: Stage 4f 2,146-genome modern survival screen, 0/14,931 non-Jewish full-core specificity, and 1 Mb flank continuity verified.")
 
 
+def check_stage4g() -> None:
+    inp = pd.read_csv(OUT / "stage4g_inputs.tsv", sep="\t")
+    assert len(inp) == 7 and inp["sha256"].str.len().eq(64).all()
+    ne = inp[inp["dataset_id"] == "NearEastPublic.tar.gz"].iloc[0]
+    assert int(ne["bytes"]) == 231_613_796
+
+    dups = pd.read_csv(OUT / "stage4g_ho_behar_duplicate_audit.tsv", sep="\t")
+    assert len(dups) == 11 and (dups["ibs2"] >= 0.995).all() and (dups["ibs0"] == 0.0).all()
+    assert int(dups["renamed_id"].sum()) >= 4
+
+    af = pd.read_csv(OUT / "stage4g_ho_af_qc.tsv", sep="\t")
+    assert (af["af_corr_ho_vs_h5"] >= 0.93).all()
+
+    ps = pd.read_csv(OUT / "stage4g_combined_pop_summary.tsv", sep="\t").set_index(["scope", "cohort_label"])
+    na = ps.loc[("Pooled_Unique", "POOLED_North_African_Jews")]
+    assert int(na["n_samples"]) == 46 and float(na["ratio_tar_over_erf_cm5"]) >= 2.4
+    assert float(na["paired_wilcoxon_p"]) <= 1e-4
+    wmed = ps.loc[("Pooled_Unique", "POOLED_All_WesternMed_NAfr_Jews")]
+    assert int(wmed["n_samples"]) == 83
+    tu = ps.loc[("Pooled_Unique", "Turkish_Sephardic")]
+    assert int(tu["n_samples"]) == 18 and float(tu["ratio_tar_over_erf_cm5"]) >= 1.05
+    assert float(tu["tar_ibe_mean_cm5"]) > float(tu["tar_west_mean_cm5"])
+    aj = ps.loc[("Pooled_Unique", "Ashkenazi_Jews")]
+    assert int(aj["n_samples"]) == 27 and float(aj["ratio_tar_over_erf_cm5"]) <= 0.22
+    assert float(aj["tar_ibe_mean_cm5"]) < float(aj["tar_west_mean_cm5"])
+    ho_m = ps.loc[("HO_Unique", "HO_Jew_Moroccan")]
+    ho_t = ps.loc[("HO_Unique", "HO_Jew_Turkish")]
+    assert float(ho_m["ratio_tar_over_erf_cm5"]) >= 2.5 and float(ho_t["ratio_tar_over_erf_cm5"]) >= 1.15
+    oor_b = ps.loc[("Behar_2013", "Behar_2013_NonJew_OutOfRegion")]
+    oor_h = ps.loc[("HO_Public2068", "HO_Public2068_NonJew_OutOfRegion")]
+    assert oor_b["tar_any5"] == "0/184" and oor_b["erf_any5"] == "0/184" and oor_h["tar_any5"] == "0/142"
+
+    part = pd.read_csv(OUT / "stage4g_tarrega_partition_summary.tsv", sep="\t").set_index(["scope", "mod_group"])
+    assert float(part.loc[("Pooled_Unique", "North_African_Jews"), "pct_tarrega_specific_ge5"]) >= 65.0
+    assert float(part.loc[("Pooled_Unique", "North_African_Jews"), "pct_tarrega_specific_ge8"]) >= 80.0
+    assert float(part.loc[("Pooled_Unique", "Sephardic_Jews"), "pct_tarrega_specific_ge5"]) >= 70.0
+    assert float(part.loc[("Pooled_Unique", "Sephardic_Jews"), "pct_tarrega_specific_ge8"]) >= 80.0
+
+    top = pd.read_csv(OUT / "stage4g_top_med_sephardic_segments.tsv", sep="\t")
+    assert len(top[top["section"] == "WesternMed_NAfr_Jewish_Tarrega_ge8"]) == 49
+    hub = pd.read_csv(OUT / "stage4g_ho_9hub_carriers.tsv", sep="\t")
+    assert len(hub) == 4 and "AshkenaziJew5704" in set(hub["sample_id"])
+    print("[PASS] Suite 13: Stage 4g deduplicated 83-genome Western Med/NAfr genome-wide IBD scan, Behar+HO replication, and Tàrrega-specific partition verified.")
+
+
 def main() -> None:
     check_hygiene()
     check_provenance()
@@ -421,7 +467,8 @@ def main() -> None:
     check_stage4d()
     check_stage4e()
     check_stage4f()
-    print("\nALL 12 VERIFICATION SUITES PASSED.")
+    check_stage4g()
+    print("\nALL 13 VERIFICATION SUITES PASSED.")
 
 
 if __name__ == "__main__":
