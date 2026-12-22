@@ -1,0 +1,1072 @@
+group	genetic_id	master_id	orig_group	country	locality	lon	year_ce	assay	snps_1240k	assessment
+Aegean_Classical_Greek	I8215.AG.TW	I8215	Spain_Classical_Greek	Spain	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	3.108	-576	AG	1132203	Pass
+Aegean_Classical_Greek	I8209.AG.TW	I8209	Spain_Classical_Greek	Spain	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	3.108	-604	AG	1118747	Pass
+Aegean_Classical_Greek	I7223.SG	I7223	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-409	SG	1105871	Pass
+Aegean_Classical_Greek	I7221.SG	I7221	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	SG	1099582	Pass
+Aegean_Classical_Greek	I7224.SG	I7224	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-409	SG	1081070	Pass
+Aegean_Classical_Greek	I7225.AG	I7225	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-409	AG	833142	Pass
+Aegean_Classical_Greek	I7219.AG	I7219	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	822460	Pass
+Aegean_Classical_Greek	I7218.AG	I7218	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	772645	Pass
+Aegean_Classical_Greek	I17866.AG.TW	I17866	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-409	AG	764220	Pass
+Aegean_Classical_Greek	I10945.AG	I10945	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	712684	Pass
+Aegean_Classical_Greek	I10950.AG	I10950	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	712438	Pass
+Aegean_Classical_Greek	I10947.AG	I10947	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	707863	Pass
+Aegean_Classical_Greek	I7217.AG	I7217	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	705273	Pass
+Aegean_Classical_Greek	I10944.AG	I10944	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	688270	Pass
+Aegean_Classical_Greek	I10943.AG	I10943	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	676915	Pass
+Aegean_Classical_Greek	I17432.AG.TW	I17432	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	647681	Pass
+Aegean_Classical_Greek	I10948.AG	I10948	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	633741	Pass
+Aegean_Classical_Greek	I10952.AG	I10952	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	625694	Pass
+Aegean_Classical_Greek	I10946.AG	I10946	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	619901	Pass
+Aegean_Classical_Greek	I10951.AG	I10951	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	613449	Pass
+Aegean_Classical_Greek	I17962.AG	I17962	Greece_Kastrouli_IA	Greece	Kastrouli (Desfina, Phokis, near Delphi)	22.575	-644	AG	484365	Pass
+Aegean_Classical_Greek	TIR008.AG	TIR008	Greece_Argolid_Eleutherna_IA	Greece	Tiryns (Argolid)	22.800	-901	AG	388041	Pass
+Aegean_LBA_Mycenaean	KUK005.AG	KUK005	Greece_LBA	Greece	Koukounaries (Cyclades, Paros)	25.209	-1175	AG	1045732	Pass
+Aegean_LBA_Mycenaean	KUK006.AG	KUK006	Greece_LBA	Greece	Koukounaries (Cyclades, Paros)	25.209	-1175	AG	996207	Pass
+Aegean_LBA_Mycenaean	LAZ020.AG	LAZ020	Greece_LBA	Greece	Lazarides (Aegina)	23.505	-1324	AG	974856	Pass
+Aegean_LBA_Mycenaean	MYG004.AG	MYG004	Greece_Achaea_LBA	Greece	Mygdalia (Achaea, Patras Region)	21.777	-1512	AG	929681	Pass
+Aegean_LBA_Mycenaean	MYG003.AG	MYG003	Greece_Achaea_LBA	Greece	Mygdalia (Achaea, Patras Region)	21.777	-1491	AG	913243	Pass
+Aegean_LBA_Mycenaean	MYG006.AG	MYG006	Greece_Achaea_LBA	Greece	Mygdalia (Achaea, Patras Region)	21.777	-1528	AG	891894	Pass
+Aegean_LBA_Mycenaean	MYG008.AG	MYG008	Greece_Achaea_LBA	Greece	Mygdalia (Achaea, Patras Region)	21.777	-1523	AG	842900	Pass
+Aegean_LBA_Mycenaean	MYG005.AG	MYG005	Greece_Achaea_LBA	Greece	Mygdalia (Achaea, Patras Region)	21.777	-1466	AG	712609	Pass
+Aegean_LBA_Mycenaean	XAN025.AG	XAN025	Greece_Crete_LBA	Greece	Chania (Crete)	24.015	-1225	AG	609237	Pass
+Aegean_LBA_Mycenaean	KUK001.AG	KUK001	Greece_LBA	Greece	Koukounaries (Cyclades, Paros)	25.209	-1175	AG	601827	Pass
+Aegean_LBA_Mycenaean	MYG001.AG	MYG001	Greece_Achaea_LBA	Greece	Mygdalia (Achaea, Patras Region)	21.777	-1528	AG	597230	Pass
+Aegean_LBA_Mycenaean	kro009.SG	kro009	Greece_Crete_LBA	Greece	Heraklion (Crete)	24.988	-1185	SG	554963	Pass
+Aegean_LBA_Mycenaean	XAN034.AG	XAN034	Greece_Crete_LBA	Greece	Chania (Crete)	24.015	-1275	AG	550715	Pass
+Aegean_LBA_Mycenaean	LAZ018.AG	LAZ018	Greece_LBA	Greece	Lazarides (Aegina)	23.505	-1357	AG	519359	Pass
+Aegean_LBA_Mycenaean	XAN036.AG	XAN036	Greece_Crete_LBA	Greece	Chania (Crete)	24.015	-1275	AG	501238	Pass
+Aegean_LBA_Mycenaean	XAN021.AG	XAN021	Greece_Crete_LBA	Greece	Chania (Crete)	24.015	-1225	AG	493519	Pass
+Aegean_LBA_Mycenaean	XAN053.AG	XAN053	Greece_Crete_LBA	Greece	Chania (Crete)	24.015	-1350	AG	490704	Pass
+Aegean_LBA_Mycenaean	XAN030.AG	XAN030	Greece_Crete_LBA	Greece	Chania (Crete)	24.015	-1275	AG	460182	Pass
+Aegean_LBA_Mycenaean	XAN023.AG	XAN023	Greece_Crete_LBA	Greece	Chania (Crete)	24.015	-1225	AG	457681	Pass
+Aegean_LBA_Mycenaean	MYG002.AG	MYG002	Greece_Achaea_LBA	Greece	Mygdalia (Achaea, Patras Region)	21.777	-1576	AG	421497	Pass
+Aegean_LBA_Mycenaean	XAN031.AG	XAN031	Greece_Crete_LBA	Greece	Chania (Crete)	24.015	-1275	AG	390561	Pass
+Aegean_LBA_Mycenaean	XAN017.AG	XAN017	Greece_Crete_LBA	Greece	Chania (Crete)	24.015	-1250	AG	384584	Pass
+Aegean_LBA_Mycenaean	XAN013.AG	XAN013	Greece_Crete_LBA	Greece	Chania (Crete)	24.015	-1275	AG	383079	Pass
+Aegean_LBA_Mycenaean	KUK002.AG	KUK002	Greece_LBA	Greece	Koukounaries (Cyclades, Paros)	25.209	-1175	AG	350361	Pass
+Aegean_LBA_Mycenaean	XAN014.AG	XAN014	Greece_Crete_LBA	Greece	Chania (Crete)	24.015	-1275	AG	340166	Pass
+Aegean_LBA_Mycenaean	XAN041_d.AG	XAN041	Greece_Crete_LBA	Greece	Chania (Crete)	24.015	-1350	AG	270404	Pass
+Aegean_LBA_Mycenaean	XAN015.AG	XAN015	Greece_Crete_LBA	Greece	Chania (Crete)	24.015	-1275	AG	267593	Pass
+Aegean_LBA_Mycenaean	XAN022.AG	XAN022	Greece_Crete_LBA	Greece	Chania (Crete)	24.015	-1225	AG	251646	Pass
+Aegean_LBA_Mycenaean	XAN003-007.AG	XAN003-007	Greece_Crete_LBA	Greece	Chania (Crete)	24.015	-1300	AG	233038	Pass
+Aegean_LBA_Mycenaean	XAN028.AG	XAN028	Greece_Crete_LBA	Greece	Chania (Crete)	24.015	-1275	AG	229062	Pass
+Aegean_LBA_Mycenaean	LAZ019.AG	LAZ019	Greece_LBA	Greece	Lazarides (Aegina)	23.505	-1311	AG	225207	Pass
+Aegean_LBA_Mycenaean	kro008.SG	kro008	Greece_Crete_LBA	Greece	Heraklion (Crete)	24.988	-1193	SG	197645	Pass
+Aegean_LBA_Mycenaean	XAN026.AG	XAN026	Greece_Crete_LBA	Greece	Chania (Crete)	24.015	-1225	AG	187024	Pass
+Aegean_LBA_Mycenaean	LAZ021.AG	LAZ021	Greece_LBA	Greece	Lazarides (Aegina)	23.505	-1573	AG	175439	Pass
+Aegean_LBA_Mycenaean	XAN018.AG	XAN018	Greece_Crete_LBA	Greece	Chania (Crete)	24.015	-1250	AG	166427	Pass
+Aegean_LBA_Mycenaean	XAN024_d.AG	XAN024	Greece_Crete_LBA	Greece	Chania (Crete)	24.015	-1225	AG	138590	Pass
+Anatolia_Byzantine_Early	I4532.SG	I4532	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	728	SG	1148149	Pass
+Anatolia_Byzantine_Early	I4533.SG	I4533	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	834	SG	1083796	Pass
+Anatolia_Byzantine_Early	I20259.AG	I20259	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	863101	Pass
+Anatolia_Byzantine_Early	I20260.AG	I20260	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	857496	Pass
+Anatolia_Byzantine_Early	I4534.AG	I4534	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	750	AG	841003	Pass
+Anatolia_Byzantine_Early	I20265.AG	I20265	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	838526	Pass
+Anatolia_Byzantine_Early	I20264.AG	I20264	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	836223	Pass
+Anatolia_Byzantine_Early	I4475.AG	I4475	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	722	AG	829760	Pass
+Anatolia_Byzantine_Early	I20266.AG	I20266	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	813436	Pass
+Anatolia_Byzantine_Early	I4613.AG	I4613	Turkey_LateAntiquity_Byzantine	Turkey	Aktaş-Mevki (Mardin, Midyat)	41.373	600	AG	794238	Pass
+Anatolia_Byzantine_Early	I4474.AG	I4474	Turkey_LateAntiquity_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	642	AG	784508	Pass
+Anatolia_Byzantine_Early	I14791.AG	I14791	Turkey_EarlyMedieval_Byzantine	Turkey	Oylum Höyük (Southeast Turkey, Kilis)	37.170	1008	AG	637279	Pass
+Anatolia_Byzantine_Early	I14790.AG	I14790	Turkey_EarlyMedieval_Byzantine	Turkey	Oylum Höyük (Southeast Turkey, Kilis)	37.170	1000	AG	442038	Pass
+Anatolia_Byzantine_Early	I20261.AG	I20261	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	296470	Pass
+Anatolia_Byzantine_Early	I20320.AG	I20320	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	279530	Pass
+Anatolia_Byzantine_Early	I14760.AG	I14760	Turkey_EarlyMedieval_Byzantine	Turkey	Oylum Höyük (Southeast Turkey, Kilis)	37.170	823	AG	187499	Pass
+Anatolia_Byzantine_Early_AG	I20259.AG	I20259	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	863101	Pass
+Anatolia_Byzantine_Early_AG	I20260.AG	I20260	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	857496	Pass
+Anatolia_Byzantine_Early_AG	I4534.AG	I4534	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	750	AG	841003	Pass
+Anatolia_Byzantine_Early_AG	I20265.AG	I20265	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	838526	Pass
+Anatolia_Byzantine_Early_AG	I20264.AG	I20264	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	836223	Pass
+Anatolia_Byzantine_Early_AG	I4475.AG	I4475	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	722	AG	829760	Pass
+Anatolia_Byzantine_Early_AG	I20266.AG	I20266	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	813436	Pass
+Anatolia_Byzantine_Early_AG	I4613.AG	I4613	Turkey_LateAntiquity_Byzantine	Turkey	Aktaş-Mevki (Mardin, Midyat)	41.373	600	AG	794238	Pass
+Anatolia_Byzantine_Early_AG	I4474.AG	I4474	Turkey_LateAntiquity_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	642	AG	784508	Pass
+Anatolia_Byzantine_Early_AG	I14791.AG	I14791	Turkey_EarlyMedieval_Byzantine	Turkey	Oylum Höyük (Southeast Turkey, Kilis)	37.170	1008	AG	637279	Pass
+Anatolia_Byzantine_Early_AG	I14790.AG	I14790	Turkey_EarlyMedieval_Byzantine	Turkey	Oylum Höyük (Southeast Turkey, Kilis)	37.170	1000	AG	442038	Pass
+Anatolia_Byzantine_Early_AG	I20261.AG	I20261	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	296470	Pass
+Anatolia_Byzantine_Early_AG	I20320.AG	I20320	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	279530	Pass
+Anatolia_Byzantine_Early_AG	I14760.AG	I14760	Turkey_EarlyMedieval_Byzantine	Turkey	Oylum Höyük (Southeast Turkey, Kilis)	37.170	823	AG	187499	Pass
+Anatolia_Byzantine_Med	I8369.AG.TW	I8369	Turkey_Medieval_Byzantine	Turkey	İznik-Basilica (Marmara, Bursa, İznik)	29.710	600	AG	1124858	Pass
+Anatolia_Byzantine_Med	I8366.AG.TW	I8366	Turkey_Medieval_Byzantine	Turkey	İznik-Basilica (Marmara, Bursa, İznik)	29.710	600	AG	1114388	Pass
+Anatolia_Byzantine_Med	I20146.AG	I20146	Turkey_Medieval_Byzantine	Turkey	Stratonikeia-West-Church (Muğla, Yatağan)	28.065	1300	AG	906802	Pass
+Anatolia_Byzantine_Med	I20574.AG	I20574	Turkey_Medieval_Byzantine	Turkey	Stratonikeia-West-Church (Muğla, Yatağan)	28.065	1300	AG	869428	Pass
+Anatolia_Byzantine_Med	I14839.AG	I14839	Turkey_Medieval_Byzantine	Turkey	İznik-Yenişehirkapı (Bursa, İznik)	29.710	484	AG	841541	Pass
+Anatolia_Byzantine_Med	I8371.AG	I8371	Turkey_Medieval_Byzantine	Turkey	İznik-Basilica (Marmara, Bursa, İznik)	29.710	600	AG	837905	Pass
+Anatolia_Byzantine_Med	I20145.AG	I20145	Turkey_Medieval_Byzantine	Turkey	Stratonikeia-West-Church (Muğla, Yatağan)	28.065	1300	AG	825356	Pass
+Anatolia_Byzantine_Med	I14832.AG	I14832	Turkey_Medieval_Byzantine	Turkey	Zeytinliada (Balikesir, Erdek)	27.788	800	AG	824404	Pass
+Anatolia_Byzantine_Med	I14831.AG	I14831	Turkey_Medieval_Byzantine	Turkey	Zeytinliada (Balikesir, Erdek)	27.788	800	AG	817867	Pass
+Anatolia_Byzantine_Med	I14822.AG	I14822	Turkey_Medieval_Byzantine	Turkey	Zeytinliada (Balikesir, Erdek)	27.788	800	AG	813207	Pass
+Anatolia_Byzantine_Med	I14824.AG	I14824	Turkey_Medieval_Byzantine	Turkey	Zeytinliada (Balikesir, Erdek)	27.788	494	AG	806000	Pass
+Anatolia_Byzantine_Med	I14821.AG	I14821	Turkey_Medieval_Byzantine	Turkey	Zeytinliada (Balikesir, Erdek)	27.788	800	AG	799146	Pass
+Anatolia_Byzantine_Med	I20141.AG	I20141	Turkey_Medieval_Byzantine	Turkey	Stratonikeia-and-Lagina (Muğla, Yatağan)	28.030	1100	AG	792185	Pass
+Anatolia_Byzantine_Med	I14648.AG	I14648	Turkey_Medieval_Byzantine	Turkey	Tilbeşar Höyük (Southeast Turkey, Gaziantep, Oğuzeli)	37.540	1099	AG	789210	Pass
+Anatolia_Byzantine_Med	I14843.AG	I14843	Turkey_Medieval_Byzantine	Turkey	İznik-Yenişehirkapı (Bursa, İznik)	29.710	550	AG	776771	Pass
+Anatolia_Byzantine_Med	I14842.AG	I14842	Turkey_Medieval_Byzantine	Turkey	İznik-Yenişehirkapı (Bursa, İznik)	29.710	550	AG	770291	Pass
+Anatolia_Byzantine_Med	I20147.AG	I20147	Turkey_Medieval_Byzantine	Turkey	Stratonikeia-West-Church (Muğla, Yatağan)	28.065	1300	AG	734039	Pass
+Anatolia_Byzantine_Med	I14645.AG	I14645	Turkey_Medieval_Byzantine	Turkey	Tilbeşar Höyük (Southeast Turkey, Gaziantep, Oğuzeli)	37.540	1200	AG	692142	Pass
+Anatolia_Byzantine_Med	I20140.AG	I20140	Turkey_Medieval_Byzantine	Turkey	Stratonikeia-and-Lagina (Muğla, Yatağan)	28.030	1100	AG	681129	Pass
+Anatolia_Byzantine_Med	I8373.AG	I8373	Turkey_Medieval_Byzantine	Turkey	İznik-Basilica (Marmara, Bursa, İznik)	29.710	600	AG	661326	Pass
+Anatolia_Byzantine_Med	I14651.AG	I14651	Turkey_Medieval_Byzantine	Turkey	Tilbeşar Höyük (Southeast Turkey, Gaziantep, Oğuzeli)	37.540	1200	AG	621922	Pass
+Anatolia_Byzantine_Med	I8370.AG	I8370	Turkey_Medieval_Byzantine	Turkey	İznik-Basilica (Marmara, Bursa, İznik)	29.710	600	AG	564479	Pass
+Anatolia_Byzantine_Med	I20142.AG	I20142	Turkey_Medieval_Byzantine	Turkey	Stratonikeia-West-Church (Muğla, Yatağan)	28.065	1300	AG	536205	Pass
+Anatolia_Byzantine_Med	I8367.AG	I8367	Turkey_Medieval_Byzantine	Turkey	İznik-Basilica (Marmara, Bursa, İznik)	29.710	600	AG	533576	Pass
+Anatolia_Byzantine_Med	I20143.AG	I20143	Turkey_Medieval_Byzantine	Turkey	Stratonikeia-West-Church (Muğla, Yatağan)	28.065	1300	AG	530672	Pass
+Anatolia_Byzantine_Med	I14833.AG	I14833	Turkey_Medieval_Byzantine	Turkey	İznik-Yenişehirkapı (Bursa, İznik)	29.710	550	AG	486411	Pass
+Anatolia_Byzantine_Med	I14840.AG	I14840	Turkey_Medieval_Byzantine	Turkey	İznik-Yenişehirkapı (Bursa, İznik)	29.710	472	AG	471140	Pass
+Anatolia_Byzantine_Med	I20144.AG	I20144	Turkey_Medieval_Byzantine	Turkey	Stratonikeia-West-Church (Muğla, Yatağan)	28.065	1300	AG	358379	Pass
+Anatolia_Byzantine_Med	I8368.AG	I8368	Turkey_Medieval_Byzantine	Turkey	İznik-Basilica (Marmara, Bursa, İznik)	29.710	600	AG	274192	Pass
+Anatolia_CentralEast_AG	NEV020.AG	NEV020	Turkey_ImperialRoman_Roman	Turkey	NevalıÇori (Şanlıurfa Province)	38.606	159	AG	869334	Pass
+Anatolia_CentralEast_AG	I4534.AG	I4534	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	750	AG	841003	Pass
+Anatolia_CentralEast_AG	I4475.AG	I4475	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	722	AG	829760	Pass
+Anatolia_CentralEast_AG	I4613.AG	I4613	Turkey_LateAntiquity_Byzantine	Turkey	Aktaş-Mevki (Mardin, Midyat)	41.373	600	AG	794238	Pass
+Anatolia_CentralEast_AG	I14648.AG	I14648	Turkey_Medieval_Byzantine	Turkey	Tilbeşar Höyük (Southeast Turkey, Gaziantep, Oğuzeli)	37.540	1099	AG	789210	Pass
+Anatolia_CentralEast_AG	I4474.AG	I4474	Turkey_LateAntiquity_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	642	AG	784508	Pass
+Anatolia_CentralEast_AG	I4531.AG	I4531	Turkey_LateAntiquity_ImperialRoman	Turkey	Cedit (Samsun, İlkadım)	36.330	285	AG	780176	Pass
+Anatolia_CentralEast_AG	NEV021.AG	NEV021	Turkey_ImperialRoman_Roman	Turkey	NevalıÇori (Şanlıurfa Province)	38.606	190	AG	724214	Pass
+Anatolia_CentralEast_AG	I14645.AG	I14645	Turkey_Medieval_Byzantine	Turkey	Tilbeşar Höyük (Southeast Turkey, Gaziantep, Oğuzeli)	37.540	1200	AG	692142	Pass
+Anatolia_CentralEast_AG	I14791.AG	I14791	Turkey_EarlyMedieval_Byzantine	Turkey	Oylum Höyük (Southeast Turkey, Kilis)	37.170	1008	AG	637279	Pass
+Anatolia_CentralEast_AG	I14651.AG	I14651	Turkey_Medieval_Byzantine	Turkey	Tilbeşar Höyük (Southeast Turkey, Gaziantep, Oğuzeli)	37.540	1200	AG	621922	Pass
+Anatolia_CentralEast_AG	I6574.AG	I6574	Turkey_ImperialRoman	Turkey	Gordion (Central, Ankara)	31.997	203	AG	537968	Pass
+Anatolia_CentralEast_AG	I14790.AG	I14790	Turkey_EarlyMedieval_Byzantine	Turkey	Oylum Höyük (Southeast Turkey, Kilis)	37.170	1000	AG	442038	Pass
+Anatolia_CentralEast_AG	I14760.AG	I14760	Turkey_EarlyMedieval_Byzantine	Turkey	Oylum Höyük (Southeast Turkey, Kilis)	37.170	823	AG	187499	Pass
+Anatolia_CentralEast_RomanByz	I4532.SG	I4532	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	728	SG	1148149	Pass
+Anatolia_CentralEast_RomanByz	I4529.SG	I4529	Turkey_LateAntiquity_ImperialRoman	Turkey	Cedit (Samsun, İlkadım)	36.330	234	SG	1147748	Pass
+Anatolia_CentralEast_RomanByz	I4533.SG	I4533	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	834	SG	1083796	Pass
+Anatolia_CentralEast_RomanByz	BOG020.SG	BOG020	Turkey_ImperialRoman_Roman	Turkey	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	150	SG	1033764	Pass
+Anatolia_CentralEast_RomanByz	NEV020.AG	NEV020	Turkey_ImperialRoman_Roman	Turkey	NevalıÇori (Şanlıurfa Province)	38.606	159	AG	869334	Pass
+Anatolia_CentralEast_RomanByz	I4534.AG	I4534	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	750	AG	841003	Pass
+Anatolia_CentralEast_RomanByz	I4475.AG	I4475	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	722	AG	829760	Pass
+Anatolia_CentralEast_RomanByz	I4613.AG	I4613	Turkey_LateAntiquity_Byzantine	Turkey	Aktaş-Mevki (Mardin, Midyat)	41.373	600	AG	794238	Pass
+Anatolia_CentralEast_RomanByz	I14648.AG	I14648	Turkey_Medieval_Byzantine	Turkey	Tilbeşar Höyük (Southeast Turkey, Gaziantep, Oğuzeli)	37.540	1099	AG	789210	Pass
+Anatolia_CentralEast_RomanByz	I4474.AG	I4474	Turkey_LateAntiquity_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	642	AG	784508	Pass
+Anatolia_CentralEast_RomanByz	I4531.AG	I4531	Turkey_LateAntiquity_ImperialRoman	Turkey	Cedit (Samsun, İlkadım)	36.330	285	AG	780176	Pass
+Anatolia_CentralEast_RomanByz	NEV021.AG	NEV021	Turkey_ImperialRoman_Roman	Turkey	NevalıÇori (Şanlıurfa Province)	38.606	190	AG	724214	Pass
+Anatolia_CentralEast_RomanByz	I14645.AG	I14645	Turkey_Medieval_Byzantine	Turkey	Tilbeşar Höyük (Southeast Turkey, Gaziantep, Oğuzeli)	37.540	1200	AG	692142	Pass
+Anatolia_CentralEast_RomanByz	I14791.AG	I14791	Turkey_EarlyMedieval_Byzantine	Turkey	Oylum Höyük (Southeast Turkey, Kilis)	37.170	1008	AG	637279	Pass
+Anatolia_CentralEast_RomanByz	I14651.AG	I14651	Turkey_Medieval_Byzantine	Turkey	Tilbeşar Höyük (Southeast Turkey, Gaziantep, Oğuzeli)	37.540	1200	AG	621922	Pass
+Anatolia_CentralEast_RomanByz	I6574.AG	I6574	Turkey_ImperialRoman	Turkey	Gordion (Central, Ankara)	31.997	203	AG	537968	Pass
+Anatolia_CentralEast_RomanByz	BOG024.SG	BOG024	Turkey_ImperialRoman_Roman	Turkey	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	150	SG	462973	Pass
+Anatolia_CentralEast_RomanByz	I14790.AG	I14790	Turkey_EarlyMedieval_Byzantine	Turkey	Oylum Höyük (Southeast Turkey, Kilis)	37.170	1000	AG	442038	Pass
+Anatolia_CentralEast_RomanByz	BOG019.SG	BOG019	Turkey_ImperialRoman_Roman	Turkey	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	225	SG	339797	Pass
+Anatolia_CentralEast_RomanByz	I14760.AG	I14760	Turkey_EarlyMedieval_Byzantine	Turkey	Oylum Höyük (Southeast Turkey, Kilis)	37.170	823	AG	187499	Pass
+Anatolia_CentralEast_SG	I4532.SG	I4532	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	728	SG	1148149	Pass
+Anatolia_CentralEast_SG	I4529.SG	I4529	Turkey_LateAntiquity_ImperialRoman	Turkey	Cedit (Samsun, İlkadım)	36.330	234	SG	1147748	Pass
+Anatolia_CentralEast_SG	I4533.SG	I4533	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	834	SG	1083796	Pass
+Anatolia_CentralEast_SG	BOG020.SG	BOG020	Turkey_ImperialRoman_Roman	Turkey	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	150	SG	1033764	Pass
+Anatolia_CentralEast_SG	BOG024.SG	BOG024	Turkey_ImperialRoman_Roman	Turkey	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	150	SG	462973	Pass
+Anatolia_CentralEast_SG	BOG019.SG	BOG019	Turkey_ImperialRoman_Roman	Turkey	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	225	SG	339797	Pass
+Anatolia_CentralEast_noCedit	I4532.SG	I4532	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	728	SG	1148149	Pass
+Anatolia_CentralEast_noCedit	I4533.SG	I4533	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	834	SG	1083796	Pass
+Anatolia_CentralEast_noCedit	BOG020.SG	BOG020	Turkey_ImperialRoman_Roman	Turkey	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	150	SG	1033764	Pass
+Anatolia_CentralEast_noCedit	NEV020.AG	NEV020	Turkey_ImperialRoman_Roman	Turkey	NevalıÇori (Şanlıurfa Province)	38.606	159	AG	869334	Pass
+Anatolia_CentralEast_noCedit	I4534.AG	I4534	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	750	AG	841003	Pass
+Anatolia_CentralEast_noCedit	I4475.AG	I4475	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	722	AG	829760	Pass
+Anatolia_CentralEast_noCedit	I4613.AG	I4613	Turkey_LateAntiquity_Byzantine	Turkey	Aktaş-Mevki (Mardin, Midyat)	41.373	600	AG	794238	Pass
+Anatolia_CentralEast_noCedit	I14648.AG	I14648	Turkey_Medieval_Byzantine	Turkey	Tilbeşar Höyük (Southeast Turkey, Gaziantep, Oğuzeli)	37.540	1099	AG	789210	Pass
+Anatolia_CentralEast_noCedit	I4474.AG	I4474	Turkey_LateAntiquity_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	642	AG	784508	Pass
+Anatolia_CentralEast_noCedit	NEV021.AG	NEV021	Turkey_ImperialRoman_Roman	Turkey	NevalıÇori (Şanlıurfa Province)	38.606	190	AG	724214	Pass
+Anatolia_CentralEast_noCedit	I14645.AG	I14645	Turkey_Medieval_Byzantine	Turkey	Tilbeşar Höyük (Southeast Turkey, Gaziantep, Oğuzeli)	37.540	1200	AG	692142	Pass
+Anatolia_CentralEast_noCedit	I14791.AG	I14791	Turkey_EarlyMedieval_Byzantine	Turkey	Oylum Höyük (Southeast Turkey, Kilis)	37.170	1008	AG	637279	Pass
+Anatolia_CentralEast_noCedit	I14651.AG	I14651	Turkey_Medieval_Byzantine	Turkey	Tilbeşar Höyük (Southeast Turkey, Gaziantep, Oğuzeli)	37.540	1200	AG	621922	Pass
+Anatolia_CentralEast_noCedit	I6574.AG	I6574	Turkey_ImperialRoman	Turkey	Gordion (Central, Ankara)	31.997	203	AG	537968	Pass
+Anatolia_CentralEast_noCedit	BOG024.SG	BOG024	Turkey_ImperialRoman_Roman	Turkey	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	150	SG	462973	Pass
+Anatolia_CentralEast_noCedit	I14790.AG	I14790	Turkey_EarlyMedieval_Byzantine	Turkey	Oylum Höyük (Southeast Turkey, Kilis)	37.170	1000	AG	442038	Pass
+Anatolia_CentralEast_noCedit	BOG019.SG	BOG019	Turkey_ImperialRoman_Roman	Turkey	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	225	SG	339797	Pass
+Anatolia_CentralEast_noCedit	I14760.AG	I14760	Turkey_EarlyMedieval_Byzantine	Turkey	Oylum Höyük (Southeast Turkey, Kilis)	37.170	823	AG	187499	Pass
+Anatolia_Central_Plateau_noCedit	BOG020.SG	BOG020	Turkey_ImperialRoman_Roman	Turkey	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	150	SG	1033764	Pass
+Anatolia_Central_Plateau_noCedit	I6574.AG	I6574	Turkey_ImperialRoman	Turkey	Gordion (Central, Ankara)	31.997	203	AG	537968	Pass
+Anatolia_Central_Plateau_noCedit	BOG024.SG	BOG024	Turkey_ImperialRoman_Roman	Turkey	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	150	SG	462973	Pass
+Anatolia_Central_Plateau_noCedit	BOG019.SG	BOG019	Turkey_ImperialRoman_Roman	Turkey	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	225	SG	339797	Pass
+Anatolia_ImpEarlyByz_CentEast	I4529.SG	I4529	Turkey_LateAntiquity_ImperialRoman	Turkey	Cedit (Samsun, İlkadım)	36.330	234	SG	1147748	Pass
+Anatolia_ImpEarlyByz_CentEast	BOG020.SG	BOG020	Turkey_ImperialRoman_Roman	Turkey	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	150	SG	1033764	Pass
+Anatolia_ImpEarlyByz_CentEast	NEV020.AG	NEV020	Turkey_ImperialRoman_Roman	Turkey	NevalıÇori (Şanlıurfa Province)	38.606	159	AG	869334	Pass
+Anatolia_ImpEarlyByz_CentEast	I4531.AG	I4531	Turkey_LateAntiquity_ImperialRoman	Turkey	Cedit (Samsun, İlkadım)	36.330	285	AG	780176	Pass
+Anatolia_ImpEarlyByz_CentEast	NEV021.AG	NEV021	Turkey_ImperialRoman_Roman	Turkey	NevalıÇori (Şanlıurfa Province)	38.606	190	AG	724214	Pass
+Anatolia_ImpEarlyByz_CentEast	I6574.AG	I6574	Turkey_ImperialRoman	Turkey	Gordion (Central, Ankara)	31.997	203	AG	537968	Pass
+Anatolia_ImpEarlyByz_CentEast	BOG024.SG	BOG024	Turkey_ImperialRoman_Roman	Turkey	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	150	SG	462973	Pass
+Anatolia_ImpEarlyByz_CentEast	BOG019.SG	BOG019	Turkey_ImperialRoman_Roman	Turkey	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	225	SG	339797	Pass
+Anatolia_ImpEarlyByz_CentEast	I4532.SG	I4532	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	728	SG	1148149	Pass
+Anatolia_ImpEarlyByz_CentEast	I4533.SG	I4533	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	834	SG	1083796	Pass
+Anatolia_ImpEarlyByz_CentEast	I4534.AG	I4534	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	750	AG	841003	Pass
+Anatolia_ImpEarlyByz_CentEast	I4475.AG	I4475	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	722	AG	829760	Pass
+Anatolia_ImpEarlyByz_CentEast	I4613.AG	I4613	Turkey_LateAntiquity_Byzantine	Turkey	Aktaş-Mevki (Mardin, Midyat)	41.373	600	AG	794238	Pass
+Anatolia_ImpEarlyByz_CentEast	I4474.AG	I4474	Turkey_LateAntiquity_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	642	AG	784508	Pass
+Anatolia_ImpEarlyByz_CentEast	I14791.AG	I14791	Turkey_EarlyMedieval_Byzantine	Turkey	Oylum Höyük (Southeast Turkey, Kilis)	37.170	1008	AG	637279	Pass
+Anatolia_ImpEarlyByz_CentEast	I14790.AG	I14790	Turkey_EarlyMedieval_Byzantine	Turkey	Oylum Höyük (Southeast Turkey, Kilis)	37.170	1000	AG	442038	Pass
+Anatolia_ImpEarlyByz_CentEast	I14760.AG	I14760	Turkey_EarlyMedieval_Byzantine	Turkey	Oylum Höyük (Southeast Turkey, Kilis)	37.170	823	AG	187499	Pass
+Anatolia_ImpEarlyByz_CentEast_noCedit	BOG020.SG	BOG020	Turkey_ImperialRoman_Roman	Turkey	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	150	SG	1033764	Pass
+Anatolia_ImpEarlyByz_CentEast_noCedit	NEV020.AG	NEV020	Turkey_ImperialRoman_Roman	Turkey	NevalıÇori (Şanlıurfa Province)	38.606	159	AG	869334	Pass
+Anatolia_ImpEarlyByz_CentEast_noCedit	NEV021.AG	NEV021	Turkey_ImperialRoman_Roman	Turkey	NevalıÇori (Şanlıurfa Province)	38.606	190	AG	724214	Pass
+Anatolia_ImpEarlyByz_CentEast_noCedit	I6574.AG	I6574	Turkey_ImperialRoman	Turkey	Gordion (Central, Ankara)	31.997	203	AG	537968	Pass
+Anatolia_ImpEarlyByz_CentEast_noCedit	BOG024.SG	BOG024	Turkey_ImperialRoman_Roman	Turkey	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	150	SG	462973	Pass
+Anatolia_ImpEarlyByz_CentEast_noCedit	BOG019.SG	BOG019	Turkey_ImperialRoman_Roman	Turkey	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	225	SG	339797	Pass
+Anatolia_ImpEarlyByz_CentEast_noCedit	I4532.SG	I4532	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	728	SG	1148149	Pass
+Anatolia_ImpEarlyByz_CentEast_noCedit	I4533.SG	I4533	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	834	SG	1083796	Pass
+Anatolia_ImpEarlyByz_CentEast_noCedit	I4534.AG	I4534	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	750	AG	841003	Pass
+Anatolia_ImpEarlyByz_CentEast_noCedit	I4475.AG	I4475	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	722	AG	829760	Pass
+Anatolia_ImpEarlyByz_CentEast_noCedit	I4613.AG	I4613	Turkey_LateAntiquity_Byzantine	Turkey	Aktaş-Mevki (Mardin, Midyat)	41.373	600	AG	794238	Pass
+Anatolia_ImpEarlyByz_CentEast_noCedit	I4474.AG	I4474	Turkey_LateAntiquity_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	642	AG	784508	Pass
+Anatolia_ImpEarlyByz_CentEast_noCedit	I14791.AG	I14791	Turkey_EarlyMedieval_Byzantine	Turkey	Oylum Höyük (Southeast Turkey, Kilis)	37.170	1008	AG	637279	Pass
+Anatolia_ImpEarlyByz_CentEast_noCedit	I14790.AG	I14790	Turkey_EarlyMedieval_Byzantine	Turkey	Oylum Höyük (Southeast Turkey, Kilis)	37.170	1000	AG	442038	Pass
+Anatolia_ImpEarlyByz_CentEast_noCedit	I14760.AG	I14760	Turkey_EarlyMedieval_Byzantine	Turkey	Oylum Höyük (Southeast Turkey, Kilis)	37.170	823	AG	187499	Pass
+Anatolia_ImpEarlyByz_West	I20000.AG	I20000	Turkey_LateAntiquity_ImperialRoman	Turkey	Camandras-and-Dalagöz (Muğla, Yatağan)	28.030	224	AG	864250	Pass
+Anatolia_ImpEarlyByz_West	I20001.AG	I20001	Turkey_LateAntiquity_ImperialRoman	Turkey	Camandras-and-Dalagöz (Muğla, Yatağan)	28.030	224	AG	812737	Pass
+Anatolia_ImpEarlyByz_West	I20139.AG	I20139	Turkey_LateAntiquity_ImperialRoman	Turkey	Camandras-and-Dalagöz (Muğla, Yatağan)	28.030	224	AG	670052	Pass
+Anatolia_ImpEarlyByz_West	I14845.AG	I14845	Turkey_ImperialRoman	Turkey	Apollonia (Bursa, Nilüfer)	28.690	50	AG	539597	Pass
+Anatolia_ImpEarlyByz_West	I20259.AG	I20259	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	863101	Pass
+Anatolia_ImpEarlyByz_West	I20260.AG	I20260	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	857496	Pass
+Anatolia_ImpEarlyByz_West	I20265.AG	I20265	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	838526	Pass
+Anatolia_ImpEarlyByz_West	I20264.AG	I20264	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	836223	Pass
+Anatolia_ImpEarlyByz_West	I20266.AG	I20266	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	813436	Pass
+Anatolia_ImpEarlyByz_West	I20261.AG	I20261	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	296470	Pass
+Anatolia_ImpEarlyByz_West	I20320.AG	I20320	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	279530	Pass
+Anatolia_ImperialRoman	I4529.SG	I4529	Turkey_LateAntiquity_ImperialRoman	Turkey	Cedit (Samsun, İlkadım)	36.330	234	SG	1147748	Pass
+Anatolia_ImperialRoman	BOG020.SG	BOG020	Turkey_ImperialRoman_Roman	Turkey	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	150	SG	1033764	Pass
+Anatolia_ImperialRoman	NEV020.AG	NEV020	Turkey_ImperialRoman_Roman	Turkey	NevalıÇori (Şanlıurfa Province)	38.606	159	AG	869334	Pass
+Anatolia_ImperialRoman	I20000.AG	I20000	Turkey_LateAntiquity_ImperialRoman	Turkey	Camandras-and-Dalagöz (Muğla, Yatağan)	28.030	224	AG	864250	Pass
+Anatolia_ImperialRoman	I20001.AG	I20001	Turkey_LateAntiquity_ImperialRoman	Turkey	Camandras-and-Dalagöz (Muğla, Yatağan)	28.030	224	AG	812737	Pass
+Anatolia_ImperialRoman	I4531.AG	I4531	Turkey_LateAntiquity_ImperialRoman	Turkey	Cedit (Samsun, İlkadım)	36.330	285	AG	780176	Pass
+Anatolia_ImperialRoman	NEV021.AG	NEV021	Turkey_ImperialRoman_Roman	Turkey	NevalıÇori (Şanlıurfa Province)	38.606	190	AG	724214	Pass
+Anatolia_ImperialRoman	I20139.AG	I20139	Turkey_LateAntiquity_ImperialRoman	Turkey	Camandras-and-Dalagöz (Muğla, Yatağan)	28.030	224	AG	670052	Pass
+Anatolia_ImperialRoman	I14845.AG	I14845	Turkey_ImperialRoman	Turkey	Apollonia (Bursa, Nilüfer)	28.690	50	AG	539597	Pass
+Anatolia_ImperialRoman	I6574.AG	I6574	Turkey_ImperialRoman	Turkey	Gordion (Central, Ankara)	31.997	203	AG	537968	Pass
+Anatolia_ImperialRoman	BOG024.SG	BOG024	Turkey_ImperialRoman_Roman	Turkey	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	150	SG	462973	Pass
+Anatolia_ImperialRoman	BOG019.SG	BOG019	Turkey_ImperialRoman_Roman	Turkey	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	225	SG	339797	Pass
+Anatolia_ImperialRoman_AG	NEV020.AG	NEV020	Turkey_ImperialRoman_Roman	Turkey	NevalıÇori (Şanlıurfa Province)	38.606	159	AG	869334	Pass
+Anatolia_ImperialRoman_AG	I20000.AG	I20000	Turkey_LateAntiquity_ImperialRoman	Turkey	Camandras-and-Dalagöz (Muğla, Yatağan)	28.030	224	AG	864250	Pass
+Anatolia_ImperialRoman_AG	I20001.AG	I20001	Turkey_LateAntiquity_ImperialRoman	Turkey	Camandras-and-Dalagöz (Muğla, Yatağan)	28.030	224	AG	812737	Pass
+Anatolia_ImperialRoman_AG	I4531.AG	I4531	Turkey_LateAntiquity_ImperialRoman	Turkey	Cedit (Samsun, İlkadım)	36.330	285	AG	780176	Pass
+Anatolia_ImperialRoman_AG	NEV021.AG	NEV021	Turkey_ImperialRoman_Roman	Turkey	NevalıÇori (Şanlıurfa Province)	38.606	190	AG	724214	Pass
+Anatolia_ImperialRoman_AG	I20139.AG	I20139	Turkey_LateAntiquity_ImperialRoman	Turkey	Camandras-and-Dalagöz (Muğla, Yatağan)	28.030	224	AG	670052	Pass
+Anatolia_ImperialRoman_AG	I14845.AG	I14845	Turkey_ImperialRoman	Turkey	Apollonia (Bursa, Nilüfer)	28.690	50	AG	539597	Pass
+Anatolia_ImperialRoman_AG	I6574.AG	I6574	Turkey_ImperialRoman	Turkey	Gordion (Central, Ankara)	31.997	203	AG	537968	Pass
+Anatolia_ImperialRoman_SG	I4529.SG	I4529	Turkey_LateAntiquity_ImperialRoman	Turkey	Cedit (Samsun, İlkadım)	36.330	234	SG	1147748	Pass
+Anatolia_ImperialRoman_SG	BOG020.SG	BOG020	Turkey_ImperialRoman_Roman	Turkey	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	150	SG	1033764	Pass
+Anatolia_ImperialRoman_SG	BOG024.SG	BOG024	Turkey_ImperialRoman_Roman	Turkey	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	150	SG	462973	Pass
+Anatolia_ImperialRoman_SG	BOG019.SG	BOG019	Turkey_ImperialRoman_Roman	Turkey	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	225	SG	339797	Pass
+Anatolia_ImperialRoman_SG_noCedit	BOG020.SG	BOG020	Turkey_ImperialRoman_Roman	Turkey	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	150	SG	1033764	Pass
+Anatolia_ImperialRoman_SG_noCedit	BOG024.SG	BOG024	Turkey_ImperialRoman_Roman	Turkey	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	150	SG	462973	Pass
+Anatolia_ImperialRoman_SG_noCedit	BOG019.SG	BOG019	Turkey_ImperialRoman_Roman	Turkey	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	225	SG	339797	Pass
+Anatolia_ImperialRoman_noCedit	BOG020.SG	BOG020	Turkey_ImperialRoman_Roman	Turkey	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	150	SG	1033764	Pass
+Anatolia_ImperialRoman_noCedit	NEV020.AG	NEV020	Turkey_ImperialRoman_Roman	Turkey	NevalıÇori (Şanlıurfa Province)	38.606	159	AG	869334	Pass
+Anatolia_ImperialRoman_noCedit	I20000.AG	I20000	Turkey_LateAntiquity_ImperialRoman	Turkey	Camandras-and-Dalagöz (Muğla, Yatağan)	28.030	224	AG	864250	Pass
+Anatolia_ImperialRoman_noCedit	I20001.AG	I20001	Turkey_LateAntiquity_ImperialRoman	Turkey	Camandras-and-Dalagöz (Muğla, Yatağan)	28.030	224	AG	812737	Pass
+Anatolia_ImperialRoman_noCedit	NEV021.AG	NEV021	Turkey_ImperialRoman_Roman	Turkey	NevalıÇori (Şanlıurfa Province)	38.606	190	AG	724214	Pass
+Anatolia_ImperialRoman_noCedit	I20139.AG	I20139	Turkey_LateAntiquity_ImperialRoman	Turkey	Camandras-and-Dalagöz (Muğla, Yatağan)	28.030	224	AG	670052	Pass
+Anatolia_ImperialRoman_noCedit	I14845.AG	I14845	Turkey_ImperialRoman	Turkey	Apollonia (Bursa, Nilüfer)	28.690	50	AG	539597	Pass
+Anatolia_ImperialRoman_noCedit	I6574.AG	I6574	Turkey_ImperialRoman	Turkey	Gordion (Central, Ankara)	31.997	203	AG	537968	Pass
+Anatolia_ImperialRoman_noCedit	BOG024.SG	BOG024	Turkey_ImperialRoman_Roman	Turkey	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	150	SG	462973	Pass
+Anatolia_ImperialRoman_noCedit	BOG019.SG	BOG019	Turkey_ImperialRoman_Roman	Turkey	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	225	SG	339797	Pass
+Anatolia_SE_Mesopotamia	I4532.SG	I4532	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	728	SG	1148149	Pass
+Anatolia_SE_Mesopotamia	I4533.SG	I4533	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	834	SG	1083796	Pass
+Anatolia_SE_Mesopotamia	NEV020.AG	NEV020	Turkey_ImperialRoman_Roman	Turkey	NevalıÇori (Şanlıurfa Province)	38.606	159	AG	869334	Pass
+Anatolia_SE_Mesopotamia	I4534.AG	I4534	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	750	AG	841003	Pass
+Anatolia_SE_Mesopotamia	I4475.AG	I4475	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	722	AG	829760	Pass
+Anatolia_SE_Mesopotamia	I4613.AG	I4613	Turkey_LateAntiquity_Byzantine	Turkey	Aktaş-Mevki (Mardin, Midyat)	41.373	600	AG	794238	Pass
+Anatolia_SE_Mesopotamia	I14648.AG	I14648	Turkey_Medieval_Byzantine	Turkey	Tilbeşar Höyük (Southeast Turkey, Gaziantep, Oğuzeli)	37.540	1099	AG	789210	Pass
+Anatolia_SE_Mesopotamia	I4474.AG	I4474	Turkey_LateAntiquity_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	642	AG	784508	Pass
+Anatolia_SE_Mesopotamia	NEV021.AG	NEV021	Turkey_ImperialRoman_Roman	Turkey	NevalıÇori (Şanlıurfa Province)	38.606	190	AG	724214	Pass
+Anatolia_SE_Mesopotamia	I14645.AG	I14645	Turkey_Medieval_Byzantine	Turkey	Tilbeşar Höyük (Southeast Turkey, Gaziantep, Oğuzeli)	37.540	1200	AG	692142	Pass
+Anatolia_SE_Mesopotamia	I14791.AG	I14791	Turkey_EarlyMedieval_Byzantine	Turkey	Oylum Höyük (Southeast Turkey, Kilis)	37.170	1008	AG	637279	Pass
+Anatolia_SE_Mesopotamia	I14651.AG	I14651	Turkey_Medieval_Byzantine	Turkey	Tilbeşar Höyük (Southeast Turkey, Gaziantep, Oğuzeli)	37.540	1200	AG	621922	Pass
+Anatolia_SE_Mesopotamia	I14790.AG	I14790	Turkey_EarlyMedieval_Byzantine	Turkey	Oylum Höyük (Southeast Turkey, Kilis)	37.170	1000	AG	442038	Pass
+Anatolia_SE_Mesopotamia	I14760.AG	I14760	Turkey_EarlyMedieval_Byzantine	Turkey	Oylum Höyük (Southeast Turkey, Kilis)	37.170	823	AG	187499	Pass
+Anatolia_West_Aegean_AG	I8369.AG.TW	I8369	Turkey_Medieval_Byzantine	Turkey	İznik-Basilica (Marmara, Bursa, İznik)	29.710	600	AG	1124858	Pass
+Anatolia_West_Aegean_AG	I8366.AG.TW	I8366	Turkey_Medieval_Byzantine	Turkey	İznik-Basilica (Marmara, Bursa, İznik)	29.710	600	AG	1114388	Pass
+Anatolia_West_Aegean_AG	I20146.AG	I20146	Turkey_Medieval_Byzantine	Turkey	Stratonikeia-West-Church (Muğla, Yatağan)	28.065	1300	AG	906802	Pass
+Anatolia_West_Aegean_AG	I20574.AG	I20574	Turkey_Medieval_Byzantine	Turkey	Stratonikeia-West-Church (Muğla, Yatağan)	28.065	1300	AG	869428	Pass
+Anatolia_West_Aegean_AG	I20000.AG	I20000	Turkey_LateAntiquity_ImperialRoman	Turkey	Camandras-and-Dalagöz (Muğla, Yatağan)	28.030	224	AG	864250	Pass
+Anatolia_West_Aegean_AG	I20259.AG	I20259	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	863101	Pass
+Anatolia_West_Aegean_AG	I20260.AG	I20260	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	857496	Pass
+Anatolia_West_Aegean_AG	I14839.AG	I14839	Turkey_Medieval_Byzantine	Turkey	İznik-Yenişehirkapı (Bursa, İznik)	29.710	484	AG	841541	Pass
+Anatolia_West_Aegean_AG	I20265.AG	I20265	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	838526	Pass
+Anatolia_West_Aegean_AG	I8371.AG	I8371	Turkey_Medieval_Byzantine	Turkey	İznik-Basilica (Marmara, Bursa, İznik)	29.710	600	AG	837905	Pass
+Anatolia_West_Aegean_AG	I20264.AG	I20264	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	836223	Pass
+Anatolia_West_Aegean_AG	I20145.AG	I20145	Turkey_Medieval_Byzantine	Turkey	Stratonikeia-West-Church (Muğla, Yatağan)	28.065	1300	AG	825356	Pass
+Anatolia_West_Aegean_AG	I14832.AG	I14832	Turkey_Medieval_Byzantine	Turkey	Zeytinliada (Balikesir, Erdek)	27.788	800	AG	824404	Pass
+Anatolia_West_Aegean_AG	I14831.AG	I14831	Turkey_Medieval_Byzantine	Turkey	Zeytinliada (Balikesir, Erdek)	27.788	800	AG	817867	Pass
+Anatolia_West_Aegean_AG	I20266.AG	I20266	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	813436	Pass
+Anatolia_West_Aegean_AG	I14822.AG	I14822	Turkey_Medieval_Byzantine	Turkey	Zeytinliada (Balikesir, Erdek)	27.788	800	AG	813207	Pass
+Anatolia_West_Aegean_AG	I20001.AG	I20001	Turkey_LateAntiquity_ImperialRoman	Turkey	Camandras-and-Dalagöz (Muğla, Yatağan)	28.030	224	AG	812737	Pass
+Anatolia_West_Aegean_AG	I14824.AG	I14824	Turkey_Medieval_Byzantine	Turkey	Zeytinliada (Balikesir, Erdek)	27.788	494	AG	806000	Pass
+Anatolia_West_Aegean_AG	I14821.AG	I14821	Turkey_Medieval_Byzantine	Turkey	Zeytinliada (Balikesir, Erdek)	27.788	800	AG	799146	Pass
+Anatolia_West_Aegean_AG	I20141.AG	I20141	Turkey_Medieval_Byzantine	Turkey	Stratonikeia-and-Lagina (Muğla, Yatağan)	28.030	1100	AG	792185	Pass
+Anatolia_West_Aegean_AG	I14843.AG	I14843	Turkey_Medieval_Byzantine	Turkey	İznik-Yenişehirkapı (Bursa, İznik)	29.710	550	AG	776771	Pass
+Anatolia_West_Aegean_AG	I14842.AG	I14842	Turkey_Medieval_Byzantine	Turkey	İznik-Yenişehirkapı (Bursa, İznik)	29.710	550	AG	770291	Pass
+Anatolia_West_Aegean_AG	I20147.AG	I20147	Turkey_Medieval_Byzantine	Turkey	Stratonikeia-West-Church (Muğla, Yatağan)	28.065	1300	AG	734039	Pass
+Anatolia_West_Aegean_AG	I20140.AG	I20140	Turkey_Medieval_Byzantine	Turkey	Stratonikeia-and-Lagina (Muğla, Yatağan)	28.030	1100	AG	681129	Pass
+Anatolia_West_Aegean_AG	I20139.AG	I20139	Turkey_LateAntiquity_ImperialRoman	Turkey	Camandras-and-Dalagöz (Muğla, Yatağan)	28.030	224	AG	670052	Pass
+Anatolia_West_Aegean_AG	I8373.AG	I8373	Turkey_Medieval_Byzantine	Turkey	İznik-Basilica (Marmara, Bursa, İznik)	29.710	600	AG	661326	Pass
+Anatolia_West_Aegean_AG	I8370.AG	I8370	Turkey_Medieval_Byzantine	Turkey	İznik-Basilica (Marmara, Bursa, İznik)	29.710	600	AG	564479	Pass
+Anatolia_West_Aegean_AG	I14845.AG	I14845	Turkey_ImperialRoman	Turkey	Apollonia (Bursa, Nilüfer)	28.690	50	AG	539597	Pass
+Anatolia_West_Aegean_AG	I20142.AG	I20142	Turkey_Medieval_Byzantine	Turkey	Stratonikeia-West-Church (Muğla, Yatağan)	28.065	1300	AG	536205	Pass
+Anatolia_West_Aegean_AG	I8367.AG	I8367	Turkey_Medieval_Byzantine	Turkey	İznik-Basilica (Marmara, Bursa, İznik)	29.710	600	AG	533576	Pass
+Anatolia_West_Aegean_AG	I20143.AG	I20143	Turkey_Medieval_Byzantine	Turkey	Stratonikeia-West-Church (Muğla, Yatağan)	28.065	1300	AG	530672	Pass
+Anatolia_West_Aegean_AG	I14833.AG	I14833	Turkey_Medieval_Byzantine	Turkey	İznik-Yenişehirkapı (Bursa, İznik)	29.710	550	AG	486411	Pass
+Anatolia_West_Aegean_AG	I14840.AG	I14840	Turkey_Medieval_Byzantine	Turkey	İznik-Yenişehirkapı (Bursa, İznik)	29.710	472	AG	471140	Pass
+Anatolia_West_Aegean_AG	I20144.AG	I20144	Turkey_Medieval_Byzantine	Turkey	Stratonikeia-West-Church (Muğla, Yatağan)	28.065	1300	AG	358379	Pass
+Anatolia_West_Aegean_AG	I20261.AG	I20261	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	296470	Pass
+Anatolia_West_Aegean_AG	I20320.AG	I20320	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	279530	Pass
+Anatolia_West_Aegean_AG	I8368.AG	I8368	Turkey_Medieval_Byzantine	Turkey	İznik-Basilica (Marmara, Bursa, İznik)	29.710	600	AG	274192	Pass
+Anatolia_West_Aegean_RomanByz	I8369.AG.TW	I8369	Turkey_Medieval_Byzantine	Turkey	İznik-Basilica (Marmara, Bursa, İznik)	29.710	600	AG	1124858	Pass
+Anatolia_West_Aegean_RomanByz	I8366.AG.TW	I8366	Turkey_Medieval_Byzantine	Turkey	İznik-Basilica (Marmara, Bursa, İznik)	29.710	600	AG	1114388	Pass
+Anatolia_West_Aegean_RomanByz	I20146.AG	I20146	Turkey_Medieval_Byzantine	Turkey	Stratonikeia-West-Church (Muğla, Yatağan)	28.065	1300	AG	906802	Pass
+Anatolia_West_Aegean_RomanByz	I20574.AG	I20574	Turkey_Medieval_Byzantine	Turkey	Stratonikeia-West-Church (Muğla, Yatağan)	28.065	1300	AG	869428	Pass
+Anatolia_West_Aegean_RomanByz	I20000.AG	I20000	Turkey_LateAntiquity_ImperialRoman	Turkey	Camandras-and-Dalagöz (Muğla, Yatağan)	28.030	224	AG	864250	Pass
+Anatolia_West_Aegean_RomanByz	I20259.AG	I20259	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	863101	Pass
+Anatolia_West_Aegean_RomanByz	I20260.AG	I20260	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	857496	Pass
+Anatolia_West_Aegean_RomanByz	I14839.AG	I14839	Turkey_Medieval_Byzantine	Turkey	İznik-Yenişehirkapı (Bursa, İznik)	29.710	484	AG	841541	Pass
+Anatolia_West_Aegean_RomanByz	I20265.AG	I20265	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	838526	Pass
+Anatolia_West_Aegean_RomanByz	I8371.AG	I8371	Turkey_Medieval_Byzantine	Turkey	İznik-Basilica (Marmara, Bursa, İznik)	29.710	600	AG	837905	Pass
+Anatolia_West_Aegean_RomanByz	I20264.AG	I20264	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	836223	Pass
+Anatolia_West_Aegean_RomanByz	I20145.AG	I20145	Turkey_Medieval_Byzantine	Turkey	Stratonikeia-West-Church (Muğla, Yatağan)	28.065	1300	AG	825356	Pass
+Anatolia_West_Aegean_RomanByz	I14832.AG	I14832	Turkey_Medieval_Byzantine	Turkey	Zeytinliada (Balikesir, Erdek)	27.788	800	AG	824404	Pass
+Anatolia_West_Aegean_RomanByz	I14831.AG	I14831	Turkey_Medieval_Byzantine	Turkey	Zeytinliada (Balikesir, Erdek)	27.788	800	AG	817867	Pass
+Anatolia_West_Aegean_RomanByz	I20266.AG	I20266	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	813436	Pass
+Anatolia_West_Aegean_RomanByz	I14822.AG	I14822	Turkey_Medieval_Byzantine	Turkey	Zeytinliada (Balikesir, Erdek)	27.788	800	AG	813207	Pass
+Anatolia_West_Aegean_RomanByz	I20001.AG	I20001	Turkey_LateAntiquity_ImperialRoman	Turkey	Camandras-and-Dalagöz (Muğla, Yatağan)	28.030	224	AG	812737	Pass
+Anatolia_West_Aegean_RomanByz	I14824.AG	I14824	Turkey_Medieval_Byzantine	Turkey	Zeytinliada (Balikesir, Erdek)	27.788	494	AG	806000	Pass
+Anatolia_West_Aegean_RomanByz	I14821.AG	I14821	Turkey_Medieval_Byzantine	Turkey	Zeytinliada (Balikesir, Erdek)	27.788	800	AG	799146	Pass
+Anatolia_West_Aegean_RomanByz	I20141.AG	I20141	Turkey_Medieval_Byzantine	Turkey	Stratonikeia-and-Lagina (Muğla, Yatağan)	28.030	1100	AG	792185	Pass
+Anatolia_West_Aegean_RomanByz	I14843.AG	I14843	Turkey_Medieval_Byzantine	Turkey	İznik-Yenişehirkapı (Bursa, İznik)	29.710	550	AG	776771	Pass
+Anatolia_West_Aegean_RomanByz	I14842.AG	I14842	Turkey_Medieval_Byzantine	Turkey	İznik-Yenişehirkapı (Bursa, İznik)	29.710	550	AG	770291	Pass
+Anatolia_West_Aegean_RomanByz	I20147.AG	I20147	Turkey_Medieval_Byzantine	Turkey	Stratonikeia-West-Church (Muğla, Yatağan)	28.065	1300	AG	734039	Pass
+Anatolia_West_Aegean_RomanByz	I20140.AG	I20140	Turkey_Medieval_Byzantine	Turkey	Stratonikeia-and-Lagina (Muğla, Yatağan)	28.030	1100	AG	681129	Pass
+Anatolia_West_Aegean_RomanByz	I20139.AG	I20139	Turkey_LateAntiquity_ImperialRoman	Turkey	Camandras-and-Dalagöz (Muğla, Yatağan)	28.030	224	AG	670052	Pass
+Anatolia_West_Aegean_RomanByz	I8373.AG	I8373	Turkey_Medieval_Byzantine	Turkey	İznik-Basilica (Marmara, Bursa, İznik)	29.710	600	AG	661326	Pass
+Anatolia_West_Aegean_RomanByz	I8370.AG	I8370	Turkey_Medieval_Byzantine	Turkey	İznik-Basilica (Marmara, Bursa, İznik)	29.710	600	AG	564479	Pass
+Anatolia_West_Aegean_RomanByz	I14845.AG	I14845	Turkey_ImperialRoman	Turkey	Apollonia (Bursa, Nilüfer)	28.690	50	AG	539597	Pass
+Anatolia_West_Aegean_RomanByz	I20142.AG	I20142	Turkey_Medieval_Byzantine	Turkey	Stratonikeia-West-Church (Muğla, Yatağan)	28.065	1300	AG	536205	Pass
+Anatolia_West_Aegean_RomanByz	I8367.AG	I8367	Turkey_Medieval_Byzantine	Turkey	İznik-Basilica (Marmara, Bursa, İznik)	29.710	600	AG	533576	Pass
+Anatolia_West_Aegean_RomanByz	I20143.AG	I20143	Turkey_Medieval_Byzantine	Turkey	Stratonikeia-West-Church (Muğla, Yatağan)	28.065	1300	AG	530672	Pass
+Anatolia_West_Aegean_RomanByz	I14833.AG	I14833	Turkey_Medieval_Byzantine	Turkey	İznik-Yenişehirkapı (Bursa, İznik)	29.710	550	AG	486411	Pass
+Anatolia_West_Aegean_RomanByz	I14840.AG	I14840	Turkey_Medieval_Byzantine	Turkey	İznik-Yenişehirkapı (Bursa, İznik)	29.710	472	AG	471140	Pass
+Anatolia_West_Aegean_RomanByz	I20144.AG	I20144	Turkey_Medieval_Byzantine	Turkey	Stratonikeia-West-Church (Muğla, Yatağan)	28.065	1300	AG	358379	Pass
+Anatolia_West_Aegean_RomanByz	I20261.AG	I20261	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	296470	Pass
+Anatolia_West_Aegean_RomanByz	I20320.AG	I20320	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	279530	Pass
+Anatolia_West_Aegean_RomanByz	I8368.AG	I8368	Turkey_Medieval_Byzantine	Turkey	İznik-Basilica (Marmara, Bursa, İznik)	29.710	600	AG	274192	Pass
+Druze_DG	S_Druze-1.DG	HGDP00569	Druze	Israel	Israel, modern 1	35.000	1950	SG	1118751	PROVISIONAL_PASS
+Druze_DG	S_Druze-2.DG	HGDP00597	Druze	Israel	Israel, modern 1	35.000	1950	SG	1114457	PROVISIONAL_PASS
+Druze_DG	HGDP00563.DG	HGDP00563	Druze	Israel	Israel, modern 1	35.000	1950	SG	1064499	PROVISIONAL_PASS
+Druze_DG	HGDP00557.DG	HGDP00557	Druze	Israel	Israel, modern 1	35.000	1950	SG	1064384	PROVISIONAL_PASS
+Druze_DG	HGDP00560.DG	HGDP00560	Druze	Israel	Israel, modern 1	35.000	1950	SG	1064351	PROVISIONAL_PASS
+Druze_DG	HGDP00598.DG	HGDP00598	Druze	Israel	Israel, modern 1	35.000	1950	SG	1064229	PROVISIONAL_PASS
+Druze_DG	HGDP00591.DG	HGDP00591	Druze	Israel	Israel, modern 1	35.000	1950	SG	1064195	PROVISIONAL_PASS
+Druze_DG	HGDP00586.DG	HGDP00586	Druze	Israel	Israel, modern 1	35.000	1950	SG	1064053	PROVISIONAL_PASS
+Druze_DG	HGDP00566.DG	HGDP00566	Druze	Israel	Israel, modern 1	35.000	1950	SG	1064013	PROVISIONAL_PASS
+Druze_DG	HGDP00577.DG	HGDP00577	Druze	Israel	Israel, modern 1	35.000	1950	SG	1063936	PROVISIONAL_PASS
+Druze_DG	HGDP00573.DG	HGDP00573	Druze	Israel	Israel, modern 1	35.000	1950	SG	1063819	PROVISIONAL_PASS
+Druze_DG	HGDP00574.DG	HGDP00574	Druze	Israel	Israel, modern 1	35.000	1950	SG	1063800	PROVISIONAL_PASS
+Druze_DG	HGDP00584.DG	HGDP00584	Druze	Israel	Israel, modern 1	35.000	1950	SG	1063631	PROVISIONAL_PASS
+Druze_DG	HGDP00601.DG	HGDP00601	Druze	Israel	Israel, modern 1	35.000	1950	SG	1063595	PROVISIONAL_PASS
+Druze_DG	HGDP00599.DG	HGDP00599	Druze	Israel	Israel, modern 1	35.000	1950	SG	1063586	PROVISIONAL_PASS
+Druze_DG	HGDP00587.DG	HGDP00587	Druze	Israel	Israel, modern 1	35.000	1950	SG	1063535	PROVISIONAL_PASS
+Druze_DG	HGDP00558.DG	HGDP00558	Druze	Israel	Israel, modern 1	35.000	1950	SG	1063337	PROVISIONAL_PASS
+Druze_DG	HGDP00575.DG	HGDP00575	Druze	Israel	Israel, modern 1	35.000	1950	SG	1063320	PROVISIONAL_PASS
+Druze_DG	HGDP00583.DG	HGDP00583	Druze	Israel	Israel, modern 1	35.000	1950	SG	1063269	PROVISIONAL_PASS
+Druze_DG	HGDP00567.DG	HGDP00567	Druze	Israel	Israel, modern 1	35.000	1950	SG	1063226	PROVISIONAL_PASS
+Druze_DG	HGDP00582.DG	HGDP00582	Druze	Israel	Israel, modern 1	35.000	1950	SG	1063199	PROVISIONAL_PASS
+Druze_DG	HGDP00600.DG	HGDP00600	Druze	Israel	Israel, modern 1	35.000	1950	SG	1063073	PROVISIONAL_PASS
+Druze_DG	HGDP00606.DG	HGDP00606	Druze	Israel	Israel, modern 1	35.000	1950	SG	1063070	PROVISIONAL_PASS
+Druze_DG	HGDP00588.DG	HGDP00588	Druze	Israel	Israel, modern 1	35.000	1950	SG	1063017	PROVISIONAL_PASS
+Druze_DG	HGDP00564.DG	HGDP00564	Druze	Israel	Israel, modern 1	35.000	1950	SG	1062944	PROVISIONAL_PASS
+Druze_DG	HGDP00572.DG	HGDP00572	Druze	Israel	Israel, modern 1	35.000	1950	SG	1062931	PROVISIONAL_PASS
+Druze_DG	HGDP00595.DG	HGDP00595	Druze	Israel	Israel, modern 1	35.000	1950	SG	1062798	PROVISIONAL_PASS
+Druze_DG	HGDP00581.DG	HGDP00581	Druze	Israel	Israel, modern 1	35.000	1950	SG	1062784	PROVISIONAL_PASS
+Druze_DG	HGDP00578.DG	HGDP00578	Druze	Israel	Israel, modern 1	35.000	1950	SG	1062665	PROVISIONAL_PASS
+Druze_DG	HGDP00559.DG	HGDP00559	Druze	Israel	Israel, modern 1	35.000	1950	SG	1062653	PROVISIONAL_PASS
+Druze_DG	HGDP00580.DG	HGDP00580	Druze	Israel	Israel, modern 1	35.000	1950	SG	1062312	PROVISIONAL_PASS
+Druze_DG	HGDP00571.DG	HGDP00571	Druze	Israel	Israel, modern 1	35.000	1950	SG	1062124	PROVISIONAL_PASS
+Druze_DG	HGDP00594.DG	HGDP00594	Druze	Israel	Israel, modern 1	35.000	1950	SG	1062095	PROVISIONAL_PASS
+Druze_DG	HGDP00565.DG	HGDP00565	Druze	Israel	Israel, modern 1	35.000	1950	SG	1061598	PROVISIONAL_PASS
+Druze_DG	HGDP00604.DG	HGDP00604	Druze	Israel	Israel, modern 1	35.000	1950	SG	1061227	PROVISIONAL_PASS
+Druze_DG	HGDP00602.DG	HGDP00602	Druze	Israel	Israel, modern 1	35.000	1950	SG	1061093	PROVISIONAL_PASS
+Druze_DG	HGDP00568.DG	HGDP00568	Druze	Israel	Israel, modern 1	35.000	1950	SG	1060832	PROVISIONAL_PASS
+Druze_DG	HGDP00561.DG	HGDP00561	Druze	Israel	Israel, modern 1	35.000	1950	SG	1059966	PROVISIONAL_PASS
+Druze_DG	HGDP00562.DG	HGDP00562	Druze	Israel	Israel, modern 1	35.000	1950	SG	1059674	PROVISIONAL_PASS
+Druze_DG	HGDP00576.DG	HGDP00576	Druze	Israel	Israel, modern 1	35.000	1950	SG	1058347	PROVISIONAL_PASS
+Druze_DG	HGDP00590.DG	HGDP00590	Druze	Israel	Israel, modern 1	35.000	1950	SG	1058347	PROVISIONAL_PASS
+Druze_DG	HGDP00579.DG	HGDP00579	Druze	Israel	Israel, modern 1	35.000	1950	SG	1054142	PROVISIONAL_PASS
+Erfurt_EU	I14847.AG	I14847	Germany_Medieval_Jewish-highEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1325	AG	839550	Pass
+Erfurt_EU	I13862.AG	I13862	Germany_Medieval_Jewish-highEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1325	AG	830991	Pass
+Erfurt_EU	I14740.AG	I14740	Germany_Medieval_Jewish-highEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1347	AG	829254	Pass
+Erfurt_EU	I14738.AG	I14738	Germany_Medieval_Jewish-highEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1325	AG	819665	Pass
+Erfurt_EU	I14904.AG	I14904	Germany_Medieval_Jewish-highEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1344	AG	712802	Pass
+Erfurt_EU	I13866.AG	I13866	Germany_Medieval_Jewish-highEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1325	AG	654373	Pass
+Erfurt_EU	I13868.AG	I13868	Germany_Medieval_Jewish-highEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1325	AG	624874	Pass
+Erfurt_EU	I13869.AG	I13869	Germany_Medieval_Jewish-highEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1291	AG	613387	Pass
+Erfurt_EU	I14850.AG	I14850	Germany_Medieval_Jewish-highEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1346	AG	556228	Pass
+Erfurt_EU	I14897.AG.TW	I14897	Germany_Medieval_Jewish-highEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1347	AG	546377	Pass
+Erfurt_EU	I14853.AG	I14853	Germany_Medieval_Jewish-highEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1344	AG	523679	Pass
+Erfurt_EU	I14898.AG	I14898	Germany_Medieval_Jewish-highEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1335	AG	117038	Pass
+Erfurt_EU_3pair_AG	I14738.AG	I14738	Germany_Medieval_Jewish-highEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1325	AG	819665	Pass
+Erfurt_EU_3pair_AG	I14740.AG	I14740	Germany_Medieval_Jewish-highEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1347	AG	829254	Pass
+Erfurt_EU_3pair_AG	I14847.AG	I14847	Germany_Medieval_Jewish-highEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1325	AG	839550	Pass
+Erfurt_EU_3pair_SG	I14738.SG	I14738	Germany_Medieval_Jewish-highEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1325	SG	1114919	Pass
+Erfurt_EU_3pair_SG	I14740.SG	I14740	Germany_Medieval_Jewish-highEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1347	SG	1080577	Pass
+Erfurt_EU_3pair_SG	I14847.SG	I14847	Germany_Medieval_Jewish-highEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1325	SG	1114873	Pass
+Erfurt_ME	I13867.AG	I13867	Germany_Medieval_Jewish-lowEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1325	AG	787220	Pass
+Erfurt_ME	I14852.AG.TW	I14852	Germany_Medieval_Jewish-lowEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1325	AG	747038	Pass
+Erfurt_ME	I13864.AG	I13864	Germany_Medieval_Jewish-lowEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1325	AG	686443	Pass
+Erfurt_ME	I14736.AG	I14736	Germany_Medieval_Jewish-lowEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1325	AG	681508	Pass
+Erfurt_ME	I14741.AG.TW	I14741	Germany_Medieval_Jewish-lowEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1341	AG	616120	Pass
+Erfurt_ME	I14903.AG	I14903	Germany_Medieval_Jewish-lowEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1325	AG	609029	Pass
+Erfurt_ME	I13863.AG.TW	I13863	Germany_Medieval_Jewish-lowEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1325	AG	580020	Pass
+Erfurt_ME	I13865.AG	I13865	Germany_Medieval_Jewish-lowEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1325	AG	559266	Pass
+Erfurt_ME	I14851.AG	I14851	Germany_Medieval_Jewish-lowEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1346	AG	430901	Pass
+Erfurt_ME	I14737.AG	I14737	Germany_Medieval_Jewish-lowEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1346	AG	391553	Pass
+Erfurt_ME	I13870.AG	I13870	Germany_Medieval_Jewish-lowEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1325	AG	373700	Pass
+Erfurt_ME	I13861.AG	I13861	Germany_Medieval_Jewish-lowEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1325	AG	334479	Pass
+Erfurt_ME	I14739.AG	I14739	Germany_Medieval_Jewish-lowEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1325	AG	330347	Pass
+Erfurt_ME_core	I13867.AG	I13867	Germany_Medieval_Jewish-lowEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1325	AG	787220	Pass
+Erfurt_ME_core	I13864.AG	I13864	Germany_Medieval_Jewish-lowEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1325	AG	686443	Pass
+Erfurt_ME_core	I14736.AG	I14736	Germany_Medieval_Jewish-lowEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1325	AG	681508	Pass
+Erfurt_ME_core	I14741.AG.TW	I14741	Germany_Medieval_Jewish-lowEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1341	AG	616120	Pass
+Erfurt_ME_core	I14903.AG	I14903	Germany_Medieval_Jewish-lowEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1325	AG	609029	Pass
+Erfurt_ME_core	I13865.AG	I13865	Germany_Medieval_Jewish-lowEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1325	AG	559266	Pass
+Erfurt_ME_core	I14737.AG	I14737	Germany_Medieval_Jewish-lowEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1346	AG	391553	Pass
+Erfurt_ME_core	I13861.AG	I13861	Germany_Medieval_Jewish-lowEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1325	AG	334479	Pass
+Erfurt_ME_core	I14739.AG	I14739	Germany_Medieval_Jewish-lowEastEU	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	11.027	1325	AG	330347	Pass
+Han	S_Han-1.DG	HGDP00783	Han	China	China, modern, 1	114.000	1950	SG	1119545	PROVISIONAL_PASS
+Han	B_Han-3.DG	HGDP00775	Han	China	China, modern, 1	114.000	1950	SG	1118654	PROVISIONAL_PASS
+Han	S_Han-2.DG	HGDP00785	Han	China	China, modern, 1	114.000	1950	SG	1117128	PROVISIONAL_PASS
+Han	HGDP00822.DG	HGDP00822	Han	China	China, modern, 1	114.000	1950	SG	1065206	PROVISIONAL_PASS
+Han	HGDP01294.DG	HGDP01294	Han	China	China, modern, 1	114.000	1950	SG	1063513	PROVISIONAL_PASS
+Han	HGDP01291.DG	HGDP01291	Han	China	China, modern, 1	114.000	1950	SG	1063453	PROVISIONAL_PASS
+Han	HGDP00819.DG	HGDP00819	Han	China	China, modern, 1	114.000	1950	SG	1063349	PROVISIONAL_PASS
+Han	HGDP00774.DG	HGDP00774	Han	China	China, modern, 1	114.000	1950	SG	1063156	PROVISIONAL_PASS
+Han	HGDP01288.DG	HGDP01288	Han	China	China, modern, 1	114.000	1950	SG	1062816	PROVISIONAL_PASS
+Han	HGDP00781.DG	HGDP00781	Han	China	China, modern, 1	114.000	1950	SG	1062793	PROVISIONAL_PASS
+Han	HGDP00815.DG	HGDP00815	Han	China	China, modern, 1	114.000	1950	SG	1062761	PROVISIONAL_PASS
+Han	HGDP01295.DG	HGDP01295	Han	China	China, modern, 1	114.000	1950	SG	1062723	PROVISIONAL_PASS
+Han	HGDP00977.DG	HGDP00977	Han	China	China, modern, 1	114.000	1950	SG	1062661	PROVISIONAL_PASS
+Han	HGDP00821.DG	HGDP00821	Han	China	China, modern, 1	114.000	1950	SG	1062626	PROVISIONAL_PASS
+Han	HGDP00812.DG	HGDP00812	Han	China	China, modern, 1	114.000	1950	SG	1062543	PROVISIONAL_PASS
+Han	HGDP00780.DG	HGDP00780	Han	China	China, modern, 1	114.000	1950	SG	1062413	PROVISIONAL_PASS
+Han	HGDP00975.DG	HGDP00975	Han	China	China, modern, 1	114.000	1950	SG	1062236	PROVISIONAL_PASS
+Han	HGDP00973.DG	HGDP00973	Han	China	China, modern, 1	114.000	1950	SG	1062222	PROVISIONAL_PASS
+Han	HGDP00814.DG	HGDP00814	Han	China	China, modern, 1	114.000	1950	SG	1062168	PROVISIONAL_PASS
+Han	HGDP01289.DG	HGDP01289	Han	China	China, modern, 1	114.000	1950	SG	1062108	PROVISIONAL_PASS
+Han	HGDP01287.DG	HGDP01287	Han	China	China, modern, 1	114.000	1950	SG	1061939	PROVISIONAL_PASS
+Han	HGDP00974.DG	HGDP00974	Han	China	China, modern, 1	114.000	1950	SG	1061759	PROVISIONAL_PASS
+Han	HGDP01023.DG	HGDP01023	Han	China	China, modern, 1	114.000	1950	SG	1061602	PROVISIONAL_PASS
+Han	HGDP00779.DG	HGDP00779	Han	China	China, modern, 1	114.000	1950	SG	1061561	PROVISIONAL_PASS
+Han	HGDP00817.DG	HGDP00817	Han	China	China, modern, 1	114.000	1950	SG	1061537	PROVISIONAL_PASS
+Han	HGDP01021.DG	HGDP01021	Han	China	China, modern, 1	114.000	1950	SG	1061350	PROVISIONAL_PASS
+Han	HGDP00813.DG	HGDP00813	Han	China	China, modern, 1	114.000	1950	SG	1061333	PROVISIONAL_PASS
+Han	HGDP00777.DG	HGDP00777	Han	China	China, modern, 1	114.000	1950	SG	1061184	PROVISIONAL_PASS
+Han	HGDP00786.DG	HGDP00786	Han	China	China, modern, 1	114.000	1950	SG	1061171	PROVISIONAL_PASS
+Han	HGDP01296.DG	HGDP01296	Han	China	China, modern, 1	114.000	1950	SG	1061126	PROVISIONAL_PASS
+Han	HGDP00971.DG	HGDP00971	Han	China	China, modern, 1	114.000	1950	SG	1060949	PROVISIONAL_PASS
+Han	HGDP00784.DG	HGDP00784	Han	China	China, modern, 1	114.000	1950	SG	1060871	PROVISIONAL_PASS
+Han	HGDP01293.DG	HGDP01293	Han	China	China, modern, 1	114.000	1950	SG	1060656	PROVISIONAL_PASS
+Han	HGDP00782.DG	HGDP00782	Han	China	China, modern, 1	114.000	1950	SG	1060623	PROVISIONAL_PASS
+Han	HGDP00818.DG	HGDP00818	Han	China	China, modern, 1	114.000	1950	SG	1060547	PROVISIONAL_PASS
+Han	HGDP01292.DG	HGDP01292	Han	China	China, modern, 1	114.000	1950	SG	1059391	PROVISIONAL_PASS
+Han	HGDP00776.DG	HGDP00776	Han	China	China, modern, 1	114.000	1950	SG	1059368	PROVISIONAL_PASS
+Han	HGDP01290.DG	HGDP01290	Han	China	China, modern, 1	114.000	1950	SG	1058144	PROVISIONAL_PASS
+Han	HGDP00778.DG	HGDP00778	Han	China	China, modern, 1	114.000	1950	SG	1057579	PROVISIONAL_PASS
+Han	HGDP00811.DG	HGDP00811	Han	China	China, modern, 1	114.000	1950	SG	1056244	PROVISIONAL_PASS
+Han	HGDP00976.DG	HGDP00976	Han	China	China, modern, 1	114.000	1950	SG	1055255	PROVISIONAL_PASS
+Han	HGDP00820.DG	HGDP00820	Han	China	China, modern, 1	114.000	1950	SG	1053102	PROVISIONAL_PASS
+Han	HGDP00972.DG	HGDP00972	Han	China	China, modern, 1	114.000	1950	SG	1052055	PROVISIONAL_PASS
+Iberia_LateAntiq_Christian	ldo039.SG	ldo039	Spain_LateAntiquity_Christian	Spain	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	-2.627	750	SG	1122310	Pass
+Iberia_LateAntiq_Christian	ldo054.SG	ldo054	Spain_LateAntiquity_Christian	Spain	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	-2.627	750	SG	1091424	Pass
+Iberia_LateAntiq_Christian	ldo263.SG	ldo263	Spain_LateAntiquity_Christian	Spain	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	-2.627	750	SG	1065158	Pass
+Iberia_LateAntiq_Christian	ldo037.SG	ldo037	Spain_LateAntiquity_Christian	Spain	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	-2.627	750	SG	1048497	Pass
+Iberia_LateAntiq_Christian	ldo048.SG	ldo048	Spain_LateAntiquity_Christian	Spain	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	-2.627	750	SG	1017503	Pass
+Iberia_LateAntiq_Christian	ldo062.SG	ldo062	Spain_LateAntiquity_Christian	Spain	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	-2.627	750	SG	1010185	Pass
+Iberia_LateAntiq_Christian	ldo050.SG	ldo050	Spain_LateAntiquity_Christian	Spain	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	-2.627	750	SG	970645	Pass
+Iberia_LateAntiq_Christian	ldo038.SG	ldo038	Spain_LateAntiquity_Christian	Spain	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	-2.627	750	SG	949009	Pass
+Iberia_LateAntiq_Christian	ldo060.SG	ldo060	Spain_LateAntiquity_Christian	Spain	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	-2.627	750	SG	904283	Pass
+Iberia_LateAntiq_Christian	ldo044.SG	ldo044	Spain_LateAntiquity_Christian	Spain	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	-2.627	750	SG	886440	Pass
+Iberia_LateAntiq_Christian	ldo264.SG	ldo264	Spain_LateAntiquity_Christian	Spain	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	-2.627	750	SG	881664	Pass
+Iberia_LateAntiq_Christian	ldo055.SG	ldo055	Spain_LateAntiquity_Christian	Spain	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	-2.627	750	SG	833915	Pass
+Iberia_LateAntiq_Christian	ldo049.SG	ldo049	Spain_LateAntiquity_Christian	Spain	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	-2.627	750	SG	823764	Pass
+Iberia_LateAntiq_Christian	ldo254.SG	ldo254	Spain_LateAntiquity_Christian	Spain	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	-2.627	750	SG	812323	Pass
+Iberia_LateAntiq_Christian	ldo057.SG	ldo057	Spain_LateAntiquity_Christian	Spain	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	-2.627	750	SG	798386	Pass
+Iberia_LateAntiq_Christian	ldo160.SG	ldo160	Spain_LateAntiquity_Christian	Spain	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	-2.627	750	SG	691875	Pass
+Iberia_LateAntiq_Christian	ldo066.SG	ldo066	Spain_LateAntiquity_Christian	Spain	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	-2.627	750	SG	644330	Pass
+Iberia_LateAntiq_Christian	ldo257.SG	ldo257	Spain_LateAntiquity_Christian	Spain	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	-2.627	750	SG	610138	Pass
+Iberia_LateAntiq_Christian	ldo043.SG	ldo043	Spain_LateAntiquity_Christian	Spain	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	-2.627	750	SG	575893	Pass
+Iberia_LateAntiq_Christian	ldo040.SG	ldo040	Spain_LateAntiquity_Christian	Spain	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	-2.627	750	SG	569528	Pass
+Iberia_LateAntiq_Christian	ldo052.SG	ldo052	Spain_LateAntiquity_Christian	Spain	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	-2.627	750	SG	539649	Pass
+Iberia_LateAntiq_Christian	ldo059.SG	ldo059	Spain_LateAntiquity_Christian	Spain	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	-2.627	750	SG	385076	Pass
+Iberia_LateAntiq_Christian	ldo042.SG	ldo042	Spain_LateAntiquity_Christian	Spain	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	-2.627	750	SG	343758	Pass
+Iberia_LateAntiq_Christian	ldo045.SG	ldo045	Spain_LateAntiquity_Christian	Spain	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	-2.627	750	SG	281891	Pass
+Iberia_LateAntiq_Christian	ldo249.SG	ldo249	Spain_LateAntiquity_Christian	Spain	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	-2.627	750	SG	197195	Pass
+Iberia_LateAntiq_Christian	ldo058.SG	ldo058	Spain_LateAntiquity_Christian	Spain	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	-2.627	750	SG	179289	Pass
+Italy_Basilicata_LateAntiquity	VEN015.AG	VEN015	Italy_Basilicata_LateAntiquity_Roman	Italy	Venosa (Basilicata, Potenza)	15.827	700	AG	867610	Pass
+Italy_Basilicata_LateAntiquity	VEN013.AG	VEN013	Italy_Basilicata_LateAntiquity_Roman	Italy	Venosa (Basilicata, Potenza)	15.827	700	AG	554539	Pass
+Italy_Basilicata_LateAntiquity	VEN016.AG	VEN016	Italy_Basilicata_LateAntiquity_Roman	Italy	Venosa (Basilicata, Potenza)	15.827	700	AG	418919	Pass
+Italy_Basilicata_LateAntiquity	VEN005.AG	VEN005	Italy_Basilicata_LateAntiquity_Roman	Italy	Venosa (Basilicata, Potenza)	15.827	700	AG	220321	Pass
+Italy_Basilicata_LateAntiquity	VEN010.AG	VEN010	Italy_Basilicata_LateAntiquity_Roman	Italy	Venosa (Basilicata, Potenza)	15.827	700	AG	107127	Pass
+Italy_Basilicata_LateAntiquity	VEN009.AG	VEN009	Italy_Basilicata_LateAntiquity_Roman	Italy	Venosa (Basilicata, Potenza)	15.827	700	AG	100340	Pass
+Italy_IA_Etruscan	VET003_4.AG	VET003_4	Italy_Tuscany_IA_a_IA_b_Etruscan	Italy	Vetulonia (Tuscany, Grosseto)	10.971	-755	AG	936245	Pass
+Italy_IA_Etruscan	CAM001.AG	CAM001	Italy_Tuscany_IA_a_IA_b_Etruscan	Italy	Campiglia dei Foci (Tuscany, Siena)	11.074	-647	AG	898528	Pass
+Italy_IA_Etruscan	TAQ019.AG	TAQ019	Italy_Lazio_IA_c_IA_d_Etruscan	Italy	Tarquinia (Lazio, Viterbo)	11.768	-223	AG	887351	Pass
+Italy_IA_Etruscan	TAQ015.AG	TAQ015	Italy_Lazio_IA_c_IA_d_Etruscan	Italy	Tarquinia (Lazio, Viterbo)	11.768	-146	AG	855001	Pass
+Italy_IA_Etruscan	TAQ024.AG	TAQ024	Italy_Lazio_IA_c_IA_d_Etruscan	Italy	Tarquinia (Lazio, Viterbo)	11.768	-217	AG	838002	Pass
+Italy_IA_Etruscan	TAQ016.AG	TAQ016	Italy_Lazio_IA_c_IA_d_Etruscan	Italy	Tarquinia (Lazio, Viterbo)	11.768	-201	AG	834185	Pass
+Italy_IA_Etruscan	TAQ018.AG	TAQ018	Italy_Lazio_IA_c_IA_d_Etruscan	Italy	Tarquinia (Lazio, Viterbo)	11.768	-201	AG	833406	Pass
+Italy_IA_Etruscan	TAQ005.AG	TAQ005	Italy_Lazio_IA_c_IA_d_Etruscan	Italy	Tarquinia (Lazio, Viterbo)	11.768	-201	AG	821184	Pass
+Italy_IA_Etruscan	TAQ001.AG	TAQ001	Italy_Lazio_IA_c_IA_d_Etruscan	Italy	Tarquinia (Lazio, Viterbo)	11.768	-225	AG	812765	Pass
+Italy_IA_Etruscan	TAQ017.AG	TAQ017	Italy_Lazio_IA_c_IA_d_Etruscan	Italy	Tarquinia (Lazio, Viterbo)	11.768	-225	AG	796631	Pass
+Italy_IA_Etruscan	TAQ004.AG	TAQ004	Italy_Lazio_IA_c_IA_d_Etruscan	Italy	Tarquinia (Lazio, Viterbo)	11.768	-201	AG	775541	Pass
+Italy_IA_Etruscan	CAM002.AG	CAM002	Italy_Tuscany_IA_a_IA_b_Etruscan	Italy	Campiglia dei Foci (Tuscany, Siena)	11.074	-639	AG	766933	Pass
+Italy_IA_Etruscan	VET007.AG	VET007	Italy_Tuscany_IA_a_IA_b_Etruscan	Italy	Vetulonia (Tuscany, Grosseto)	10.971	-771	AG	762020	Pass
+Italy_IA_Etruscan	PRZ002.AG	PRZ002	Italy_Tuscany_IA_a_IA_b_Etruscan	Italy	Poggio Renzo (Tuscany, Siena)	11.951	-629	AG	731987	Pass
+Italy_IA_Etruscan	PRZ001.AG	PRZ001	Italy_Tuscany_IA_a_IA_b_Etruscan	Italy	Poggio Renzo (Tuscany, Siena)	11.951	-660	AG	709231	Pass
+Italy_IA_Etruscan	TAQ012.AG	TAQ012	Italy_Lazio_IA_c_IA_d_Etruscan	Italy	Tarquinia (Lazio, Viterbo)	11.768	-201	AG	643043	Pass
+Italy_IA_Etruscan	TAQ010.AG	TAQ010	Italy_Lazio_IA_c_IA_d_Etruscan	Italy	Tarquinia (Lazio, Viterbo)	11.768	-201	AG	630664	Pass
+Italy_IA_Etruscan	VET002.AG	VET002	Italy_Tuscany_IA_a_IA_b_Etruscan	Italy	Vetulonia (Tuscany, Grosseto)	10.971	-664	AG	627893	Pass
+Italy_IA_Etruscan	CAM003.AG	CAM003	Italy_Tuscany_IA_a_IA_b_Etruscan	Italy	Campiglia dei Foci (Tuscany, Siena)	11.074	-644	AG	599145	Pass
+Italy_IA_Etruscan	TAQ008.AG	TAQ008	Italy_Lazio_IA_c_IA_d_Etruscan	Italy	Tarquinia (Lazio, Viterbo)	11.768	-201	AG	499867	Pass
+Italy_IA_Etruscan	TAQ013.AG	TAQ013	Italy_Lazio_IA_c_IA_d_Etruscan	Italy	Tarquinia (Lazio, Viterbo)	11.768	-201	AG	459322	Pass
+Italy_IA_Etruscan	VET010.AG	VET010	Italy_Tuscany_IA_a_IA_b_Etruscan	Italy	Vetulonia (Tuscany, Grosseto)	10.971	-653	AG	406969	Pass
+Italy_IA_Etruscan	TAQ006.AG	TAQ006	Italy_Lazio_IA_c_IA_d_Etruscan	Italy	Tarquinia (Lazio, Viterbo)	11.768	-201	AG	322733	Pass
+Italy_IA_Etruscan	VEU001.AG	VEU001	Italy_Tuscany_IA_a_IA_b_Etruscan	Italy	Vetulonia (Tuscany, Grosseto)	10.971	-665	AG	242646	Pass
+Italy_IA_Etruscan	VET001.AG	VET001	Italy_Tuscany_IA_a_IA_b_Etruscan	Italy	Vetulonia (Tuscany, Grosseto)	10.971	-550	AG	180394	Pass
+Italy_IA_Etruscan	MAS004.AG	MAS004	Italy_Tuscany_IA_a_IA_b_Etruscan	Italy	Marsiliana d'Albegna (Tuscany, Grosseto)	11.334	-725	AG	117786	Pass
+Italy_IA_Etruscan_SG	R10361.SG	R10361	Italy_Lazio_IA_Etruscan	Italy	Monterozzi necropolis (Lazio, Viterbo, Tarquinia)	11.758	-378	SG	971815	Pass
+Italy_IA_Etruscan_SG	R10343.SG	R10343	Italy_Lazio_IA_Etruscan	Italy	Monterozzi necropolis (Lazio, Viterbo, Tarquinia)	11.758	-378	SG	800924	Pass
+Italy_IA_Etruscan_SG	R10338.SG	R10338	Italy_Lazio_IA_Etruscan	Italy	Monterozzi necropolis (Lazio, Viterbo, Tarquinia)	11.758	-378	SG	792900	Pass
+Italy_IA_Etruscan_SG	R10340.SG	R10340	Italy_Lazio_IA_Etruscan	Italy	Monterozzi necropolis (Lazio, Viterbo, Tarquinia)	11.758	-378	SG	748901	Pass
+Italy_IA_Etruscan_SG	R10344.SG	R10344	Italy_Lazio_IA_Etruscan	Italy	Monterozzi necropolis (Lazio, Viterbo, Tarquinia)	11.758	-642	SG	524145	Pass
+Italy_Imperial_Rome	R37.SG	R37	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Isola Sacra (Lazio, Rome)	12.259	200	SG	1019117	Pass
+Italy_Imperial_Rome	R39.SG	R39	Italy_Lazio_ImperialRoman_Roman	Italy	Isola Sacra (Lazio, Rome)	12.259	152	SG	990086	Pass
+Italy_Imperial_Rome	R69.SG	R69	Italy_Lazio_ImperialRoman_Roman	Italy	ANAS necropolis (Lazio, Rome, Acilia)	12.469	200	SG	977251	Pass
+Italy_Imperial_Rome	R1545.SG	R1545	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Mazzano Romano (Lazio, Rome)	12.325	200	SG	961634	Pass
+Italy_Imperial_Rome	R43.SG	R43	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Isola Sacra (Lazio, Rome)	12.259	200	SG	957176	Pass
+Italy_Imperial_Rome	R436.SG	R436	Italy_Lazio_ImperialRoman_Roman	Italy	Palestrina Antina (Lazio, Rome)	12.779	100	SG	946096	Pass
+Italy_Imperial_Rome	R50.SG	R50	Italy_Lazio_ImperialRoman_Roman	Italy	Centocelle (Lazio, Rome)	12.549	251	SG	924242	Pass
+Italy_Imperial_Rome	R49.SG	R49	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Centocelle (Lazio, Rome)	12.549	200	SG	886966	Pass
+Italy_Imperial_Rome	R114.SG	R114	Italy_Lazio_ImperialRoman_Roman	Italy	Via Paisiello (Necropoli Salaria) (Lazio, Metropolitan City of Rome)	12.491	100	SG	865885	Pass
+Italy_Imperial_Rome	R38.SG	R38	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Isola Sacra (Lazio, Rome)	12.259	200	SG	863066	Pass
+Italy_Imperial_Rome	R41.SG	R41	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Isola Sacra (Lazio, Rome)	12.259	200	SG	861848	Pass
+Italy_Imperial_Rome	R115.SG	R115	Italy_Lazio_ImperialRoman_Roman	Italy	Via Paisiello (Necropoli Salaria) (Lazio, Metropolitan City of Rome)	12.491	100	SG	850618	Pass
+Italy_Imperial_Rome	R78.SG	R78	Italy_Lazio_ImperialRoman_Roman	Italy	Viale Rossini (Necropoli Salaria) (Lazio, Metropolitan City of Rome)	12.489	100	SG	849875	Pass
+Italy_Imperial_Rome	R44.SG	R44	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Isola Sacra (Lazio, Rome)	12.259	200	SG	824902	Pass
+Italy_Imperial_Rome	R126.SG	R126	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Casale del Dolce (Lazio, Frosinone)	13.150	300	SG	819396	Pass
+Italy_Imperial_Rome	R40.SG	R40	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Isola Sacra (Lazio, Rome)	12.259	200	SG	813907	Pass
+Italy_Imperial_Rome	R1549.SG	R1549	Italy_Lazio_ImperialRoman_Roman	Italy	Monterotondo (Lazio, Rome)	12.587	136	SG	809631	Pass
+Italy_Imperial_Rome	R1543.SG	R1543	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Mazzano Romano (Lazio, Rome)	12.325	200	SG	798788	Pass
+Italy_Imperial_Rome	R51.SG	R51	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Centocelle (Lazio, Rome)	12.549	200	SG	793607	Pass
+Italy_Imperial_Rome	R11111.SG	R11111	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Isola Sacra (Lazio, Rome)	12.259	200	SG	790794	Pass
+Italy_Imperial_Rome	R73.SG	R73	Italy_Lazio_ImperialRoman_Roman	Italy	ANAS necropolis (Lazio, Rome, Acilia)	12.469	200	SG	787492	Pass
+Italy_Imperial_Rome	R11113.SG	R11113	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Isola Sacra (Lazio, Rome)	12.259	200	SG	781406	Pass
+Italy_Imperial_Rome	R128.SG	R128	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Casale del Dolce (Lazio, Frosinone)	13.150	200	SG	776965	Pass
+Italy_Imperial_Rome	R1544.SG	R1544	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Mazzano Romano (Lazio, Rome)	12.325	200	SG	766366	Pass
+Italy_Imperial_Rome	R11120.SG	R11120	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Isola Sacra (Lazio, Rome)	12.259	200	SG	764908	Pass
+Italy_Imperial_Rome	R11112.SG	R11112	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Isola Sacra (Lazio, Rome)	12.259	200	SG	752896	Pass
+Italy_Imperial_Rome	R1548.SG	R1548	Italy_Lazio_ImperialRoman_Roman	Italy	Monterotondo (Lazio, Rome)	12.587	136	SG	746004	Pass
+Italy_Imperial_Rome	R71.SG	R71	Italy_Lazio_ImperialRoman_Roman	Italy	ANAS necropolis (Lazio, Rome, Acilia)	12.469	200	SG	720900	Pass
+Italy_Imperial_Rome	R11116.SG	R11116	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Isola Sacra (Lazio, Rome)	12.259	200	SG	716706	Pass
+Italy_Imperial_Rome	R72.SG	R72	Italy_Lazio_ImperialRoman_Roman	Italy	ANAS necropolis (Lazio, Rome, Acilia)	12.469	200	SG	703143	Pass
+Italy_Imperial_Rome	R11119.SG	R11119	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Isola Sacra (Lazio, Rome)	12.259	200	SG	700980	Pass
+Italy_Imperial_Rome	R11117.SG	R11117	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Isola Sacra (Lazio, Rome)	12.259	200	SG	674331	Pass
+Italy_Imperial_Rome	R125.SG	R125	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Casale del Dolce (Lazio, Frosinone)	13.150	200	SG	641405	Pass
+Italy_Imperial_Rome	R123.SG	R123	Italy_Lazio_ImperialRoman_Roman	Italy	Casale del Dolce (Lazio, Frosinone)	13.150	170	SG	638205	Pass
+Italy_Imperial_Rome	R76.SG	R76	Italy_Lazio_ImperialRoman_Roman	Italy	Viale Rossini (Necropoli Salaria) (Lazio, Metropolitan City of Rome)	12.489	100	SG	633848	Pass
+Italy_Imperial_Rome	R11109.SG	R11109	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Isola Sacra (Lazio, Rome)	12.259	200	SG	610006	Pass
+Italy_Imperial_Rome	R113.SG	R113	Italy_Lazio_ImperialRoman_Roman	Italy	Via Paisiello (Necropoli Salaria) (Lazio, Metropolitan City of Rome)	12.491	100	SG	603893	Pass
+Italy_Imperial_Rome	R131.SG	R131	Italy_Lazio_ImperialRoman_Roman	Italy	Via Paisiello (Necropoli Salaria) (Lazio, Metropolitan City of Rome)	12.491	100	SG	579376	Pass
+Italy_Imperial_Rome	R66.SG	R66	Italy_Lazio_ImperialRoman_Roman	Italy	ANAS necropolis (Lazio, Rome, Acilia)	12.469	200	SG	574695	Pass
+Italy_Imperial_Rome	R75.SG	R75	Italy_Lazio_ImperialRoman_Roman	Italy	Viale Rossini (Necropoli Salaria) (Lazio, Metropolitan City of Rome)	12.489	100	SG	570348	Pass
+Italy_Imperial_Rome	R81.SG	R81	Italy_Lazio_ImperialRoman_Roman	Italy	Viale Rossini (Necropoli Salaria) (Lazio, Metropolitan City of Rome)	12.489	100	SG	520155	Pass
+Italy_Imperial_Rome	T21_new.SG	T21_new	Italy_Lazio_ImperialRoman_Roman	Italy	Casal Bertole (Lazio, Rome)	12.533	150	SG	263828	Pass
+Italy_Imperial_Rome	T46.SG	T46	Italy_Lazio_ImperialRoman_Roman	Italy	Casal Bertole (Lazio, Rome)	12.533	150	SG	182732	Pass
+Italy_Imperial_Rome	TAQ020.AG	TAQ020	Italy_Lazio_ImperialRoman_Roman	Italy	Tarquinia (Lazio, Viterbo)	11.768	196	AG	103676	Pass
+Italy_Imperial_Rome_SG	R37.SG	R37	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Isola Sacra (Lazio, Rome)	12.259	200	SG	1019117	Pass
+Italy_Imperial_Rome_SG	R39.SG	R39	Italy_Lazio_ImperialRoman_Roman	Italy	Isola Sacra (Lazio, Rome)	12.259	152	SG	990086	Pass
+Italy_Imperial_Rome_SG	R69.SG	R69	Italy_Lazio_ImperialRoman_Roman	Italy	ANAS necropolis (Lazio, Rome, Acilia)	12.469	200	SG	977251	Pass
+Italy_Imperial_Rome_SG	R1545.SG	R1545	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Mazzano Romano (Lazio, Rome)	12.325	200	SG	961634	Pass
+Italy_Imperial_Rome_SG	R43.SG	R43	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Isola Sacra (Lazio, Rome)	12.259	200	SG	957176	Pass
+Italy_Imperial_Rome_SG	R436.SG	R436	Italy_Lazio_ImperialRoman_Roman	Italy	Palestrina Antina (Lazio, Rome)	12.779	100	SG	946096	Pass
+Italy_Imperial_Rome_SG	R50.SG	R50	Italy_Lazio_ImperialRoman_Roman	Italy	Centocelle (Lazio, Rome)	12.549	251	SG	924242	Pass
+Italy_Imperial_Rome_SG	R49.SG	R49	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Centocelle (Lazio, Rome)	12.549	200	SG	886966	Pass
+Italy_Imperial_Rome_SG	R114.SG	R114	Italy_Lazio_ImperialRoman_Roman	Italy	Via Paisiello (Necropoli Salaria) (Lazio, Metropolitan City of Rome)	12.491	100	SG	865885	Pass
+Italy_Imperial_Rome_SG	R38.SG	R38	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Isola Sacra (Lazio, Rome)	12.259	200	SG	863066	Pass
+Italy_Imperial_Rome_SG	R41.SG	R41	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Isola Sacra (Lazio, Rome)	12.259	200	SG	861848	Pass
+Italy_Imperial_Rome_SG	R115.SG	R115	Italy_Lazio_ImperialRoman_Roman	Italy	Via Paisiello (Necropoli Salaria) (Lazio, Metropolitan City of Rome)	12.491	100	SG	850618	Pass
+Italy_Imperial_Rome_SG	R78.SG	R78	Italy_Lazio_ImperialRoman_Roman	Italy	Viale Rossini (Necropoli Salaria) (Lazio, Metropolitan City of Rome)	12.489	100	SG	849875	Pass
+Italy_Imperial_Rome_SG	R44.SG	R44	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Isola Sacra (Lazio, Rome)	12.259	200	SG	824902	Pass
+Italy_Imperial_Rome_SG	R126.SG	R126	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Casale del Dolce (Lazio, Frosinone)	13.150	300	SG	819396	Pass
+Italy_Imperial_Rome_SG	R40.SG	R40	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Isola Sacra (Lazio, Rome)	12.259	200	SG	813907	Pass
+Italy_Imperial_Rome_SG	R1549.SG	R1549	Italy_Lazio_ImperialRoman_Roman	Italy	Monterotondo (Lazio, Rome)	12.587	136	SG	809631	Pass
+Italy_Imperial_Rome_SG	R1543.SG	R1543	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Mazzano Romano (Lazio, Rome)	12.325	200	SG	798788	Pass
+Italy_Imperial_Rome_SG	R51.SG	R51	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Centocelle (Lazio, Rome)	12.549	200	SG	793607	Pass
+Italy_Imperial_Rome_SG	R11111.SG	R11111	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Isola Sacra (Lazio, Rome)	12.259	200	SG	790794	Pass
+Italy_Imperial_Rome_SG	R73.SG	R73	Italy_Lazio_ImperialRoman_Roman	Italy	ANAS necropolis (Lazio, Rome, Acilia)	12.469	200	SG	787492	Pass
+Italy_Imperial_Rome_SG	R11113.SG	R11113	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Isola Sacra (Lazio, Rome)	12.259	200	SG	781406	Pass
+Italy_Imperial_Rome_SG	R128.SG	R128	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Casale del Dolce (Lazio, Frosinone)	13.150	200	SG	776965	Pass
+Italy_Imperial_Rome_SG	R1544.SG	R1544	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Mazzano Romano (Lazio, Rome)	12.325	200	SG	766366	Pass
+Italy_Imperial_Rome_SG	R11120.SG	R11120	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Isola Sacra (Lazio, Rome)	12.259	200	SG	764908	Pass
+Italy_Imperial_Rome_SG	R11112.SG	R11112	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Isola Sacra (Lazio, Rome)	12.259	200	SG	752896	Pass
+Italy_Imperial_Rome_SG	R1548.SG	R1548	Italy_Lazio_ImperialRoman_Roman	Italy	Monterotondo (Lazio, Rome)	12.587	136	SG	746004	Pass
+Italy_Imperial_Rome_SG	R71.SG	R71	Italy_Lazio_ImperialRoman_Roman	Italy	ANAS necropolis (Lazio, Rome, Acilia)	12.469	200	SG	720900	Pass
+Italy_Imperial_Rome_SG	R11116.SG	R11116	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Isola Sacra (Lazio, Rome)	12.259	200	SG	716706	Pass
+Italy_Imperial_Rome_SG	R72.SG	R72	Italy_Lazio_ImperialRoman_Roman	Italy	ANAS necropolis (Lazio, Rome, Acilia)	12.469	200	SG	703143	Pass
+Italy_Imperial_Rome_SG	R11119.SG	R11119	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Isola Sacra (Lazio, Rome)	12.259	200	SG	700980	Pass
+Italy_Imperial_Rome_SG	R11117.SG	R11117	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Isola Sacra (Lazio, Rome)	12.259	200	SG	674331	Pass
+Italy_Imperial_Rome_SG	R125.SG	R125	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Casale del Dolce (Lazio, Frosinone)	13.150	200	SG	641405	Pass
+Italy_Imperial_Rome_SG	R123.SG	R123	Italy_Lazio_ImperialRoman_Roman	Italy	Casale del Dolce (Lazio, Frosinone)	13.150	170	SG	638205	Pass
+Italy_Imperial_Rome_SG	R76.SG	R76	Italy_Lazio_ImperialRoman_Roman	Italy	Viale Rossini (Necropoli Salaria) (Lazio, Metropolitan City of Rome)	12.489	100	SG	633848	Pass
+Italy_Imperial_Rome_SG	R11109.SG	R11109	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Italy	Isola Sacra (Lazio, Rome)	12.259	200	SG	610006	Pass
+Italy_Imperial_Rome_SG	R113.SG	R113	Italy_Lazio_ImperialRoman_Roman	Italy	Via Paisiello (Necropoli Salaria) (Lazio, Metropolitan City of Rome)	12.491	100	SG	603893	Pass
+Italy_Imperial_Rome_SG	R131.SG	R131	Italy_Lazio_ImperialRoman_Roman	Italy	Via Paisiello (Necropoli Salaria) (Lazio, Metropolitan City of Rome)	12.491	100	SG	579376	Pass
+Italy_Imperial_Rome_SG	R66.SG	R66	Italy_Lazio_ImperialRoman_Roman	Italy	ANAS necropolis (Lazio, Rome, Acilia)	12.469	200	SG	574695	Pass
+Italy_Imperial_Rome_SG	R75.SG	R75	Italy_Lazio_ImperialRoman_Roman	Italy	Viale Rossini (Necropoli Salaria) (Lazio, Metropolitan City of Rome)	12.489	100	SG	570348	Pass
+Italy_Imperial_Rome_SG	R81.SG	R81	Italy_Lazio_ImperialRoman_Roman	Italy	Viale Rossini (Necropoli Salaria) (Lazio, Metropolitan City of Rome)	12.489	100	SG	520155	Pass
+Italy_Imperial_Rome_SG	T21_new.SG	T21_new	Italy_Lazio_ImperialRoman_Roman	Italy	Casal Bertole (Lazio, Rome)	12.533	150	SG	263828	Pass
+Italy_Imperial_Rome_SG	T46.SG	T46	Italy_Lazio_ImperialRoman_Roman	Italy	Casal Bertole (Lazio, Rome)	12.533	150	SG	182732	Pass
+Italy_Imperial_Rome_oLevant	R42.SG	R42	Italy_Lazio_ImperialRoman_Roman-oLevant	Italy	Isola Sacra (Lazio, Rome)	12.259	87	SG	1129516	Pass
+Italy_Imperial_Rome_oLevant	R70.SG	R70	Italy_Lazio_ImperialRoman_Roman-oLevant	Italy	ANAS necropolis (Lazio, Rome, Acilia)	12.469	200	SG	843186	Pass
+Italy_Imperial_Rome_oLevant	R1550.SG	R1550	Italy_Lazio_ImperialRoman_Roman-oLevant	Italy	Monterotondo (Lazio, Rome)	12.587	136	SG	742867	Pass
+Italy_Imperial_Rome_oLevant	R1547.SG	R1547	Italy_Lazio_ImperialRoman_Roman-oLevant	Italy	Monterotondo (Lazio, Rome)	12.587	136	SG	687636	Pass
+Italy_Imperial_Sicily	I12664.AG	I12664	Italy_Sicily_ImperialRoman_Sicilia	Italy	Birgi (Sicily, Trapani, Marsala)	12.475	112	AG	869029	Pass
+Italy_Imperial_Sicily	I24557.AG	I24557	Italy_Sicily_ImperialRoman_Sicilia	Italy	Birgi (Sicily, Trapani, Marsala)	12.475	268	AG	864418	Pass
+Italy_Imperial_Sicily	I24558.AG	I24558	Italy_Sicily_ImperialRoman_Sicilia	Italy	Lilybaeum (Sicily, Trapani, Marsala)	12.429	151	AG	854782	Pass
+Italy_Imperial_Sicily	I22000.AG	I22000	Italy_Sicily_ImperialRoman_Sicilia	Italy	Lilybaeum-Necropoli Monumentale (Sicily, Trapani, Marsala)	12.475	292	AG	814747	Pass
+Italy_Imperial_Sicily	I12849.AG	I12849	Italy_Sicily_ImperialRoman_Sicilia	Italy	Lilybaeum-Tribunale (Sicily, Trapani, Marsala)	12.440	160	AG	794158	Pass
+Italy_Imperial_Sicily	I24554.AG	I24554	Italy_Sicily_ImperialRoman_Sicilia	Italy	Birgi (Sicily, Trapani, Marsala)	12.475	-48	AG	776373	Pass
+Italy_Imperial_Sicily	I24680.AG	I24680	Italy_Sicily_ImperialRoman_Sicilia	Italy	Lilybaeum-Necropoli Monumentale (Sicily, Trapani, Marsala)	12.475	270	AG	668626	Pass
+Italy_Imperial_Sicily	I7265.AG	I7265	Italy_Sicily_ImperialRoman_Sicilia	Italy	Lilybaeum-Via De Gasperi (Sicily, Trapani, Marsala)	12.437	218	AG	447721	Pass
+Italy_LateAntiquity_Rome	R136.SG	R136	Italy_Lazio_LateAntiquity_Roman	Italy	Marcellino & Pietro (Lazio, Rome)	12.501	400	SG	1023870	Pass
+Italy_LateAntiquity_Rome	R133.SG	R133	Italy_Lazio_LateAntiquity_Roman	Italy	Marcellino & Pietro (Lazio, Rome)	12.501	400	SG	976814	Pass
+Italy_LateAntiquity_Rome	R107.SG	R107	Italy_Lazio_LateAntiquity_Roman	Italy	Crypta Balbi (Lazio, Rome)	12.476	500	SG	951911	Pass
+Italy_LateAntiquity_Rome	R30.SG	R30	Italy_Lazio_LateAntiquity_Roman	Italy	Mausoleo di Augusto (Lazio, Rome)	12.474	500	SG	940820	Pass
+Italy_LateAntiquity_Rome	R122.SG	R122	Italy_Lazio_LateAntiquity_Roman	Italy	San Ercolano (Lazio, Rome)	12.295	500	SG	934661	Pass
+Italy_LateAntiquity_Rome	R130.SG	R130	Italy_Lazio_LateAntiquity_Roman	Italy	Marcellino & Pietro (Lazio, Rome)	12.501	400	SG	929844	Pass
+Italy_LateAntiquity_Rome	R137.SG	R137	Italy_Lazio_LateAntiquity_Roman	Italy	Marcellino & Pietro (Lazio, Rome)	12.501	400	SG	913445	Pass
+Italy_LateAntiquity_Rome	R36.SG	R36	Italy_Lazio_LateAntiquity_Roman	Italy	Celio (Lazio, Rome)	12.490	500	SG	896362	Pass
+Italy_LateAntiquity_Rome	R134.SG	R134	Italy_Lazio_LateAntiquity_Roman	Italy	Marcellino & Pietro (Lazio, Rome)	12.501	400	SG	862599	Pass
+Italy_LateAntiquity_Rome	R34.SG	R34	Italy_Lazio_LateAntiquity_Roman	Italy	Mausoleo di Augusto (Lazio, Rome)	12.474	500	SG	845735	Pass
+Italy_LateAntiquity_Rome	R117.SG	R117	Italy_Lazio_LateAntiquity_Roman	Italy	San Ercolano (Lazio, Rome)	12.295	500	SG	786798	Pass
+Italy_LateAntiquity_Rome	R32.SG	R32	Italy_Lazio_LateAntiquity_Roman	Italy	Mausoleo di Augusto (Lazio, Rome)	12.474	500	SG	648444	Pass
+Italy_LateAntiquity_Rome	R118.SG	R118	Italy_Lazio_LateAntiquity_Roman	Italy	San Ercolano (Lazio, Rome)	12.295	500	SG	627160	Pass
+Italy_LateAntiquity_Rome	R35.SG	R35	Italy_Lazio_LateAntiquity_Roman	Italy	Celio (Lazio, Rome)	12.490	500	SG	613836	Pass
+Italy_LateAntiquity_Rome	R121.SG	R121	Italy_Lazio_LateAntiquity_Roman	Italy	San Ercolano (Lazio, Rome)	12.295	500	SG	599523	Pass
+Italy_LateAntiquity_Rome	TAQ021.AG	TAQ021	Italy_Lazio_LateAntiquity_Roman	Italy	Tarquinia (Lazio, Viterbo)	11.768	386	AG	330796	Pass
+Italy_LateAntiquity_Rome_SG	R136.SG	R136	Italy_Lazio_LateAntiquity_Roman	Italy	Marcellino & Pietro (Lazio, Rome)	12.501	400	SG	1023870	Pass
+Italy_LateAntiquity_Rome_SG	R133.SG	R133	Italy_Lazio_LateAntiquity_Roman	Italy	Marcellino & Pietro (Lazio, Rome)	12.501	400	SG	976814	Pass
+Italy_LateAntiquity_Rome_SG	R107.SG	R107	Italy_Lazio_LateAntiquity_Roman	Italy	Crypta Balbi (Lazio, Rome)	12.476	500	SG	951911	Pass
+Italy_LateAntiquity_Rome_SG	R30.SG	R30	Italy_Lazio_LateAntiquity_Roman	Italy	Mausoleo di Augusto (Lazio, Rome)	12.474	500	SG	940820	Pass
+Italy_LateAntiquity_Rome_SG	R122.SG	R122	Italy_Lazio_LateAntiquity_Roman	Italy	San Ercolano (Lazio, Rome)	12.295	500	SG	934661	Pass
+Italy_LateAntiquity_Rome_SG	R130.SG	R130	Italy_Lazio_LateAntiquity_Roman	Italy	Marcellino & Pietro (Lazio, Rome)	12.501	400	SG	929844	Pass
+Italy_LateAntiquity_Rome_SG	R137.SG	R137	Italy_Lazio_LateAntiquity_Roman	Italy	Marcellino & Pietro (Lazio, Rome)	12.501	400	SG	913445	Pass
+Italy_LateAntiquity_Rome_SG	R36.SG	R36	Italy_Lazio_LateAntiquity_Roman	Italy	Celio (Lazio, Rome)	12.490	500	SG	896362	Pass
+Italy_LateAntiquity_Rome_SG	R134.SG	R134	Italy_Lazio_LateAntiquity_Roman	Italy	Marcellino & Pietro (Lazio, Rome)	12.501	400	SG	862599	Pass
+Italy_LateAntiquity_Rome_SG	R34.SG	R34	Italy_Lazio_LateAntiquity_Roman	Italy	Mausoleo di Augusto (Lazio, Rome)	12.474	500	SG	845735	Pass
+Italy_LateAntiquity_Rome_SG	R117.SG	R117	Italy_Lazio_LateAntiquity_Roman	Italy	San Ercolano (Lazio, Rome)	12.295	500	SG	786798	Pass
+Italy_LateAntiquity_Rome_SG	R32.SG	R32	Italy_Lazio_LateAntiquity_Roman	Italy	Mausoleo di Augusto (Lazio, Rome)	12.474	500	SG	648444	Pass
+Italy_LateAntiquity_Rome_SG	R118.SG	R118	Italy_Lazio_LateAntiquity_Roman	Italy	San Ercolano (Lazio, Rome)	12.295	500	SG	627160	Pass
+Italy_LateAntiquity_Rome_SG	R35.SG	R35	Italy_Lazio_LateAntiquity_Roman	Italy	Celio (Lazio, Rome)	12.490	500	SG	613836	Pass
+Italy_LateAntiquity_Rome_SG	R121.SG	R121	Italy_Lazio_LateAntiquity_Roman	Italy	San Ercolano (Lazio, Rome)	12.295	500	SG	599523	Pass
+Italy_Medieval_Rome	R969.SG	R969	Italy_Lazio_Medieval_EarlyModern	Italy	Tivoli Palazzo Cianti (Lazio, Rome)	12.754	1650	SG	1081831	Pass
+Italy_Medieval_Rome	R65.SG	R65	Italy_Lazio_Medieval_EarlyModern	Italy	Villa Magna (Lazio, Rome)	13.113	1100	SG	1043504	Pass
+Italy_Medieval_Rome	R64.SG	R64	Italy_Lazio_Medieval_EarlyModern	Italy	Villa Magna (Lazio, Rome)	13.113	1110	SG	1035882	Pass
+Italy_Medieval_Rome	R58.SG	R58	Italy_Lazio_Medieval_EarlyModern	Italy	Villa Magna (Lazio, Rome)	13.113	1100	SG	967597	Pass
+Italy_Medieval_Rome	R59.SG	R59	Italy_Lazio_Medieval_EarlyModern	Italy	Villa Magna (Lazio, Rome)	13.113	905	SG	936741	Pass
+Italy_Medieval_Rome	R53.SG	R53	Italy_Lazio_Medieval_EarlyModern	Italy	Villa Magna (Lazio, Rome)	13.113	1350	SG	907096	Pass
+Italy_Medieval_Rome	R57.SG	R57	Italy_Lazio_Medieval_EarlyModern	Italy	Villa Magna (Lazio, Rome)	13.113	1350	SG	867096	Pass
+Italy_Medieval_Rome	R1287.SG	R1287	Italy_Lazio_Medieval_EarlyModern	Italy	Palazzo della Cancelleria (Lazio, Rome, Campo Marzio)	12.472	1425	SG	857494	Pass
+Italy_Medieval_Rome	R1290.SG	R1290	Italy_Lazio_Medieval_EarlyModern	Italy	Palazzo della Cancelleria (Lazio, Rome, Campo Marzio)	12.472	1348	SG	840521	Pass
+Italy_Medieval_Rome	R973.SG	R973	Italy_Lazio_Medieval_EarlyModern	Italy	Tivoli Palazzo Cianti (Lazio, Rome)	12.754	1650	SG	839656	Pass
+Italy_Medieval_Rome	R1283.SG	R1283	Italy_Lazio_Medieval_EarlyModern	Italy	Palazzo della Cancelleria (Lazio, Rome, Campo Marzio)	12.472	855	SG	828994	Pass
+Italy_Medieval_Rome	R1285.SG	R1285	Italy_Lazio_Medieval_EarlyModern	Italy	Palazzo della Cancelleria (Lazio, Rome, Campo Marzio)	12.472	1015	SG	804594	Pass
+Italy_Medieval_Rome	R56.SG	R56	Italy_Lazio_Medieval_EarlyModern	Italy	Villa Magna (Lazio, Rome)	13.113	1350	SG	753634	Pass
+Italy_Medieval_Rome	R52.SG	R52	Italy_Lazio_Medieval_EarlyModern	Italy	Villa Magna (Lazio, Rome)	13.113	1350	SG	651472	Pass
+Levant_IA_Phoenician	SFI-34.SG	SFI-34	Lebanon_IA3	Lebanon	Beirut	35.508	-425	SG	941546	Pass
+Levant_IA_Phoenician	SFI-50.SG	SFI-50	Lebanon_IA3	Lebanon	Beirut	35.508	-425	SG	728186	Pass
+Levant_IA_Phoenician	I22260.AG	I22260	Israel_Phoenician	Israel	Akhziv (Upper Galilee, Akko)	35.103	-650	AG	616759	Pass
+Levant_IA_Phoenician	SFI-36.SG	SFI-36	Lebanon_IA3	Lebanon	Beirut	35.508	-425	SG	612826	Pass
+Levant_IA_Phoenician	I11794.AG	I11794	Israel_Phoenician	Israel	Akhziv (Upper Galilee, Akko)	35.103	-592	AG	576673	Pass
+Levant_IA_Phoenician	I22252.AG	I22252	Israel_Phoenician	Israel	Akhziv (Upper Galilee, Akko)	35.103	-650	AG	545696	Pass
+Levant_IA_Phoenician	SFI-45.SG	SFI-45	Lebanon_IA3	Lebanon	Beirut	35.508	-425	SG	502154	Pass
+Levant_IA_Phoenician	I22254.AG	I22254	Israel_Phoenician	Israel	Akhziv (Upper Galilee, Akko)	35.103	-650	AG	491265	Pass
+Levant_IA_Phoenician	SFI-42.SG	SFI-42	Lebanon_IA3	Lebanon	Beirut	35.508	-465	SG	456613	Pass
+Levant_IA_Phoenician	I22258.AG	I22258	Israel_Phoenician	Israel	Akhziv (Upper Galilee, Akko)	35.103	-650	AG	372203	Pass
+Levant_IA_Phoenician	I22256.AG	I22256	Israel_Phoenician	Israel	Akhziv (Upper Galilee, Akko)	35.103	-650	AG	353516	Pass
+Levant_IA_Phoenician	SFI-35.SG	SFI-35	Lebanon_IA3	Lebanon	Beirut	35.508	-425	SG	338569	Pass
+Levant_IA_Phoenician	I22253.AG	I22253	Israel_Phoenician	Israel	Akhziv (Upper Galilee, Akko)	35.103	-650	AG	324584	Pass
+Levant_IA_Phoenician	I11788.AG	I11788	Israel_Phoenician	Israel	Akhziv (Upper Galilee, Akko)	35.103	-650	AG	285092	Pass
+Levant_IA_Phoenician	I11805.AG	I11805	Israel_Phoenician	Israel	Akhziv (Upper Galilee, Akko)	35.103	-650	AG	203262	Pass
+Levant_IA_Phoenician	I11804.AG	I11804	Israel_Phoenician	Israel	Akhziv (Upper Galilee, Akko)	35.103	-650	AG	111313	Pass
+Levant_IA_Phoenician	I11806.AG	I11806	Israel_Phoenician	Israel	Akhziv (Upper Galilee, Akko)	35.103	-811	AG	106266	Pass
+Levant_Imperial_Roman	SFI-24.SG	SFI-24	Lebanon_ImperialRoman	Lebanon	Beirut	35.508	4	SG	1095613	Pass
+Levant_Imperial_Roman	SFI-33.SG	SFI-33	Lebanon_ImperialRoman	Lebanon	Beirut	35.508	146	SG	1089492	Pass
+Levant_Imperial_Roman	QED-7.SG	QED-7	Lebanon_LateAntiquity_ImperialRoman_Roman	Lebanon	Qornet ed-Deir (Keserwan-Jbeil, Kesrouan)	35.776	323	SG	924091	Pass
+Levant_Imperial_Roman	SFI-15.SG	SFI-15	Lebanon_ImperialRoman	Lebanon	Beirut	35.508	-77	SG	899330	Pass
+Levant_Imperial_Roman	QED-2.SG	QED-2	Lebanon_LateAntiquity_ImperialRoman_Roman	Lebanon	Qornet ed-Deir (Keserwan-Jbeil, Kesrouan)	35.776	340	SG	869766	Pass
+Levant_Medieval	SI-45.SG	SI-45	Lebanon_Medieval	Lebanon	Sidon (Liban-Sud, Saida)	35.398	1252	SG	1114173	Pass
+Levant_Medieval	R12229.SG	R12229	Lebanon_Medieval	Lebanon	Ej-Jaouze Tombs (Mount Lebanon)	35.829	485	SG	904431	Pass
+Levant_Medieval	SI-42.SG	SI-42	Lebanon_Medieval	Lebanon	Sidon (Liban-Sud, Saida)	35.398	1225	SG	571114	Pass
+Levant_Medieval	SI-38.SG	SI-38	Lebanon_Medieval	Lebanon	Sidon (Liban-Sud, Saida)	35.398	1150	SG	498911	Pass
+Levant_Medieval	R12245.SG	R12245	Lebanon_Medieval	Lebanon	Ej-Jaouze Tombs (Mount Lebanon)	35.829	620	SG	399633	Pass
+Levant_Medieval	R12246.SG	R12246	Lebanon_Medieval	Lebanon	Ej-Jaouze Tombs (Mount Lebanon)	35.829	590	SG	393975	Pass
+Levant_Medieval	R12233.SG	R12233	Lebanon_Medieval	Lebanon	Ej-Jaouze Tombs (Mount Lebanon)	35.829	487	SG	387227	Pass
+Mbuti	S_Mbuti-2.DG	HGDP00476	Mbuti	Congo	Congo, modern	29.000	1950	SG	1118300	PROVISIONAL_PASS
+Mbuti	S_Mbuti-3.DG	HGDP00449	Mbuti	Congo	Congo, modern	29.000	1950	SG	1116564	PROVISIONAL_PASS
+Mbuti	S_Mbuti-1.DG	HGDP00474	Mbuti	Congo	Congo, modern	29.000	1950	SG	1113571	PROVISIONAL_PASS
+Mbuti	B_Mbuti-4.DG	HGDP00982	Mbuti	Congo	Congo, modern	29.000	1950	SG	1111710	PROVISIONAL_PASS
+Mbuti	HGDP00462.DG	HGDP00462	Mbuti	Congo	Congo, modern	29.000	1950	SG	1062572	PROVISIONAL_PASS
+Mbuti	HGDP00478.DG	HGDP00478	Mbuti	Congo	Congo, modern	29.000	1950	SG	1062505	PROVISIONAL_PASS
+Mbuti	HGDP00984.DG	HGDP00984	Mbuti	Congo	Congo, modern	29.000	1950	SG	1062406	PROVISIONAL_PASS
+Mbuti	HGDP00463.DG	HGDP00463	Mbuti	Congo	Congo, modern	29.000	1950	SG	1061907	PROVISIONAL_PASS
+Mbuti	HGDP00467.DG	HGDP00467	Mbuti	Congo	Congo, modern	29.000	1950	SG	1061597	PROVISIONAL_PASS
+Mbuti	HGDP01081.DG	HGDP01081	Mbuti	Congo	Congo, modern	29.000	1950	SG	1060493	PROVISIONAL_PASS
+Mbuti	HGDP00456.DG	HGDP00456	Mbuti	Congo	Congo, modern	29.000	1950	SG	1049351	PROVISIONAL_PASS
+Mozabite_DG	S_Mozabite-1.DG	HGDP01253	Mozabite	Algeria	Algeria, modern	3.000	1950	SG	1119147	PROVISIONAL_PASS
+Mozabite_DG	S_Mozabite-2.DG	HGDP01274	Mozabite	Algeria	Algeria, modern	3.000	1950	SG	1119047	PROVISIONAL_PASS
+Mozabite_DG	HGDP01271.DG	HGDP01271	Mozabite	Algeria	Algeria, modern	3.000	1950	SG	1064828	PROVISIONAL_PASS
+Mozabite_DG	HGDP01275.DG	HGDP01275	Mozabite	Algeria	Algeria, modern	3.000	1950	SG	1064688	PROVISIONAL_PASS
+Mozabite_DG	HGDP01277.DG	HGDP01277	Mozabite	Algeria	Algeria, modern	3.000	1950	SG	1064424	PROVISIONAL_PASS
+Mozabite_DG	HGDP01282.DG	HGDP01282	Mozabite	Algeria	Algeria, modern	3.000	1950	SG	1064187	PROVISIONAL_PASS
+Mozabite_DG	HGDP01276.DG	HGDP01276	Mozabite	Algeria	Algeria, modern	3.000	1950	SG	1064140	PROVISIONAL_PASS
+Mozabite_DG	HGDP01279.DG	HGDP01279	Mozabite	Algeria	Algeria, modern	3.000	1950	SG	1064125	PROVISIONAL_PASS
+Mozabite_DG	HGDP01262.DG	HGDP01262	Mozabite	Algeria	Algeria, modern	3.000	1950	SG	1063878	PROVISIONAL_PASS
+Mozabite_DG	HGDP01259.DG	HGDP01259	Mozabite	Algeria	Algeria, modern	3.000	1950	SG	1063621	PROVISIONAL_PASS
+Mozabite_DG	HGDP01280.DG	HGDP01280	Mozabite	Algeria	Algeria, modern	3.000	1950	SG	1063561	PROVISIONAL_PASS
+Mozabite_DG	HGDP01263.DG	HGDP01263	Mozabite	Algeria	Algeria, modern	3.000	1950	SG	1063481	PROVISIONAL_PASS
+Mozabite_DG	HGDP01258.DG	HGDP01258	Mozabite	Algeria	Algeria, modern	3.000	1950	SG	1063212	PROVISIONAL_PASS
+Mozabite_DG	HGDP01266.DG	HGDP01266	Mozabite	Algeria	Algeria, modern	3.000	1950	SG	1063104	PROVISIONAL_PASS
+Mozabite_DG	HGDP01264.DG	HGDP01264	Mozabite	Algeria	Algeria, modern	3.000	1950	SG	1062978	PROVISIONAL_PASS
+Mozabite_DG	HGDP01255.DG	HGDP01255	Mozabite	Algeria	Algeria, modern	3.000	1950	SG	1062839	PROVISIONAL_PASS
+Mozabite_DG	HGDP01254.DG	HGDP01254	Mozabite	Algeria	Algeria, modern	3.000	1950	SG	1062706	PROVISIONAL_PASS
+Mozabite_DG	HGDP01267.DG	HGDP01267	Mozabite	Algeria	Algeria, modern	3.000	1950	SG	1062691	PROVISIONAL_PASS
+Mozabite_DG	HGDP01261.DG	HGDP01261	Mozabite	Algeria	Algeria, modern	3.000	1950	SG	1062423	PROVISIONAL_PASS
+Mozabite_DG	HGDP01269.DG	HGDP01269	Mozabite	Algeria	Algeria, modern	3.000	1950	SG	1062373	PROVISIONAL_PASS
+Mozabite_DG	HGDP01272.DG	HGDP01272	Mozabite	Algeria	Algeria, modern	3.000	1950	SG	1062361	PROVISIONAL_PASS
+Mozabite_DG	HGDP01265.DG	HGDP01265	Mozabite	Algeria	Algeria, modern	3.000	1950	SG	1062355	PROVISIONAL_PASS
+Mozabite_DG	HGDP01268.DG	HGDP01268	Mozabite	Algeria	Algeria, modern	3.000	1950	SG	1060764	PROVISIONAL_PASS
+Mozabite_DG	HGDP01270.DG	HGDP01270	Mozabite	Algeria	Algeria, modern	3.000	1950	SG	1060709	PROVISIONAL_PASS
+Mozabite_DG	HGDP01260.DG	HGDP01260	Mozabite	Algeria	Algeria, modern	3.000	1950	SG	1059434	PROVISIONAL_PASS
+Mozabite_DG	HGDP01256.DG	HGDP01256	Mozabite	Algeria	Algeria, modern	3.000	1950	SG	1059344	PROVISIONAL_PASS
+Mozabite_DG	HGDP01257.DG	HGDP01257	Mozabite	Algeria	Algeria, modern	3.000	1950	SG	1059031	PROVISIONAL_PASS
+Norwich_1190	SB604.SG	SB604	England_Medieval	United Kingdom	Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)	1.292	1200	SG	1061441	Pass
+Norwich_1190	SB605.SG	SB605	England_Medieval	United Kingdom	Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)	1.292	1200	SG	981263	Pass
+Norwich_1190	SB676.SG	SB676	England_Medieval	United Kingdom	Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)	1.292	1200	SG	963547	Pass
+Norwich_1190	SB671.SG	SB671	England_Medieval	United Kingdom	Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)	1.292	1166	SG	153858	Pass
+Norwich_1190	SB606.SG	SB606	England_Medieval	United Kingdom	Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)	1.292	1200	SG	130524	Pass
+Palestinian_DG	S_Palestinian-1.DG	HGDP00722	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1119647	PROVISIONAL_PASS
+Palestinian_DG	S_Palestinian-2.DG	HGDP00725	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1119190	PROVISIONAL_PASS
+Palestinian_DG	S_Palestinian-3.DG	HGDP00737	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1118337	PROVISIONAL_PASS
+Palestinian_DG	HGDP00692.DG	HGDP00692	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1065202	PROVISIONAL_PASS
+Palestinian_DG	HGDP00729.DG	HGDP00729	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1064492	PROVISIONAL_PASS
+Palestinian_DG	HGDP00734.DG	HGDP00734	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1064059	PROVISIONAL_PASS
+Palestinian_DG	HGDP00675.DG	HGDP00675	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1063984	PROVISIONAL_PASS
+Palestinian_DG	HGDP00676.DG	HGDP00676	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1063977	PROVISIONAL_PASS
+Palestinian_DG	HGDP00740.DG	HGDP00740	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1063848	PROVISIONAL_PASS
+Palestinian_DG	HGDP00688.DG	HGDP00688	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1063783	PROVISIONAL_PASS
+Palestinian_DG	HGDP00736.DG	HGDP00736	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1063465	PROVISIONAL_PASS
+Palestinian_DG	HGDP00700.DG	HGDP00700	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1063310	PROVISIONAL_PASS
+Palestinian_DG	HGDP00730.DG	HGDP00730	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1063245	PROVISIONAL_PASS
+Palestinian_DG	HGDP00698.DG	HGDP00698	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1063229	PROVISIONAL_PASS
+Palestinian_DG	HGDP00732.DG	HGDP00732	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1063178	PROVISIONAL_PASS
+Palestinian_DG	HGDP00684.DG	HGDP00684	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1063157	PROVISIONAL_PASS
+Palestinian_DG	HGDP00745.DG	HGDP00745	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1063099	PROVISIONAL_PASS
+Palestinian_DG	HGDP00685.DG	HGDP00685	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1063064	PROVISIONAL_PASS
+Palestinian_DG	HGDP00694.DG	HGDP00694	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1063008	PROVISIONAL_PASS
+Palestinian_DG	HGDP00697.DG	HGDP00697	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1063000	PROVISIONAL_PASS
+Palestinian_DG	HGDP00682.DG	HGDP00682	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1062867	PROVISIONAL_PASS
+Palestinian_DG	HGDP00733.DG	HGDP00733	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1062770	PROVISIONAL_PASS
+Palestinian_DG	HGDP00691.DG	HGDP00691	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1062740	PROVISIONAL_PASS
+Palestinian_DG	HGDP00741.DG	HGDP00741	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1062667	PROVISIONAL_PASS
+Palestinian_DG	HGDP00731.DG	HGDP00731	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1062590	PROVISIONAL_PASS
+Palestinian_DG	HGDP00679.DG	HGDP00679	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1062492	PROVISIONAL_PASS
+Palestinian_DG	HGDP00696.DG	HGDP00696	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1062106	PROVISIONAL_PASS
+Palestinian_DG	HGDP00678.DG	HGDP00678	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1062105	PROVISIONAL_PASS
+Palestinian_DG	HGDP00683.DG	HGDP00683	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1061988	PROVISIONAL_PASS
+Palestinian_DG	HGDP00727.DG	HGDP00727	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1061558	PROVISIONAL_PASS
+Palestinian_DG	HGDP00726.DG	HGDP00726	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1061549	PROVISIONAL_PASS
+Palestinian_DG	HGDP00687.DG	HGDP00687	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1061326	PROVISIONAL_PASS
+Palestinian_DG	HGDP00739.DG	HGDP00739	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1061321	PROVISIONAL_PASS
+Palestinian_DG	HGDP00699.DG	HGDP00699	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1060652	PROVISIONAL_PASS
+Palestinian_DG	HGDP00686.DG	HGDP00686	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1060539	PROVISIONAL_PASS
+Palestinian_DG	HGDP00735.DG	HGDP00735	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1060200	PROVISIONAL_PASS
+Palestinian_DG	HGDP00723.DG	HGDP00723	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1060131	PROVISIONAL_PASS
+Palestinian_DG	HGDP00724.DG	HGDP00724	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1060064	PROVISIONAL_PASS
+Palestinian_DG	HGDP00677.DG	HGDP00677	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1059798	PROVISIONAL_PASS
+Palestinian_DG	HGDP00746.DG	HGDP00746	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1059780	PROVISIONAL_PASS
+Palestinian_DG	HGDP00738.DG	HGDP00738	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1059440	PROVISIONAL_PASS
+Palestinian_DG	HGDP00680.DG	HGDP00680	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1058934	PROVISIONAL_PASS
+Palestinian_DG	HGDP00690.DG	HGDP00690	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1058644	PROVISIONAL_PASS
+Palestinian_DG	HGDP00693.DG	HGDP00693	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1057896	PROVISIONAL_PASS
+Palestinian_DG	HGDP00689.DG	HGDP00689	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1055366	PROVISIONAL_PASS
+Palestinian_DG	HGDP00744.DG	HGDP00744	Palestinian	Israel	Israel, modern 1	35.000	1950	SG	1054573	PROVISIONAL_PASS
+Papuan	S_Papuan-7.DG	HGDP00548	Papuan	Papua New Guinea	Iatmul and Kwoma societies (New Guinea, Middle Sepik River Region)	143.000	1950	SG	1119624	PROVISIONAL_PASS
+Papuan	S_Papuan-5.DG	HGDP00545	Papuan	Papua New Guinea	Iatmul and Kwoma societies (New Guinea, Middle Sepik River Region)	143.000	1950	SG	1119621	PROVISIONAL_PASS
+Papuan	S_Papuan-9.DG	HGDP00542	Papuan	Papua New Guinea	Iatmul and Kwoma societies (New Guinea, Middle Sepik River Region)	143.000	1950	SG	1118992	PROVISIONAL_PASS
+Papuan	S_Papuan-10.DG	HGDP00553	Papuan	Papua New Guinea	Iatmul and Kwoma societies (New Guinea, Middle Sepik River Region)	143.000	1950	SG	1118955	PROVISIONAL_PASS
+Papuan	S_Papuan-14.DG	HGDP00554	Papuan	Papua New Guinea	Iatmul and Kwoma societies (New Guinea, Middle Sepik River Region)	143.000	1950	SG	1118823	PROVISIONAL_PASS
+Papuan	S_Papuan-8.DG	HGDP00549	Papuan	Papua New Guinea	Iatmul and Kwoma societies (New Guinea, Middle Sepik River Region)	143.000	1950	SG	1118670	PROVISIONAL_PASS
+Papuan	S_Papuan-4.DG	HGDP00543	Papuan	Papua New Guinea	Iatmul and Kwoma societies (New Guinea, Middle Sepik River Region)	143.000	1950	SG	1118633	PROVISIONAL_PASS
+Papuan	S_Papuan-6.DG	HGDP00547	Papuan	Papua New Guinea	Iatmul and Kwoma societies (New Guinea, Middle Sepik River Region)	143.000	1950	SG	1118542	PROVISIONAL_PASS
+Papuan	S_Papuan-3.DG	HGDP00541	Papuan	Papua New Guinea	Iatmul and Kwoma societies (New Guinea, Middle Sepik River Region)	143.000	1950	SG	1118510	PROVISIONAL_PASS
+Papuan	S_Papuan-2.DG	HGDP00540	Papuan	Papua New Guinea	Iatmul and Kwoma societies (New Guinea, Middle Sepik River Region)	143.000	1950	SG	1118158	PROVISIONAL_PASS
+Papuan	S_Papuan-11.DG	HGDP00555	Papuan	Papua New Guinea	Iatmul and Kwoma societies (New Guinea, Middle Sepik River Region)	143.000	1950	SG	1118110	PROVISIONAL_PASS
+Papuan	S_Papuan-13.DG	HGDP00552	Papuan	Papua New Guinea	Iatmul and Kwoma societies (New Guinea, Middle Sepik River Region)	143.000	1950	SG	1118089	PROVISIONAL_PASS
+Papuan	S_Papuan-1.DG	HGDP00550	Papuan	Papua New Guinea	Iatmul and Kwoma societies (New Guinea, Middle Sepik River Region)	143.000	1950	SG	1118074	PROVISIONAL_PASS
+Papuan	B_Papuan-15.DG	HGDP00546	Papuan	Papua New Guinea	Iatmul and Kwoma societies (New Guinea, Middle Sepik River Region)	143.000	1950	SG	1117740	PROVISIONAL_PASS
+Papuan	S_Papuan-12.DG	HGDP00556	Papuan	Papua New Guinea	Iatmul and Kwoma societies (New Guinea, Middle Sepik River Region)	143.000	1950	SG	1116429	PROVISIONAL_PASS
+Papuan	HGDP00551.DG	HGDP00551	Papuan	Papua New Guinea	Iatmul and Kwoma societies (New Guinea, Middle Sepik River Region)	143.000	1950	SG	1063118	PROVISIONAL_PASS
+Papuan	HGDP00544.DG	HGDP00544	Papuan	Papua New Guinea	Iatmul and Kwoma societies (New Guinea, Middle Sepik River Region)	143.000	1950	SG	1060507	PROVISIONAL_PASS
+PreSlavic_Aegean_Anatolia_Pool	I8215.AG.TW	I8215	Spain_Classical_Greek	Spain	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	3.108	-576	AG	1132203	Pass
+PreSlavic_Aegean_Anatolia_Pool	I8209.AG.TW	I8209	Spain_Classical_Greek	Spain	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	3.108	-604	AG	1118747	Pass
+PreSlavic_Aegean_Anatolia_Pool	I7223.SG	I7223	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-409	SG	1105871	Pass
+PreSlavic_Aegean_Anatolia_Pool	I7221.SG	I7221	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	SG	1099582	Pass
+PreSlavic_Aegean_Anatolia_Pool	I7224.SG	I7224	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-409	SG	1081070	Pass
+PreSlavic_Aegean_Anatolia_Pool	I7225.AG	I7225	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-409	AG	833142	Pass
+PreSlavic_Aegean_Anatolia_Pool	I7219.AG	I7219	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	822460	Pass
+PreSlavic_Aegean_Anatolia_Pool	I7218.AG	I7218	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	772645	Pass
+PreSlavic_Aegean_Anatolia_Pool	I17866.AG.TW	I17866	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-409	AG	764220	Pass
+PreSlavic_Aegean_Anatolia_Pool	I10945.AG	I10945	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	712684	Pass
+PreSlavic_Aegean_Anatolia_Pool	I10950.AG	I10950	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	712438	Pass
+PreSlavic_Aegean_Anatolia_Pool	I10947.AG	I10947	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	707863	Pass
+PreSlavic_Aegean_Anatolia_Pool	I7217.AG	I7217	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	705273	Pass
+PreSlavic_Aegean_Anatolia_Pool	I10944.AG	I10944	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	688270	Pass
+PreSlavic_Aegean_Anatolia_Pool	I10943.AG	I10943	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	676915	Pass
+PreSlavic_Aegean_Anatolia_Pool	I17432.AG.TW	I17432	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	647681	Pass
+PreSlavic_Aegean_Anatolia_Pool	I10948.AG	I10948	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	633741	Pass
+PreSlavic_Aegean_Anatolia_Pool	I10952.AG	I10952	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	625694	Pass
+PreSlavic_Aegean_Anatolia_Pool	I10946.AG	I10946	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	619901	Pass
+PreSlavic_Aegean_Anatolia_Pool	I10951.AG	I10951	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	613449	Pass
+PreSlavic_Aegean_Anatolia_Pool	I17962.AG	I17962	Greece_Kastrouli_IA	Greece	Kastrouli (Desfina, Phokis, near Delphi)	22.575	-644	AG	484365	Pass
+PreSlavic_Aegean_Anatolia_Pool	TIR008.AG	TIR008	Greece_Argolid_Eleutherna_IA	Greece	Tiryns (Argolid)	22.800	-901	AG	388041	Pass
+PreSlavic_Aegean_Anatolia_Pool	I4529.SG	I4529	Turkey_LateAntiquity_ImperialRoman	Turkey	Cedit (Samsun, İlkadım)	36.330	234	SG	1147748	Pass
+PreSlavic_Aegean_Anatolia_Pool	BOG020.SG	BOG020	Turkey_ImperialRoman_Roman	Turkey	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	150	SG	1033764	Pass
+PreSlavic_Aegean_Anatolia_Pool	NEV020.AG	NEV020	Turkey_ImperialRoman_Roman	Turkey	NevalıÇori (Şanlıurfa Province)	38.606	159	AG	869334	Pass
+PreSlavic_Aegean_Anatolia_Pool	I20000.AG	I20000	Turkey_LateAntiquity_ImperialRoman	Turkey	Camandras-and-Dalagöz (Muğla, Yatağan)	28.030	224	AG	864250	Pass
+PreSlavic_Aegean_Anatolia_Pool	I20001.AG	I20001	Turkey_LateAntiquity_ImperialRoman	Turkey	Camandras-and-Dalagöz (Muğla, Yatağan)	28.030	224	AG	812737	Pass
+PreSlavic_Aegean_Anatolia_Pool	I4531.AG	I4531	Turkey_LateAntiquity_ImperialRoman	Turkey	Cedit (Samsun, İlkadım)	36.330	285	AG	780176	Pass
+PreSlavic_Aegean_Anatolia_Pool	NEV021.AG	NEV021	Turkey_ImperialRoman_Roman	Turkey	NevalıÇori (Şanlıurfa Province)	38.606	190	AG	724214	Pass
+PreSlavic_Aegean_Anatolia_Pool	I20139.AG	I20139	Turkey_LateAntiquity_ImperialRoman	Turkey	Camandras-and-Dalagöz (Muğla, Yatağan)	28.030	224	AG	670052	Pass
+PreSlavic_Aegean_Anatolia_Pool	I14845.AG	I14845	Turkey_ImperialRoman	Turkey	Apollonia (Bursa, Nilüfer)	28.690	50	AG	539597	Pass
+PreSlavic_Aegean_Anatolia_Pool	I6574.AG	I6574	Turkey_ImperialRoman	Turkey	Gordion (Central, Ankara)	31.997	203	AG	537968	Pass
+PreSlavic_Aegean_Anatolia_Pool	BOG024.SG	BOG024	Turkey_ImperialRoman_Roman	Turkey	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	150	SG	462973	Pass
+PreSlavic_Aegean_Anatolia_Pool	BOG019.SG	BOG019	Turkey_ImperialRoman_Roman	Turkey	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	225	SG	339797	Pass
+PreSlavic_Aegean_Anatolia_Pool	I4532.SG	I4532	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	728	SG	1148149	Pass
+PreSlavic_Aegean_Anatolia_Pool	I4533.SG	I4533	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	834	SG	1083796	Pass
+PreSlavic_Aegean_Anatolia_Pool	I20259.AG	I20259	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	863101	Pass
+PreSlavic_Aegean_Anatolia_Pool	I20260.AG	I20260	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	857496	Pass
+PreSlavic_Aegean_Anatolia_Pool	I4534.AG	I4534	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	750	AG	841003	Pass
+PreSlavic_Aegean_Anatolia_Pool	I20265.AG	I20265	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	838526	Pass
+PreSlavic_Aegean_Anatolia_Pool	I20264.AG	I20264	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	836223	Pass
+PreSlavic_Aegean_Anatolia_Pool	I4475.AG	I4475	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	722	AG	829760	Pass
+PreSlavic_Aegean_Anatolia_Pool	I20266.AG	I20266	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	813436	Pass
+PreSlavic_Aegean_Anatolia_Pool	I4613.AG	I4613	Turkey_LateAntiquity_Byzantine	Turkey	Aktaş-Mevki (Mardin, Midyat)	41.373	600	AG	794238	Pass
+PreSlavic_Aegean_Anatolia_Pool	I4474.AG	I4474	Turkey_LateAntiquity_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	642	AG	784508	Pass
+PreSlavic_Aegean_Anatolia_Pool	I14791.AG	I14791	Turkey_EarlyMedieval_Byzantine	Turkey	Oylum Höyük (Southeast Turkey, Kilis)	37.170	1008	AG	637279	Pass
+PreSlavic_Aegean_Anatolia_Pool	I14790.AG	I14790	Turkey_EarlyMedieval_Byzantine	Turkey	Oylum Höyük (Southeast Turkey, Kilis)	37.170	1000	AG	442038	Pass
+PreSlavic_Aegean_Anatolia_Pool	I20261.AG	I20261	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	296470	Pass
+PreSlavic_Aegean_Anatolia_Pool	I20320.AG	I20320	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	279530	Pass
+PreSlavic_Aegean_Anatolia_Pool	I14760.AG	I14760	Turkey_EarlyMedieval_Byzantine	Turkey	Oylum Höyük (Southeast Turkey, Kilis)	37.170	823	AG	187499	Pass
+PreSlavic_Pool_noCedit	I8215.AG.TW	I8215	Spain_Classical_Greek	Spain	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	3.108	-576	AG	1132203	Pass
+PreSlavic_Pool_noCedit	I8209.AG.TW	I8209	Spain_Classical_Greek	Spain	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	3.108	-604	AG	1118747	Pass
+PreSlavic_Pool_noCedit	I7223.SG	I7223	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-409	SG	1105871	Pass
+PreSlavic_Pool_noCedit	I7221.SG	I7221	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	SG	1099582	Pass
+PreSlavic_Pool_noCedit	I7224.SG	I7224	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-409	SG	1081070	Pass
+PreSlavic_Pool_noCedit	I7225.AG	I7225	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-409	AG	833142	Pass
+PreSlavic_Pool_noCedit	I7219.AG	I7219	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	822460	Pass
+PreSlavic_Pool_noCedit	I7218.AG	I7218	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	772645	Pass
+PreSlavic_Pool_noCedit	I17866.AG.TW	I17866	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-409	AG	764220	Pass
+PreSlavic_Pool_noCedit	I10945.AG	I10945	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	712684	Pass
+PreSlavic_Pool_noCedit	I10950.AG	I10950	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	712438	Pass
+PreSlavic_Pool_noCedit	I10947.AG	I10947	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	707863	Pass
+PreSlavic_Pool_noCedit	I7217.AG	I7217	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	705273	Pass
+PreSlavic_Pool_noCedit	I10944.AG	I10944	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	688270	Pass
+PreSlavic_Pool_noCedit	I10943.AG	I10943	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	676915	Pass
+PreSlavic_Pool_noCedit	I17432.AG.TW	I17432	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	647681	Pass
+PreSlavic_Pool_noCedit	I10948.AG	I10948	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	633741	Pass
+PreSlavic_Pool_noCedit	I10952.AG	I10952	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	625694	Pass
+PreSlavic_Pool_noCedit	I10946.AG	I10946	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	619901	Pass
+PreSlavic_Pool_noCedit	I10951.AG	I10951	Italy_Sicily_Himera_IA_b_Greek	Italy	Himera (Sicily, Palermo, Termini Imerese)	13.825	-480	AG	613449	Pass
+PreSlavic_Pool_noCedit	I17962.AG	I17962	Greece_Kastrouli_IA	Greece	Kastrouli (Desfina, Phokis, near Delphi)	22.575	-644	AG	484365	Pass
+PreSlavic_Pool_noCedit	TIR008.AG	TIR008	Greece_Argolid_Eleutherna_IA	Greece	Tiryns (Argolid)	22.800	-901	AG	388041	Pass
+PreSlavic_Pool_noCedit	BOG020.SG	BOG020	Turkey_ImperialRoman_Roman	Turkey	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	150	SG	1033764	Pass
+PreSlavic_Pool_noCedit	NEV020.AG	NEV020	Turkey_ImperialRoman_Roman	Turkey	NevalıÇori (Şanlıurfa Province)	38.606	159	AG	869334	Pass
+PreSlavic_Pool_noCedit	I20000.AG	I20000	Turkey_LateAntiquity_ImperialRoman	Turkey	Camandras-and-Dalagöz (Muğla, Yatağan)	28.030	224	AG	864250	Pass
+PreSlavic_Pool_noCedit	I20001.AG	I20001	Turkey_LateAntiquity_ImperialRoman	Turkey	Camandras-and-Dalagöz (Muğla, Yatağan)	28.030	224	AG	812737	Pass
+PreSlavic_Pool_noCedit	NEV021.AG	NEV021	Turkey_ImperialRoman_Roman	Turkey	NevalıÇori (Şanlıurfa Province)	38.606	190	AG	724214	Pass
+PreSlavic_Pool_noCedit	I20139.AG	I20139	Turkey_LateAntiquity_ImperialRoman	Turkey	Camandras-and-Dalagöz (Muğla, Yatağan)	28.030	224	AG	670052	Pass
+PreSlavic_Pool_noCedit	I14845.AG	I14845	Turkey_ImperialRoman	Turkey	Apollonia (Bursa, Nilüfer)	28.690	50	AG	539597	Pass
+PreSlavic_Pool_noCedit	I6574.AG	I6574	Turkey_ImperialRoman	Turkey	Gordion (Central, Ankara)	31.997	203	AG	537968	Pass
+PreSlavic_Pool_noCedit	BOG024.SG	BOG024	Turkey_ImperialRoman_Roman	Turkey	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	150	SG	462973	Pass
+PreSlavic_Pool_noCedit	BOG019.SG	BOG019	Turkey_ImperialRoman_Roman	Turkey	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	225	SG	339797	Pass
+PreSlavic_Pool_noCedit	I4532.SG	I4532	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	728	SG	1148149	Pass
+PreSlavic_Pool_noCedit	I4533.SG	I4533	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	834	SG	1083796	Pass
+PreSlavic_Pool_noCedit	I20259.AG	I20259	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	863101	Pass
+PreSlavic_Pool_noCedit	I20260.AG	I20260	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	857496	Pass
+PreSlavic_Pool_noCedit	I4534.AG	I4534	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	750	AG	841003	Pass
+PreSlavic_Pool_noCedit	I20265.AG	I20265	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	838526	Pass
+PreSlavic_Pool_noCedit	I20264.AG	I20264	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	836223	Pass
+PreSlavic_Pool_noCedit	I4475.AG	I4475	Turkey_EarlyMedieval_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	722	AG	829760	Pass
+PreSlavic_Pool_noCedit	I20266.AG	I20266	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	813436	Pass
+PreSlavic_Pool_noCedit	I4613.AG	I4613	Turkey_LateAntiquity_Byzantine	Turkey	Aktaş-Mevki (Mardin, Midyat)	41.373	600	AG	794238	Pass
+PreSlavic_Pool_noCedit	I4474.AG	I4474	Turkey_LateAntiquity_Byzantine	Turkey	Dara (Mardin, Artuklu)	40.952	642	AG	784508	Pass
+PreSlavic_Pool_noCedit	I14791.AG	I14791	Turkey_EarlyMedieval_Byzantine	Turkey	Oylum Höyük (Southeast Turkey, Kilis)	37.170	1008	AG	637279	Pass
+PreSlavic_Pool_noCedit	I14790.AG	I14790	Turkey_EarlyMedieval_Byzantine	Turkey	Oylum Höyük (Southeast Turkey, Kilis)	37.170	1000	AG	442038	Pass
+PreSlavic_Pool_noCedit	I20261.AG	I20261	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	296470	Pass
+PreSlavic_Pool_noCedit	I20320.AG	I20320	Turkey_LateAntiquity_Byzantine	Turkey	Samantaş (Aegean, Muğla, Yatağan)	28.040	600	AG	279530	Pass
+PreSlavic_Pool_noCedit	I14760.AG	I14760	Turkey_EarlyMedieval_Byzantine	Turkey	Oylum Höyük (Southeast Turkey, Kilis)	37.170	823	AG	187499	Pass
+Russian_DG	S_Russian-2.DG	HGDP00903	Russian	Russia	Vologda Administrative Region	40.000	1950	SG	1119021	PROVISIONAL_PASS
+Russian_DG	S_Russian-1.DG	HGDP00887	Russian	Russia	Vologda Administrative Region	40.000	1950	SG	1118602	PROVISIONAL_PASS
+Russian_DG	HGDP00886.DG	HGDP00886	Russian	Russia	Vologda Administrative Region	40.000	1950	SG	1063957	PROVISIONAL_PASS
+Russian_DG	HGDP00888.DG	HGDP00888	Russian	Russia	Vologda Administrative Region	40.000	1950	SG	1063857	PROVISIONAL_PASS
+Russian_DG	HGDP00890.DG	HGDP00890	Russian	Russia	Vologda Administrative Region	40.000	1950	SG	1063531	PROVISIONAL_PASS
+Russian_DG	HGDP00898.DG	HGDP00898	Russian	Russia	Vologda Administrative Region	40.000	1950	SG	1063318	PROVISIONAL_PASS
+Russian_DG	HGDP00896.DG	HGDP00896	Russian	Russia	Vologda Administrative Region	40.000	1950	SG	1063231	PROVISIONAL_PASS
+Russian_DG	HGDP00880.DG	HGDP00880	Russian	Russia	Vologda Administrative Region	40.000	1950	SG	1063214	PROVISIONAL_PASS
+Russian_DG	HGDP00902.DG	HGDP00902	Russian	Russia	Vologda Administrative Region	40.000	1950	SG	1063210	PROVISIONAL_PASS
+Russian_DG	HGDP00894.DG	HGDP00894	Russian	Russia	Vologda Administrative Region	40.000	1950	SG	1063209	PROVISIONAL_PASS
+Russian_DG	HGDP00897.DG	HGDP00897	Russian	Russia	Vologda Administrative Region	40.000	1950	SG	1063132	PROVISIONAL_PASS
+Russian_DG	HGDP00889.DG	HGDP00889	Russian	Russia	Vologda Administrative Region	40.000	1950	SG	1062985	PROVISIONAL_PASS
+Russian_DG	HGDP00891.DG	HGDP00891	Russian	Russia	Vologda Administrative Region	40.000	1950	SG	1062933	PROVISIONAL_PASS
+Russian_DG	HGDP00900.DG	HGDP00900	Russian	Russia	Vologda Administrative Region	40.000	1950	SG	1062839	PROVISIONAL_PASS
+Russian_DG	HGDP00899.DG	HGDP00899	Russian	Russia	Vologda Administrative Region	40.000	1950	SG	1062811	PROVISIONAL_PASS
+Russian_DG	HGDP00893.DG	HGDP00893	Russian	Russia	Vologda Administrative Region	40.000	1950	SG	1062452	PROVISIONAL_PASS
+Russian_DG	HGDP00895.DG	HGDP00895	Russian	Russia	Vologda Administrative Region	40.000	1950	SG	1062430	PROVISIONAL_PASS
+Russian_DG	HGDP00881.DG	HGDP00881	Russian	Russia	Vologda Administrative Region	40.000	1950	SG	1062382	PROVISIONAL_PASS
+Russian_DG	HGDP00885.DG	HGDP00885	Russian	Russia	Vologda Administrative Region	40.000	1950	SG	1062373	PROVISIONAL_PASS
+Russian_DG	HGDP00879.DG	HGDP00879	Russian	Russia	Vologda Administrative Region	40.000	1950	SG	1062277	PROVISIONAL_PASS
+Russian_DG	HGDP00892.DG	HGDP00892	Russian	Russia	Vologda Administrative Region	40.000	1950	SG	1062110	PROVISIONAL_PASS
+Russian_DG	HGDP00901.DG	HGDP00901	Russian	Russia	Vologda Administrative Region	40.000	1950	SG	1060377	PROVISIONAL_PASS
+Russian_DG	HGDP00883.DG	HGDP00883	Russian	Russia	Vologda Administrative Region	40.000	1950	SG	1060160	PROVISIONAL_PASS
+Russian_DG	HGDP00882.DG	HGDP00882	Russian	Russia	Vologda Administrative Region	40.000	1950	SG	1058156	PROVISIONAL_PASS
+Russian_DG	HGDP00884.DG	HGDP00884	Russian	Russia	Vologda Administrative Region	40.000	1950	SG	1057753	PROVISIONAL_PASS
+Sardinian_DG	B_Sardinian-3.DG	HGDP01076	Sardinian	Italy	Italy, modern 1	9.000	1950	SG	1119189	PROVISIONAL_PASS
+Sardinian_DG	S_Sardinian-1.DG	HGDP01079	Sardinian	Italy	Italy, modern 1	9.000	1950	SG	1118803	PROVISIONAL_PASS
+Sardinian_DG	S_Sardinian-2.DG	HGDP01078	Sardinian	Italy	Italy, modern 1	9.000	1950	SG	1118627	PROVISIONAL_PASS
+Sardinian_DG	HGDP01072.DG	HGDP01072	Sardinian	Italy	Italy, modern 1	9.000	1950	SG	1065093	PROVISIONAL_PASS
+Sardinian_DG	HGDP00670.DG	HGDP00670	Sardinian	Italy	Italy, modern 1	9.000	1950	SG	1064887	PROVISIONAL_PASS
+Sardinian_DG	HGDP01071.DG	HGDP01071	Sardinian	Italy	Italy, modern 1	9.000	1950	SG	1064786	PROVISIONAL_PASS
+Sardinian_DG	HGDP01073.DG	HGDP01073	Sardinian	Italy	Italy, modern 1	9.000	1950	SG	1064551	PROVISIONAL_PASS
+Sardinian_DG	HGDP00671.DG	HGDP00671	Sardinian	Italy	Italy, modern 1	9.000	1950	SG	1064255	PROVISIONAL_PASS
+Sardinian_DG	HGDP01068.DG	HGDP01068	Sardinian	Italy	Italy, modern 1	9.000	1950	SG	1064192	PROVISIONAL_PASS
+Sardinian_DG	HGDP01070.DG	HGDP01070	Sardinian	Italy	Italy, modern 1	9.000	1950	SG	1064074	PROVISIONAL_PASS
+Sardinian_DG	HGDP01067.DG	HGDP01067	Sardinian	Italy	Italy, modern 1	9.000	1950	SG	1063897	PROVISIONAL_PASS
+Sardinian_DG	HGDP01075.DG	HGDP01075	Sardinian	Italy	Italy, modern 1	9.000	1950	SG	1063894	PROVISIONAL_PASS
+Sardinian_DG	HGDP00674.DG	HGDP00674	Sardinian	Italy	Italy, modern 1	9.000	1950	SG	1063712	PROVISIONAL_PASS
+Sardinian_DG	HGDP01062.DG	HGDP01062	Sardinian	Italy	Italy, modern 1	9.000	1950	SG	1063685	PROVISIONAL_PASS
+Sardinian_DG	HGDP01065.DG	HGDP01065	Sardinian	Italy	Italy, modern 1	9.000	1950	SG	1063649	PROVISIONAL_PASS
+Sardinian_DG	HGDP01074.DG	HGDP01074	Sardinian	Italy	Italy, modern 1	9.000	1950	SG	1063637	PROVISIONAL_PASS
+Sardinian_DG	HGDP01069.DG	HGDP01069	Sardinian	Italy	Italy, modern 1	9.000	1950	SG	1063603	PROVISIONAL_PASS
+Sardinian_DG	HGDP01066.DG	HGDP01066	Sardinian	Italy	Italy, modern 1	9.000	1950	SG	1063354	PROVISIONAL_PASS
+Sardinian_DG	HGDP00672.DG	HGDP00672	Sardinian	Italy	Italy, modern 1	9.000	1950	SG	1063176	PROVISIONAL_PASS
+Sardinian_DG	HGDP00669.DG	HGDP00669	Sardinian	Italy	Italy, modern 1	9.000	1950	SG	1062882	PROVISIONAL_PASS
+Sardinian_DG	HGDP01064.DG	HGDP01064	Sardinian	Italy	Italy, modern 1	9.000	1950	SG	1062868	PROVISIONAL_PASS
+Sardinian_DG	HGDP00673.DG	HGDP00673	Sardinian	Italy	Italy, modern 1	9.000	1950	SG	1062842	PROVISIONAL_PASS
+Sardinian_DG	HGDP01063.DG	HGDP01063	Sardinian	Italy	Italy, modern 1	9.000	1950	SG	1062723	PROVISIONAL_PASS
+Sardinian_DG	HGDP01077.DG	HGDP01077	Sardinian	Italy	Italy, modern 1	9.000	1950	SG	1062713	PROVISIONAL_PASS
+Sardinian_DG	HGDP00666.DG	HGDP00666	Sardinian	Italy	Italy, modern 1	9.000	1950	SG	1062530	PROVISIONAL_PASS
+Sardinian_DG	HGDP00667.DG	HGDP00667	Sardinian	Italy	Italy, modern 1	9.000	1950	SG	1062279	PROVISIONAL_PASS
+Sardinian_DG	HGDP00668.DG	HGDP00668	Sardinian	Italy	Italy, modern 1	9.000	1950	SG	1059837	PROVISIONAL_PASS
+Sardinian_DG	HGDP00665.DG	HGDP00665	Sardinian	Italy	Italy, modern 1	9.000	1950	SG	1052947	PROVISIONAL_PASS
+Spanish_DG	S_Spanish-1.DG	HG01503	Spanish	Spain	Castilla la Mancha	-4.000	1950	SG	1119081	PROVISIONAL_PASS
+Spanish_DG	S_Spanish-2.DG	HG01504	Spanish	Spain	Castilla la Mancha	-4.000	1950	SG	1116531	PROVISIONAL_PASS
+Spanish_DG	HG01625.DG	HG01625	Spanish	Spain	Balearic Islands	3.000	1950	SG	1101698	Pass
+Spanish_DG	HG01500.DG	HG01500	Spanish	Spain	Castilla y León	-4.500	1950	SG	1101679	Pass
+Spanish_DG	HG01617.DG	HG01617	Spanish	Spain	Murcia	-1.100	1950	SG	1101679	Pass
+Spanish_DG	HG01506.DG	HG01506	Spanish	Spain	Castilla y León	-4.500	1950	SG	1101677	Pass
+Spanish_DG	HG01509.DG	HG01509	Spanish	Spain	Extremadura	-6.000	1950	SG	1101675	Pass
+Spanish_DG	HG01501.DG	HG01501	Spanish	Spain	Castilla y León	-4.500	1950	SG	1101674	Pass
+Spanish_DG	HG01605.DG	HG01605	Spanish	Spain	València (Valencian Community)	-0.436	1950	SG	1101674	Pass
+Spanish_DG	HG02220.DG	HG02220	Spanish	Spain	Catalonia	1.500	1950	SG	1101673	Pass
+Spanish_DG	HG01619.DG	HG01619	Spanish	Spain	Andalucia	-6.000	1950	SG	1101672	Pass
+Spanish_DG	HG01527.DG	HG01527	Spanish	Spain	Extremadura	-6.000	1950	SG	1101672	Pass
+Spanish_DG	HG01607.DG	HG01607	Spanish	Spain	València (Valencian Community)	-0.436	1950	SG	1101670	Pass
+Spanish_DG	HG01773.DG	HG01773	Spanish	Spain	València (Valencian Community)	-0.436	1950	SG	1101669	Pass
+Spanish_DG	HG01530.DG	HG01530	Spanish	Spain	Extremadura	-6.000	1950	SG	1101668	Pass
+Spanish_DG	HG01770.DG	HG01770	Spanish	Spain	Cantabria	-4.000	1950	SG	1101668	Pass
+Spanish_DG	HG01608.DG	HG01608	Spanish	Spain	València (Valencian Community)	-0.436	1950	SG	1101668	Pass
+Spanish_DG	HG01513.DG	HG01513	Spanish	Spain	Cantabria	-4.000	1950	SG	1101667	Pass
+Spanish_DG	HG01510.DG	HG01510	Spanish	Spain	Extremadura	-6.000	1950	SG	1101666	Pass
+Spanish_DG	HG01746.DG	HG01746	Spanish	Spain	Castilla la Mancha	-4.000	1950	SG	1101666	Pass
+Spanish_DG	HG01675.DG	HG01675	Spanish	Spain	Aragon	-1.000	1950	SG	1101666	Pass
+Spanish_DG	HG01623.DG	HG01623	Spanish	Spain	Andalucia	-6.000	1950	SG	1101666	Pass
+Spanish_DG	HG01673.DG	HG01673	Spanish	Spain	Aragon	-1.000	1950	SG	1101664	Pass
+Spanish_DG	HG01615.DG	HG01615	Spanish	Spain	Balearic Islands	3.000	1950	SG	1101663	Pass
+Spanish_DG	HG01747.DG	HG01747	Spanish	Spain	Castilla la Mancha	-4.000	1950	SG	1101662	Pass
+Spanish_DG	HG01761.DG	HG01761	Spanish	Spain	Catalonia	1.500	1950	SG	1101662	Pass
+Spanish_DG	HG01606.DG	HG01606	Spanish	Spain	València (Valencian Community)	-0.436	1950	SG	1101661	Pass
+Spanish_DG	HG01682.DG	HG01682	Spanish	Spain	Aragon	-1.000	1950	SG	1101659	Pass
+Spanish_DG	HG01528.DG	HG01528	Spanish	Spain	Extremadura	-6.000	1950	SG	1101658	Pass
+Spanish_DG	HG01707.DG	HG01707	Spanish	Spain	Galicia	-8.100	1950	SG	1101657	Pass
+Spanish_DG	HG01507.DG	HG01507	Spanish	Spain	Castilla y León	-4.500	1950	SG	1101657	Pass
+Spanish_DG	HG01676.DG	HG01676	Spanish	Spain	Aragon	-1.000	1950	SG	1101654	Pass
+Spanish_DG	HG01704.DG	HG01704	Spanish	Spain	Galicia	-8.100	1950	SG	1101652	Pass
+Spanish_DG	HG01705.DG	HG01705	Spanish	Spain	Galicia	-8.100	1950	SG	1101652	Pass
+Spanish_DG	HG01680.DG	HG01680	Spanish	Spain	Cantabria	-4.000	1950	SG	1101651	Pass
+Spanish_DG	HG01699.DG	HG01699	Spanish	Spain	Murcia	-1.100	1950	SG	1101651	Pass
+Spanish_DG	HG01624.DG	HG01624	Spanish	Spain	Andalucia	-6.000	1950	SG	1101647	Pass
+Spanish_DG	HG01618.DG	HG01618	Spanish	Spain	Murcia	-1.100	1950	SG	1101645	Pass
+Spanish_DG	HG01620.DG	HG01620	Spanish	Spain	Andalucia	-6.000	1950	SG	1101644	Pass
+Spanish_DG	HG01537.DG	HG01537	Spanish	Spain	Catalonia	1.500	1950	SG	1101644	Pass
+Spanish_DG	HG01685.DG	HG01685	Spanish	Spain	Galicia	-8.100	1950	SG	1101643	Pass
+Spanish_DG	HG01626.DG	HG01626	Spanish	Spain	Balearic Islands	3.000	1950	SG	1101642	Pass
+Spanish_DG	HG01697.DG	HG01697	Spanish	Spain	Murcia	-1.100	1950	SG	1101642	Pass
+Spanish_DG	HG01684.DG	HG01684	Spanish	Spain	Aragon	-1.000	1950	SG	1101639	Pass
+Spanish_DG	HG01524.DG	HG01524	Spanish	Spain	Castilla y León	-4.500	1950	SG	1101637	Pass
+Spanish_DG	HG01512.DG	HG01512	Spanish	Spain	Cantabria	-4.000	1950	SG	1101636	Pass
+Spanish_DG	HG01762.DG	HG01762	Spanish	Spain	Catalonia	1.500	1950	SG	1101636	Pass
+Spanish_DG	HG02238.DG	HG02238	Spanish	Spain	Castilla la Mancha	-4.000	1950	SG	1101632	Pass
+Spanish_DG	HG01686.DG	HG01686	Spanish	Spain	Galicia	-8.100	1950	SG	1101626	Pass
+Spanish_DG	HG01613.DG	HG01613	Spanish	Spain	Balearic Islands	3.000	1950	SG	1101621	Pass
+Spanish_DG	HG01536.DG	HG01536	Spanish	Spain	Catalonia	1.500	1950	SG	1101620	Pass
+Spanish_DG	HG01678.DG	HG01678	Spanish	Spain	Aragon	-1.000	1950	SG	1101615	Pass
+Spanish_DG	HG01679.DG	HG01679	Spanish	Spain	Cantabria	-4.000	1950	SG	1101582	Pass
+Tunisia_Punic_Core	I35287.TW	I35287	Tunisia_Punic	Tunisia	Carthage (Tunis)	10.345	-325	AG	1136582	Pass
+Tunisia_Punic_Core	I35344.TW	I35344	Tunisia_Punic	Tunisia	Carthage (Tunis)	10.345	-325	AG	1105762	Pass
+Tunisia_Punic_Core	I35327.TW	I35327	Tunisia_Punic	Tunisia	Carthage (Tunis)	10.345	-276	AG	1093099	Pass
+Tunisia_Punic_Core	I35328.TW	I35328	Tunisia_Punic	Tunisia	Carthage (Tunis)	10.345	-325	AG	1089204	Pass
+Tunisia_Punic_Core	I35286.TW	I35286	Tunisia_Punic	Tunisia	Carthage (Tunis)	10.345	-325	AG	1068079	Pass
+Tunisia_Punic_Core	I35285.TW	I35285	Tunisia_Punic	Tunisia	Carthage (Tunis)	10.345	-325	AG	932264	Pass
+Tunisia_Punic_Core	R11780.SG	R11780	Tunisia_Punic	Tunisia	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	11.099	-597	SG	895943	Pass
+Tunisia_Punic_Core	I24208.AG	I24208	Tunisia_Punic	Tunisia	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	11.099	-457	AG	854563	Pass
+Tunisia_Punic_Core	R11753.AG	R11753	Tunisia_Punic	Tunisia	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	11.099	-480	AG	849794	Pass
+Tunisia_Punic_Core	I35325.TW	I35325	Tunisia_Punic	Tunisia	Carthage (Tunis)	10.345	-328	AG	825879	Pass
+Tunisia_Punic_Core	I24194.AG	I24194	Tunisia_Punic	Tunisia	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	11.099	-550	AG	804070	Pass
+Tunisia_Punic_Core	I24494.AG	I24494	Tunisia_Punic	Tunisia	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	11.099	-514	AG	802460	Pass
+Tunisia_Punic_Core	I24193.AG	I24193	Tunisia_Punic	Tunisia	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	11.099	-542	AG	802428	Pass
+Tunisia_Punic_Core	I35339.TW	I35339	Tunisia_Punic	Tunisia	Carthage (Tunis)	10.345	-325	AG	786851	Pass
+Tunisia_Punic_Core	I24032.AG	I24032	Tunisia_Punic	Tunisia	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	11.099	-407	AG	770968	Pass
+Tunisia_Punic_Core	I24213.AG	I24213	Tunisia_Punic	Tunisia	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	11.099	-431	AG	734911	Pass
+Tunisia_Punic_Core	I24192.AG	I24192	Tunisia_Punic	Tunisia	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	11.099	-550	AG	716751	Pass
+Tunisia_Punic_Core	R11791.AG	R11791	Tunisia_Punic	Tunisia	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	11.099	-553	AG	707741	Pass
+Tunisia_Punic_Core	R11749.SG	R11749	Tunisia_Punic	Tunisia	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	11.099	-550	SG	695223	Pass
+Tunisia_Punic_Core	I28504.AG	I28504	Tunisia_Punic	Tunisia	Carthage (Tunis)	10.345	-387	AG	693731	Pass
+Tunisia_Punic_Core	I24047.AG	I24047	Tunisia_Punic	Tunisia	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	11.099	-550	AG	685500	Pass
+Tunisia_Punic_Core	R11776.AG	R11776	Tunisia_Punic	Tunisia	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	11.099	-549	AG	673673	Pass
+Tunisia_Punic_Core	I24189.AG	I24189	Tunisia_Punic	Tunisia	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	11.099	-550	AG	666284	Pass
+Tunisia_Punic_Core	I35338.TW	I35338	Tunisia_Punic	Tunisia	Carthage (Tunis)	10.345	-325	AG	653073	Pass
+Tunisia_Punic_Core	I35336.TW	I35336	Tunisia_Punic	Tunisia	Carthage (Tunis)	10.345	-320	AG	632883	Pass
+Tunisia_Punic_Core	I28502.AG	I28502	Tunisia_Punic	Tunisia	Carthage (Tunis)	10.345	-274	AG	582568	Pass
+Tunisia_Punic_Core	I24196.AG	I24196	Tunisia_Punic	Tunisia	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	11.099	-550	AG	569834	Pass
+Tunisia_Punic_Core	I35342_d.TW	I35342	Tunisia_Punic	Tunisia	Carthage (Tunis)	10.345	-325	AG	426160	Pass
+Tunisia_Punic_Core	I35345_d.TW	I35345	Tunisia_Punic	Tunisia	Carthage (Tunis)	10.345	-325	AG	409599	Pass
+Tunisia_Punic_Core	I24029.AG	I24029	Tunisia_Punic	Tunisia	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	11.099	-550	AG	248419	Pass
+Tunisia_Punic_Core	I24199.AG	I24199	Tunisia_Punic	Tunisia	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	11.099	-438	AG	197481	Pass
+Tunisia_Punic_Core	I24200.AG	I24200	Tunisia_Punic	Tunisia	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	11.099	-425	AG	183056	Pass
+Yoruba	S_Yoruba-1.DG	HGDP00928	Yoruba	Nigeria	Nigeria, modern 11	3.900	1950	SG	1118926	PROVISIONAL_PASS
+Yoruba	B_Yoruba-3.DG	HGDP00936	Yoruba	Nigeria	Nigeria, modern 11	3.900	1950	SG	1118761	PROVISIONAL_PASS
+Yoruba	S_Yoruba-2.DG	HGDP00932	Yoruba	Nigeria	Nigeria, modern 11	3.900	1950	SG	1118358	PROVISIONAL_PASS
+Yoruba	HGDP00935.DG	HGDP00935	Yoruba	Nigeria	Nigeria, modern 11	3.900	1950	SG	1062473	PROVISIONAL_PASS
+Yoruba	HGDP00934.DG	HGDP00934	Yoruba	Nigeria	Nigeria, modern 11	3.900	1950	SG	1062420	PROVISIONAL_PASS
+Yoruba	HGDP00933.DG	HGDP00933	Yoruba	Nigeria	Nigeria, modern 11	3.900	1950	SG	1062326	PROVISIONAL_PASS
+Yoruba	HGDP00930.DG	HGDP00930	Yoruba	Nigeria	Nigeria, modern 11	3.900	1950	SG	1061804	PROVISIONAL_PASS
+Yoruba	HGDP00937.DG	HGDP00937	Yoruba	Nigeria	Nigeria, modern 11	3.900	1950	SG	1061738	PROVISIONAL_PASS
+Yoruba	HGDP00941.DG	HGDP00941	Yoruba	Nigeria	Nigeria, modern 11	3.900	1950	SG	1061662	PROVISIONAL_PASS
+Yoruba	HGDP00939.DG	HGDP00939	Yoruba	Nigeria	Nigeria, modern 11	3.900	1950	SG	1061452	PROVISIONAL_PASS
+Yoruba	HGDP00944.DG	HGDP00944	Yoruba	Nigeria	Nigeria, modern 11	3.900	1950	SG	1061346	PROVISIONAL_PASS
+Yoruba	HGDP00940.DG	HGDP00940	Yoruba	Nigeria	Nigeria, modern 11	3.900	1950	SG	1061110	PROVISIONAL_PASS
+Yoruba	HGDP00943.DG	HGDP00943	Yoruba	Nigeria	Nigeria, modern 11	3.900	1950	SG	1061056	PROVISIONAL_PASS
+Yoruba	HGDP00929.DG	HGDP00929	Yoruba	Nigeria	Nigeria, modern 11	3.900	1950	SG	1060904	PROVISIONAL_PASS
+Yoruba	HGDP00925.DG	HGDP00925	Yoruba	Nigeria	Nigeria, modern 11	3.900	1950	SG	1060429	PROVISIONAL_PASS
+Yoruba	HGDP00942.DG	HGDP00942	Yoruba	Nigeria	Nigeria, modern 11	3.900	1950	SG	1060207	PROVISIONAL_PASS
+Yoruba	HGDP00926.DG	HGDP00926	Yoruba	Nigeria	Nigeria, modern 11	3.900	1950	SG	1059803	PROVISIONAL_PASS
+Yoruba	HGDP00924.DG	HGDP00924	Yoruba	Nigeria	Nigeria, modern 11	3.900	1950	SG	1059634	PROVISIONAL_PASS
+Yoruba	HGDP00920.DG	HGDP00920	Yoruba	Nigeria	Nigeria, modern 11	3.900	1950	SG	1059208	PROVISIONAL_PASS
+Yoruba	HGDP00938.DG	HGDP00938	Yoruba	Nigeria	Nigeria, modern 11	3.900	1950	SG	1058901	PROVISIONAL_PASS
+Yoruba	HGDP00931.DG	HGDP00931	Yoruba	Nigeria	Nigeria, modern 11	3.900	1950	SG	1057632	PROVISIONAL_PASS

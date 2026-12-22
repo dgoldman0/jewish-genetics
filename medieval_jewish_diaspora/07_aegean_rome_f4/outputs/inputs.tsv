@@ -1,0 +1,12 @@
+source	accession	size_bytes	sha256
+v66.p1_2M_compatibility.aadr.patch.PUB.snp	AADR v66.p1 GRCh37, doi:10.7910/DVN/FFIDCW	78342453	8ded7425997160914c2f9b6e31350a6c1d9a6b9467daaca06fb66043f9a406d0
+v66.p1_2M_compatibility.aadr.patch.PUB.ind	AADR v66.p1 GRCh37, doi:10.7910/DVN/FFIDCW	1017856	90f4afa19115bcbacc65ad5c4cf149a80cf8b9cd7d622cf0591da64ff0e3fe8b
+v66.p1_1240K.aadr.PUB.anno	AADR v66.p1 GRCh37, doi:10.7910/DVN/FFIDCW	13443726	4a8e15d0b8d5a8bd6c929ccab7ff83a17091dc91b5e0d8015d9896dd9a5f7f7a
+2M.geno.zst	AADR v66.p1 GRCh37, doi:10.7910/DVN/FFIDCW	3798700047	298918b354106031b568d552e5655219a7e919c05c7f15060c5c7eb447c1bd92
+roquetes_11_called.npz	Tàrrega 1348 CE PRJEB107193 (Pallarés-Viña et al. 2026)	10305817	c63f90d298149a1e4fa36d91df2008f19996ff12cc1a8e824a5fed49ac091128
+tier1_full.npz (public SNP grid & af_eur only)	AADR v66.p1 GRCh37, doi:10.7910/DVN/FFIDCW	41215814	9fed68dccce505a63545a2b73f4ae47dcc22104c185804abf40a7e9aed54c5dd
+tier2_matched.npz (public gh_geno only)	Gladstein-Hammer public Ashkenazi panel (n=272)	20713516	e1f587f752b05d6f80f84b810d58e43f57daa11f98fe9109794a7b28220800a6
+khazar3_1-22_maf0.01mind0.035geno0.005.bed	Behar et al. 2010 GSE21478 / Tartu public panel	120278715	25cd5e2f24d297565b22a26a84dabdfa4863688564885f925133e4cfd74ab6e0
+khazar3_1-22_maf0.01mind0.035geno0.005.bim	Behar et al. 2010 GSE21478 / Tartu public panel	7522220	14db779480560d75806d38fea3be0bdae9d2f8be4bc4ba8fec3b7a6b9e23fe27
+khazar3_1-22_maf0.01mind0.035geno0.005.fam	Behar et al. 2010 GSE21478 / Tartu public panel	51650	6843a2933eab2bda057c8df642df31c3668eb6c7be2d7cbcfbbb4953654c9c26
+khazar3_public_samples.tsv	Behar et al. 2010 GSE21478 / Tartu public sample map	157790	19430902015b9ffc741cab13e58f5c1dff7661b0390c515f7953aaa16f22bb5b

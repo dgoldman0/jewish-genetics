@@ -1,0 +1,58 @@
+group	genetic_id	master_id	locality	lon	assay	snps_1240k	han_aff_f4_all	han_aff_z_all	han_aff_f4_tv	han_aff_z_tv	erfme_han_z_all	erfme_han_z_tv	erfme_mbuti_z_all
+Anatolia_ImperialRoman	I4529.SG	I4529	Cedit (Samsun, İlkadım)	36.330	SG	1147748	0.001820	9.844	0.001673	6.189	15.399	10.926	6.691
+Anatolia_ImperialRoman	BOG020.SG	BOG020	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	SG	1033764	-0.000286	-1.717	0.000036	0.149	-0.629	-0.287	1.184
+Anatolia_ImperialRoman	NEV020.AG	NEV020	NevalıÇori (Şanlıurfa Province)	38.606	AG	869334	-0.000514	-2.655	-0.000519	-1.934	-0.252	1.662	2.589
+Anatolia_ImperialRoman	I20000.AG	I20000	Camandras-and-Dalagöz (Muğla, Yatağan)	28.030	AG	864250	0.000192	1.197	0.000373	1.437	-0.917	-0.710	-2.028
+Anatolia_ImperialRoman	I20001.AG	I20001	Camandras-and-Dalagöz (Muğla, Yatağan)	28.030	AG	812737	0.000037	0.213	0.000430	1.539	0.512	1.782	0.212
+Anatolia_ImperialRoman	I4531.AG	I4531	Cedit (Samsun, İlkadım)	36.330	AG	780176	0.001708	9.693	0.001359	4.802	13.105	8.779	3.630
+Anatolia_ImperialRoman	NEV021.AG	NEV021	NevalıÇori (Şanlıurfa Province)	38.606	AG	724214	-0.000098	-0.554	-0.000248	-0.939	0.416	0.397	0.859
+Anatolia_ImperialRoman	I20139.AG	I20139	Camandras-and-Dalagöz (Muğla, Yatağan)	28.030	AG	670052	-0.000171	-0.980	-0.000642	-2.161	-1.312	-2.346	-0.176
+Anatolia_ImperialRoman	I14845.AG	I14845	Apollonia (Bursa, Nilüfer)	28.690	AG	539597	0.000118	0.626	0.000014	0.043	-1.630	-0.829	-2.059
+Anatolia_ImperialRoman	I6574.AG	I6574	Gordion (Central, Ankara)	31.997	AG	537968	0.000150	0.828	0.000487	1.568	1.026	2.836	0.134
+Anatolia_ImperialRoman	BOG024.SG	BOG024	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	SG	462973	-0.000331	-1.760	0.000370	1.187	-1.478	-1.573	0.719
+Anatolia_ImperialRoman	BOG019.SG	BOG019	Boğazköy-Ḫattuša (Çorum, Boğazkale)	34.613	SG	339797	-0.000081	-0.394	0.000173	0.480	0.533	0.857	0.543
+Anatolia_Byzantine_Early	I4532.SG	I4532	Dara (Mardin, Artuklu)	40.952	SG	1148149	0.000011	0.062	0.000069	0.255	3.056	3.047	2.671
+Anatolia_Byzantine_Early	I4533.SG	I4533	Dara (Mardin, Artuklu)	40.952	SG	1083796	0.000043	0.272	0.000192	0.756	1.817	0.771	1.201
+Anatolia_Byzantine_Early	I20259.AG	I20259	Samantaş (Aegean, Muğla, Yatağan)	28.040	AG	863101	-0.000244	-1.363	0.000023	0.082	0.598	1.863	1.934
+Anatolia_Byzantine_Early	I20260.AG	I20260	Samantaş (Aegean, Muğla, Yatağan)	28.040	AG	857496	0.000118	0.707	0.000583	2.270	-0.403	-1.206	-1.129
+Anatolia_Byzantine_Early	I4534.AG	I4534	Dara (Mardin, Artuklu)	40.952	AG	841003	-0.000149	-0.867	-0.000247	-0.891	2.632	1.558	3.341
+Anatolia_Byzantine_Early	I20265.AG	I20265	Samantaş (Aegean, Muğla, Yatağan)	28.040	AG	838526	-0.000029	-0.174	0.000410	1.537	-1.101	-0.068	-0.916
+Anatolia_Byzantine_Early	I20264.AG	I20264	Samantaş (Aegean, Muğla, Yatağan)	28.040	AG	836223	-0.000159	-0.914	-0.000035	-0.123	-1.352	-0.609	-0.342
+Anatolia_Byzantine_Early	I4475.AG	I4475	Dara (Mardin, Artuklu)	40.952	AG	829760	-0.000169	-0.937	0.000076	0.255	1.512	1.141	2.480
+Anatolia_Byzantine_Early	I20266.AG	I20266	Samantaş (Aegean, Muğla, Yatağan)	28.040	AG	813436	0.000054	0.317	0.000106	0.391	0.211	0.484	-0.088
+Anatolia_Byzantine_Early	I4613.AG	I4613	Aktaş-Mevki (Mardin, Midyat)	41.373	AG	794238	-0.000450	-2.776	-0.000607	-2.141	0.160	-0.480	2.906
+Anatolia_Byzantine_Early	I4474.AG	I4474	Dara (Mardin, Artuklu)	40.952	AG	784508	-0.000288	-1.696	-0.000254	-0.905	1.951	0.014	3.493
+Anatolia_Byzantine_Early	I14791.AG	I14791	Oylum Höyük (Southeast Turkey, Kilis)	37.170	AG	637279	0.000071	0.379	0.000382	1.252	4.594	2.932	3.746
+Anatolia_Byzantine_Early	I14790.AG	I14790	Oylum Höyük (Southeast Turkey, Kilis)	37.170	AG	442038	0.000229	1.025	0.000295	0.761	3.064	0.533	1.641
+Anatolia_Byzantine_Early	I20261.AG	I20261	Samantaş (Aegean, Muğla, Yatağan)	28.040	AG	296470	0.000024	0.110	-0.000020	-0.046	0.124	0.316	0.005
+Anatolia_Byzantine_Early	I20320.AG	I20320	Samantaş (Aegean, Muğla, Yatağan)	28.040	AG	279530	-0.000426	-1.872	-0.000609	-1.363	-0.032	0.577	1.843
+Anatolia_Byzantine_Early	I14760.AG	I14760	Oylum Höyük (Southeast Turkey, Kilis)	37.170	AG	187499	0.000008	0.030	0.000146	0.280	-0.368	0.317	-0.392
+Anatolia_Byzantine_Med	I8369.AG.TW	I8369	İznik-Basilica (Marmara, Bursa, İznik)	29.710	AG	1124858	-0.001912	-9.446	-0.002000	-7.374	1.870	1.340	10.868
+Anatolia_Byzantine_Med	I8366.AG.TW	I8366	İznik-Basilica (Marmara, Bursa, İznik)	29.710	AG	1114388	0.000452	2.754	0.000412	1.825	-1.698	-0.377	-4.510
+Anatolia_Byzantine_Med	I20146.AG	I20146	Stratonikeia-West-Church (Muğla, Yatağan)	28.065	AG	906802	-0.000265	-1.520	-0.000165	-0.609	-0.519	-1.157	1.007
+Anatolia_Byzantine_Med	I20574.AG	I20574	Stratonikeia-West-Church (Muğla, Yatağan)	28.065	AG	869428	-0.000023	-0.139	0.000596	2.372	-0.953	0.713	-0.694
+Anatolia_Byzantine_Med	I14839.AG	I14839	İznik-Yenişehirkapı (Bursa, İznik)	29.710	AG	841541	-0.000290	-1.802	0.000125	0.465	-1.465	-0.305	0.466
+Anatolia_Byzantine_Med	I8371.AG	I8371	İznik-Basilica (Marmara, Bursa, İznik)	29.710	AG	837905	-0.000295	-1.753	-0.000336	-1.273	-2.346	-1.461	-0.278
+Anatolia_Byzantine_Med	I20145.AG	I20145	Stratonikeia-West-Church (Muğla, Yatağan)	28.065	AG	825356	-0.000344	-1.954	0.000084	0.316	-0.340	1.015	1.707
+Anatolia_Byzantine_Med	I14832.AG	I14832	Zeytinliada (Balikesir, Erdek)	27.788	AG	824404	0.000188	1.176	-0.000201	-0.762	0.721	0.970	-0.428
+Anatolia_Byzantine_Med	I14831.AG	I14831	Zeytinliada (Balikesir, Erdek)	27.788	AG	817867	0.000355	1.973	0.000705	2.533	-1.849	-0.774	-3.785
+Anatolia_Byzantine_Med	I14822.AG	I14822	Zeytinliada (Balikesir, Erdek)	27.788	AG	813207	-0.000063	-0.363	-0.000141	-0.524	1.080	0.138	1.426
+Anatolia_Byzantine_Med	I14824.AG	I14824	Zeytinliada (Balikesir, Erdek)	27.788	AG	806000	-0.000407	-2.439	-0.000317	-1.196	0.232	1.118	2.590
+Anatolia_Byzantine_Med	I14821.AG	I14821	Zeytinliada (Balikesir, Erdek)	27.788	AG	799146	0.000297	1.751	0.000270	0.914	0.903	0.513	-0.969
+Anatolia_Byzantine_Med	I20141.AG	I20141	Stratonikeia-and-Lagina (Muğla, Yatağan)	28.030	AG	792185	-0.000001	-0.008	0.000172	0.620	0.114	0.294	0.078
+Anatolia_Byzantine_Med	I14648.AG	I14648	Tilbeşar Höyük (Southeast Turkey, Gaziantep, Oğuzeli)	37.540	AG	789210	-0.000345	-2.005	-0.000438	-1.555	1.140	1.709	3.114
+Anatolia_Byzantine_Med	I14843.AG	I14843	İznik-Yenişehirkapı (Bursa, İznik)	29.710	AG	776771	-0.000165	-0.913	-0.000644	-2.262	-0.724	0.406	0.328
+Anatolia_Byzantine_Med	I14842.AG	I14842	İznik-Yenişehirkapı (Bursa, İznik)	29.710	AG	770291	-0.000049	-0.285	-0.000008	-0.028	-1.758	-1.324	-1.341
+Anatolia_Byzantine_Med	I20147.AG	I20147	Stratonikeia-West-Church (Muğla, Yatağan)	28.065	AG	734039	-0.000380	-2.186	-0.000290	-1.026	-1.287	0.446	1.160
+Anatolia_Byzantine_Med	I14645.AG	I14645	Tilbeşar Höyük (Southeast Turkey, Gaziantep, Oğuzeli)	37.540	AG	692142	-0.000106	-0.614	-0.000019	-0.065	0.237	0.488	0.720
+Anatolia_Byzantine_Med	I20140.AG	I20140	Stratonikeia-and-Lagina (Muğla, Yatağan)	28.030	AG	681129	0.000097	0.597	0.000320	1.096	0.267	-1.445	-0.263
+Anatolia_Byzantine_Med	I8373.AG	I8373	İznik-Basilica (Marmara, Bursa, İznik)	29.710	AG	661326	0.000256	1.440	0.000047	0.155	-0.107	-0.762	-1.640
+Anatolia_Byzantine_Med	I14651.AG	I14651	Tilbeşar Höyük (Southeast Turkey, Gaziantep, Oğuzeli)	37.540	AG	621922	0.000337	1.748	-0.000044	-0.151	0.751	0.206	-1.146
+Anatolia_Byzantine_Med	I8370.AG	I8370	İznik-Basilica (Marmara, Bursa, İznik)	29.710	AG	564479	0.000206	1.118	-0.000067	-0.200	-1.026	-0.370	-2.034
+Anatolia_Byzantine_Med	I20142.AG	I20142	Stratonikeia-West-Church (Muğla, Yatağan)	28.065	AG	536205	-0.000281	-1.447	-0.000240	-0.699	0.249	0.421	1.648
+Anatolia_Byzantine_Med	I8367.AG	I8367	İznik-Basilica (Marmara, Bursa, İznik)	29.710	AG	533576	0.000517	2.729	0.000316	1.039	-2.327	0.344	-4.968
+Anatolia_Byzantine_Med	I20143.AG	I20143	Stratonikeia-West-Church (Muğla, Yatağan)	28.065	AG	530672	-0.000012	-0.065	-0.000197	-0.586	1.755	1.531	1.664
+Anatolia_Byzantine_Med	I14833.AG	I14833	İznik-Yenişehirkapı (Bursa, İznik)	29.710	AG	486411	-0.000079	-0.385	0.000168	0.467	-0.513	1.426	-0.105
+Anatolia_Byzantine_Med	I14840.AG	I14840	İznik-Yenişehirkapı (Bursa, İznik)	29.710	AG	471140	0.000757	3.935	0.000436	1.244	1.696	2.006	-2.427
+Anatolia_Byzantine_Med	I20144.AG	I20144	Stratonikeia-West-Church (Muğla, Yatağan)	28.065	AG	358379	0.000322	1.532	0.000491	1.258	-0.631	0.760	-2.148
+Anatolia_Byzantine_Med	I8368.AG	I8368	İznik-Basilica (Marmara, Bursa, İznik)	29.710	AG	274192	0.000046	0.207	0.000904	2.087	-2.971	0.402	-2.840
