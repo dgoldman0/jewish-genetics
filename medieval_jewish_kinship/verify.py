@@ -152,6 +152,7 @@ def check_figures() -> None:
         "fig7_stage4b_roman_short_ibd_and_qc",
         "fig8_stage4d_discovery_leads_and_chr9_trio",
         "fig9_stage4e_loci_junctions_and_copies",
+        "fig10_stage4f_modern_hub_survival",
     ]
     for stem in expected:
         for ext in ("pdf", "png"):
@@ -377,6 +378,36 @@ def check_stage4e() -> None:
     print("[PASS] Suite 11: Stage 4e automated locus, partner-switch, copies calibration, and 5 multi-carrier hubs verified.")
 
 
+def check_stage4f() -> None:
+    s4f = pd.read_csv(OUT / "stage4f_hub_survival_summary.tsv", sep="\t").set_index("hub_id")
+    assert len(s4f) == 9
+    assert (s4f["af_corr_behar"] >= 0.90).all()
+    assert (s4f["nj_all_full"] == "0/1659").all()
+    for hub, min_aj_s, max_p in [
+        ("H_chr4p_A", 20, 1e-15),
+        ("H_chr18_MEEU", 20, 1e-15),
+        ("H_chr4p_D", 15, 1e-12),
+        ("H_chr14", 15, 1e-8),
+        ("H_chr4p_B", 8, 1e-6),
+    ]:
+        k_aj = int(str(s4f.loc[hub, "AJ_sub5"]).split("/")[0])
+        assert k_aj >= min_aj_s, f"Unexpectedly low AJ_sub5 for {hub}: {k_aj}"
+        assert float(s4f.loc[hub, "fisher_p_aj_vs_nj_sub5"]) <= max_p
+
+    det = pd.read_csv(OUT / "stage4f_modern_carriers_detail.tsv", sep="\t")
+    aj = det[det["supergroup"] == "Ashkenazi_Jewish"]
+    assert aj["sample_id"].nunique() >= 80
+    assert aj[aj["hit_class"] == "full_core"]["sample_id"].nunique() >= 30
+    assert len(det[(det["hub_id"] == "H_chr4p_B") & (det["sample_id"] == "ashkenazy10w") & (det["n_incomp"] == 0)]) == 1
+    assert len(det[(det["hub_id"] == "H_chr14") & (det["sample_id"] == "sephardic12bul") & (det["max_compat_cm"] >= 6.0)]) == 1
+
+    fl = pd.read_csv(OUT / "stage4f_carrier_flank_continuity.tsv", sep="\t")
+    assert len(fl) >= 200
+    a10w_18 = fl[(fl["hub_id"] == "H_chr4p_B") & (fl["sample_id"] == "ashkenazy10w") & (fl["mb_start"] == 18)].iloc[0]
+    assert int(a10w_18["f1_opp"]) == 0 and int(a10w_18["f2_opp"]) >= 10
+    print("[PASS] Suite 12: Stage 4f 2,146-genome modern survival screen, 0/14,931 non-Jewish full-core specificity, and 1 Mb flank continuity verified.")
+
+
 def main() -> None:
     check_hygiene()
     check_provenance()
@@ -389,7 +420,8 @@ def main() -> None:
     check_stage3c()
     check_stage4d()
     check_stage4e()
-    print("\nALL 11 VERIFICATION SUITES PASSED.")
+    check_stage4f()
+    print("\nALL 12 VERIFICATION SUITES PASSED.")
 
 
 if __name__ == "__main__":
