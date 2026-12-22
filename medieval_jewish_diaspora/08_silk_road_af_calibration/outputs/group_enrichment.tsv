@@ -1,0 +1,11 @@
+comparison	metric	n_a	mean_a	median_a	frac_gt0_a	n_b	mean_b	median_b	frac_gt0_b	mwu_p_greater
+GH_272_vs_1KG_CEU_TSI	windows_ge10_all	272	0.7831	1.000	0.5515	100	0.0300	0.000	0.0300	3.84654e-19
+GH_272_vs_1KG_CEU_TSI	windows_ge15_all	272	0.3750	0.000	0.3199	100	0.0100	0.000	0.0100	2.72718e-10
+GH_272_vs_1KG_CEU_TSI	windows_ge20_all	272	0.2022	0.000	0.1949	100	0.0100	0.000	0.0100	3.73127e-06
+GH_272_vs_1KG_CEU_TSI	max_window_llr_all	272	12.7353	11.009	0.9412	100	0.4122	-0.272	0.4800	3.86496e-31
+GH_272_vs_1KG_CEU_TSI	windows_ge5_tv	272	1.7426	2.000	0.7941	100	0.7400	0.000	0.4700	5.26591e-13
+GH_272_vs_1KG_CEU_TSI	max_window_llr_tv	272	6.8757	6.328	1.0000	100	5.2235	4.917	1.0000	3.25964e-11
+Erfurt_EU_vs_Erfurt_ME_ge300k	windows_ge10_full	11	1.1818	1.000	0.5455	11	0.0909	0.000	0.0909	0.0114976
+Erfurt_EU_vs_Erfurt_ME_ge300k	windows_ge15_full	11	0.5455	0.000	0.3636	11	0.0000	0.000	0.0000	0.0177242
+Erfurt_EU_vs_Erfurt_ME_ge300k	max_window_llr_full	11	13.8569	13.333	1.0000	11	7.0577	7.239	1.0000	0.0127873
+Erfurt_EU_vs_Erfurt_ME_ge300k	max_window_llr_tv_full	11	6.4593	6.229	1.0000	11	5.4964	5.513	1.0000	0.0742809

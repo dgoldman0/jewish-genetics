@@ -1,0 +1,301 @@
+stratum	genetic_id	master_id	group_id	country	locality	year_ce	snps_1240k
+Americas_NegCtrl	Lovelock3.SG	Lovelock3	USA_600BP	USA	Lovelock Cave (Nevada)	1302.0	1150103
+Americas_NegCtrl	Lovelock2.SG	Lovelock2	USA_1850BP	USA	Lovelock Cave (Nevada)	111.0	1150011
+Americas_NegCtrl	I5319.SG	I5319	USA_Alaska_Ancient_1100BP_Athabaskan	USA	Tochak McGrath (Alaska, western interior, Upper Kuskokwim River)	1225.0	1149033
+Americas_NegCtrl	IPY10.SG	IPY10	Chile_PuertoWilliams_800BP	Chile	Puerto Williams (Beagle Channel)	1175.0	1148967
+Americas_NegCtrl	IPK12.SG	IPK12	Chile_PuntaSantaMaria_800BP	Chile	Punta Santa María (Strait of Magellan)	1092.0	1147789
+Americas_NegCtrl	I34835.TW	I34835	Argentina_Jujuy_700BP	Argentina	Doncellas (Jujuy Province, Cochinoca Dpto.)	1454.0	1142142
+Americas_NegCtrl	IL2.SG	IL2	Peru_1800BP	Peru	Rio Uncallane (Rio Ilave Basin)	325.0	1140794
+Americas_NegCtrl	SC-05.SG	SC-05	USA_900BP	USA	San Clemente Island (California, Los Angeles County)	939.0	1138493
+Americas_NegCtrl	IL7.SG	IL7	Peru_1600BP	Peru	Rio Uncallane (Rio Ilave Basin)	172.0	1138284
+Americas_NegCtrl	IL3.SG	IL3	Peru_1600BP	Peru	Rio Uncallane (Rio Ilave Basin)	253.0	1133953
+Americas_NegCtrl	CR-01.SG	CR-01	USA_1000BP	USA	California (Santa Cruz Island)	933.0	1131296
+Americas_NegCtrl	CT-01.SG	CT-01	USA_400BP	USA	California (Santa Cruz Island)	1526.0	1130670
+Americas_NegCtrl	I40453.TW	I40453	Argentina_Cordoba_700BP	Argentina	Banda Meridional del Lago (Córdoba Province, Calamuchita Dpto., Cañada de Álvarez)	1341.0	1126705
+Americas_NegCtrl	I42320.TW	I42320	Argentina_Cordoba_900BP	Argentina	Guayascate (Córdoba Province, Tulumba Dpto.)	1000.0	1123882
+Americas_NegCtrl	I35531.TW	I35531	Argentina_SantiagodelEstero_1400BP	Argentina	Villa La Punta - Guayacán (Santiago del Estero Province, Choya Dpto.)	525.0	1115587
+Americas_NegCtrl	I40458.TW	I40458	Argentina_Catamarca_700BP	Argentina	El Vallecito (Catamarca Province, Belén Dpto.)	1450.0	1114432
+Americas_NegCtrl	I42079.TW	I42079	Argentina_BuenosAires_2600BP	Argentina	Túmulo de Malacara (Buenos Aires Province, Ptdo. de Lobería)	-748.0	1111657
+Americas_NegCtrl	IPK13.SG	IPK13	Chile_Patagonia_1200BP	Chile	Patagonia (Ayayema Cave)	739.0	1109676
+Americas_NegCtrl	I19245.TW	I19245	Argentina_Catamarca_1600BP	Argentina	Alamito (Catamarca Province, Andalgalá Dpto.)	250.0	1103872
+Americas_NegCtrl	I34688.TW	I34688	Argentina_Cordoba_800BP	Argentina	Paraje La Cuesta (Córdoba Province, San Alberto Dpto., Cura Brochero)	900.0	1101661
+Americas_NegCtrl	I42078.TW	I42078	Argentina_BuenosAires_2600BP	Argentina	Túmulo de Malacara (Buenos Aires Province, Ptdo. de Lobería)	-750.0	1089940
+Americas_NegCtrl	SM-02.SG	SM-02	USA_650BP	USA	San Miguel Island (California)	1228.0	1083198
+Americas_NegCtrl	I23710.TW	I23710	Mexico_600BP_TradicionTrincheras	Mexico	La Playa (Sonora, Cerro Trincheras)	1388.0	1078813
+Americas_NegCtrl	I34660.TW	I34660	Argentina_BuenosAires_2600BP	Argentina	Túmulo de Malacara (Buenos Aires Province, Ptdo. de Lobería)	-688.0	1076622
+Americas_NegCtrl	2417Q.SG	2417Q	Mexico_Medieval	Mexico	Toluquilla (Querétaro, Sierra Gorda)	775.0	1072560
+Americas_NegCtrl	I34471.TW	I34471	Argentina_Cordoba_1800BP	Argentina	Playa Grande (Córdoba Province, San Justo Dpto., Marull)	55.0	1072387
+Americas_NegCtrl	I40457.TW	I40457	Argentina_Cordoba_700BP	Argentina	El Diquecito (Córdoba Province, San Justo Dpto.)	1382.0	1068064
+Americas_NegCtrl	I42319.TW	I42319	Argentina_Cordoba_700BP	Argentina	Isla Larga (Córdoba Province, Tulumba Dpto.)	1250.0	1066526
+Americas_NegCtrl	YCH017.AG	YCH017	Mexico_LateClassic	Mexico	Chichén Itzá (Yucatán)	875.0	1064203
+Americas_NegCtrl	I30889.TW	I30889	Argentina_SantiagodelEstero_1000BP_Sunchituyoj	Argentina	Estancia La Lorenza (Santiago del Estero Province, Aguirre Dpto.)	950.0	1063526
+Americas_NegCtrl	YCH033.AG	YCH033	Mexico_LateClassic	Mexico	Chichén Itzá (Yucatán)	948.0	1063142
+Americas_NegCtrl	Aconcagua.SG	Aconcagua	Argentina_500BP_Inca_Aconcagua	Argentina	Mendoza Province (Cerro Aconcagua)	1450.0	1062900
+Americas_NegCtrl	SN-11.SG	SN-11	USA_1600BP	USA	San Nicolas Island (California)	863.0	1060585
+Americas_NegCtrl	I40452.TW	I40452	Argentina_Cordoba_2500BP	Argentina	Alem (Córdoba Province, Cruz del Eje Dpto., Villa de Soto)	-550.0	1056565
+Americas_NegCtrl	I0042.AG	I0042	Peru_LIP_600BP_LaGalgada	Peru	Botigiriayocc (Ayacucho Region, Lucanas Province, Laramate District)	1250.0	1046117
+Americas_NegCtrl	I0719.SG	I0719	USA_Alaska_PaleoAleut	USA	Chaluka Midden (Alaska, Aleutian Islands, Umnak Island)	1445.0	1045795
+Americas_NegCtrl	I30896.TW	I30896	Argentina_SantaFe_800BP_GoyaMalabrigo	Argentina	La Lechuza (Santa Fe Province, San Javier)	1150.0	1044838
+Americas_NegCtrl	YCH034.AG	YCH034	Mexico_LateClassic	Mexico	Chichén Itzá (Yucatán)	887.0	1035426
+Americas_NegCtrl	YCH012.AG	YCH012	Mexico_LateClassic	Mexico	Chichén Itzá (Yucatán)	990.0	1029750
+Americas_NegCtrl	I40454.TW	I40454	Argentina_Cordoba_600BP	Argentina	Cuesta Blanca (Córdoba Province, Punilla Dpto.)	1010.0	1027819
+Americas_NegCtrl	YCH011.AG	YCH011	Mexico_LateClassic	Mexico	Chichén Itzá (Yucatán)	946.0	1027169
+Americas_NegCtrl	YCH027.AG	YCH027	Mexico_LateClassic	Mexico	Chichén Itzá (Yucatán)	1005.0	1022104
+Americas_NegCtrl	I5321.AG	I5321	USA_Alaska_Ancient_1100BP_Athabaskan	USA	Tochak McGrath (Alaska, western interior, Upper Kuskokwim River)	1225.0	1020106
+Americas_NegCtrl	I34463.TW	I34463	Argentina_Cordoba_600BP	Argentina	Arroyito (Córdoba Province, San Justo Dpto.)	1352.0	1015205
+Americas_NegCtrl	IL5.SG	IL5	Peru_1600BP	Peru	Rio Uncallane (Rio Ilave Basin)	292.0	1012913
+Americas_NegCtrl	I40451.TW	I40451	Argentina_Cordoba_600BP	Argentina	Arroyito (Córdoba Province, San Justo Dpto.)	1375.0	1010517
+Americas_NegCtrl	YCH050.AG	YCH050	Mexico_LateClassic	Mexico	Chichén Itzá (Yucatán)	875.0	1005062
+Americas_NegCtrl	I5320.AG	I5320	USA_Alaska_Ancient_1100BP_Athabaskan	USA	Tochak McGrath (Alaska, western interior, Upper Kuskokwim River)	1225.0	1003285
+Americas_NegCtrl	IPY08.SG	IPY08	Chile_HosteIsland_800BP	Chile	Hoste Island (Beagle Channel)	950.0	1003046
+Americas_NegCtrl	YCH024.AG	YCH024	Mexico_LateClassic	Mexico	Chichén Itzá (Yucatán)	887.0	999915
+Americas_NegCtrl	I30888.TW	I30888	Argentina_SantiagodelEstero_700BP	Argentina	Colonia Mackinlay (Santiago del Estero Province, Rivadavia Dpto.)	1089.0	997491
+Americas_NegCtrl	YCH040.AG	YCH040	Mexico_LateClassic	Mexico	Chichén Itzá (Yucatán)	980.0	992478
+Americas_NegCtrl	UC8_8173.SG	UC8_8173	Peru_ChinchaValley_LateHorizon	Peru	UC-008 (Chincha Valley)	1417.0	989011
+Americas_NegCtrl	I8236.AG	I8236	Mexico_Tayopa_1000BP	Mexico	Tayopa (Sonora, Sahuaripa)	950.0	986973
+Americas_NegCtrl	UC12_20.SG	UC12_20	Peru_ChinchaValley_LateHorizon	Peru	UC-012 (Chincha Valley)	1450.0	986811
+Americas_NegCtrl	I34464.TW	I34464	Argentina_Cordoba_1800BP	Argentina	Campo Bocassi - Agua Mansa (Córdoba Province, Río Primero Dpto., La Para)	66.0	986591
+Americas_NegCtrl	UC12_25_alt.SG	UC12_25	Peru_ChinchaValley_LateHorizon	Peru	UC-012 (Chincha Valley)	1450.0	985986
+Americas_NegCtrl	I8237.AG	I8237	Mexico_Tayopa_1000BP	Mexico	Tayopa (Sonora, Sahuaripa)	950.0	982811
+Americas_NegCtrl	I34467.TW	I34467	Argentina_Cordoba_700BP-oEurope	Argentina	Ischilín (Córdoba Province, Ischilín Dpto.)	1495.0	975478
+Americas_NegCtrl	YCH036.AG	YCH036	Mexico_LateClassic	Mexico	Chichén Itzá (Yucatán)	806.0	971142
+Americas_NegCtrl	I11983.AG	I11983	Mexico_1100BP	Mexico	Cueva De Los Muertos Chiquitos (Rio Zape)	750.0	960454
+Americas_NegCtrl	I0044.AG	I0044	Peru_LIP_650BP	Peru	Huaca Pucllana (Lima)	1335.0	956435
+Americas_NegCtrl	YCH031.AG	YCH031	Mexico_LateClassic	Mexico	Chichén Itzá (Yucatán)	875.0	949281
+Americas_NegCtrl	Lovelock1.SG	Lovelock1	USA_1850BP	USA	Lovelock Cave (Nevada)	15.0	946528
+Americas_NegCtrl	PS-06.SG	PS-06	USA_1500BP	USA	California (Santa Cruz Island)	496.0	945726
+Americas_NegCtrl	YCH039.AG	YCH039	Mexico_LateClassic	Mexico	Chichén Itzá (Yucatán)	875.0	931526
+Americas_NegCtrl	I8235.AG	I8235	Mexico_Tayopa_1000BP	Mexico	Tayopa (Sonora, Sahuaripa)	950.0	931191
+Americas_NegCtrl	TW013.SG	TW013	Bolivia_Lukurmata_1700BP_Tiwanaku	Bolivia	Lukurmata (La Paz Department, Los Andes Province, Katari valley)	290.0	931098
+Americas_NegCtrl	I8238.AG	I8238	Mexico_Tayopa_1000BP	Mexico	Tayopa (Sonora, Sahuaripa)	950.0	919626
+Americas_NegCtrl	I0751.AG	I0751	USA_California_800BP	USA	San Clemente Island (California, Los Angeles County)	1190.0	916310
+Americas_NegCtrl	I0760.AG	I0760	USA_California_800BP	USA	San Clemente Island (California, Los Angeles County)	1181.0	914310
+Americas_NegCtrl	I8363.AG	I8363	Mexico_600BP_TradicionTrincheras	Mexico	La Playa (Sonora, Cerro Trincheras)	1325.0	914217
+Americas_NegCtrl	I40463.TW	I40463	Argentina_Cordoba_600BP	Argentina	Tejas 4, Malagueño (Córdoba Province, Santa María Dpto., Potrero de Garay)	1537.0	910648
+Americas_NegCtrl	I12354.AG	I12354	Argentina_NorthTierradelFuego_500BP_LateHorizon_Selknam	Argentina	Río Grande (North Tierra del Fuego)	1500.0	905250
+Americas_NegCtrl	I12751.AG	I12751	Argentina_Cordoba_800BP	Argentina	Guasmara (Córdoba Province, San Javier Dpto.)	1172.0	903039
+Americas_NegCtrl	YCH053.AG	YCH053	Mexico_LateClassic	Mexico	Chichén Itzá (Yucatán)	875.0	900092
+Americas_NegCtrl	I8240.AG	I8240	Mexico_Tayopa_1000BP	Mexico	Tayopa (Sonora, Sahuaripa)	950.0	899323
+Americas_NegCtrl	JBT009.AG	JBT009	Brazil_SouthSantaCatarina_LateHolocene_2300BP_HG	Brazil	Jabuticabeira II (South Santa Catarina, Jaguaruna Municipality)	-300.0	898722
+Americas_NegCtrl	YCH015.AG	YCH015	Mexico_LateClassic	Mexico	Chichén Itzá (Yucatán)	875.0	896458
+Americas_NegCtrl	I0748.AG	I0748	USA_California_800BP	USA	San Clemente Island (California, Los Angeles County)	1125.0	895094
+Americas_NegCtrl	EMUI002.AG	EMUI002	Colombia_LasDelicias_Early_Muisca	Colombia	Las Delicias (Cundinamarca, Bogotá)	950.0	879657
+Americas_NegCtrl	LDC020.AG	LDC020	Peru_Colonial_Colonial	Peru	Laguna de los Cóndores (Chachapoya)	1452.0	878646
+Americas_NegCtrl	YCH043.AG	YCH043	Mexico_LateClassic	Mexico	Chichén Itzá (Yucatán)	875.0	877107
+Americas_NegCtrl	I24598.AG	I24598	USA_NorthernMariana_Latte_Chamoru	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	1550.0	873594
+Americas_NegCtrl	I12572.AG	I12572	Mexico_1100BP	Mexico	Cueva De Los Muertos Chiquitos (Rio Zape)	903.0	872194
+Americas_NegCtrl	I24502.AG	I24502	USA_NorthernMariana_Latte_Chamoru	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	1568.0	872158
+Americas_NegCtrl	I24590.AG	I24590	USA_NorthernMariana_Latte_Chamoru	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	1356.0	870646
+Americas_NegCtrl	I24511.AG	I24511	USA_NorthernMariana_Latte_Chamoru	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	1550.0	870643
+Americas_NegCtrl	I24299.AG	I24299	USA_NorthernMariana_Latte_Chamoru	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	1564.0	870115
+Americas_NegCtrl	I24593.AG	I24593	USA_NorthernMariana_Latte_Chamoru	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	1414.0	869398
+Americas_NegCtrl	I24513.AG	I24513	USA_NorthernMariana_Latte_Chamoru	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	1550.0	866642
+Americas_NegCtrl	I24603.AG	I24603	USA_NorthernMariana_Latte_Chamoru	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	1550.0	864483
+Americas_NegCtrl	I24591.AG	I24591	USA_NorthernMariana_Latte_Chamoru	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	1550.0	863979
+Americas_NegCtrl	I34465.TW	I34465	Argentina_Cordoba_700BP	Argentina	Constantinopla 1215 (Córdoba Province, Santa María Dpto., Alta Gracia)	1366.0	863785
+Americas_NegCtrl	I11559.AG	I11559	USA_California_1400BP	USA	CA-VEN-61 (California, Ojai, Soule Park)	506.0	861431
+Americas_NegCtrl	I24592.AG	I24592	USA_NorthernMariana_Latte_Chamoru	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	1550.0	860695
+Americas_NegCtrl	I11985.AG	I11985	Mexico_1100BP	Mexico	Cueva De Los Muertos Chiquitos (Rio Zape)	805.0	860129
+Americas_NegCtrl	I11970.AG	I11970	USA_California_1400BP	USA	CA-VEN-61 (California, Ojai, Soule Park)	500.0	859514
+Americas_NegCtrl	I24504.AG	I24504	USA_NorthernMariana_Latte_Chamoru	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	1410.0	858175
+Americas_NegCtrl	Bot17.SG	Bot17	Brazil_CentralMinasGerais_300BP_Botocudo	Brazil	Rio Doce Valley (Central Minas Gerais, Rio Doce)	1650.0	855415
+EastSEAsia_NegCtrl	NAT002.SG	NAT002	Japan_Hamanaka2	Japan	Hamanaka 2 (Rebun Island)	1107.0	1150154
+EastSEAsia_NegCtrl	KM4.AG.SG	KM4	Nepal_LIA	Nepal	Kyang (Manang District)	-401.0	1149348
+EastSEAsia_NegCtrl	M368.AG.SG	M368	Nepal_LIA_EMiddleKingdoms	Nepal	Mebrak Tomb (Mustang District)	-325.0	1148882
+EastSEAsia_NegCtrl	XFLDM764.SG	XFLDM764	China_NorthernChina_Xingfulindai	China	Xingfulindai (Northern China, Shannxi Province, Xi'an City)	1100.0	1148858
+EastSEAsia_NegCtrl	KS5.AG.SG	KS5	Nepal_LIA	Nepal	Kyang (Manang District)	-401.0	1147635
+EastSEAsia_NegCtrl	JpIw32.SG	JpIw32	Japan_KofunPeriod	Japan	Iwade horizontal Cave tombs (Honshu, Ishikawa Prefecture, Kanazawa)	571.0	1142291
+EastSEAsia_NegCtrl	KS26.AG.SG	KS26	Nepal_LIA	Nepal	Kyang (Manang District)	-401.0	1141724
+EastSEAsia_NegCtrl	KS20_KS25.AG.SG	KS20_KS25	Nepal_LIA	Nepal	Kyang (Manang District)	-401.0	1140733
+EastSEAsia_NegCtrl	M2113.AG.SG	M2113	Nepal_LIA_EMiddleKingdoms	Nepal	Mebrak Tomb (Mustang District)	-325.0	1138739
+EastSEAsia_NegCtrl	S10_S13.AG	S10_S13	Nepal_1500BP	Nepal	Samdzong Tomb (Mustang District)	675.0	1138338
+EastSEAsia_NegCtrl	KS21_KS23_KS4.AG.SG	KS21_KS23_KS4	Nepal_LIA	Nepal	Kyang (Manang District)	-401.0	1137259
+EastSEAsia_NegCtrl	CNE1.AG.SG	CNE1	Nepal_IA	Nepal	Chokhopani Tomb (Mustang District, bank of Kali Gandaki river)	-700.0	1127211
+EastSEAsia_NegCtrl	I41043.TW	I41043	Palau_OmedokelCave_1400BP	Palau	Omedokel Cave (Omedokel Island)	595.0	1121639
+EastSEAsia_NegCtrl	I41049.TW	I41049	Palau_Ucheliungscave_2750BP	Palau	Ucheliungs cave (Ucheliungs Island)	-706.0	1107951
+EastSEAsia_NegCtrl	S143_S173.AG.SG	S143_S173	Nepal_Mustang_SamdzongTomb_MiddleKingdom	Nepal	Samdzong Tomb (Mustang District)	675.0	1107383
+EastSEAsia_NegCtrl	C1370.AG.SG	C1370	China_Xinjiang_Jirentaigoukou_Antiquity	China	Jirentaigoukou (Xinjiang, Yili Region, Nileke County)	150.0	1106669
+EastSEAsia_NegCtrl	I41051.TW	I41051	Palau_Ngkeklau_1400BP	Palau	Ngkeklau (Babeldaob Island, Ngaraard)	612.0	1103324
+EastSEAsia_NegCtrl	S8.AG.SG	S8	Nepal_Mustang_SamdzongTomb_MiddleKingdom	Nepal	Samdzong Tomb (Mustang District)	675.0	1101541
+EastSEAsia_NegCtrl	C3427.SG	C3427	China_Tibet_Latuotanggu	China	Latuotanggu (Tibet, Shigatse)	1100.0	1100756
+EastSEAsia_NegCtrl	I41052.TW	I41052	Palau_Ngkeklau_1400BP	Palau	Ngkeklau (Babeldaob Island, Ngaraard)	487.0	1098428
+EastSEAsia_NegCtrl	S35.SG	S35	Nepal_1500BP	Nepal	Samdzong Tomb (Mustang District)	450.0	1097945
+EastSEAsia_NegCtrl	C830.AG.SG	C830	China_Xinjiang_ZhagunlukeZaghunluq_IA	China	Zhagunluke (Zaghunluq) (Xinjiang, Bayinguoleng Region, Qiemo Count)	-225.0	1086218
+EastSEAsia_NegCtrl	R2_R7.AG.SG	R2_R7	Nepal_IA	Nepal	Rhirhi (Mustang District)	-700.0	1085525
+EastSEAsia_NegCtrl	M295.AG.SG	M295	Nepal_LIA_EMiddleKingdoms	Nepal	Mebrak Tomb (Mustang District)	-325.0	1078156
+EastSEAsia_NegCtrl	C1646.AG.SG	C1646	China_Xinjiang_Wutulan_IA_possible	China	Wutulan (Xinjiang, Yili Region, Nileke County)	-250.0	1075239
+EastSEAsia_NegCtrl	JinlianshanM15_5.AG.SG	JinlianshanM15_5	China_Roman_LateAntiquity	China	Jinlianshan (Yunnan, Central_YN)	250.0	1069401
+EastSEAsia_NegCtrl	C793.AG.SG	C793	China_UnknownXinjiang_IA_Unknown	China	Unknown, Xinjiang	-401.0	1067589
+EastSEAsia_NegCtrl	M63_M339_M359.AG	M63_M339_M359	Nepal_LIA_EMiddleKingdoms	Nepal	Mebrak Tomb (Mustang District)	-175.0	1067073
+EastSEAsia_NegCtrl	C4278.AG.SG	C4278	China_Xinjiang_Wulanbuluke_IA	China	Wulanbuluke (Xinjiang, Yili Region, Nileke County)	-275.0	1066841
+EastSEAsia_NegCtrl	S18_S20_S21_S22.AG	S18_S20_S21_S22	Nepal_Mustang_SamdzongTomb_MiddleKingdom	Nepal	Samdzong Tomb (Mustang District)	675.0	1066383
+EastSEAsia_NegCtrl	I42654.TW	I42654	Palau_KororQuarry_1500BP	Palau	Koror Quarry (Koror Island)	397.0	1062971
+EastSEAsia_NegCtrl	KS8.AG.SG	KS8	Nepal_LIA	Nepal	Kyang (Manang District)	-401.0	1057658
+EastSEAsia_NegCtrl	C833.AG.SG	C833	China_Xinjiang_ZhagunlukeZaghunluq_IA	China	Zhagunluke (Zaghunluq) (Xinjiang, Bayinguoleng Region, Qiemo Count)	-198.0	1057358
+EastSEAsia_NegCtrl	TL5192.AG	TL5192	China_Zibo_TongLin_Jin	China	TongLin (Zibo, Linzi)	-550.0	1056457
+EastSEAsia_NegCtrl	C1655.AG.SG	C1655	China_Xinjiang_Junmachanyilian_IA	China	Junmachanyilian (Xinjiang, Yili Region, Tekesi County)	-417.0	1055710
+EastSEAsia_NegCtrl	C4276.AG.SG	C4276	China_Xinjiang_Qiafuqihaishuiku_IA_Wusun_possible	China	Qiafuqihaishuiku (Xinjiang, Yili Region, Tekesi County)	-470.0	1045432
+EastSEAsia_NegCtrl	C1679.AG.SG	C1679	China_Xinjiang_Simutasi_IA	China	Simutasi (Xinjiang, Yili Region, Zhaosu County)	-300.0	1035459
+EastSEAsia_NegCtrl	PLDW12.AG	PLDW12	China_Tibet_Pulanduowa_IA	China	Pulanduowa (Tibet, Ngari Prefecture)	200.0	1034999
+EastSEAsia_NegCtrl	C1710.AG.SG	C1710	China_Xinjiang_Dongtalede_IA-oEastAsia	China	Dongtalede (Xinjiang, Aletai Region, Habahe County)	-600.0	1034386
+EastSEAsia_NegCtrl	C799.AG.SG	C799	China_Xinjiang_Wuzan_IA-oEastAsia	China	Wuzan (Xinjiang, Yili Region, Nileke County)	-463.0	1030810
+EastSEAsia_NegCtrl	C3326.AG.SG	C3326	China_Xinjiang_G218_Historic	China	G218 (Xinjiang, Yili Region, Nileke County)	1338.0	1024605
+EastSEAsia_NegCtrl	C847.AG.SG	C847	China_Xinjiang_Wuzan_IA	China	Wuzan (Xinjiang, Yili Region, Nileke County)	-571.0	1015680
+EastSEAsia_NegCtrl	M4681.AG	M4681	Nepal_LIA_EMiddleKingdoms	Nepal	Mebrak Tomb (Mustang District)	-325.0	1007607
+EastSEAsia_NegCtrl	TL5193.AG	TL5193	China_Zibo_TongLin_Jin	China	TongLin (Zibo, Linzi)	-550.0	1007361
+EastSEAsia_NegCtrl	C4260.AG.SG	C4260	China_Xinjiang_Tangbalesayi_IA_Wusun_possible	China	Tangbalesayi (Xinjiang, Yili Region, Nileke County)	-202.0	1003226
+EastSEAsia_NegCtrl	C5173.AG	C5173	China_Tibet_Ounie	China	Ounie (Tibet, Nagqu)	651.0	997367
+EastSEAsia_NegCtrl	JinlianshanM29_2_4.AG.SG	JinlianshanM29_2_4	China_Roman_LateAntiquity	China	Jinlianshan (Yunnan, Central_YN)	250.0	991715
+EastSEAsia_NegCtrl	QLSZ2.AG	QLSZ2	China_Tibet_Qulongsazha_IA	China	Qulongsazha (Tibet, Ngari Prefecture)	-325.0	989245
+EastSEAsia_NegCtrl	DCZ-M22IV.SG	DCZ-M22IV	China_Qinghai_Dacaozisite_IA	China	Dacaozi site (Qinghai, Pingan County)	100.0	985845
+EastSEAsia_NegCtrl	C5146.AG	C5146	China_Tibet_Nudagang	China	Nudagang (Tibet, Shigatse)	-204.0	981738
+EastSEAsia_NegCtrl	QLSZ1.AG	QLSZ1	China_Tibet_Qulongsazha_IA	China	Qulongsazha (Tibet, Ngari Prefecture)	350.0	981531
+EastSEAsia_NegCtrl	PLDW11.AG	PLDW11	China_Tibet_Pulanduowa_IA	China	Pulanduowa (Tibet, Ngari Prefecture)	200.0	980290
+EastSEAsia_NegCtrl	C4132.AG.SG	C4132	China_Xinjiang_Abusanteer_IA	China	Abusanteer (Xinjiang, Yili Region, Chabuchaer (Qapqal) County)	-500.0	979716
+EastSEAsia_NegCtrl	C4268.AG.SG	C4268	China_Xinjiang_Abusanteer_IA-oEastAsia	China	Abusanteer (Xinjiang, Yili Region, Chabuchaer (Qapqal) County)	-500.0	979274
+EastSEAsia_NegCtrl	QLSZ10.AG	QLSZ10	China_Tibet_Qulongsazha_IA	China	Qulongsazha (Tibet, Ngari Prefecture)	350.0	978326
+EastSEAsia_NegCtrl	C4272.AG.SG	C4272	China_Xinjiang_Abusanteer_IA	China	Abusanteer (Xinjiang, Yili Region, Chabuchaer (Qapqal) County)	-500.0	978211
+EastSEAsia_NegCtrl	HJTM115.SG	HJTM115	China_Henan_Haojiatai_IA	China	Haojiatai (Henan, Luohe City, Shicaozhao Village)	-275.0	978032
+EastSEAsia_NegCtrl	C787.AG.SG	C787	China_Xinjiang_Tangbalesayi_IA_Wusun_possible	China	Tangbalesayi (Xinjiang, Yili Region, Nileke County)	-275.0	975269
+EastSEAsia_NegCtrl	I3614.AG	I3614	Taiwan_IA	Taiwan	Blihun site (Eastern Taiwan, Hanben)	400.0	972305
+EastSEAsia_NegCtrl	SDLG17.AG	SDLG17	China_Tibet_Sangdalongguo_IA	China	Sangdalongguo (Tibet, Ngari Prefecture)	-200.0	971775
+EastSEAsia_NegCtrl	GBSL11.AG	GBSL11	China_Tibet_Gebusailu_IA	China	Gebusailu (Tibet, Ngari Prefecture)	-600.0	963950
+EastSEAsia_NegCtrl	SDLG13.AG	SDLG13	China_Tibet_Sangdalongguo_IA	China	Sangdalongguo (Tibet, Ngari Prefecture)	-200.0	963673
+EastSEAsia_NegCtrl	C5153.AG	C5153	China_Tibet_Longsangquduo	China	Longsangquduo (Tibet, Shigatse)	1027.0	962428
+EastSEAsia_NegCtrl	PLDW3.AG	PLDW3	China_Tibet_Pulanduowa_IA	China	Pulanduowa (Tibet, Ngari Prefecture)	200.0	962344
+EastSEAsia_NegCtrl	PLDW2.AG	PLDW2	China_Tibet_Pulanduowa_IA	China	Pulanduowa (Tibet, Ngari Prefecture)	200.0	959643
+EastSEAsia_NegCtrl	C5144.AG	C5144	China_Tibet_Gachong	China	Gachong (Tibet, Lhasa)	991.0	959302
+EastSEAsia_NegCtrl	C3447_C5186.AG	C3447_C5186	China_Tibet_Agangrong	China	Agangrong (Tibet, Nyingchi Prefecture )	-34.0	957102
+EastSEAsia_NegCtrl	QLSZ9.AG	QLSZ9	China_Tibet_Qulongsazha_IA	China	Qulongsazha (Tibet, Ngari Prefecture)	-325.0	955790
+EastSEAsia_NegCtrl	QLSZ4.AG	QLSZ4	China_Tibet_Qulongsazha_IA	China	Qulongsazha (Tibet, Ngari Prefecture)	350.0	955739
+EastSEAsia_NegCtrl	SDLG7.AG	SDLG7	China_Tibet_Sangdalongguo_IA	China	Sangdalongguo (Tibet, Ngari Prefecture)	-200.0	954118
+EastSEAsia_NegCtrl	I3617.AG	I3617	Taiwan_IA	Taiwan	Blihun site (Eastern Taiwan, Hanben)	306.0	953684
+EastSEAsia_NegCtrl	PLDW1.AG	PLDW1	China_Tibet_Pulanduowa_IA	China	Pulanduowa (Tibet, Ngari Prefecture)	200.0	952916
+EastSEAsia_NegCtrl	I3731.AG	I3731	Taiwan_IA	Taiwan	Blihun site (Eastern Taiwan, Hanben)	400.0	952209
+EastSEAsia_NegCtrl	I3727.AG	I3727	Taiwan_IA	Taiwan	Blihun site (Eastern Taiwan, Hanben)	400.0	950784
+EastSEAsia_NegCtrl	SDLG1.AG	SDLG1	China_Tibet_Sangdalongguo_IA	China	Sangdalongguo (Tibet, Ngari Prefecture)	-200.0	950589
+EastSEAsia_NegCtrl	C5159.AG	C5159	China_Tibet_Longsangquduo	China	Longsangquduo (Tibet, Shigatse)	1102.0	949244
+EastSEAsia_NegCtrl	SDLG16.AG	SDLG16	China_Tibet_Sangdalongguo_IA	China	Sangdalongguo (Tibet, Ngari Prefecture)	-200.0	947348
+EastSEAsia_NegCtrl	SDLG12.AG	SDLG12	China_Tibet_Sangdalongguo_IA	China	Sangdalongguo (Tibet, Ngari Prefecture)	-200.0	946269
+EastSEAsia_NegCtrl	JpIw33.SG	JpIw33	Japan_KofunPeriod	Japan	Iwade horizontal Cave tombs (Honshu, Ishikawa Prefecture, Kanazawa)	625.0	944778
+EastSEAsia_NegCtrl	GBSL8.AG	GBSL8	China_Tibet_Gebusailu_IA	China	Gebusailu (Tibet, Ngari Prefecture)	-600.0	943449
+EastSEAsia_NegCtrl	QLSZ8.AG	QLSZ8	China_Tibet_Qulongsazha_IA	China	Qulongsazha (Tibet, Ngari Prefecture)	-325.0	941796
+EastSEAsia_NegCtrl	I41042.TW	I41042	Palau_OmedokelCave_1400BP	Palau	Omedokel Cave (Omedokel Island)	487.0	940164
+EastSEAsia_NegCtrl	I3620.AG	I3620	Taiwan_IA	Taiwan	Blihun site (Eastern Taiwan, Hanben)	93.0	939947
+EastSEAsia_NegCtrl	XZ5197.AG	XZ5197	China_Weifang_XinZhi_Zhou	China	XinZhi (Weifang, Changyi)	-550.0	939500
+EastSEAsia_NegCtrl	C1649.AG.SG	C1649	China_Xinjiang_Wutulan_IA_possible	China	Wutulan (Xinjiang, Yili Region, Nileke County)	-250.0	938738
+EastSEAsia_NegCtrl	GBSL6.AG	GBSL6	China_Tibet_Gebusailu_IA	China	Gebusailu (Tibet, Ngari Prefecture)	-600.0	938734
+EastSEAsia_NegCtrl	I3735.AG	I3735	Taiwan_IA	Taiwan	Blihun site (Eastern Taiwan, Hanben)	418.0	933287
+EastSEAsia_NegCtrl	JinlianshanM63.AG.SG	JinlianshanM63	China_Roman_LateAntiquity	China	Jinlianshan (Yunnan, Central_YN)	250.0	932621
+EastSEAsia_NegCtrl	I3615.AG	I3615	Taiwan_IA	Taiwan	Blihun site (Eastern Taiwan, Hanben)	117.0	932002
+EastSEAsia_NegCtrl	I3734.AG	I3734	Taiwan_IA	Taiwan	Blihun site (Eastern Taiwan, Hanben)	375.0	931580
+EastSEAsia_NegCtrl	I3618.AG	I3618	Taiwan_IA	Taiwan	Blihun site (Eastern Taiwan, Hanben)	400.0	930773
+EastSEAsia_NegCtrl	GBSL13.AG	GBSL13	China_Tibet_Gebusailu_IA	China	Gebusailu (Tibet, Ngari Prefecture)	-600.0	929173
+EastSEAsia_NegCtrl	Dadunzi.AG.SG	Dadunzi	China_EarlyModern_Modern	China	Dadunzi (Yunnan, West_YN)	1805.0	927516
+EastSEAsia_NegCtrl	C3619.AG	C3619	China_Xinjiang_Baiyanghe_Historical	China	Baiyanghe (Xinjiang, Changji Region, Qitai County)	861.0	922900
+EastSEAsia_NegCtrl	I42656.TW	I42656	Palau_KororQuarry_1500BP	Palau	Koror Quarry (Koror Island)	486.0	922176
+EastSEAsia_NegCtrl	NAG039.AG.SG	NAG039	Japan_Nagabaka_Historic	Japan	Nagabaka (Ryukyu Islands, Okinawa Prefecture, Miyako Island)	1807.0	921846
+EastSEAsia_NegCtrl	C5189.AG	C5189	China_Tibet_Dama	China	Dama (Tibet, Shannan)	721.0	917575
+EastSEAsia_NegCtrl	SDLG8.AG	SDLG8	China_Tibet_Sangdalongguo_IA	China	Sangdalongguo (Tibet, Ngari Prefecture)	-200.0	914936
+EastSEAsia_NegCtrl	PLDW9.AG	PLDW9	China_Tibet_Pulanduowa_IA	China	Pulanduowa (Tibet, Ngari Prefecture)	200.0	912220
+EastSEAsia_NegCtrl	PLDW10.AG	PLDW10	China_Tibet_Pulanduowa_IA	China	Pulanduowa (Tibet, Ngari Prefecture)	200.0	909943
+Avar_Steppe	CGG_2_018917.SG	CGG_2_018917	Slovakia_CiferPac_Medieval_Avar_Slav	Slovakia	Cifer-Pac (Trnava)	724.0	1141011
+Avar_Steppe	ARK-24.SG	ARK-24	Hungary_LateAvar-oHighEastAsia	Hungary	Árkus-Homokbánya (Hajdú-Bihar County, Balmazújváros)	726.0	1139564
+Avar_Steppe	A1801.SG	A1801	Hungary_EarlyAvar-oHighEastAsia	Hungary	Budapest-Csepel-Kavicsbánya (Pest County, Ráckeve)	650.0	1131646
+Avar_Steppe	MM-83.SG	MM-83	Hungary_EarlyAvar-oLowEastAsia	Hungary	Makó-Mikócsa-halom (Csongrád-Csanád County, Makó)	625.0	1126160
+Avar_Steppe	SZRV-147.SG	SZRV-147	Hungary_MiddleAvar-oLowEastAsia	Hungary	Szarvas-Grexatéglagyár (Jász-Nagykun-Szolnok County, Mezőtúr)	675.0	1123116
+Avar_Steppe	ARK-16.SG	ARK-16	Hungary_LateAvar-oHighEastAsia	Hungary	Árkus-Homokbánya (Hajdú-Bihar County, Balmazújváros)	800.0	1122076
+Avar_Steppe	SZRV-168.SG	SZRV-168	Hungary_LateAvar-oLowEastAsia	Hungary	Szarvas-Grexatéglagyár (Jász-Nagykun-Szolnok County, Mezőtúr)	675.0	1120486
+Avar_Steppe	SZKT-70.SG	SZKT-70	Hungary_LateAvar	Hungary	Székkutas-Kápolnadűlő (Csongrád-Csanád County, Hódmezővásárhely)	750.0	1120196
+Avar_Steppe	PV-116.SG	PV-116	Hungary_MiddleAvar	Hungary	Pitvaros-Víztározó (Békés County, Mezőkovácsháza)	759.0	1119100
+Avar_Steppe	ALT-596.SG	ALT-596	Hungary_LateAvar	Hungary	Alattyán-Tulát (Jász-Nagykun-Szolnok County, Jászapáti)	800.0	1114922
+Avar_Steppe	I28388.AG.TW	I28388	Croatia_EarlyMedieval_Avar	Croatia	Nuštar (Vukovar-Syrmia County, Općina Nuštar, Dvorac)	700.0	1102562
+Avar_Steppe	ARK-17.SG	ARK-17	Hungary_LateAvar-oLowEastAsia	Hungary	Árkus-Homokbánya (Hajdú-Bihar County, Balmazújváros)	750.0	1101156
+Avar_Steppe	SZKT-311.SG	SZKT-311	Hungary_LateAvar	Hungary	Székkutas-Kápolnadűlő (Csongrád-Csanád County, Hódmezővásárhely)	675.0	1099256
+Avar_Steppe	SZKT-89.SG	SZKT-89	Hungary_LateAvar	Hungary	Székkutas-Kápolnadűlő (Csongrád-Csanád County, Hódmezővásárhely)	723.0	1097647
+Avar_Steppe	KDA-188.SG	KDA-188	Hungary_MiddleAvar-oLowEastAsia	Hungary	Kiskundorozsma-Daruhalom-dűlő (Csongrád-Csanád County, Szeged)	706.0	1096534
+Avar_Steppe	ALT-369.SG	ALT-369	Hungary_LateAvar	Hungary	Alattyán-Tulát (Jász-Nagykun-Szolnok County, Jászapáti)	800.0	1091924
+Avar_Steppe	HH-22.SG	HH-22	Hungary_LateAvar	Hungary	Homokmégy-Halom (Bács-Kiskun County, Kalocsa)	700.0	1091232
+Avar_Steppe	SZM-255.SG	SZM-255	Hungary_MiddleAvar	Hungary	Szeged-Makkoserdő (Csongrád-Csanád County, Hódmezővásárhely)	710.0	1088679
+Avar_Steppe	KK1-251.SG	KK1-251	Hungary_LateAvar	Hungary	Kiskundorozsma-Kettőshatár-1 (Csongrád-Csanád County, Szeged)	700.0	1086260
+Avar_Steppe	ARK-29.SG	ARK-29	Hungary_LateAvar-oLowEastAsia	Hungary	Árkus-Homokbánya (Hajdú-Bihar County, Balmazújváros)	730.0	1085803
+Avar_Steppe	A1822.AG	A1822	Hungary_EarlyAvar	Hungary	Kunpeszér-Felsőpeszéri-út (Bács-Kiskun County, Kunszentmiklós)	650.0	1084306
+Avar_Steppe	OBT-108.SG	OBT-108	Hungary_LateAvar	Hungary	Orosháza-BónumTéglagyár (Békés County, Békéscsaba)	700.0	1081071
+Avar_Steppe	FU-215.SG	FU-215	Hungary_EarlyAvar-oHighEastAsia	Hungary	Felgyő-Ürmöstanya (Csongrád-Csanád County, Szentes)	723.0	1080267
+Avar_Steppe	ARK-6.SG	ARK-6	Hungary_LateAvar-oLowEastAsia	Hungary	Árkus-Homokbánya (Hajdú-Bihar County, Balmazújváros)	750.0	1079664
+Avar_Steppe	SZK-180.SG	SZK-180	Hungary_MiddleAvar	Hungary	Szeged-Kundomb (Csongrád-Csanád County, Szeged)	675.0	1075862
+Avar_Steppe	ARK-11.SG	ARK-11	Hungary_LateAvar-oLowEastAsia	Hungary	Árkus-Homokbánya (Hajdú-Bihar County, Balmazújváros)	800.0	1074823
+Avar_Steppe	OBT-51.SG	OBT-51	Hungary_LateAvar-oLowEastAsia	Hungary	Orosháza-BónumTéglagyár (Békés County, Békéscsaba)	720.0	1072072
+Avar_Steppe	I34800.TW	I34800	Croatia_EarlyMedieval_Avar	Croatia	Nuštar (Vukovar-Syrmia County, Općina Nuštar, Dvorac)	800.0	1070059
+Avar_Steppe	OBT-3.SG	OBT-3	Hungary_LateAvar	Hungary	Orosháza-BónumTéglagyár (Békés County, Békéscsaba)	750.0	1069005
+Avar_Steppe	TMH-798.SG	TMH-798	Hungary_LateAvar	Hungary	Tiszafüred-Majoros-halom (Borsod-Abaúj-Zemplén County, Mezőkövesd)	800.0	1066794
+Avar_Steppe	ARK-20.SG	ARK-20	Hungary_LateAvar-oHighEastAsia	Hungary	Árkus-Homokbánya (Hajdú-Bihar County, Balmazújváros)	800.0	1066041
+Avar_Steppe	A1807.AG	A1807	Hungary_Transtisza_EarlyAvar-oHighEastAsia	Hungary	Szarvas-Kovács-halom-8 / 1 (Békés County, Szarvas)	650.0	1063401
+Avar_Steppe	A1819.AG	A1819	Hungary_EarlyAvar-oHighEastAsia	Hungary	Petőfiszállás (Bács-Kiskun County, Kiskunfélegyháza)	650.0	1060740
+Avar_Steppe	PV-12.SG	PV-12	Hungary_LateAvar-oLowEastAsia	Hungary	Pitvaros-Víztározó (Békés County, Mezőkovácsháza)	750.0	1060711
+Avar_Steppe	RKF030.AG	RKF030	Hungary_LateAvar	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	775.0	1059954
+Avar_Steppe	KD-16.SG	KD-16	Hungary_MiddleAvar-oLowEastAsia	Hungary	Kaba-Dögös (Hajdú-Bihar County, Hajdúszoboszló)	750.0	1058427
+Avar_Steppe	ARK-41.SG	ARK-41	Hungary_MiddleLateAvar-oLowEastAsia	Hungary	Árkus-Homokbánya (Hajdú-Bihar County, Balmazújváros)	706.0	1057435
+Avar_Steppe	KDA-485.SG	KDA-485	Hungary_MiddleAvar	Hungary	Kiskundorozsma-Daruhalom-dűlő (Csongrád-Csanád County, Szeged)	675.0	1057101
+Avar_Steppe	TMH-388.SG	TMH-388	Hungary_MiddleAvar	Hungary	Tiszafüred-Majoros-halom (Borsod-Abaúj-Zemplén County, Mezőkövesd)	675.0	1056084
+Avar_Steppe	A1821.AG	A1821	Hungary_EarlyAvar	Hungary	Kunpeszér-Felsőpeszéri-út (Bács-Kiskun County, Kunszentmiklós)	650.0	1052530
+Avar_Steppe	A1804.AG	A1804	Hungary_Transtisza_EarlyAvar-oHighEastAsia	Hungary	Szarvas-Kovács-halom-8 / 1 (Békés County, Szarvas)	650.0	1049401
+Avar_Steppe	KFJ011.AG	KFJ011	Hungary_MiddleLateAvar-oHighEastAsia	Hungary	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	750.0	1048011
+Avar_Steppe	MT-17.SG	MT-17	Hungary_MiddleAvar	Hungary	Madaras-Téglavető (Bács-Kiskun County, Bácsalmás)	675.0	1047716
+Avar_Steppe	A1814.AG	A1814	Hungary_LateAvar-oHighEastAsia	Hungary	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	775.0	1044940
+Avar_Steppe	SZRV-212.SG	SZRV-212	Hungary_LateAvar-oLowEastAsia	Hungary	Szarvas-Grexatéglagyár (Jász-Nagykun-Szolnok County, Mezőtúr)	750.0	1043906
+Avar_Steppe	KD-29.SG	KD-29	Hungary_MiddleLateAvar	Hungary	Orosháza-Béketsz-Homokbánya (Békés County, Orosháza)	750.0	1041691
+Avar_Steppe	SZRV-277.SG	SZRV-277	Hungary_LateAvar-oLowEastAsia	Hungary	Szarvas-Grexatéglagyár (Jász-Nagykun-Szolnok County, Mezőtúr)	750.0	1035804
+Avar_Steppe	SZKT-62.SG	SZKT-62	Hungary_LateAvar-oLowEastAsia	Hungary	Székkutas-Kápolnadűlő (Csongrád-Csanád County, Hódmezővásárhely)	750.0	1034876
+Avar_Steppe	SZF-181.SG	SZF-181	Hungary_EarlyAvar	Hungary	Szeged-Fehértó-A (Csongrád-Csanád County, Szeged)	683.0	1031918
+Avar_Steppe	KK1-368.SG	KK1-368	Hungary_LateAvar	Hungary	Kiskundorozsma-Kettőshatár-1 (Csongrád-Csanád County, Szeged)	725.0	1031572
+Avar_Steppe	CSPF-114.SG	CSPF-114	Hungary_EarlyAvar-oHighEastAsia	Hungary	Csólyospálos-Felsőpálos (Csongrád-Csanád County, Kistelek)	593.0	1027474
+Avar_Steppe	RKC003.AG	RKC003	Hungary_MiddleAvar	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	796.0	1027416
+Avar_Steppe	CSPF-213.SG	CSPF-213	Hungary_LateAvar-oHighEastAsia	Hungary	Csólyospálos-Felsőpálos (Csongrád-Csanád County, Kistelek)	700.0	1026776
+Avar_Steppe	KUP016.AG	KUP016	Hungary_LateAvar-oLowEastAsia	Hungary	Kunpeszér-Felsőpeszéri-út (Bács-Kiskun County, Kunszentmiklós)	775.0	1026700
+Avar_Steppe	RKC031.AG	RKC031	Hungary_MiddleAvar-oLowEastAsia	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	725.0	1025951
+Avar_Steppe	RKC038.AG	RKC038	Hungary_MiddleAvar-oLowEastAsia	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	725.0	1025515
+Avar_Steppe	KFJ033.AG	KFJ033	Hungary_Avar-oHighEastAsia	Hungary	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	600.0	1024980
+Avar_Steppe	SSD-144.SG	SSD-144	Hungary_MiddleAvar	Hungary	Sükösd-Ságod (Bács-Kiskun County, Jánoshalma)	675.0	1024225
+Avar_Steppe	RKC023.AG	RKC023	Hungary_LateAvar-oLowEastAsia	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	700.0	1023368
+Avar_Steppe	TMH-509.SG	TMH-509	Hungary_LateAvar	Hungary	Tiszafüred-Majoros-halom (Borsod-Abaúj-Zemplén County, Mezőkövesd)	800.0	1022636
+Avar_Steppe	KPM-27.SG	KPM-27	Hungary_MiddleLateAvar-oLowEastAsia	Hungary	Kiskőrös-Pohibuj-Mackódűlő (Bács-Kiskun County, Kecskemét)	700.0	1019879
+Avar_Steppe	KFJ017.AG	KFJ017	Hungary_LateAvar-oHighEastAsia	Hungary	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	775.0	1019857
+Avar_Steppe	RKF157.AG	RKF157	Hungary_MiddleLateAvar-oLowEastAsia	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	725.0	1019442
+Avar_Steppe	SZRV-67.SG	SZRV-67	Hungary_LateAvar-oLowEastAsia	Hungary	Szarvas-Grexatéglagyár (Jász-Nagykun-Szolnok County, Mezőtúr)	750.0	1019171
+Avar_Steppe	RKF259.AG	RKF259	Hungary_Avar	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	600.0	1019046
+Avar_Steppe	SZM-38.SG	SZM-38	Hungary_MiddleAvar	Hungary	Szeged-Makkoserdő (Csongrád-Csanád County, Hódmezővásárhely)	650.0	1018699
+Avar_Steppe	KFJ018.AG	KFJ018	Hungary_LateAvar-oHighEastAsia	Hungary	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	775.0	1017837
+Avar_Steppe	KFJ013.AG	KFJ013	Hungary_MiddleLateAvar-oHighEastAsia	Hungary	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	750.0	1017284
+Avar_Steppe	RKC028.AG	RKC028	Hungary_MiddleLateAvar-oLowEastAsia	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	725.0	1016293
+Avar_Steppe	RKC037.AG	RKC037	Hungary_MiddleAvar-oLowEastAsia	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	775.0	1014926
+Xiongnu_Steppe	DA38.SG	DA38	Mongolia_Khovsgol_XiongnuPeriod-2	Mongolia	Unknown, IKh-Uul (Khövsgöl Province, IKh-Uul District)	-160.0	1072912
+Xiongnu_Steppe	TUK003.AG	TUK003	Mongolia_Arkhangai_XiongnuPeriod_EarlyMedieval-3	Mongolia	Burkhan-Tolgoi (Arkhangai Province, Ögiinuur District, Tamiryn Ulaan Khoshuu)	150.0	1030501
+Xiongnu_Steppe	CHN010.AG	CHN010	Mongolia_Ulaangom_EIA_XiongnuPeriod-7	Mongolia	Ulaangom (Uvs Province, Ulaangom District, Chandman Uul)	31.0	1019712
+Xiongnu_Steppe	ULN004.AG	ULN004	Mongolia_Sukhbaatar_XiongnuPeriod	Mongolia	Ulaanzuukh (Sükhbaatar Province, Tüvshinshiree District)	-2.0	1014784
+Xiongnu_Steppe	ATS001.AG	ATS001	Mongolia_Tov_XiongnuPeriod	Mongolia	Atsyn-Am (Töv Province, Sümber District)	72.0	1000328
+Xiongnu_Steppe	DA39.SG	DA39	Mongolia_Arkhangai_XiongnuPeriod-1	Mongolia	Unknown, IKh-Tamir (Arkhangai Province, IKh-Tamir District)	8.0	995195
+Xiongnu_Steppe	HUD001.AG	HUD001	Mongolia_Arkhangai_XiongnuPeriod	Mongolia	Khudgiin-Am (Arkhangai Province, Battsengel District)	-50.0	977664
+Xiongnu_Steppe	EME002.AG	EME002	Mongolia_Arkhangai_XiongnuPeriod-o	Mongolia	Emeel-Tolgoi (Arkhangai Province, Battsengel District)	-50.0	973981
+Xiongnu_Steppe	SAN001.AG	SAN001	Mongolia_Dornod_XiongnuPeriod	Mongolia	Sant-Uul (Dornod Province, Khölonbuir District)	60.0	965519
+Xiongnu_Steppe	SOL001.AG	SOL001	Mongolia_Arkhangai_XiongnuPeriod	Mongolia	Solbi-Uul (Arkhangai Province, Battsengel District)	-50.0	965356
+Xiongnu_Steppe	TUK002.AG	TUK002	Mongolia_Arkhangai_XiongnuPeriod_EarlyMedieval-3	Mongolia	Burkhan-Tolgoi (Arkhangai Province, Ögiinuur District, Tamiryn Ulaan Khoshuu)	150.0	964929
+Xiongnu_Steppe	BUR003.AG	BUR003	Mongolia_Arkhangai_XiongnuPeriod-1	Mongolia	Burkhan-Tolgoi (Arkhangai Province, Ögiinuur District, Tamiryn Ulaan Khoshuu)	25.0	946474
+Xiongnu_Steppe	UGU005.AG	UGU005	Mongolia_Selenge_XiongnuPeriod-2	Mongolia	Uguumur-Uul (Selenge Province, Sant District)	65.0	933103
+Xiongnu_Steppe	YUR001.AG	YUR001	Mongolia_Selenge_XiongnuPeriod	Mongolia	Yuroo-2 (Selenge Province, Yeröo District)	-8.0	929445
+Xiongnu_Steppe	JAG001.AG	JAG001	Mongolia_Khentii_XiongnuPeriod	Mongolia	Jargalantyn-Khondii (Khentii Province, Tsenkhermandal District)	-132.0	928705
+Xiongnu_Steppe	GD1-4.AG	GD1-4	Mongolia_XiongnuPeriod_XianbeiPeriod	Mongolia	Gurvan Dov (Khentii Province, Delgerkhaan District)	135.0	924992
+Xiongnu_Steppe	TUH002.AG	TUH002	Mongolia_Arkhangai_XiongnuPeriod_EarlyMedieval-3	Mongolia	Burkhan-Tolgoi (Arkhangai Province, Ögiinuur District, Tamiryn Ulaan Khoshuu)	150.0	922718
+Xiongnu_Steppe	BTO001.AG	BTO001	Mongolia_Bulgan_XiongnuPeriod	Mongolia	Bulgan-Burkhan-Tolgoi (Bulgan Province, Khutag-Öndor District)	-50.0	916719
+Xiongnu_Steppe	ULN010.AG	ULN010	Mongolia_Sukhbaatar_MLBA_XiongnuPeriod_LateMedieval	Mongolia	Ulaanzuukh (Sükhbaatar Province, Tüvshinshiree District)	-150.0	907194
+Xiongnu_Steppe	ULN007.AG	ULN007	Mongolia_Sukhbaatar_MLBA_XiongnuPeriod_LateMedieval	Mongolia	Ulaanzuukh (Sükhbaatar Province, Tüvshinshiree District)	-150.0	902651
+Xiongnu_Steppe	TEV003.AG	TEV003	Mongolia_XiongnuPeriod	Mongolia	Tevsh Mountain (Övörkhangai Province)	0.0	899030
+Xiongnu_Steppe	DA45_d.SG	DA45	Mongolia_Omnogovi_XiongnuPeriod	Mongolia	Omnogobi (Ömnögovi Province, Nomgon District)	-96.0	896919
+Xiongnu_Steppe	SKT007.AG	SKT007	Mongolia_Khovsgol_XiongnuPeriod-2	Mongolia	Salkhityn-Am (Khövsgöl Province, Rashaant District)	-101.0	896593
+Xiongnu_Steppe	NAI001.AG	NAI001	Mongolia_Arkhangai_XiongnuPeriod	Mongolia	Naimaa-Tolgoi (Arkhangai Province, Khairkhan District)	-50.0	887908
+Xiongnu_Steppe	SKT004.AG	SKT004	Mongolia_Khovsgol_XiongnuPeriod-2	Mongolia	Salkhityn-Am (Khövsgöl Province, Rashaant District)	-101.0	885847
+Xiongnu_Steppe	TUK001.AG	TUK001	Mongolia_Arkhangai_XiongnuPeriod_EarlyMedieval-3	Mongolia	Burkhan-Tolgoi (Arkhangai Province, Ögiinuur District, Tamiryn Ulaan Khoshuu)	327.0	883681
+Xiongnu_Steppe	TEV002.AG	TEV002	Mongolia_XiongnuPeriod	Mongolia	Tevsh Mountain (Övörkhangai Province)	0.0	877396
+Xiongnu_Steppe	SKT009.AG	SKT009	Mongolia_Khovsgol_XiongnuPeriod-1	Mongolia	Salkhityn-Am (Khövsgöl Province, Rashaant District)	-101.0	874012
+Xiongnu_Steppe	DEL001.AG	DEL001	Mongolia_Sukhbaatar_XiongnuPeriod-o	Mongolia	Delgerkhaan-Uul (Sükhbaatar Province, Tüvshinshiree District)	-28.0	871104
+Xiongnu_Steppe	TUH001.AG	TUH001	Mongolia_Arkhangai_XiongnuPeriod_EarlyMedieval-3	Mongolia	Burkhan-Tolgoi (Arkhangai Province, Ögiinuur District, Tamiryn Ulaan Khoshuu)	150.0	853348

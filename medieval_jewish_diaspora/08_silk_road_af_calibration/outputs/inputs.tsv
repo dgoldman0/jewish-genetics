@@ -1,0 +1,10 @@
+source	accession	size_bytes	sha256
+v66.p1_2M_compatibility.aadr.patch.PUB.snp	AADR v66.p1 GRCh37, doi:10.7910/DVN/FFIDCW	78342453	8ded7425997160914c2f9b6e31350a6c1d9a6b9467daaca06fb66043f9a406d0
+v66.p1_2M_compatibility.aadr.patch.PUB.ind	AADR v66.p1 GRCh37, doi:10.7910/DVN/FFIDCW	1017856	90f4afa19115bcbacc65ad5c4cf149a80cf8b9cd7d622cf0591da64ff0e3fe8b
+v66.p1_1240K.aadr.PUB.anno	AADR v66.p1 GRCh37, doi:10.7910/DVN/FFIDCW	13443726	4a8e15d0b8d5a8bd6c929ccab7ff83a17091dc91b5e0d8015d9896dd9a5f7f7a
+2M.geno.zst	AADR v66.p1 GRCh37, doi:10.7910/DVN/FFIDCW	3798700047	298918b354106031b568d552e5655219a7e919c05c7f15060c5c7eb447c1bd92
+tier1_full.npz (public SNP grid, ld_mask, af_eur only)	AADR v66.p1 GRCh37, doi:10.7910/DVN/FFIDCW	41215814	9fed68dccce505a63545a2b73f4ae47dcc22104c185804abf40a7e9aed54c5dd
+tier2_matched.npz (public gh_geno, ld_mask, af_aj only)	Gladstein-Hammer public Ashkenazi panel (n=272)	20713516	e1f587f752b05d6f80f84b810d58e43f57daa11f98fe9109794a7b28220800a6
+sim_donors_1kg.npz	1000 Genomes Phase 3 CEU/TSI public donors (n=100)	22363723	be35c776400960ab0b2605245dfa51d02dfbf1a3ec27c8a081c2f5c139eb0bbe
+erfurt_norwich_50_aut.npz	Erfurt PRJEB53475/PRJEB106907 & Norwich PRJEB55223 public extract	9539134	48e01165cdbca423973d25b0d4e6c76fccb38b08e7719aac03e6db4798dec89f
+roquetes_11_called.npz	Tàrrega 1348 CE PRJEB107193 (Pallarés-Viña et al. 2026)	10305817	c63f90d298149a1e4fa36d91df2008f19996ff12cc1a8e824a5fed49ac091128
