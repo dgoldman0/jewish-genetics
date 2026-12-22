@@ -1,0 +1,4 @@
+anc_id	master_id	region	country	group_id	locality	year_ce	mt	chrom	bp_start	bp_end	mean_cm	gh_carriers_ge20	eur_carriers_ge20	fisher_p	max_llr_eur	med_llr_aj	gh_aj_ge15	med_llr_eas	med_eas_win_llr	af_guard	med_tv_llr	med_anc_ibs0	med_pair_ibs0	status
+BOG020.SG	BOG020	Anatolia_Aegean	Turkey	Turkey_ImperialRoman_Roman	Boğazköy-Ḫattuša (Çorum, Boğazkale)	150.0	X2f	1	169488329	180694600	10.24	4	0	0.284125	27.80	20.55	3	45.64	-99.79	PASS	3.35	0.15368	0.02951	SUBTHRESHOLD
+R1221.SG	R1221	Italy	Italy	Italy_Lazio_Medieval_EarlyModern-oCentralEurope	Palazzo della Cancelleria (Lazio, Rome, Campo Marzio)	1475.0	H1e2	6	73845366	90508580	9.52	3	0	0.389748	24.90	24.44	3	51.97	-93.02	PASS	5.11	0.14718	0.01004	SUBTHRESHOLD
+I24206.AG	I24206	North_Africa	Tunisia	Tunisia_Punic-oAfrica	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	-484.0	H1v	13	47327160	54670234	9.68	3	0	0.389748	24.77	19.72	3	54.72	-80.41	PASS	3.32	0.13559	0.02585	SUBTHRESHOLD

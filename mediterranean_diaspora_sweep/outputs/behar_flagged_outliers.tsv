@@ -1,0 +1,11 @@
+orig_id	vcf_id	source	broad_group	fine_pop	mean_cm_per_aj	max_cm_aj	n_aj_ge4cm	frac_aj_ge4cm	total_segs_ge4cm	audit_flag
+FranceJewF58	KH_1022_FranceJewF58	khazar3:tartu_prefix	Ashkenazi_French_Jewish	FranceJewF	34.7476	32.68	270	0.9926	1282	ashkenazi_french_cohort
+FranceJewF39	KH_1019_FranceJewF39	khazar3:tartu_prefix	Ashkenazi_French_Jewish	FranceJewF	33.6342	22.10	265	0.9743	1213	ashkenazi_french_cohort
+FranceJewF50	KH_1021_FranceJewF50	khazar3:tartu_prefix	Ashkenazi_French_Jewish	FranceJewF	32.3803	25.35	268	0.9853	1197	ashkenazi_french_cohort
+FranceJewF38	KH_1007_FranceJewF38	khazar3:tartu_prefix	Ashkenazi_French_Jewish	FranceJewF	31.0989	24.99	263	0.9669	1125	ashkenazi_french_cohort
+FranceJewF48	KH_1020_FranceJewF48	khazar3:tartu_prefix	Ashkenazi_French_Jewish	FranceJewF	30.2880	21.90	265	0.9743	1132	ashkenazi_french_cohort
+FranceJewF59	KH_1003_FranceJewF59	khazar3:tartu_prefix	Ashkenazi_French_Jewish	FranceJewF	28.6340	25.87	262	0.9632	1055	ashkenazi_french_cohort
+TunisiaJew6074	KH_0993_TunisiaJew6074	khazar3:tartu_prefix	North_African_Jewish	TunisiaJew	22.6328	29.38	263	0.9669	838	non_aj_jew_admixed_ge10cM
+HGDP00520	KH_1629_HGDP00520	khazar3:hgdp_meta	Mediterranean_West_Europe	French	4.0990	19.77	121	0.4449	158	nonjew_aj_admixed_ge2cM
+HGDP00521	KH_1533_HGDP00521	khazar3:hgdp_meta	Mediterranean_West_Europe	French_discover	3.1027	13.48	99	0.3640	121	nonjew_aj_admixed_ge2cM
+Croatia_Cro198	KH_0894_Croatia_Cro198	khazar3:tartu_prefix	East_Central_North_Europe	Croatia_Cro	2.1637	15.00	73	0.2684	87	nonjew_aj_admixed_ge2cM

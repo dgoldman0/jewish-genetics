@@ -1,0 +1,6 @@
+region	n_burials	gh_pairs	eur_pairs	gh_hits_ge20	gh_rate_per_1k	eur_hits_ge20	eur_rate_per_1k	agg_fisher_p	multi_loci_ge3_raw	loci_af_inflated	loci_verified_enriched
+Italy	331	90032	33100	68	0.755	22	0.665	0.349401	1	0	0
+Iberia	151	41072	15100	45	1.096	16	1.060	0.520683	0	0	0
+North_Africa	42	11424	4200	25	2.188	5	1.190	0.143944	1	0	0
+Levant_Egypt	43	11696	4300	11	0.940	1	0.233	0.126277	0	0	0
+Anatolia_Aegean	114	31008	11400	45	1.451	2	0.175	6.64042e-05	1	0	0

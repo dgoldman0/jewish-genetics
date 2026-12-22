@@ -1,0 +1,682 @@
+region	country	genetic_id	master_id	group_id	locality	year_ce	snps_1240k	mt	y_hap
+Anatolia_Aegean	Greece	I7833.AG	I7833	Greece_Achaia_LateAntiquity_ImperialRoman	Vranas Marathon (Attica, East Attica, Marathonas)	340.0	942462	H	T-CTS3767
+Anatolia_Aegean	Greece	I37184.TW	I37184	Greece_Chios_StIsidorCathedral_Byzantine	St. Isidor Cathedral (Chios, Lechena)	1299.0	605897	H	R-FT414856
+Anatolia_Aegean	Greece	I17962.AG	I17962	Greece_Kastrouli_IA	Kastrouli (Desfina, Phokis, near Delphi)	-644.0	484365	U8b1b	T-S27463
+Anatolia_Aegean	Turkey	I4532.SG	I4532	Turkey_EarlyMedieval_Byzantine	Dara (Mardin, Artuklu)	728.0	1148149	N1a3a	J-PF5116
+Anatolia_Aegean	Turkey	I4529.SG	I4529	Turkey_LateAntiquity_ImperialRoman	Cedit (Samsun, İlkadım)	234.0	1147748	D4e1	R-Y91288
+Anatolia_Aegean	Turkey	I4029.SG	I4029	Turkey_IA	Gordion (Central, Ankara)	-653.0	1147559	H14a	J-Z43668
+Anatolia_Aegean	Turkey	I8369.AG.TW	I8369	Turkey_Medieval_Byzantine	İznik-Basilica (Marmara, Bursa, İznik)	600.0	1124858	U8b1a1	n/a (female)
+Anatolia_Aegean	Turkey	I8366.AG.TW	I8366	Turkey_Medieval_Byzantine	İznik-Basilica (Marmara, Bursa, İznik)	600.0	1114388	T2g1	E-Y37092
+Anatolia_Aegean	Turkey	I4533.SG	I4533	Turkey_EarlyMedieval_Byzantine	Dara (Mardin, Artuklu)	834.0	1083796	X4	J-Y147362
+Anatolia_Aegean	Turkey	BOG020.SG	BOG020	Turkey_ImperialRoman_Roman	Boğazköy-Ḫattuša (Çorum, Boğazkale)	150.0	1033764	X2f	BT
+Anatolia_Aegean	Turkey	I3917.AG	I3917	Turkey_Ancient_Persian	Gordion (Central, Ankara)	-646.0	976874	U3b2a1a	n/a (female)
+Anatolia_Aegean	Turkey	I20146.AG	I20146	Turkey_Medieval_Byzantine	Stratonikeia-West-Church (Muğla, Yatağan)	1300.0	906802	H7b1	G-Y138065
+Anatolia_Aegean	Turkey	I8372.AG	I8372	Turkey_LateAntiquity_ImperialRoman-2	İznik-Basilica (Marmara, Bursa, İznik)	385.0	885753	U6a7c1	n/a (female)
+Anatolia_Aegean	Turkey	I20574.AG	I20574	Turkey_Medieval_Byzantine	Stratonikeia-West-Church (Muğla, Yatağan)	1300.0	869428	H7c1	n/a (female)
+Anatolia_Aegean	Turkey	NEV020.AG	NEV020	Turkey_ImperialRoman_Roman	NevalıÇori (Şanlıurfa Province)	159.0	869334	L2a1+143+@16309	n/a (female)
+Anatolia_Aegean	Turkey	I20571.AG	I20571	Turkey_OttomanPeriod_ArabGraves	Çapalıbağ (Aegean, Muğla, Yatağan )	1486.0	869151	K1a12a1a	J-Y79228
+Anatolia_Aegean	Turkey	I20000.AG	I20000	Turkey_LateAntiquity_ImperialRoman	Camandras-and-Dalagöz (Muğla, Yatağan)	224.0	864250	HV4	R-BY17663
+Anatolia_Aegean	Turkey	I20229.AG	I20229	Turkey_Ancient	Değirmendere (Muğla, Yatağan)	-600.0	863110	I5c1	n/a (female)
+Anatolia_Aegean	Turkey	I20259.AG	I20259	Turkey_LateAntiquity_Byzantine	Samantaş (Aegean, Muğla, Yatağan)	600.0	863101	N1b1a8	J-Z40002
+Anatolia_Aegean	Turkey	I20324.AG	I20324	Turkey_OttomanPeriod_ArabGraves	Çapalıbağ (Aegean, Muğla, Yatağan )	1475.0	862077	H13a1a1	n/a (female)
+Anatolia_Aegean	Turkey	I20572.AG	I20572	Turkey_OttomanPeriod_ArabGraves	Çapalıbağ (Aegean, Muğla, Yatağan )	1388.0	861755	X2p	J-PF5456
+Anatolia_Aegean	Turkey	I20329.AG	I20329	Turkey_OttomanPeriod_ArabGraves	Çapalıbağ (Aegean, Muğla, Yatağan )	1550.0	860209	H43	n/a (female)
+Anatolia_Aegean	Turkey	EphesosOctagonI.SG	EphesosOctagonI	Turkey_Hellenistic-o	Octagon (Ephesos)	-180.0	859062	..	..
+Anatolia_Aegean	Turkey	I20260.AG	I20260	Turkey_LateAntiquity_Byzantine	Samantaş (Aegean, Muğla, Yatağan)	600.0	857496	U2e1a1	n/a (female)
+Anatolia_Aegean	Turkey	I20573.AG	I20573	Turkey_OttomanPeriod_ArabGraves	Çapalıbağ (Aegean, Muğla, Yatağan )	1421.0	855772	U4a1d	N-A9416
+Anatolia_Aegean	Turkey	I20187.AG	I20187	Turkey_Medieval	Stratonikeia-West-Church (Muğla, Yatağan)	1290.0	855303	U7a4a1	J-Z43041
+Anatolia_Aegean	Turkey	I20570.AG	I20570	Turkey_OttomanPeriod_ArabGraves	Çapalıbağ (Aegean, Muğla, Yatağan )	1550.0	854180	K1a	n/a (female)
+Anatolia_Aegean	Turkey	I20327.AG	I20327	Turkey_OttomanPeriod_ArabGraves	Çapalıbağ (Aegean, Muğla, Yatağan )	1550.0	853901	A17	I-S25733
+Anatolia_Aegean	Turkey	I20323.AG	I20323	Turkey_OttomanPeriod_ArabGraves	Çapalıbağ (Aegean, Muğla, Yatağan )	1475.0	853328	K1b1c	n/a (female)
+Anatolia_Aegean	Turkey	I14844.AG	I14844	Turkey_OttomanPeriod	İznik-Yenişehirkapı (Bursa, İznik)	1564.0	847262	H47a	I-Y244790
+Anatolia_Aegean	Turkey	I20326.AG	I20326	Turkey_OttomanPeriod_ArabGraves	Çapalıbağ (Aegean, Muğla, Yatağan )	1475.0	845411	T2a1a	J-Y209312
+Anatolia_Aegean	Turkey	I14839.AG	I14839	Turkey_Medieval_Byzantine	İznik-Yenişehirkapı (Bursa, İznik)	484.0	841541	U1a1a3	n/a (female)
+Anatolia_Aegean	Turkey	I4534.AG	I4534	Turkey_EarlyMedieval_Byzantine	Dara (Mardin, Artuklu)	750.0	841003	U4b	n/a (female)
+Anatolia_Aegean	Turkey	I20265.AG	I20265	Turkey_LateAntiquity_Byzantine	Samantaş (Aegean, Muğla, Yatağan)	600.0	838526	K1a4c	J-PF2254
+Anatolia_Aegean	Turkey	I8371.AG	I8371	Turkey_Medieval_Byzantine	İznik-Basilica (Marmara, Bursa, İznik)	600.0	837905	X2n	n/a (female)
+Anatolia_Aegean	Turkey	I20264.AG	I20264	Turkey_LateAntiquity_Byzantine	Samantaş (Aegean, Muğla, Yatağan)	600.0	836223	K1a4c	J-PF2254
+Anatolia_Aegean	Turkey	I20328.AG	I20328	Turkey_OttomanPeriod_ArabGraves	Çapalıbağ (Aegean, Muğla, Yatağan )	1551.0	835980	J2b2	n/a (female)
+Anatolia_Aegean	Turkey	I14764.AG	I14764	Turkey_Urartian-o	Çavuştepe (Van, Gürpınar)	-632.0	835448	H+16311	n/a (female)
+Anatolia_Aegean	Turkey	I20230.AG	I20230	Turkey_Ancient	Değirmendere (Muğla, Yatağan)	-600.0	833391	H	G-L13
+Anatolia_Aegean	Turkey	I14823.AG	I14823	Turkey_OttomanPeriod	Zeytinliada (Balikesir, Erdek)	1573.0	831214	T1a2	R-Z325
+Anatolia_Aegean	Turkey	I4475.AG	I4475	Turkey_EarlyMedieval_Byzantine	Dara (Mardin, Artuklu)	722.0	829760	W6	R-Z93
+Anatolia_Aegean	Turkey	BOG028.SG	BOG028	Turkey_OttomanPeriod_Modern	Boğazköy-Ḫattuša (Çorum, Boğazkale)	1450.0	828852	HV1b3b	n/a (female)
+Anatolia_Aegean	Turkey	I4540.AG	I4540	Turkey_OttomanPeriod	Aktaş-Mevki (Mardin, Midyat)	1540.0	825522	R0a2	E-Y49668
+Anatolia_Aegean	Turkey	I20145.AG	I20145	Turkey_Medieval_Byzantine	Stratonikeia-West-Church (Muğla, Yatağan)	1300.0	825356	HV7	n/a (female)
+Anatolia_Aegean	Turkey	I14832.AG	I14832	Turkey_Medieval_Byzantine	Zeytinliada (Balikesir, Erdek)	800.0	824404	H+195	I-FT423935
+Anatolia_Aegean	Turkey	I14820.AG	I14820	Turkey_OttomanPeriod	Zeytinliada (Balikesir, Erdek)	1560.0	824006	U5b1b1+@16192	n/a (female)
+Anatolia_Aegean	Turkey	I20325.AG	I20325	Turkey_OttomanPeriod_ArabGraves	Çapalıbağ (Aegean, Muğla, Yatağan )	1475.0	822895	HV14a	n/a (female)
+Anatolia_Aegean	Turkey	I20257.AG	I20257	Turkey_Ancient	Değirmendere (Muğla, Yatağan)	-600.0	820783	H13a1a1a	n/a (female)
+Anatolia_Aegean	Turkey	I20224.AG	I20224	Turkey_Ancient	Değirmendere (Muğla, Yatağan)	-600.0	818699	H14b	G-Z2022
+Anatolia_Aegean	Turkey	I14831.AG	I14831	Turkey_Medieval_Byzantine	Zeytinliada (Balikesir, Erdek)	800.0	817867	T2b9	n/a (female)
+Anatolia_Aegean	Turkey	I20577.AG	I20577	Turkey_Urartian	Çavuştepe (Van, Gürpınar)	-800.0	815429	N1b1a2	n/a (female)
+Anatolia_Aegean	Turkey	I20266.AG	I20266	Turkey_LateAntiquity_Byzantine	Samantaş (Aegean, Muğla, Yatağan)	600.0	813436	W6	R-FT61494
+Anatolia_Aegean	Turkey	I14822.AG	I14822	Turkey_Medieval_Byzantine	Zeytinliada (Balikesir, Erdek)	800.0	813207	H14a	n/a (female)
+Anatolia_Aegean	Turkey	I20001.AG	I20001	Turkey_LateAntiquity_ImperialRoman	Camandras-and-Dalagöz (Muğla, Yatağan)	224.0	812737	K1a4b	n/a (female)
+Anatolia_Aegean	Turkey	I20233.AG	I20233	Turkey_Ancient	Değirmendere (Muğla, Yatağan)	-600.0	812377	T2c1	n/a (female)
+Anatolia_Aegean	Turkey	I14824.AG	I14824	Turkey_Medieval_Byzantine	Zeytinliada (Balikesir, Erdek)	494.0	806000	HV4a2b	J-Z2331
+Anatolia_Aegean	Turkey	I4473.AG	I4473	Turkey_Ancient-2	Cedit (Samsun, İlkadım)	-176.0	804450	H	n/a (female)
+Anatolia_Aegean	Turkey	I4030.AG	I4030	Turkey_Ancient	Gordion (Central, Ankara)	-176.0	801716	H20	J-Y29678
+Anatolia_Aegean	Turkey	I20227.AG	I20227	Turkey_Ancient	Değirmendere (Muğla, Yatağan)	-600.0	799230	U1a1a3	n/a (female)
+Anatolia_Aegean	Turkey	I14821.AG	I14821	Turkey_Medieval_Byzantine	Zeytinliada (Balikesir, Erdek)	800.0	799146	U5b1b1+@16192	n/a (female)
+Anatolia_Aegean	Turkey	I4472.AG	I4472	Turkey_Ancient-1	Cedit (Samsun, İlkadım)	-176.0	797461	N1a3	n/a (female)
+Anatolia_Aegean	Turkey	I4613.AG	I4613	Turkey_LateAntiquity_Byzantine	Aktaş-Mevki (Mardin, Midyat)	600.0	794238	X2+225+@153	n/a (female)
+Anatolia_Aegean	Turkey	I20258.AG	I20258	Turkey_Ancient	Değirmendere (Muğla, Yatağan)	-600.0	792637	J2a1	G-L13
+Anatolia_Aegean	Turkey	I20141.AG	I20141	Turkey_Medieval_Byzantine	Stratonikeia-and-Lagina (Muğla, Yatağan)	1100.0	792185	X2e1a	R-FGC24138
+Anatolia_Aegean	Turkey	I14635.AG	I14635	Turkey_Ancient	Kuriki Höyük (Southeast Turkey, Batman)	-550.0	791387	U1a1	n/a (female)
+Anatolia_Aegean	Turkey	I14648.AG	I14648	Turkey_Medieval_Byzantine	Tilbeşar Höyük (Southeast Turkey, Gaziantep, Oğuzeli)	1099.0	789210	T1a7	n/a (female)
+Anatolia_Aegean	Turkey	I14765.AG	I14765	Turkey_Urartian	Çavuştepe (Van, Gürpınar)	-800.0	787662	U3a2a	J-YP879
+Anatolia_Aegean	Turkey	I10430.AG	I10430	Turkey_EarlyMedieval_Byzantine-2	Ilıpınar (Bursa, Orhangazi)	732.0	787550	W6	I-Y3120
+Anatolia_Aegean	Turkey	I4474.AG	I4474	Turkey_LateAntiquity_Byzantine	Dara (Mardin, Artuklu)	642.0	784508	U3a	J-YP879
+Anatolia_Aegean	Turkey	I20225.AG	I20225	Turkey_Ancient	Değirmendere (Muğla, Yatağan)	-600.0	780993	K1a4	G-Z2022
+Anatolia_Aegean	Turkey	I4531.AG	I4531	Turkey_LateAntiquity_ImperialRoman	Cedit (Samsun, İlkadım)	285.0	780176	U7b	R-YP5844
+Anatolia_Aegean	Turkey	I4539.AG	I4539	Turkey_OttomanPeriod	Aktaş-Mevki (Mardin, Midyat)	1513.0	778645	T2a3	G-Y99680
+Anatolia_Aegean	Turkey	I14843.AG	I14843	Turkey_Medieval_Byzantine	İznik-Yenişehirkapı (Bursa, İznik)	550.0	776771	T2a3	J-Z6271
+Anatolia_Aegean	Turkey	I14644.AG	I14644	Turkey_Ancient	Kuriki Höyük (Southeast Turkey, Batman)	-643.0	776383	J2b1	n/a (female)
+Anatolia_Aegean	Turkey	I4530.AG	I4530	Turkey_LateAntiquity_ImperialRoman-1	Cedit (Samsun, İlkadım)	302.0	774633	U3a2a1	T-CTS8489
+Anatolia_Aegean	Turkey	I14842.AG	I14842	Turkey_Medieval_Byzantine	İznik-Yenişehirkapı (Bursa, İznik)	550.0	770291	H87	n/a (female)
+Anatolia_Aegean	Turkey	I3916.AG	I3916	Turkey_Ancient	Gordion (Central, Ankara)	-294.0	760763	X2n	n/a (female)
+Anatolia_Aegean	Turkey	I19613.AG	I19613	Turkey_Urartian	Çavuştepe (Van, Gürpınar)	-800.0	751129	T2a3	n/a (female)
+Anatolia_Aegean	Turkey	I3311.AG	I3311	Turkey_Ancient-1	Halikarnassos (Muğla, Bodrum, Yokuşbaşı)	-176.0	747946	H4a	I-P78
+Anatolia_Aegean	Turkey	I20147.AG	I20147	Turkey_Medieval_Byzantine	Stratonikeia-West-Church (Muğla, Yatağan)	1300.0	734039	R0a	R-Y28596
+Anatolia_Aegean	Turkey	NEV021.AG	NEV021	Turkey_ImperialRoman_Roman	NevalıÇori (Şanlıurfa Province)	190.0	724214	J2b2	n/a (female)
+Anatolia_Aegean	Turkey	I14645.AG	I14645	Turkey_Medieval_Byzantine	Tilbeşar Höyük (Southeast Turkey, Gaziantep, Oğuzeli)	1200.0	692142	T2a1	J-BY94
+Anatolia_Aegean	Turkey	I20140.AG	I20140	Turkey_Medieval_Byzantine	Stratonikeia-and-Lagina (Muğla, Yatağan)	1100.0	681129	X2e1a	R-L51
+Anatolia_Aegean	Turkey	I20139.AG	I20139	Turkey_LateAntiquity_ImperialRoman	Camandras-and-Dalagöz (Muğla, Yatağan)	224.0	670052	J2a2e	J-BY94
+Anatolia_Aegean	Turkey	MA2195.SG	MA2195	Turkey_OttomanPeriod_Ottoman-1	Kalehöyük (Kırşehir, Kaman)	1500.0	665475	D4j	n/a (female)
+Anatolia_Aegean	Turkey	I8373.AG	I8373	Turkey_Medieval_Byzantine	İznik-Basilica (Marmara, Bursa, İznik)	600.0	661326	H80	n/a (female)
+Anatolia_Aegean	Turkey	I20228.AG	I20228	Turkey_Ancient	Değirmendere (Muğla, Yatağan)	-600.0	639593	T2b7a2	n/a (female)
+Anatolia_Aegean	Turkey	I14791.AG	I14791	Turkey_EarlyMedieval_Byzantine	Oylum Höyük (Southeast Turkey, Kilis)	1008.0	637279	N3a	n/a (female)
+Anatolia_Aegean	Turkey	I20232.AG	I20232	Turkey_Ancient	Değirmendere (Muğla, Yatağan)	-600.0	633316	J1c16	n/a (female)
+Anatolia_Aegean	Turkey	I14651.AG	I14651	Turkey_Medieval_Byzantine	Tilbeşar Höyük (Southeast Turkey, Gaziantep, Oğuzeli)	1200.0	621922	W6	G-PH1780
+Anatolia_Aegean	Turkey	I20226.AG	I20226	Turkey_Ancient	Değirmendere (Muğla, Yatağan)	-600.0	621247	I5c1	n/a (female)
+Anatolia_Aegean	Turkey	I14799.AG	I14799	Turkey_Roman_LateAntiquity	İznik-Basilica (Marmara, Bursa, İznik)	375.0	613230	I1	T-CTS9984
+Anatolia_Aegean	Turkey	I20231.AG	I20231	Turkey_Ancient	Değirmendere (Muğla, Yatağan)	-600.0	577854	U8b1a2	J-F23501
+Anatolia_Aegean	Turkey	I19539.AG	I19539	Turkey_Medieval	Stratonikeia-West-Church (Muğla, Yatağan)	1300.0	566180	J2b	n/a (female)
+Anatolia_Aegean	Turkey	I8370.AG	I8370	Turkey_Medieval_Byzantine	İznik-Basilica (Marmara, Bursa, İznik)	600.0	564479	H	J-Z7661
+Anatolia_Aegean	Turkey	I14734.AG	I14734	Turkey_Ancient	Kuriki Höyük (Southeast Turkey, Batman)	-550.0	562736	U2e1b	L
+Anatolia_Aegean	Turkey	NEV030.AG	NEV030	Turkey_IA	NevalıÇori (Şanlıurfa Province)	-633.0	556769	J2a1a2a	E-FGC18401
+Anatolia_Aegean	Turkey	I14845.AG	I14845	Turkey_ImperialRoman	Apollonia (Bursa, Nilüfer)	50.0	539597	K1a19	n/a (female)
+Anatolia_Aegean	Turkey	I6574.AG	I6574	Turkey_ImperialRoman	Gordion (Central, Ankara)	203.0	537968	W3a1	n/a (female)
+Anatolia_Aegean	Turkey	I20142.AG	I20142	Turkey_Medieval_Byzantine	Stratonikeia-West-Church (Muğla, Yatağan)	1300.0	536205	H14a	n/a (female)
+Anatolia_Aegean	Turkey	I8367.AG	I8367	Turkey_Medieval_Byzantine	İznik-Basilica (Marmara, Bursa, İznik)	600.0	533576	T2g1	E-V13
+Anatolia_Aegean	Turkey	I20143.AG	I20143	Turkey_Medieval_Byzantine	Stratonikeia-West-Church (Muğla, Yatağan)	1300.0	530672	J1b3b1	T-FGC23008
+Anatolia_Aegean	Turkey	I10546.AG	I10546	Turkey_EarlyMedieval_Byzantine-3	Ilıpınar (Bursa, Orhangazi)	700.0	526701	J1c10	I-Y5669
+Anatolia_Aegean	Turkey	I6573.AG	I6573	Turkey_Ancient	Gordion (Central, Ankara)	-176.0	522043	HV2a2	n/a (female)
+Anatolia_Aegean	Turkey	I14833.AG	I14833	Turkey_Medieval_Byzantine	İznik-Yenişehirkapı (Bursa, İznik)	550.0	486411	H14a	J-PH1244
+Anatolia_Aegean	Turkey	MA2198.SG	MA2198	Turkey_IA	Kalehöyük (Kırşehir, Kaman)	-176.0	475770	..	n/a (female)
+Anatolia_Aegean	Turkey	I14840.AG	I14840	Turkey_Medieval_Byzantine	İznik-Yenişehirkapı (Bursa, İznik)	472.0	471140	H8c	n/a (female)
+Anatolia_Aegean	Turkey	BOG024.SG	BOG024	Turkey_ImperialRoman_Roman	Boğazköy-Ḫattuša (Çorum, Boğazkale)	150.0	462973	H13c1a	J-Z8096
+Anatolia_Aegean	Turkey	I14790.AG	I14790	Turkey_EarlyMedieval_Byzantine	Oylum Höyük (Southeast Turkey, Kilis)	1000.0	442038	N3a	n/a (female)
+Anatolia_Aegean	Turkey	I14647.AG	I14647	Turkey_Medieval_Byzantine-1	Tilbeşar Höyük (Southeast Turkey, Gaziantep, Oğuzeli)	1200.0	411519	H13a1d	G-M406
+Anatolia_Aegean	Turkey	I3303.AG	I3303	Turkey_Ancient-2	Halikarnassos (Muğla, Bodrum, Yokuşbaşı)	-267.0	404380	K1a3	J-L25
+Anatolia_Aegean	Turkey	I14787.AG	I14787	Turkey_EarlyMedieval_Byzantine-1	Oylum Höyük (Southeast Turkey, Kilis)	1000.0	364687	H5	J-L70
+Anatolia_Aegean	Turkey	I20144.AG	I20144	Turkey_Medieval_Byzantine	Stratonikeia-West-Church (Muğla, Yatağan)	1300.0	358379	H5f	J-L70
+Anatolia_Aegean	Turkey	BOG019.SG	BOG019	Turkey_ImperialRoman_Roman	Boğazköy-Ḫattuša (Çorum, Boğazkale)	225.0	339797	X2n	T-Y7794
+Iberia	Portugal	CGG_2_018559.SG	CGG_2_018559	Portugal_Gruta_do_Caldeirao_Medieval_Visigoth	Gruta_do_Caldeirão (Estremadura)	853.0	1133955	..	J-BY69547
+Iberia	Portugal	R10503.SG	R10503	Portugal_LateAntiquity_Roman-oAfrica	Miroiço (Lisbon, Cascais)	549.0	1022650	..	R-BY165817
+Iberia	Portugal	LP112_12.TW	LP112_12	Portugal_KingdomOfPortugal	Castelo de Montemor o Velho (Coimbra, Montemor-o-Velho)	1750.0	1021927	..	..
+Iberia	Portugal	LP117_11.TW	LP117_11	Portugal_NapoleonicWar	Santarém - Castelo de Abrantes (Abrantes e Alferrarede)	1850.0	999090	..	I-BY128724
+Iberia	Portugal	R10494.SG	R10494	Portugal_LateRoman	Monte da Nora (Portalegre, Elvas)	772.0	997393	..	n/a (female)
+Iberia	Portugal	LP116_9.TW	LP116_9	Portugal_NapoleonicWar	Santarém - Castelo de Abrantes (Abrantes e Alferrarede)	1850.0	985268	..	R-FGC8395
+Iberia	Portugal	R10496.SG	R10496	Portugal_LateRoman	Monte da Nora (Portalegre, Elvas)	834.0	980018	..	n/a (female)
+Iberia	Portugal	R10491.SG	R10491	Portugal_LateRoman	Monte da Nora (Portalegre, Elvas)	831.0	953808	..	n/a (female)
+Iberia	Portugal	LP112_13.TW	LP112_13	Portugal_EarlyMedieval	Castro de Avelãs - Torre Velha	750.0	952029	..	R-Z2543
+Iberia	Portugal	LP113_4.TW	LP113_4	Portugal_KingdomOfPortugal	Santarém - Rua dos Barcos (Oeste e Vale do Tejo)	1350.0	949091	..	J-S18910
+Iberia	Portugal	R10499.SG	R10499	Portugal_LateAntiquity_ImperialRoman_Roman-oAfrica	Miroiço (Lisbon, Cascais)	341.0	942750	..	G-CTS796
+Iberia	Portugal	R10506.SG	R10506	Portugal_LateAntiquity_ImperialRoman_Roman	Miroiço (Lisbon, Cascais)	425.0	896926	..	n/a (female)
+Iberia	Portugal	CGG_2_018558.SG	CGG_2_018558	Portugal_Gruta_do_Caldeirao_Medieval_Visigoth	Gruta_do_Caldeirão (Estremadura)	872.0	893301	..	R-FGC20747
+Iberia	Portugal	LP112_10.TW	LP112_10	Portugal_BA	Torre Velha (Alentejo region)	1150.0	846403	..	R-L151
+Iberia	Portugal	LP129_5.TW	LP129_5	Portugal_Roman	Idanha-a-Velha - Porta Norte (Idanha-a-Nova)	325.0	841707	..	..
+Iberia	Portugal	R10502.SG	R10502	Portugal_LateAntiquity_ImperialRoman_Roman	Miroiço (Lisbon, Cascais)	425.0	832754	..	n/a (female)
+Iberia	Portugal	LP114_10.TW	LP114_10	Portugal_Islamic	Santarém - Islamic Necropolis (Oeste e Vale do Tejo)	850.0	809152	..	J-ZS4416
+Iberia	Portugal	LP115_5.TW	LP115_5	Portugal_Islamic	Loulé - Quinta da Boavista	1250.0	804870	..	R-L151
+Iberia	Portugal	LP112_11.TW	LP112_11	Portugal_KingdomOfPortugal	Castelo de Montemor o Velho (Coimbra, Montemor-o-Velho)	1750.0	796067	..	..
+Iberia	Portugal	LP127_10.TW	LP127_10	Portugal_Roman	Idanha-a-Velha - Porta Sul (Idanha-a-Nova)	325.0	795257	..	..
+Iberia	Portugal	LP117_12.TW	LP117_12	Portugal_KingdomOfPortugal	Santarém - Rua dos Barcos (Oeste e Vale do Tejo)	1250.0	794229	..	R-L151
+Iberia	Portugal	LP113_1.TW	LP113_1	Portugal_KingdomOfPortugal	Santarém - Rua dos Barcos (Oeste e Vale do Tejo)	1300.0	790685	..	E-Y141317
+Iberia	Portugal	LP117_3.TW	LP117_3	Portugal_Reconquista	Castro de Avelãs - Torre Velha	1150.0	784228	..	..
+Iberia	Portugal	R10508.SG	R10508	Portugal_LateAntiquity_ImperialRoman_Roman	Miroiço (Lisbon, Cascais)	363.0	772532	..	n/a (female)
+Iberia	Portugal	R10487.SG	R10487	Portugal_LateAntiquity_ImperialRoman_Roman	Conimbriga (Coimbra, Condeixa-à-Velha)	363.0	764176	..	n/a (female)
+Iberia	Portugal	LP111_8.TW	LP111_8	Portugal_KingdomOfPortugal	Castelo de Montemor o Velho (Coimbra, Montemor-o-Velho)	1750.0	749862	..	E-Z16661
+Iberia	Portugal	R10501.SG	R10501	Portugal_LateAntiquity_ImperialRoman_Roman	Miroiço (Lisbon, Cascais)	350.0	745809	..	R-CTS416
+Iberia	Portugal	LP117_7.TW	LP117_7	Portugal_KingdomOfPortugal	Santarém - Rua dos Barcos (Oeste e Vale do Tejo)	1350.0	745264	..	R-L151
+Iberia	Portugal	LP111_6.TW	LP111_6	Portugal_BA	Torre Velha (Alentejo region)	1150.0	724955	..	R-L151
+Iberia	Portugal	LP113_9.TW	LP113_9	Portugal_KingdomOfPortugal	Castelo de Montemor o Velho (Coimbra, Montemor-o-Velho)	1750.0	693049	..	J-CTS5332
+Iberia	Portugal	LP114_3.TW	LP114_3	Portugal_KingdomOfPortugal	São Miguel de Odrinhas (Odrinhas)	1350.0	683027	..	J-Y60973
+Iberia	Portugal	LP117_2.TW	LP117_2	Portugal_Reconquista	Castro de Avelãs - Torre Velha	1150.0	679284	..	R-L151
+Iberia	Portugal	R10488.SG	R10488	Portugal_LateAntiquity_ImperialRoman_Roman	Conimbriga (Coimbra, Condeixa-à-Velha)	350.0	666929	..	R-BY653
+Iberia	Portugal	LP123_2.TW	LP123_2	Portugal_KingdomOfPortugal	Santarém - Rua dos Barcos (Oeste e Vale do Tejo)	1350.0	666773	..	..
+Iberia	Portugal	LP114_15.TW	LP114_15	Portugal_Islamic	Loulé - Hospital da Misericordia	1200.0	653204	..	J-Y23162
+Iberia	Portugal	LP114_7.TW	LP114_7	Portugal_KingdomOfPortugal	São Miguel de Odrinhas (Odrinhas)	1300.0	640025	..	R-L52
+Iberia	Portugal	R10500.SG	R10500	Portugal_LateAntiquity_ImperialRoman_Roman	Miroiço (Lisbon, Cascais)	425.0	618798	..	n/a (female)
+Iberia	Portugal	LP114_4.TW	LP114_4	Portugal_KingdomOfPortugal	São Miguel de Odrinhas (Odrinhas)	1350.0	613136	..	..
+Iberia	Portugal	LP123_6.TW	LP123_6	Portugal_KingdomOfPortugal	Santarém - Rua dos Barcos (Oeste e Vale do Tejo)	1350.0	607830	..	Q-Y145415
+Iberia	Portugal	LP115_2.TW	LP115_2	Portugal_Roman	Idanha-a-Velha - Espírito Santo Muralha (Centro Region, Castelo Branco District, Idanha-a-Nova Municipality, Idanha-a-Velha Village)	325.0	598419	..	R-BY39291
+Iberia	Portugal	R10507.SG	R10507	Portugal_LateAntiquity_ImperialRoman_Roman	Miroiço (Lisbon, Cascais)	425.0	587921	..	n/a (female)
+Iberia	Portugal	LP113_8.TW	LP113_8	Portugal_BA	Monte da Cabida (Évora)	1150.0	587826	..	R-BY27831
+Iberia	Portugal	LP127_12.TW	LP127_12	Portugal_Roman	Idanha-a-Velha - Porta Norte (Idanha-a-Nova)	400.0	569402	..	..
+Iberia	Portugal	LP112_16.TW	LP112_16	Portugal_KingdomOfPortugal	Santarém - Rua dos Barcos (Oeste e Vale do Tejo)	1350.0	555842	..	..
+Iberia	Portugal	LP115_8.TW	LP115_8	Portugal_KingdomOfPortugal	Castelo de Montemor o Velho (Coimbra, Montemor-o-Velho)	1750.0	518001	..	..
+Iberia	Portugal	LP111_5.TW	LP111_5	Portugal_BA	Torre Velha (Alentejo region)	1150.0	499662	..	..
+Iberia	Portugal	LP113_3.TW	LP113_3	Portugal_BA	Monte da Cabida (Évora)	1150.0	484938	..	..
+Iberia	Portugal	LP116_10.TW	LP116_10	Portugal_KingdomOfPortugal	Aveiro - Travanca (Santa Maria da Feira)	1750.0	450968	..	E-Y282541
+Iberia	Portugal	LP111_4.TW	LP111_4	Portugal_EarlyMedieval	Idanha-a-Velha - Espírito Santo (Idanha-a-Nova)	600.0	450853	..	..
+Iberia	Portugal	LP112_9.TW	LP112_9	Portugal_KingdomOfPortugal	Castelo de Montemor o Velho (Coimbra, Montemor-o-Velho)	1750.0	423720	..	..
+Iberia	Portugal	LP114_13.TW	LP114_13	Portugal_Islamic	Santarém - Islamic Necropolis (Oeste e Vale do Tejo)	850.0	395575	..	..
+Iberia	Portugal	LP117_1.TW	LP117_1	Portugal_Reconquista	Castro de Avelãs - Torre Velha	1100.0	358959	..	..
+Iberia	Portugal	LP123_11.TW	LP123_11	Portugal_BA	Outeiro Alto (Serpa, Brinches)	1150.0	355505	..	R-Y247861
+Iberia	Portugal	LP114_5.TW	LP114_5	Portugal_KingdomOfPortugal	São Miguel de Odrinhas (Odrinhas)	1350.0	325151	..	J-CTS5338
+Iberia	Spain	I3758.SG	I3758	Spain_IA_CeltIberian	La Hoya (Basque Country, Álava, Laguardia)	-276.0	1149117	U5b1+16189+@16192	n/a (female)
+Iberia	Spain	I8204.TW	I8204	Spain_LateArchaic_Classical_Hellenistic	Necrópolis Granada (Catalonia, Girona, Empúries)	-229.0	1135526	H1e	n/a (female)
+Iberia	Spain	I18201.TW	I18201	Spain_LatePunic	Villaricos (Andalusia, Almería, Cuevas del Almazora)	-604.0	1132377	I4a	E-Y305622
+Iberia	Spain	I8215.AG.TW	I8215	Spain_Classical_Greek	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	-576.0	1132203	HV11	n/a (female)
+Iberia	Spain	ldo039.SG	ldo039	Spain_LateAntiquity_Christian	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	750.0	1122310	..	R-FGC17906
+Iberia	Spain	I8209.AG.TW	I8209	Spain_Classical_Greek	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	-604.0	1118747	U1a1a	R-CTS2819
+Iberia	Spain	I8213.AG.TW	I8213	Spain_LateArchaic_Classical_Hellenistic	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	-450.0	1117107	K2a	n/a (female)
+Iberia	Spain	I8344.AG.TW	I8344	Spain_LateArchaic_Classical_Hellenistic	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	-450.0	1112570	H3	R-S16136
+Iberia	Spain	I8340.AG.TW	I8340	Spain_LateArchaic_Classical_Hellenistic	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	-425.0	1110624	K1a+195	n/a (female)
+Iberia	Spain	I8212.AG.TW	I8212	Spain_LateArchaic_Classical_Hellenistic	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	-425.0	1109958	H27+16093	R-BY9459
+Iberia	Spain	I8208.AG.TW	I8208	Spain_LateArchaic_Classical_Hellenistic-oAegean	Necrópolis Granada (Catalonia, Girona, Empúries)	-276.0	1109814	H33	J-FTB66281
+Iberia	Spain	I8341.AG.TW	I8341	Spain_LateArchaic_Classical_Hellenistic	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	-425.0	1095904	H1+16189	R-Y28950
+Iberia	Spain	ldo054.SG	ldo054	Spain_LateAntiquity_Christian	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	750.0	1091424	..	n/a (female)
+Iberia	Spain	I8214.AG.TW	I8214	Spain_LateArchaic_Classical_Hellenistic	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	-425.0	1066630	H3+152	n/a (female)
+Iberia	Spain	ldo263.SG	ldo263	Spain_LateAntiquity_Christian	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	750.0	1065158	..	R-Y20344
+Iberia	Spain	ldo037.SG	ldo037	Spain_LateAntiquity_Christian	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	750.0	1048497	..	R-L151
+Iberia	Spain	ldo048.SG	ldo048	Spain_LateAntiquity_Christian	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	750.0	1017503	..	R-PF6550
+Iberia	Spain	ldo062.SG	ldo062	Spain_LateAntiquity_Christian	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	750.0	1010185	..	R-L151
+Iberia	Spain	I18199.AG.TW	I18199	Spain_LatePunic-o	Villaricos (Andalusia, Almería, Cuevas del Almazora)	-276.0	1001922	H1e1a	E-Y305622
+Iberia	Spain	ldo050.SG	ldo050	Spain_LateAntiquity_Christian	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	750.0	970645	..	L-FTB45039
+Iberia	Spain	ldo038.SG	ldo038	Spain_LateAntiquity_Christian	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	750.0	949009	..	n/a (female)
+Iberia	Spain	I3320.AG	I3320	Spain_IA	Els Estrets de la Rata (Valencian Community, Castellón, Vilafamés)	-200.0	937086	I1	R-L151
+Iberia	Spain	ldo060.SG	ldo060	Spain_LateAntiquity_Christian	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	750.0	904283	..	R-FGC55782
+Iberia	Spain	I8135.AG	I8135	Spain_Punic	Campo de Hockey (Andalusia, Cádiz, San Fernando)	-291.0	890262	J2a1a1c	n/a (female)
+Iberia	Spain	ldo044.SG	ldo044	Spain_LateAntiquity_Christian	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	750.0	886440	..	n/a (female)
+Iberia	Spain	ldo264.SG	ldo264	Spain_LateAntiquity_Christian	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	750.0	881664	..	n/a (female)
+Iberia	Spain	I7499.AG	I7499	Spain_Medieval_Islamic_Zira	Cueva Romero (Andalusia, Granada, Huéscar)	1050.0	859310	H5	n/a (female)
+Iberia	Spain	CGG_2_022026.SG	CGG_2_022026	Spain_Los_Berrocales_MigrationPeriod_Visigoth	Los_Berrocales (Madrid)	798.0	855004	..	G-Z1816
+Iberia	Spain	I8205.AG.TW	I8205	Spain_LateArchaic_Classical_Hellenistic-oAegean	Necrópolis Granada (Catalonia, Girona, Empúries)	-200.0	853390	H14a2c	J-Y33967
+Iberia	Spain	I18203.AG.TW	I18203	Spain_LatePunic-o	Villaricos (Andalusia, Almería, Cuevas del Almazora)	-275.0	845723	H15a1b	n/a (female)
+Iberia	Spain	I26842.AG	I26842	Spain_Punic	Hipogeo del Parking de Alcazabilla (Andalusia, Málaga)	-400.0	838442	U5b1+16189+@16192	n/a (female)
+Iberia	Spain	ldo055.SG	ldo055	Spain_LateAntiquity_Christian	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	750.0	833915	..	R-CTS606
+Iberia	Spain	I26932.AG	I26932	Spain_LatePunic	Calle Mármoles (Andalusia, Málaga)	-280.0	833379	HV0+195	J-PF5177
+Iberia	Spain	ldo049.SG	ldo049	Spain_LateAntiquity_Christian	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	750.0	823764	..	R-Z278
+Iberia	Spain	I3982.AG	I3982	Spain_LateAntiquity_ImperialRoman	Plaza Einstein (Andalusia, Granada)	300.0	823324	HV0+195	n/a (female)
+Iberia	Spain	I3576.AG	I3576	Spain_LateAntiquity	El Castillón (Andalusia, Granada, Montefrío)	482.0	820481	T2c1a2	R-PH4318
+Iberia	Spain	I12410.AG	I12410	Spain_IA	Mas d'en Boixos-1 (Catalonia, Barcelona, Pacs del Penedès)	-425.0	812840	H	R-Y24832
+Iberia	Spain	ldo254.SG	ldo254	Spain_LateAntiquity_Christian	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	750.0	812323	..	n/a (female)
+Iberia	Spain	I10866.AG	I10866	Spain_ImperialRoman-oMixed	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	3.0	810135	K1b2a	n/a (female)
+Iberia	Spain	I27620.AG	I27620	Spain_LN_BA_LatePunic-oLNBA	Puig des Molins (Balearic Islands, Eivissa)	-300.0	807278	HV0a	R-Z2573
+Iberia	Spain	ldo057.SG	ldo057	Spain_LateAntiquity_Christian	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	750.0	798386	..	R-Y36581
+Iberia	Spain	I8211.AG.TW	I8211	Spain_LateArchaic_Classical_Hellenistic	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	-475.0	789175	HV0+195	R-FT177021
+Iberia	Spain	I26931.AG	I26931	Spain_LatePunic	Calle Mármoles (Andalusia, Málaga)	-289.0	761269	T2a1b1a2	n/a (female)
+Iberia	Spain	I26915.AG	I26915	Spain_LatePunic	Hipogeo del Parking de Alcazabilla (Andalusia, Málaga)	-400.0	757984	H10	n/a (female)
+Iberia	Spain	I7498.AG	I7498	Spain_Medieval_Islamic_Zira	Cueva Romero (Andalusia, Granada, Huéscar)	1050.0	747790	H3a1	E-BY3880
+Iberia	Spain	I3759.AG	I3759	Spain_IA_CeltIberian	La Hoya (Basque Country, Álava, Laguardia)	-272.0	740380	H1	I-Z2049
+Iberia	Spain	I3585.AG	I3585	Spain_Medieval_Visigoth	Necrópolis de las Delicias (Andalusia, Granada, Ventas de Zafarraya)	755.0	733697	H1	R-L151
+Iberia	Spain	I3321.AG	I3321	Spain_IA	Els Estrets de la Rata (Valencian Community, Castellón, Vilafamés)	-200.0	728432	U3a1	R-BY3332
+Iberia	Spain	I27619.AG	I27619	Spain_LatePunic-1	Puig des Molins (Balearic Islands, Eivissa)	-280.0	726020	H3	n/a (female)
+Iberia	Spain	CGG_2_022028.SG	CGG_2_022028	Spain_Camino_de_las_Yeseras_MigrationPeriod_Visigoth	Camino_de_las_Yeseras (Madrid)	795.0	723816	..	C-Y255870
+Iberia	Spain	I7425.AG	I7425	Spain_NazariPeriod_Muslim	Nécropolis de Torna Alta (Andalusia, Granada, Lecrín, Mondújar)	1550.0	723547	W6	n/a (female)
+Iberia	Spain	I27602.AG	I27602	Spain_LatePunic	Can Marines (Balearic Islands, Eivissa)	-390.0	697048	H1e	R-FT6586
+Iberia	Spain	ldo160.SG	ldo160	Spain_LateAntiquity_Christian	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	750.0	691875	..	R-PF6550
+Iberia	Spain	I27613.AG	I27613	Spain_LatePunic	Ses Païsses de Cala d'Hort (Balearic Islands, Eivissa)	-275.0	691539	H5	n/a (female)
+Iberia	Spain	I3983.AG	I3983	Spain_LateAntiquity_ImperialRoman-oAfrica	Plaza Einstein (Andalusia, Granada)	400.0	663060	H4a1c2	J-M67
+Iberia	Spain	ldo066.SG	ldo066	Spain_LateAntiquity_Christian	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	750.0	644330	..	R-PH3372
+Iberia	Spain	I12647.AG	I12647	Spain_Medieval_Islamic	Carrer Sagunto 49 (Valencia)	1200.0	633717	H1ak1	n/a (female)
+Iberia	Spain	I10895.AG	I10895	Spain_Medieval	Sant Juilà de Ramis (Catalonia, Girona)	912.0	632392	H1ap1	R-S1911
+Iberia	Spain	I3322.AG	I3322	Spain_IA	Puig de la Misericordia (Valencian Community, Castellón, Vinaròs)	-550.0	631666	H1t	n/a (female)
+Iberia	Spain	I18193.AG	I18193	Spain_LatePunic-oAfrica	Villaricos (Andalusia, Almería, Cuevas del Almazora)	-268.0	622348	U5b1e	T-Y37311
+Iberia	Spain	ldo257.SG	ldo257	Spain_LateAntiquity_Christian	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	750.0	610138	..	n/a (female)
+Iberia	Spain	I27618.AG	I27618	Spain_LN_BA_LatePunic-oLNBA	Puig des Molins (Balearic Islands, Eivissa)	-351.0	601405	HV0f	n/a (female)
+Iberia	Spain	I3808.AG	I3808	Spain_NazariPeriod_Muslim	Nécropolis de Torna Alta (Andalusia, Granada, Lecrín, Mondújar)	1550.0	593886	H1	n/a (female)
+Iberia	Spain	I12515.AG	I12515	Spain_Medieval_Islamic	Palau Castell de Betxí (Valencian Community, Castellón, Betxí)	1200.0	590321	H3	J-Y21862
+Iberia	Spain	ldo043.SG	ldo043	Spain_LateAntiquity_Christian	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	750.0	575893	..	R-FGC39249
+Iberia	Spain	I12171.AG	I12171	Spain_EIA_Tartessian	La Angorrilla (Andalusia, Sevilla, Alcalá del Río)	-658.0	569617	J1c1b	n/a (female)
+Iberia	Spain	ldo040.SG	ldo040	Spain_LateAntiquity_Christian	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	750.0	569528	..	R-Z2568
+Iberia	Spain	I12031.AG	I12031	Spain_LateAntiquity	Pla de l'Horta (Catalonia, Girona, Sarrià de Ter)	558.0	566323	H1e2	E-PF6784
+Iberia	Spain	I8475.AG	I8475	Spain_ImperialRoman-oMixed	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	150.0	564042	T2b	n/a (female)
+Iberia	Spain	I12644.AG	I12644	Spain_Medieval_Islamic	Carrer Sagunto 49 (Valencia)	1200.0	562261	U4a2	E-PF2548
+Iberia	Spain	I10892.AG	I10892	Spain_Medieval	Sant Juilà de Ramis (Catalonia, Girona)	1000.0	561028	H1e1a3	n/a (female)
+Iberia	Spain	I19991.AG.TW	I19991	Spain_LIA	Monte Bernorio (Castilla y León, Palencia, Villarén de Valdivia)	-101.0	555943	U5b1g	R-Y31393
+Iberia	Spain	I7424.AG	I7424	Spain_NazariPeriod_Muslim	Nécropolis de Torna Alta (Andalusia, Granada, Lecrín, Mondújar)	1550.0	552403	U5b1+16189+@16192	n/a (female)
+Iberia	Spain	ldo052.SG	ldo052	Spain_LateAntiquity_Christian	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	750.0	539649	..	R-FGC9660
+Iberia	Spain	I8203.AG	I8203	Spain_LateArchaic_Classical_Hellenistic-oLocal	Necrópolis Granada (Catalonia, Girona, Empúries)	-200.0	538725	H13a1a1	n/a (female)
+Iberia	Spain	I3981.AG	I3981	Spain_Roman_LateAntiquity-oAfrica	Paseíllos Universitarios-Fuentenueva (Andalusia, Granada)	500.0	532594	T2b32	E-Z22639
+Iberia	Spain	I12034.AG	I12034	Spain_LateAntiquity	Pla de l'Horta (Catalonia, Girona, Sarrià de Ter)	558.0	517786	W6a	n/a (female)
+Iberia	Spain	I12514.AG	I12514	Spain_Medieval_Islamic	Palau Castell de Betxí (Valencian Community, Castellón, Betxí)	1096.0	515948	HV0+195	J-Y21862
+Iberia	Spain	I3581.AG	I3581	Spain_LateAntiquity	El Castillón (Andalusia, Granada, Montefrío)	500.0	500645	H3	n/a (female)
+Iberia	Spain	I12162.AG	I12162	Spain_LateAntiquity	Pla de l'Horta (Catalonia, Girona, Sarrià de Ter)	558.0	442489	U5b1b1d	J-Z2177
+Iberia	Spain	I12516.AG	I12516	Spain_Medieval_Islamic	Plaza Parroquial (Valencian Community, Castellón, Vinaròs)	1013.0	437511	U5b2b2	n/a (female)
+Iberia	Spain	I8206.AG	I8206	Spain_LateArchaic_Classical_Hellenistic-oLocal	Necrópolis Granada (Catalonia, Girona, Empúries)	-153.0	433517	H7a1	R-M269
+Iberia	Spain	I12163.AG	I12163	Spain_LateAntiquity	Pla de l'Horta (Catalonia, Girona, Sarrià de Ter)	558.0	427579	J2b1a+16311	n/a (female)
+Iberia	Spain	I18189.AG	I18189	Spain_LatePunic-oAfrica	Villaricos (Andalusia, Almería, Cuevas del Almazora)	-271.0	406564	U6a1b2	E-P147
+Iberia	Spain	ldo059.SG	ldo059	Spain_LateAntiquity_Christian	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	750.0	385076	..	n/a (female)
+Iberia	Spain	MS10614.SG	MS10614	Spain_Punic	Ca's Moli (Balearic Islands, Eivissa, Saint Antoni de Portmany)	-267.0	344688	T2b	n/a (female)
+Iberia	Spain	ldo042.SG	ldo042	Spain_LateAntiquity_Christian	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	750.0	343758	..	R-FT318071
+Iberia	Spain	I18191.AG	I18191	Spain_Roman-oEurope2	Villaricos (Andalusia, Almería, Cuevas del Almazora)	75.0	341234	H1q3	n/a (female)
+Iberia	Spain	I3582.AG	I3582	Spain_LateAntiquity	El Castillón (Andalusia, Granada, Montefrío)	500.0	337512	K1b1a	R-L52
+Iberia	Spain	I3777.AG	I3777	Spain_EarlyMedieval	L'Esquerda (Catalonia, Barcelona, Roda de Ter)	650.0	337499	V17	n/a (female)
+Iberia	Spain	I19987.AG	I19987	Spain_LIA	Monte Bernorio (Castilla y León, Palencia, Villarén de Valdivia)	-75.0	325987	H1e1a6	n/a (female)
+Iberia	Spain	CGG_2_022041.SG	CGG_2_022041	Spain_MonterreyEstiviel_MigrationPeriod_Visigoth	Monterrey-Estiviel (Menorca)	395.0	322708	..	..
+Iberia	Spain	I3980.AG	I3980	Spain_Roman_LateAntiquity-oAfrica	Paseíllos Universitarios-Fuentenueva (Andalusia, Granada)	563.0	314965	H1e1c	n/a (female)
+Iberia	Spain	I10852.AG	I10852	Spain_Medieval	Sant Juilà de Ramis (Catalonia, Girona)	1042.0	314156	H6c	n/a (female)
+Iberia	Spain	I3323.AG	I3323	Spain_IA	Puig de Sant Andreu (Catalonia, Girona, Ullastret)	-276.0	307986	X2b	R-Y132498
+Iberia	Spain	I7673.AG	I7673	Spain_Carolingian	L'Esquerda (Catalonia, Barcelona, Roda de Ter)	797.0	307639	W1+119	n/a (female)
+Iberia	Spain	I4556.AG	I4556	Spain_IA	Font de la Canya (Catalonia, Barcelona, Avinyonet del Penedés)	-600.0	300881	K1a12a	n/a (female)
+Italy	Italy	R42.SG	R42	Italy_Lazio_ImperialRoman_Roman-oLevant	Isola Sacra (Lazio, Rome)	87.0	1129516	U1a1	n/a (female)
+Italy	Italy	I7223.SG	I7223	Italy_Sicily_Himera_IA_b_Greek	Himera (Sicily, Palermo, Termini Imerese)	-409.0	1105871	U5a1g1	J-FGC45722
+Italy	Italy	I7221.SG	I7221	Italy_Sicily_Himera_IA_b_Greek	Himera (Sicily, Palermo, Termini Imerese)	-480.0	1099582	K1a4j1	G-Y216605
+Italy	Italy	R969.SG	R969	Italy_Lazio_Medieval_EarlyModern	Tivoli Palazzo Cianti (Lazio, Rome)	1650.0	1081831	U5b	J-FTB66281
+Italy	Italy	I7224.SG	I7224	Italy_Sicily_Himera_IA_b_Greek	Himera (Sicily, Palermo, Termini Imerese)	-409.0	1081070	U1a1a	T-FT39851
+Italy	Italy	R473.SG	R473	Italy_Lazio_IA_b_Etruscan	La Mattonara (Lazio, Rome, Civitavecchia)	-650.0	1070028	U5a1	n/a (female)
+Italy	Italy	R65.SG	R65	Italy_Lazio_Medieval_EarlyModern	Villa Magna (Lazio, Rome)	1100.0	1043504	T2b	n/a (female)
+Italy	Italy	R63.SG	R63	Italy_Lazio_Medieval_EarlyModern-oIberian	Villa Magna (Lazio, Rome)	990.0	1041524	K1a2a	I-Y45563
+Italy	Italy	R31.SG	R31	Italy_Lazio_LateAntiquity_Roman-3CentralEuropean	Mausoleo di Augusto (Lazio, Rome)	412.0	1039167	K1c1	R-Z39464
+Italy	Italy	R64.SG	R64	Italy_Lazio_Medieval_EarlyModern	Villa Magna (Lazio, Rome)	1110.0	1035882	HV0a	G-Z6228
+Italy	Italy	R80.SG	R80	Italy_Lazio_ImperialRoman_Roman-1	Viale Rossini (Necropoli Salaria) (Lazio, Metropolitan City of Rome)	110.0	1026047	U6a5	n/a (female)
+Italy	Italy	R60.SG	R60	Italy_Lazio_Medieval-oAegean	Villa Magna (Lazio, Rome)	900.0	1024033	T2c1	n/a (female)
+Italy	Italy	R136.SG	R136	Italy_Lazio_LateAntiquity_Roman	Marcellino & Pietro (Lazio, Rome)	400.0	1023870	T2d2	J-BY242
+Italy	Italy	R37.SG	R37	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Isola Sacra (Lazio, Rome)	200.0	1019117	U6a6a1	n/a (female)
+Italy	Italy	R62.SG	R62	Italy_Lazio_Medieval_EarlyModern-oCentralEurope	Villa Magna (Lazio, Rome)	1200.0	992043	HV0a	n/a (female)
+Italy	Italy	R39.SG	R39	Italy_Lazio_ImperialRoman_Roman	Isola Sacra (Lazio, Rome)	152.0	990086	J2b1c1	n/a (female)
+Italy	Italy	R67.SG	R67	Italy_Lazio_ImperialRoman_Roman-oAnatoliaCaucasus	ANAS necropolis (Lazio, Rome, Acilia)	200.0	989801	T2c1	n/a (female)
+Italy	Italy	R69.SG	R69	Italy_Lazio_ImperialRoman_Roman	ANAS necropolis (Lazio, Rome, Acilia)	200.0	977251	X2l	n/a (female)
+Italy	Italy	R133.SG	R133	Italy_Lazio_LateAntiquity_Roman	Marcellino & Pietro (Lazio, Rome)	400.0	976814	HV1a3	n/a (female)
+Italy	Italy	R10361.SG	R10361	Italy_Lazio_IA_Etruscan	Monterozzi necropolis (Lazio, Viterbo, Tarquinia)	-378.0	971815	..	R-BY3477
+Italy	Italy	R1219.SG	R1219	Italy_Lazio_Medieval_EarlyModern-oCentralEurope	Palazzo della Cancelleria (Lazio, Rome, Campo Marzio)	1442.0	971012	H11a	E-V13
+Italy	Italy	R58.SG	R58	Italy_Lazio_Medieval_EarlyModern	Villa Magna (Lazio, Rome)	1100.0	967597	H1c3	R-Y24832
+Italy	Italy	R1545.SG	R1545	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Mazzano Romano (Lazio, Rome)	200.0	961634	H8c	G-Z2022
+Italy	Italy	R132.SG	R132	Italy_Lazio_ImperialRoman_Roman-oAfrica	Marcellino & Pietro (Lazio, Rome)	280.0	958882	R0a2j	G-Z6434
+Italy	Italy	R43.SG	R43	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Isola Sacra (Lazio, Rome)	200.0	957176	H7f	n/a (female)
+Italy	Italy	R107.SG	R107	Italy_Lazio_LateAntiquity_Roman	Crypta Balbi (Lazio, Rome)	500.0	951911	T2h	E-Y19527
+Italy	Italy	R61.SG	R61	Italy_Lazio_Medieval_EarlyModern-oCentralEurope	Villa Magna (Lazio, Rome)	1350.0	950150	HV	R-Z2118
+Italy	Italy	R55.SG	R55	Italy_Lazio_Medieval_EarlyModern-oCentralEurope	Villa Magna (Lazio, Rome)	1350.0	947027	J2b1a	G-FGC8346
+Italy	Italy	R436.SG	R436	Italy_Lazio_ImperialRoman_Roman	Palestrina Antina (Lazio, Rome)	100.0	946096	U5b3a	n/a (female)
+Italy	Italy	R30.SG	R30	Italy_Lazio_LateAntiquity_Roman	Mausoleo di Augusto (Lazio, Rome)	500.0	940820	L4a2	G-L140
+Italy	Italy	R59.SG	R59	Italy_Lazio_Medieval_EarlyModern	Villa Magna (Lazio, Rome)	905.0	936741	N1b1a	E-FT241912
+Italy	Italy	VET003_4.AG	VET003_4	Italy_Tuscany_IA_a_IA_b_Etruscan	Vetulonia (Tuscany, Grosseto)	-755.0	936245	J1c9	n/a (female)
+Italy	Italy	R122.SG	R122	Italy_Lazio_LateAntiquity_Roman	San Ercolano (Lazio, Rome)	500.0	934661	J1c+16261	n/a (female)
+Italy	Italy	R437.SG	R437	Italy_Lazio_IA_a_IA_c_Latini-oEastMediterranean	Palestrina Selciata (Lazio, Rome)	-300.0	933495	H10	R-L2
+Italy	Italy	R130.SG	R130	Italy_Lazio_LateAntiquity_Roman	Marcellino & Pietro (Lazio, Rome)	400.0	929844	H107	J-ZS2723
+Italy	Italy	R11118.SG	R11118	Italy_Lazio_LateAntiquity_ImperialRoman_Roman-oEurope	Isola Sacra (Lazio, Rome)	200.0	925654	..	n/a (female)
+Italy	Italy	R50.SG	R50	Italy_Lazio_ImperialRoman_Roman	Centocelle (Lazio, Rome)	251.0	924242	H5	J-Y134209
+Italy	Italy	R68.SG	R68	Italy_Lazio_ImperialRoman_Roman-oAnatoliaCaucasus	ANAS necropolis (Lazio, Rome, Acilia)	200.0	914805	U7a4a1a	J-Y304436
+Italy	Italy	ITTQ8.SG	ITTQ8	Italy_Lazio_IA_a_Etruscan	Tarquinia Civita (Lazio, Viterbo)	-797.0	914045	HV+16311	n/a (female)
+Italy	Italy	R137.SG	R137	Italy_Lazio_LateAntiquity_Roman	Marcellino & Pietro (Lazio, Rome)	400.0	913445	U5b2a1a	n/a (female)
+Italy	Italy	R53.SG	R53	Italy_Lazio_Medieval_EarlyModern	Villa Magna (Lazio, Rome)	1350.0	907096	U2e1c1	E-BY46455
+Italy	Italy	ORC002.AG	ORC002	Italy_Sardinia_IA_Punic-2	S'Orcu ‘e Tueri (Sardinia, Nuoro, Perdasdefogu)	-299.0	906000	HV0j	I-PF4393
+Italy	Italy	R1221.SG	R1221	Italy_Lazio_Medieval_EarlyModern-oCentralEurope	Palazzo della Cancelleria (Lazio, Rome, Campo Marzio)	1475.0	902265	H1e2	J-Z32056
+Italy	Italy	CAM001.AG	CAM001	Italy_Tuscany_IA_a_IA_b_Etruscan	Campiglia dei Foci (Tuscany, Siena)	-647.0	898528	H1at1	R-Z37
+Italy	Italy	R36.SG	R36	Italy_Lazio_LateAntiquity_Roman	Celio (Lazio, Rome)	500.0	896362	T1a1	R-BY173146
+Italy	Italy	I13383.AG	I13383	Italy_Sicily_IA_a_IA_b_Sicani	Polizzello (Sicily, Caltanissetta)	-783.0	895454	J2a1a1a	G-Z1903
+Italy	Italy	I13385.AG	I13385	Italy_Sicily_IA_a_IA_b_Sicani	Polizzello (Sicily, Caltanissetta)	-642.0	892807	H1+16278	G-Z1903
+Italy	Italy	R474.SG	R474	Italy_Lazio_IA_b_Etruscan	La Mattonara (Lazio, Rome, Civitavecchia)	-650.0	890636	H	J-Y45181
+Italy	Italy	VOL001.AG	VOL001	Italy_Tuscany_IA_d_Etruscan	Volterra (Tuscany, Pisa)	-122.0	888532	H13a1a1	R-L2
+Italy	Italy	TAQ019.AG	TAQ019	Italy_Lazio_IA_c_IA_d_Etruscan	Tarquinia (Lazio, Viterbo)	-223.0	887351	J1c3	n/a (female)
+Italy	Italy	R49.SG	R49	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Centocelle (Lazio, Rome)	200.0	886966	H1u	n/a (female)
+Italy	Italy	CL87.AG	CL87	Italy_Piedmont_North_EarlyMedieval_Lombards-1	Collegno (Piedmont, Turin)	600.0	879568	H1	n/a (female)
+Italy	Italy	I13394.AG	I13394	Italy_Sicily_IA_a_IA_b_Sicani	Polizzello (Sicily, Caltanissetta)	-734.0	878345	H	n/a (female)
+Italy	Italy	CL94.AG	CL94	Italy_Piedmont_North_EarlyMedieval_Lombards-2	Collegno (Piedmont, Turin)	600.0	878236	K1c1	R-DF99
+Italy	Italy	R475.SG	R475	Italy_Lazio_IA_b_Etruscan-oEastMediterranean	La Mattonara (Lazio, Rome, Civitavecchia)	-650.0	876881	T2b32	n/a (female)
+Italy	Italy	I13376.AG	I13376	Italy_Sicily_IA_a_IA_b_Sicani	Polizzello (Sicily, Caltanissetta)	-700.0	875611	T2c1d1	n/a (female)
+Italy	Italy	VK537.SG	VK537	Italy_Apulia_Medieval-2	Cancarro (Apulia, Foggia)	1150.0	871500	V	n/a (female)
+Italy	Italy	I13381.AG	I13381	Italy_Sicily_IA_a_IA_b_Sicani	Polizzello (Sicily, Caltanissetta)	-700.0	870427	K1a	n/a (female)
+Italy	Italy	I12664.AG	I12664	Italy_Sicily_ImperialRoman_Sicilia	Birgi (Sicily, Trapani, Marsala)	112.0	869029	H83	n/a (female)
+Italy	Italy	CL121.AG	CL121	Italy_Piedmont_North_EarlyMedieval_Lombards-3	Collegno (Piedmont, Turin)	600.0	868719	T2b	R-BY125315
+Italy	Italy	I12844.AG	I12844	Italy_Sicily_IA_b_IA_c_Punic	Motya (Mozia) (Sicily, Trapani, Marsala, San Pantaleo Island)	-136.0	868467	HV0+195	R-Z93
+Italy	Italy	I13391.AG	I13391	Italy_Sicily_IA_a_IA_b_Sicani	Polizzello (Sicily, Caltanissetta)	-700.0	868301	U3a	G-Z1903
+Italy	Italy	VEN015.AG	VEN015	Italy_Basilicata_LateAntiquity_Roman	Venosa (Basilicata, Potenza)	700.0	867610	H1	n/a (female)
+Italy	Italy	R57.SG	R57	Italy_Lazio_Medieval_EarlyModern	Villa Magna (Lazio, Rome)	1350.0	867096	I1a1a3	n/a (female)
+Italy	Italy	R105.SG	R105	Italy_Lazio_LateAntiquity_Roman-oCentralEurope	Crypta Balbi (Lazio, Rome)	500.0	866376	T1a	J-FGC12836
+Italy	Italy	R114.SG	R114	Italy_Lazio_ImperialRoman_Roman	Via Paisiello (Necropoli Salaria) (Lazio, Metropolitan City of Rome)	100.0	865885	U1b1	n/a (female)
+Italy	Italy	I13392.AG	I13392	Italy_Sicily_IA_a_IA_b_Sicani	Polizzello (Sicily, Caltanissetta)	-700.0	865794	K1a+195	n/a (female)
+Italy	Italy	CL23.AG	CL23	Italy_Piedmont_North_EarlyMedieval_Lombards-2	Collegno (Piedmont, Turin)	600.0	865420	H	T-Y144958
+Italy	Italy	I24557.AG	I24557	Italy_Sicily_ImperialRoman_Sicilia	Birgi (Sicily, Trapani, Marsala)	268.0	864418	H1ak1	n/a (female)
+Italy	Italy	I13377.AG	I13377	Italy_Sicily_IA_a_IA_b_Sicani	Polizzello (Sicily, Caltanissetta)	-700.0	863507	J1c5	n/a (female)
+Italy	Italy	R38.SG	R38	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Isola Sacra (Lazio, Rome)	200.0	863066	T2d2	n/a (female)
+Italy	Italy	R134.SG	R134	Italy_Lazio_LateAntiquity_Roman	Marcellino & Pietro (Lazio, Rome)	400.0	862599	K1a4c1	n/a (female)
+Italy	Italy	R41.SG	R41	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Isola Sacra (Lazio, Rome)	200.0	861848	H5a1	n/a (female)
+Italy	Italy	R1287.SG	R1287	Italy_Lazio_Medieval_EarlyModern	Palazzo della Cancelleria (Lazio, Rome, Campo Marzio)	1425.0	857494	T2b	R-Y266910
+Italy	Italy	CL63.AG	CL63	Italy_Piedmont_North_EarlyMedieval_Lombards-2	Collegno (Piedmont, Turin)	600.0	856827	H	I-L121
+Italy	Italy	TAQ009.AG	TAQ009	Italy_Lazio_EarlyMedieval	Tarquinia (Lazio, Viterbo)	978.0	856712	T1b2	I-YSC261
+Italy	Italy	TAQ015.AG	TAQ015	Italy_Lazio_IA_c_IA_d_Etruscan	Tarquinia (Lazio, Viterbo)	-146.0	855001	H5a7	n/a (female)
+Italy	Italy	I24558.AG	I24558	Italy_Sicily_ImperialRoman_Sicilia	Lilybaeum (Sicily, Trapani, Marsala)	151.0	854782	J1c	n/a (female)
+Italy	Italy	I13380.AG	I13380	Italy_Sicily_IA_a_IA_b_Sicani	Polizzello (Sicily, Caltanissetta)	-700.0	854380	T2b	n/a (female)
+Italy	Italy	R1288.SG	R1288	Italy_Lazio_Medieval_EarlyModern-oCentralEurope	Palazzo della Cancelleria (Lazio, Rome, Campo Marzio)	1425.0	851817	I3a1	n/a (female)
+Italy	Italy	I24555.AG	I24555	Italy_Sicily_LatePunic	Birgi (Sicily, Trapani, Marsala)	-288.0	851243	H	R-L2
+Italy	Italy	R115.SG	R115	Italy_Lazio_ImperialRoman_Roman	Via Paisiello (Necropoli Salaria) (Lazio, Metropolitan City of Rome)	100.0	850618	U4	J-Y235295
+Italy	Italy	R78.SG	R78	Italy_Lazio_ImperialRoman_Roman	Viale Rossini (Necropoli Salaria) (Lazio, Metropolitan City of Rome)	100.0	849875	D4j11	n/a (female)
+Italy	Italy	COR002.AG	COR002	Italy_Sardinia_EarlyMedieval-o	Corona Moltana/ Zarau (Sardinia, Sassari, Bonnanaro)	844.0	849442	K1b1a1	I-Y3104
+Italy	Italy	CL146.AG	CL146	Italy_Piedmont_North_EarlyMedieval_Lombards-1	Collegno (Piedmont, Turin)	600.0	849289	T2b3	R-S17624
+Italy	Italy	I4799.AG	I4799	Italy_Sicily_IA_a_IA_b_Punic	Motya (Mozia) (Sicily, Trapani, Marsala, San Pantaleo Island)	-492.0	848586	X2m	n/a (female)
+Italy	Italy	I13386.AG	I13386	Italy_Sicily_IA_a_IA_b_Sicani	Polizzello (Sicily, Caltanissetta)	-700.0	845819	U5b1d1	G-Z1903
+Italy	Italy	R34.SG	R34	Italy_Lazio_LateAntiquity_Roman	Mausoleo di Augusto (Lazio, Rome)	500.0	845735	H+195+146	J-P279
+Italy	Italy	R108.SG	R108	Italy_Lazio_LateAntiquity_Roman-oCentralEurope	Crypta Balbi (Lazio, Rome)	500.0	845203	T2b+150	G-S2795
+Italy	Italy	I13378.AG	I13378	Italy_Sicily_IA_a_IA_b_Sicani	Polizzello (Sicily, Caltanissetta)	-700.0	844954	H+16311	G-Z1903
+Italy	Italy	I4798.AG	I4798	Italy_Sicily_IA_a_IA_b_Punic	Motya (Mozia) (Sicily, Trapani, Marsala, San Pantaleo Island)	-492.0	843832	I6	J-L283
+Italy	Italy	R70.SG	R70	Italy_Lazio_ImperialRoman_Roman-oLevant	ANAS necropolis (Lazio, Rome, Acilia)	200.0	843186	T1a	G-P303
+Italy	Italy	CL30.AG	CL30	Italy_Piedmont_North_EarlyMedieval_Lombards-3	Collegno (Piedmont, Turin)	600.0	842607	I1b	R-L151
+Italy	Italy	R1290.SG	R1290	Italy_Lazio_Medieval_EarlyModern	Palazzo della Cancelleria (Lazio, Rome, Campo Marzio)	1348.0	840521	H1c3a	n/a (female)
+Italy	Italy	R973.SG	R973	Italy_Lazio_Medieval_EarlyModern	Tivoli Palazzo Cianti (Lazio, Rome)	1650.0	839656	HV+16311	n/a (female)
+Italy	Italy	I12846.AG	I12846	Italy_Sicily_IA_c_Punic_IA_d	Lilybaeum-Tribunale (Sicily, Trapani, Marsala)	-143.0	838895	K1a2	R-Y16335
+Italy	Italy	CL145.AG	CL145	Italy_Piedmont_North_EarlyMedieval_Lombards-1	Collegno (Piedmont, Turin)	600.0	838147	T2b	R-S17624
+Italy	Italy	TAQ024.AG	TAQ024	Italy_Lazio_IA_c_IA_d_Etruscan	Tarquinia (Lazio, Viterbo)	-217.0	838002	T2e	R-BY61900
+Italy	Italy	I12666.AG	I12666	Italy_Sicily_IA_b_Punic	Birgi (Sicily, Trapani, Marsala)	-505.0	835003	N1b1a	n/a (female)
+Italy	Italy	TAQ016.AG	TAQ016	Italy_Lazio_IA_c_IA_d_Etruscan	Tarquinia (Lazio, Viterbo)	-201.0	834185	H1bz	n/a (female)
+Italy	Italy	TAQ018.AG	TAQ018	Italy_Lazio_IA_c_IA_d_Etruscan	Tarquinia (Lazio, Viterbo)	-201.0	833406	W6a	R-L2
+Italy	Italy	I7225.AG	I7225	Italy_Sicily_Himera_IA_b_Greek	Himera (Sicily, Palermo, Termini Imerese)	-409.0	833142	K1a4	R-L2
+Italy	Italy	VK535.SG	VK535	Italy_Sud_Medieval	San Lorenzo (Sud, Puglia, Foggia)	1250.0	832940	T1a5	R-M269
+Italy	Italy	R1286.SG	R1286	Italy_Lazio_Medieval_EarlyModern-oCentralEurope	Palazzo della Cancelleria (Lazio, Rome, Campo Marzio)	1430.0	832933	H1g1	I-FT151924
+Italy	Italy	I13389.AG	I13389	Italy_Sicily_IA_a_IA_b_Sicani	Polizzello (Sicily, Caltanissetta)	-700.0	832176	H4a1	G-Z1903
+Italy	Italy	R45.SG	R45	Italy_Lazio_LateAntiquity_ImperialRoman_Roman-1	Isola Sacra (Lazio, Rome)	200.0	831622	U3b1	n/a (female)
+Italy	Italy	TAQ002.AG	TAQ002	Italy_Lazio_IA_a_Etruscan	Tarquinia (Lazio, Viterbo)	-10.0	829180	H	R-L2
+Italy	Italy	R1283.SG	R1283	Italy_Lazio_Medieval_EarlyModern	Palazzo della Cancelleria (Lazio, Rome, Campo Marzio)	855.0	828994	H12	J-PF7321
+Italy	Italy	I13387.AG	I13387	Italy_Sicily_IA_a_IA_b_Sicani	Polizzello (Sicily, Caltanissetta)	-700.0	827729	T2b3+151	n/a (female)
+Italy	Italy	VK538.SG	VK538	Italy_Apulia_Medieval-1	Cancarro (Apulia, Foggia)	1150.0	825164	H+16291	L-YP5671
+Italy	Italy	R44.SG	R44	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Isola Sacra (Lazio, Rome)	200.0	824902	T2	J-FT86547
+Italy	Italy	R10342.SG	R10342	Italy_Lazio_IA_d_Etruscan	Monterozzi necropolis (Lazio, Viterbo, Tarquinia)	-94.0	824585	..	R-L2
+Italy	Italy	R116.SG	R116	Italy_Lazio_ImperialRoman_Roman-oCentralEurope	Via Paisiello (Necropoli Salaria) (Lazio, Metropolitan City of Rome)	100.0	824510	U3a2	J-Z631
+Italy	Italy	I13390.AG	I13390	Italy_Sicily_IA_a_IA_b_Sicani	Polizzello (Sicily, Caltanissetta)	-700.0	823842	H	n/a (female)
+Italy	Italy	CL84.AG	CL84	Italy_Piedmont_North_EarlyMedieval_Lombards-1	Collegno (Piedmont, Turin)	600.0	823647	H1t	R-U198
+Italy	Italy	R106.SG	R106	Italy_Lazio_LateAntiquity_Roman-2	Crypta Balbi (Lazio, Rome)	500.0	823030	J2a1a1a2	n/a (female)
+Italy	Italy	I7219.AG	I7219	Italy_Sicily_Himera_IA_b_Greek	Himera (Sicily, Palermo, Termini Imerese)	-480.0	822460	J1c2	G-P303
+Italy	Italy	R1224.SG	R1224	Italy_Lazio_Medieval_EarlyModern-oCentralEurope	Palazzo della Cancelleria (Lazio, Rome, Campo Marzio)	1475.0	821538	T2b4f	G-S18765
+Italy	Italy	TAQ005.AG	TAQ005	Italy_Lazio_IA_c_IA_d_Etruscan	Tarquinia (Lazio, Viterbo)	-201.0	821184	T2d2	R-L2
+Italy	Italy	R126.SG	R126	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Casale del Dolce (Lazio, Frosinone)	300.0	819396	U6a7c1	n/a (female)
+Italy	Italy	R435.SG	R435	Italy_Lazio_IA_a_IA_c_Latini	Palestrina Colombella (Lazio, Rome)	-400.0	814857	H11a	R-BY173146
+Italy	Italy	I22000.AG	I22000	Italy_Sicily_ImperialRoman_Sicilia	Lilybaeum-Necropoli Monumentale (Sicily, Trapani, Marsala)	292.0	814747	T1a	n/a (female)
+Italy	Italy	R40.SG	R40	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Isola Sacra (Lazio, Rome)	200.0	813907	K1a4a	n/a (female)
+Italy	Italy	I22118.AG	I22118	Italy_Sardinia_IA_a_IA_b_Punic_Nuragic	Tharros (Sardinia, Oristano, Cabras)	-639.0	813527	U5a2b	E-CTS567
+Italy	Italy	I22236.AG	I22236	Italy_Sicily_IA_a_IA_b_Punic	Motya (Mozia) (Sicily, Trapani, Marsala, San Pantaleo Island)	-578.0	813103	V	n/a (female)
+Italy	Italy	POP001.AG	POP001	Italy_Tuscany_EarlyMedieval	Poggio Pelliccia (Tuscany, Grosseto)	861.0	812865	H4a1a	R-BY39291
+Italy	Italy	TAQ001.AG	TAQ001	Italy_Lazio_IA_c_IA_d_Etruscan	Tarquinia (Lazio, Viterbo)	-225.0	812765	T2e	n/a (female)
+Italy	Italy	I21859.AG	I21859	Italy_Sicily_IA_c_Punic_IA_d	Lilybaeum-Necropoli Monumentale (Sicily, Trapani, Marsala)	-144.0	811220	H1b	R-Y263217
+Italy	Italy	R1549.SG	R1549	Italy_Lazio_ImperialRoman_Roman	Monterotondo (Lazio, Rome)	136.0	809631	U5b2b3	J-ZS4336
+Italy	Italy	I24560.AG	I24560	Italy_Sicily_Roman_LateAntiquity_Sicilia	Lilybaeum (Sicily, Trapani, Marsala)	568.0	805182	U3a3	n/a (female)
+Italy	Italy	R1285.SG	R1285	Italy_Lazio_Medieval_EarlyModern	Palazzo della Cancelleria (Lazio, Rome, Campo Marzio)	1015.0	804594	T2c1a	C-V3918
+Italy	Italy	I22112.AG	I22112	Italy_Sardinia_Punic_IA_d_ImperialRoman_Nuragic-oEurope	Tharros (Sardinia, Oristano, Cabras)	-127.0	802604	HV0	n/a (female)
+Italy	Italy	I22117.AG	I22117	Italy_Sardinia_IA_a_IA_b_Punic_Nuragic	Tharros (Sardinia, Oristano, Cabras)	-632.0	802508	J1c	R-L2
+Italy	Italy	R10343.SG	R10343	Italy_Lazio_IA_Etruscan	Monterozzi necropolis (Lazio, Viterbo, Tarquinia)	-378.0	800924	..	n/a (female)
+Italy	Italy	R1220.SG	R1220	Italy_Lazio_Medieval_EarlyModern-oCentralEurope	Palazzo della Cancelleria (Lazio, Rome, Campo Marzio)	1475.0	800284	T2f1a1	R-BY3483
+Italy	Italy	R1543.SG	R1543	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Mazzano Romano (Lazio, Rome)	200.0	798788	H1e	T-Y67872
+Italy	Italy	R10363.SG	R10363	Italy_Lazio_IA_c_Etruscan	Monterozzi necropolis (Lazio, Viterbo, Tarquinia)	-303.0	798163	..	G-BY27899
+Italy	Italy	I12665.AG	I12665	Italy_Sicily_Roman_Punic	Birgi (Sicily, Trapani, Marsala)	-132.0	797418	H14a2	J-Y15913
+Italy	Italy	R10359.SG	R10359	Italy_Lazio_IA_c_Etruscan	Monterozzi necropolis (Lazio, Viterbo, Tarquinia)	-274.0	796859	..	n/a (female)
+Italy	Italy	TAQ017.AG	TAQ017	Italy_Lazio_IA_c_IA_d_Etruscan	Tarquinia (Lazio, Viterbo)	-225.0	796631	T2e	R-BY61900
+Italy	Italy	CL93.AG	CL93	Italy_Piedmont_North_EarlyMedieval_Lombards-1	Collegno (Piedmont, Turin)	600.0	795244	J2b1a	R-S17624
+Italy	Italy	I12849.AG	I12849	Italy_Sicily_ImperialRoman_Sicilia	Lilybaeum-Tribunale (Sicily, Trapani, Marsala)	160.0	794158	H4a1a	n/a (female)
+Italy	Italy	CL47.AG	CL47	Italy_Piedmont_North_EarlyMedieval_Lombards-2	Collegno (Piedmont, Turin)	600.0	794036	H11a	n/a (female)
+Italy	Italy	R51.SG	R51	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Centocelle (Lazio, Rome)	200.0	793607	U3b1	n/a (female)
+Italy	Italy	R10338.SG	R10338	Italy_Lazio_IA_Etruscan	Monterozzi necropolis (Lazio, Viterbo, Tarquinia)	-378.0	792900	..	R-L151
+Italy	Italy	I22125.AG	I22125	Italy_Sardinia_Roman_IA_c_Punic_IA_d_Nuragic	Tharros (Sardinia, Oristano, Cabras)	-144.0	792898	HV0+195	n/a (female)
+Italy	Italy	I13393.AG	I13393	Italy_Sicily_IA_a_IA_b_Sicani	Polizzello (Sicily, Caltanissetta)	-700.0	792234	H46	n/a (female)
+Italy	Italy	CL57.AG	CL57	Italy_Piedmont_North_EarlyMedieval_Lombards-2	Collegno (Piedmont, Turin)	600.0	792075	H24a	R-BY48364
+Italy	Italy	R11111.SG	R11111	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Isola Sacra (Lazio, Rome)	200.0	790794	..	J-ZS1711
+Italy	Italy	I21858.AG	I21858	Italy_Sicily_Punic_IA_d	Lilybaeum-Necropoli Monumentale (Sicily, Trapani, Marsala)	-121.0	788969	H4a	R-Z209
+Italy	Italy	R73.SG	R73	Italy_Lazio_ImperialRoman_Roman	ANAS necropolis (Lazio, Rome, Acilia)	200.0	787492	J2a1a1a	n/a (female)
+Italy	Italy	R117.SG	R117	Italy_Lazio_LateAntiquity_Roman	San Ercolano (Lazio, Rome)	500.0	786798	T2b	J-Y151557
+Italy	Italy	I24556.AG	I24556	Italy_Sicily_IA_b_Punic	Birgi (Sicily, Trapani, Marsala)	-542.0	784773	H5d	E-Y181645
+Italy	Italy	I22119.AG	I22119	Italy_Sardinia_Roman_IA_c_Punic_Nuragic-oLevant	Tharros (Sardinia, Oristano, Cabras)	-275.0	784666	J1b1a3	J-ZS6056
+Italy	Italy	I12847.AG	I12847	Italy_Sicily_IA_b_Punic	Birgi (Sicily, Trapani, Marsala)	-641.0	783626	K1a4a1	n/a (female)
+Italy	Italy	I21850.AG	I21850	Italy_Sicily_IA_d_ImperialRoman_Sicilia	Caserma Tukory (Sicily, Palermo)	-46.0	783537	H3w	G-Z1903
+Italy	Italy	R11113.SG	R11113	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Isola Sacra (Lazio, Rome)	200.0	781406	..	n/a (female)
+Italy	Italy	R11834.SG	R11834	Italy_Sardinia_ImperialRoman_Roman	Sant' Imbenia (Sardinia, Sassari, Porto Conte)	187.0	778615	..	n/a (female)
+Italy	Italy	I22115.AG	I22115	Italy_Sardinia_IA_a_IA_b_Punic_Nuragic	Tharros (Sardinia, Oristano, Cabras)	-695.0	777584	T2b7a2	G-Z1903
+Italy	Italy	R128.SG	R128	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Casale del Dolce (Lazio, Frosinone)	200.0	776965	HV+16311	J-FTB1378
+Italy	Italy	I12848.AG	I12848	Italy_Sicily_IA_c_Punic_IA_d	Lilybaeum-Tribunale (Sicily, Trapani, Marsala)	-340.0	776951	R0a	E-V13
+Italy	Italy	I24554.AG	I24554	Italy_Sicily_ImperialRoman_Sicilia	Birgi (Sicily, Trapani, Marsala)	-48.0	776373	I1b	E-Y49668
+Italy	Italy	TAQ004.AG	TAQ004	Italy_Lazio_IA_c_IA_d_Etruscan	Tarquinia (Lazio, Viterbo)	-201.0	775541	H	R-L151
+Italy	Italy	I22121.AG	I22121	Italy_Sardinia_IA_a_IA_b_Punic_Nuragic	Tharros (Sardinia, Oristano, Cabras)	-664.0	774273	K1a4g	n/a (female)
+Italy	Italy	TAQ011.AG	TAQ011	Italy_Lazio_EarlyMedieval	Tarquinia (Lazio, Viterbo)	959.0	774087	L2a1c3a	n/a (female)
+Italy	Italy	TAQ023.AG	TAQ023	Italy_Lazio_IA_c_Etruscan	Tarquinia (Lazio, Viterbo)	-315.0	773039	U5b2a3	G-Z1903
+Italy	Italy	I7218.AG	I7218	Italy_Sicily_Himera_IA_b_Greek	Himera (Sicily, Palermo, Termini Imerese)	-480.0	772645	H5+709	T-S27463
+Italy	Italy	I21855.AG	I21855	Italy_Sicily_IA_c_Punic	Selinunte-Case Manuzza (Sicily, Trapani, Castelvetrano)	-285.0	772611	HV0f	R-Y17621
+Italy	Italy	I21853.AG	I21853	Italy_Sicily_IA_a_IA_b_Punic	Selinunte-Case Manuzza (Sicily, Trapani, Castelvetrano)	-514.0	772229	N1a1a1a	J-Z35779
+Italy	Italy	CL38.AG	CL38	Italy_Piedmont_North_EarlyMedieval_Lombards-3	Collegno (Piedmont, Turin)	600.0	770189	X2	E-BY3880
+Italy	Italy	R10337.SG	R10337	Italy_Lazio_IA_d_Etruscan-oLevant	Monterozzi necropolis (Lazio, Viterbo, Tarquinia)	-78.0	767402	..	R2
+Italy	Italy	CAM002.AG	CAM002	Italy_Tuscany_IA_a_IA_b_Etruscan	Campiglia dei Foci (Tuscany, Siena)	-639.0	766933	H18	G-CTS796
+Italy	Italy	R1544.SG	R1544	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Mazzano Romano (Lazio, Rome)	200.0	766366	J1c	n/a (female)
+Italy	Italy	VET008.AG	VET008	Italy_Tuscany_IA_c_Etruscan-oEastMediterranean	Vetulonia (Tuscany, Grosseto)	-279.0	766254	H3	n/a (female)
+Italy	Italy	R11120.SG	R11120	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Isola Sacra (Lazio, Rome)	200.0	764908	..	n/a (female)
+Italy	Italy	I17866.AG.TW	I17866	Italy_Sicily_Himera_IA_b_Greek	Himera (Sicily, Palermo, Termini Imerese)	-409.0	764220	HV0+195	J-Z35779
+Italy	Italy	CL92.AG	CL92	Italy_Piedmont_North_EarlyMedieval_Lombards-1	Collegno (Piedmont, Turin)	600.0	763872	H	R-S17624
+Italy	Italy	COR001.AG	COR001	Italy_Sardinia_EarlyMedieval-o	Corona Moltana/ Zarau (Sardinia, Sassari, Bonnanaro)	933.0	763319	K1b1a1	n/a (female)
+Italy	Italy	VET007.AG	VET007	Italy_Tuscany_IA_a_IA_b_Etruscan	Vetulonia (Tuscany, Grosseto)	-771.0	762020	T2b	n/a (female)
+Italy	Italy	I22235.AG	I22235	Italy_Sicily_IA_a_IA_b_Punic	Motya (Mozia) (Sicily, Trapani, Marsala, San Pantaleo Island)	-670.0	761128	HV0+195	n/a (female)
+Italy	Italy	I22114.AG	I22114	Italy_Sardinia_Roman_IA_c_Punic_Nuragic-oEurope	Tharros (Sardinia, Oristano, Cabras)	-289.0	759150	J2b1a2	I-L121
+Italy	Italy	I21964.AG	I21964	Italy_Sardinia_Punic_IA_d_ImperialRoman_Nuragic	Tharros (Sardinia, Oristano, Cabras)	-115.0	758246	H	R-L151
+Italy	Italy	I21851.AG	I21851	Italy_Sicily_IA_c_Punic	Caserma Tukory (Sicily, Palermo)	-294.0	758188	U5b1+16189+@16192	n/a (female)
+Italy	Italy	R11835.SG	R11835	Italy_Sardinia_IA_a_Punic	Sant' Imbenia (Sardinia, Sassari, Porto Conte)	-788.0	757070	..	H-Y21612
+Italy	Italy	I22113.AG	I22113	Italy_Sardinia_Roman_IA_c_Punic_IA_d_Nuragic-oNorthAfrica	Tharros (Sardinia, Oristano, Cabras)	-181.0	755554	H1	n/a (female)
+Italy	Italy	I22001.AG	I22001	Italy_Sicily_LateAntiquity_ImperialRoman_Sicilia	Lilybaeum-Necropoli Monumentale (Sicily, Trapani, Marsala)	275.0	754983	T1a	n/a (female)
+Italy	Italy	I22095.AG	I22095	Italy_Sicily_IA_b_Punic	Birgi (Sicily, Trapani, Marsala)	-639.0	754449	T2c1d1	J-Y29678
+Italy	Italy	R56.SG	R56	Italy_Lazio_Medieval_EarlyModern	Villa Magna (Lazio, Rome)	1350.0	753634	U5b3f	n/a (female)
+Italy	Italy	R11112.SG	R11112	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Isola Sacra (Lazio, Rome)	200.0	752896	..	G-Y248555
+Italy	Italy	R10341.SG	R10341	Italy_Lazio_IA_d_Etruscan-oLevant	Monterozzi necropolis (Lazio, Viterbo, Tarquinia)	-104.0	749150	..	J-Z1884
+Italy	Italy	R10340.SG	R10340	Italy_Lazio_IA_Etruscan	Monterozzi necropolis (Lazio, Viterbo, Tarquinia)	-378.0	748901	..	R-BY11117
+Italy	Italy	VK536.SG	VK536	Italy_Apulia_Medieval	Cancarro (Apulia, Foggia)	1150.0	748805	H3h6	n/a (female)
+Italy	Italy	I13395.AG	I13395	Italy_Sicily_IA_a_IA_b_Sicani	Polizzello (Sicily, Caltanissetta)	-700.0	746677	U5b1d1a	n/a (female)
+Italy	Italy	R1548.SG	R1548	Italy_Lazio_ImperialRoman_Roman	Monterotondo (Lazio, Rome)	136.0	746004	H2a	R-F1019
+Italy	Italy	ITTQ10.SG	ITTQ10	Italy_Lazio_TarquiniaCivita_IA_a_Etruscan	Tarquinia Civita (Lazio, Viterbo)	-796.0	745183	U5b2b3	J-Z638
+Italy	Italy	CL151.AG	CL151	Italy_Piedmont_North_EarlyMedieval_Lombards-1	Collegno (Piedmont, Turin)	600.0	744519	T2b	n/a (female)
+Italy	Italy	R1550.SG	R1550	Italy_Lazio_ImperialRoman_Roman-oLevant	Monterotondo (Lazio, Rome)	136.0	742867	T2c1c	J-Z6264
+Italy	Italy	R11833.SG	R11833	Italy_Sardinia_ImperialRoman	Sant' Imbenia (Sardinia, Sassari, Porto Conte)	311.0	742333	..	n/a (female)
+Italy	Italy	I21857.AG	I21857	Italy_Sicily_IA_c_Punic	Lilybaeum-Tribunale (Sicily, Trapani, Marsala)	-274.0	742130	T2	G-Z1903
+Italy	Italy	I4800.AG	I4800	Italy_Sicily_IA_a_IA_b_Punic	Motya (Mozia) (Sicily, Trapani, Marsala, San Pantaleo Island)	-604.0	741912	..	n/a (female)
+Italy	Italy	I24671.AG	I24671	Italy_Sicily_Punic_IA_d	Lilybaeum (Sicily, Trapani, Marsala)	-127.0	736841	H13a1a1	J-Z631
+Italy	Italy	CSN001.AG	CSN001	Italy_Tuscany_IA_b_IA_c_Etruscan	Casenovole (Tuscany, Grosseto)	-400.0	736035	H1	n/a (female)
+Italy	Italy	R104.SG	R104	Italy_Lazio_LateAntiquity_Roman-oSardinia	Crypta Balbi (Lazio, Rome)	631.0	732413	U5b3a1a	I-L160
+Italy	Italy	PRZ002.AG	PRZ002	Italy_Tuscany_IA_a_IA_b_Etruscan	Poggio Renzo (Tuscany, Siena)	-629.0	731987	H1	R-L2
+Italy	Italy	R11832.SG	R11832	Italy_Sardinia_ImperialRoman_Roman	Sant' Imbenia (Sardinia, Sassari, Porto Conte)	297.0	729634	..	n/a (female)
+Italy	Italy	VET006_9.AG	VET006_9	Italy_Tuscany_IA_c_IA_d_Etruscan-oEastMediterranean	Vetulonia (Tuscany, Grosseto)	-275.0	727267	J1c3	n/a (female)
+Italy	Italy	ORD009.SG	ORD009	Italy_Apulia_IA_b_Daunian	Herdonia (Apulia, Foggia, Ordona)	-547.0	725931	H5c	n/a (female)
+Italy	Italy	I22122.AG	I22122	Italy_Sardinia_IA_b_Punic_Nuragic	Tharros (Sardinia, Oristano, Cabras)	-469.0	723719	H30a	E-Y2498
+Italy	Italy	R11836.SG	R11836	Italy_Sardinia_ImperialRoman_Roman	Sant' Imbenia (Sardinia, Sassari, Porto Conte)	250.0	723050	..	n/a (female)
+Italy	Italy	TAQ003.AG	TAQ003	Italy_Lazio_EarlyMedieval	Tarquinia (Lazio, Viterbo)	841.0	722142	X2n	n/a (female)
+Italy	Italy	R71.SG	R71	Italy_Lazio_ImperialRoman_Roman	ANAS necropolis (Lazio, Rome, Acilia)	200.0	720900	H5+709	n/a (female)
+Italy	Italy	R1551.SG	R1551	Italy_Lazio_ImperialRoman_Roman-oAnatoliaCaucasus	Monterotondo (Lazio, Rome)	153.0	717278	H	J-Y30811
+Italy	Italy	R11116.SG	R11116	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Isola Sacra (Lazio, Rome)	200.0	716706	..	n/a (female)
+Italy	Italy	CL83.AG	CL83	Italy_Piedmont_North_EarlyMedieval_Lombards-1	Collegno (Piedmont, Turin)	600.0	716339	H1	n/a (female)
+Italy	Italy	TAQ007.AG	TAQ007	Italy_Lazio_IA_c_Etruscan	Tarquinia (Lazio, Viterbo)	-290.0	714946	H5	n/a (female)
+Italy	Italy	I10945.AG	I10945	Italy_Sicily_Himera_IA_b_Greek	Himera (Sicily, Palermo, Termini Imerese)	-480.0	712684	T2c1	J-Y151557
+Italy	Italy	I10950.AG	I10950	Italy_Sicily_Himera_IA_b_Greek	Himera (Sicily, Palermo, Termini Imerese)	-480.0	712438	T2b	E-CTS6377
+Italy	Italy	I24674.AG	I24674	Italy_Sicily_IA_b_Punic-oEurope	Marsala (Sicily, Trapani)	-550.0	709557	H1e2c	R-Z205
+Italy	Italy	PRZ001.AG	PRZ001	Italy_Tuscany_IA_a_IA_b_Etruscan	Poggio Renzo (Tuscany, Siena)	-660.0	709231	U5b3b	n/a (female)
+Italy	Italy	I10947.AG	I10947	Italy_Sicily_Himera_IA_b_Greek	Himera (Sicily, Palermo, Termini Imerese)	-480.0	707863	A6a	R-Y46008
+Italy	Italy	I24672.AG	I24672	Italy_Sicily_IA_b_Punic-oEurope	Marsala (Sicily, Trapani)	-550.0	707529	H13b1+200	R-Y138836
+Italy	Italy	CL25.AG	CL25	Italy_Piedmont_North_EarlyMedieval_Lombards-3	Collegno (Piedmont, Turin)	600.0	707033	H	n/a (female)
+Italy	Italy	I7217.AG	I7217	Italy_Sicily_Himera_IA_b_Greek	Himera (Sicily, Palermo, Termini Imerese)	-480.0	705273	H5	LT
+Italy	Italy	R72.SG	R72	Italy_Lazio_ImperialRoman_Roman	ANAS necropolis (Lazio, Rome, Acilia)	200.0	703143	T2g	n/a (female)
+Italy	Italy	R11121.SG	R11121	Italy_Lazio_LateAntiquity_ImperialRoman_Roman-oEurope	Isola Sacra (Lazio, Rome)	200.0	701822	..	R-L52
+Italy	Italy	R11119.SG	R11119	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Isola Sacra (Lazio, Rome)	200.0	700980	..	G-Y44432
+Italy	Italy	ORD010.SG	ORD010	Italy_Apulia_Medieval	Herdonia (Apulia, Foggia, Ordona)	1080.0	700322	X2i	n/a (female)
+Italy	Italy	CL36.AG	CL36	Italy_Piedmont_North_EarlyMedieval_Lombards-2	Collegno (Piedmont, Turin)	600.0	696293	X2b	n/a (female)
+Italy	Italy	R1289.SG	R1289	Italy_Lazio_Medieval_EarlyModern-oIberian	Palazzo della Cancelleria (Lazio, Rome, Campo Marzio)	1425.0	694647	K1a4a1	n/a (female)
+Italy	Italy	I24678.AG	I24678	Italy_Sicily_IA_b_Punic	Birgi (Sicily, Trapani, Marsala)	-649.0	693774	N1b1a	n/a (female)
+Italy	Italy	I24673.AG	I24673	Italy_Sicily_IA_b_Punic-oAfrica	Marsala (Sicily, Trapani)	-550.0	690265	L1b1a+189	n/a (female)
+Italy	Italy	I10366.AG	I10366	Italy_Sardinia_IA_c_Nuragic-1	Usellus (Sardinia, Oristano)	-294.0	688731	..	n/a (female)
+Italy	Italy	I10944.AG	I10944	Italy_Sicily_Himera_IA_b_Greek	Himera (Sicily, Palermo, Termini Imerese)	-480.0	688270	N1a1a1a	N-Y147969
+Italy	Italy	R1547.SG	R1547	Italy_Lazio_ImperialRoman_Roman-oLevant	Monterotondo (Lazio, Rome)	136.0	687636	K1a7	J-Y2919
+Italy	Italy	I10943.AG	I10943	Italy_Sicily_Himera_IA_b_Greek	Himera (Sicily, Palermo, Termini Imerese)	-480.0	676915	U5a1a1+152	R-M417
+Italy	Italy	R11117.SG	R11117	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Isola Sacra (Lazio, Rome)	200.0	674331	..	J-Z28527
+Italy	Italy	VET005.AG	VET005	Italy_Tuscany_IA_c_Etruscan-oSteppe	Vetulonia (Tuscany, Grosseto)	-276.0	674017	H79	n/a (female)
+Italy	Italy	ETR010.AG	ETR010	Italy_Tuscany_EarlyMedieval	Chiusi (Tuscany, Siena)	950.0	671931	H5	n/a (female)
+Italy	Italy	I13384.AG	I13384	Italy_Sicily_IA_a_IA_b_Sicani	Polizzello (Sicily, Caltanissetta)	-700.0	671588	H1ba	n/a (female)
+Italy	Italy	CSN013.AG	CSN013	Italy_Tuscany_IA_b_IA_c_Etruscan	Casenovole (Tuscany, Grosseto)	-400.0	671484	H4a1a	n/a (female)
+Italy	Italy	I24676.AG	I24676	Italy_Sicily_IA_b_Punic	Birgi (Sicily, Trapani, Marsala)	-646.0	669057	H	n/a (female)
+Italy	Italy	I24680.AG	I24680	Italy_Sicily_ImperialRoman_Sicilia	Lilybaeum-Necropoli Monumentale (Sicily, Trapani, Marsala)	270.0	668626	U1a1a	R-Y88944
+Italy	Italy	I21195.AG	I21195	Italy_Sicily_IA_b_IA_c_Punic	Selinunte-Case Manuzza (Sicily, Trapani, Castelvetrano)	-368.0	665492	U3c	E-BY8832
+Italy	Italy	R110.SG	R110	Italy_Lazio_LateAntiquity_Roman-oCentralEurope	Crypta Balbi (Lazio, Rome)	500.0	657773	H1e	I-Y7234
+Italy	Italy	I21197.AG	I21197	Italy_Sicily_IA_c_Punic_IA_d	Selinunte-Case Manuzza (Sicily, Trapani, Castelvetrano)	-275.0	655146	K1a17	L-BY106184
+Italy	Italy	ETR013.AG	ETR013	Italy_Tuscany_EarlyMedieval	Chiusi (Tuscany, Siena)	968.0	654048	J1c8a	n/a (female)
+Italy	Italy	R851.SG	R851	Italy_Lazio_IA_RomanRepublic	Ardea (Lazio)	-650.0	653798	H2a	R-FT32936
+Italy	Italy	R52.SG	R52	Italy_Lazio_Medieval_EarlyModern	Villa Magna (Lazio, Rome)	1350.0	651472	T1a1	G-Z6228
+Italy	Italy	R32.SG	R32	Italy_Lazio_LateAntiquity_Roman	Mausoleo di Augusto (Lazio, Rome)	500.0	648444	H2a1	I-S12195
+Italy	Italy	I17432.AG.TW	I17432	Italy_Sicily_Himera_IA_b_Greek	Himera (Sicily, Palermo, Termini Imerese)	-480.0	647681	H+13708	G-PF3346
+Italy	Italy	TAQ012.AG	TAQ012	Italy_Lazio_IA_c_IA_d_Etruscan	Tarquinia (Lazio, Viterbo)	-201.0	643043	H1	n/a (female)
+Italy	Italy	I24675.AG	I24675	Italy_Sicily_IA_b_Punic	Birgi (Sicily, Trapani, Marsala)	-632.0	642216	T1a1	n/a (female)
+Italy	Italy	R125.SG	R125	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Casale del Dolce (Lazio, Frosinone)	200.0	641405	T2k	n/a (female)
+Italy	Italy	R123.SG	R123	Italy_Lazio_ImperialRoman_Roman	Casale del Dolce (Lazio, Frosinone)	170.0	638205	T2a1b	R-BY187628
+Italy	Italy	R76.SG	R76	Italy_Lazio_ImperialRoman_Roman	Viale Rossini (Necropoli Salaria) (Lazio, Metropolitan City of Rome)	100.0	633848	T2c1a	J-Y154816
+Italy	Italy	I10948.AG	I10948	Italy_Sicily_Himera_IA_b_Greek	Himera (Sicily, Palermo, Termini Imerese)	-480.0	633741	..	R-BY100846
+Italy	Italy	R850.SG	R850	Italy_Lazio_IA_RomanRepublic-oEastMediterranean	Ardea (Lazio)	-650.0	633605	T2c1f	T-L208
+Italy	Italy	TAQ010.AG	TAQ010	Italy_Lazio_IA_c_IA_d_Etruscan	Tarquinia (Lazio, Viterbo)	-201.0	630664	H13a1a1d	R-L151
+Italy	Italy	CSN006.AG	CSN006	Italy_Tuscany_IA_b_Etruscan	Casenovole (Tuscany, Grosseto)	-446.0	629151	J1c2	R-Z19
+Italy	Italy	VET002.AG	VET002	Italy_Tuscany_IA_a_IA_b_Etruscan	Vetulonia (Tuscany, Grosseto)	-664.0	627893	J1c3	G-PF3378
+Italy	Italy	R118.SG	R118	Italy_Lazio_LateAntiquity_Roman	San Ercolano (Lazio, Rome)	500.0	627160	H1e1a	H-Y21598
+Italy	Italy	I10952.AG	I10952	Italy_Sicily_Himera_IA_b_Greek	Himera (Sicily, Palermo, Termini Imerese)	-480.0	625694	..	J-F3133
+Italy	Italy	R1225.SG	R1225	Italy_Lazio_PalazzodellaCancelleria_Medieval-oAegean	Palazzo della Cancelleria (Lazio, Rome, Campo Marzio)	1475.0	622317	..	J-BY103017
+Italy	Italy	I10946.AG	I10946	Italy_Sicily_Himera_IA_b_Greek	Himera (Sicily, Palermo, Termini Imerese)	-480.0	619901	J1c11a	E-BY6357
+Italy	Italy	R1291.SG	R1291	Italy_Lazio_PalazzodellaCancelleria_Medieval_Roman_possible	Palazzo della Cancelleria (Lazio, Rome, Campo Marzio)	950.0	616723	..	I-Y38933
+Italy	Italy	TAQ022.AG	TAQ022	Italy_Lazio_EarlyMedieval	Tarquinia (Lazio, Viterbo)	1091.0	614036	H	n/a (female)
+Italy	Italy	R35.SG	R35	Italy_Lazio_LateAntiquity_Roman	Celio (Lazio, Rome)	500.0	613836	H32	n/a (female)
+Italy	Italy	I10951.AG	I10951	Italy_Sicily_Himera_IA_b_Greek	Himera (Sicily, Palermo, Termini Imerese)	-480.0	613449	..	R-M417
+Italy	Italy	R11109.SG	R11109	Italy_Lazio_LateAntiquity_ImperialRoman_Roman	Isola Sacra (Lazio, Rome)	200.0	610006	..	J-Y15222
+Italy	Italy	R1554.SG	R1554	Italy_Marche_ImperialRoman	Urbino Bivio C.M. (Marche, Pesaro e Urbino)	173.0	609518	..	R-BY25318
+Italy	Italy	R970.SG	R970	Italy_Lazio_Medieval_EarlyModern-o	Tivoli Palazzo Cianti (Lazio, Rome)	1650.0	608303	J1b3	J-L25
+Italy	Italy	I21856.AG	I21856	Italy_Sicily_IA_c_Punic_IA_d	Lilybaeum-Tribunale (Sicily, Trapani, Marsala)	-234.0	605824	HV1a3	J-Z1828
+Italy	Italy	R113.SG	R113	Italy_Lazio_ImperialRoman_Roman	Via Paisiello (Necropoli Salaria) (Lazio, Metropolitan City of Rome)	100.0	603893	H26a1	E-BY8537
+Italy	Italy	R1556.SG	R1556	Italy_Marche_ImperialRoman_Roman	Urbino Bivio C.M. (Marche, Pesaro e Urbino)	125.0	602539	..	R-BY21049
+Italy	Italy	R121.SG	R121	Italy_Lazio_LateAntiquity_Roman	San Ercolano (Lazio, Rome)	500.0	599523	H17	n/a (female)
+Italy	Italy	CAM003.AG	CAM003	Italy_Tuscany_IA_a_IA_b_Etruscan	Campiglia dei Foci (Tuscany, Siena)	-644.0	599145	J2a1a1	G-P303
+Italy	Italy	R1555.SG	R1555	Italy_Marche_ImperialRoman	Urbino Bivio C.M. (Marche, Pesaro e Urbino)	152.0	591600	..	n/a (female)
+Italy	Italy	I24679.AG	I24679	Italy_Sicily_Punic_IA_d	Lilybaeum-Necropoli Monumentale (Sicily, Trapani, Marsala)	-127.0	588608	T2	R-M417
+Italy	Italy	R111.SG	R111	Italy_Lazio_ImperialRoman_Roman-2	Via Paisiello (Necropoli Salaria) (Lazio, Metropolitan City of Rome)	100.0	581988	H	R-CTS116
+Italy	Italy	R131.SG	R131	Italy_Lazio_ImperialRoman_Roman	Via Paisiello (Necropoli Salaria) (Lazio, Metropolitan City of Rome)	100.0	579376	T1a12	G-BY158585
+Italy	Italy	R1557.SG	R1557	Italy_Marche_ImperialRoman	Urbino Bivio C.M. (Marche, Pesaro e Urbino)	125.0	575981	..	J-L70
+Italy	Italy	R1021.SG	R1021	Italy_Lazio_IA_b_Volsci_Hernici	Boville Ernica (Lazio)	-650.0	575296	U4a1a	R-BY73204
+Italy	Italy	R66.SG	R66	Italy_Lazio_ImperialRoman_Roman	ANAS necropolis (Lazio, Rome, Acilia)	200.0	574695	T2	R-Y3403
+Italy	Italy	I10949.AG	I10949	Italy_Sicily_Himera_IA_b_Greek-oNorthEurope	Himera (Sicily, Palermo, Termini Imerese)	-480.0	570684	H1m	I-L233
+Italy	Italy	R75.SG	R75	Italy_Lazio_ImperialRoman_Roman	Viale Rossini (Necropoli Salaria) (Lazio, Metropolitan City of Rome)	100.0	570348	H14a	n/a (female)
+Italy	Italy	I16163.AG	I16163	Italy_Sardinia_IA-2	Anghelu Ruju (Sardinia, Sassari Province)	-626.0	567417	J1c2	n/a (female)
+Italy	Italy	R836.SG	R836	Italy_Marche_ImperialRoman_Roman	Civitanova Marche (Marche, Macerata)	136.0	567187	H5n	n/a (female)
+Italy	Italy	R1223.SG	R1223	Italy_Lazio_PalazzodellaCancelleria_Medieval-oEurope	Palazzo della Cancelleria (Lazio, Rome, Campo Marzio)	1475.0	557415	..	R-L135
+Italy	Italy	R10339.SG	R10339	Italy_Lazio_IA_d_Etruscan	Monterozzi necropolis (Lazio, Viterbo, Tarquinia)	-104.0	555812	..	R-Y24836
+Italy	Italy	VEN013.AG	VEN013	Italy_Basilicata_LateAntiquity_Roman	Venosa (Basilicata, Potenza)	700.0	554539	H14a	J-Y86930
+Italy	Italy	ETR007.AG	ETR007	Italy_Tuscany_EarlyMedieval	Chiusi (Tuscany, Siena)	862.0	550896	J1c15	n/a (female)
+Italy	Italy	R120.SG	R120	Italy_Lazio_LateAntiquity_Roman-o	San Ercolano (Lazio, Rome)	500.0	540252	I1c	T-Z19917
+Italy	Italy	R1294.SG	R1294	Italy_Lazio_PalazzodellaCancelleria_Medieval_Roman_possible	Palazzo della Cancelleria (Lazio, Rome, Campo Marzio)	950.0	533799	..	R-BY30764
+Italy	Italy	I22232.AG	I22232	Italy_Sicily_IA_b_Punic	Motya (Mozia) (Sicily, Trapani, Marsala, San Pantaleo Island)	-453.0	524381	HV0a	J-Y36180
+Italy	Italy	R10344.SG	R10344	Italy_Lazio_IA_Etruscan	Monterozzi necropolis (Lazio, Viterbo, Tarquinia)	-642.0	524145	..	R-Y146438
+Italy	Italy	I21966.AG	I21966	Italy_Sardinia_Roman_IA_c_Punic_Nuragic-oNorthAfrica	Tharros (Sardinia, Oristano, Cabras)	-289.0	522011	H+152	n/a (female)
+Italy	Italy	R109.SG	R109	Italy_Lazio_LateAntiquity_Roman-oCentralEurope	Crypta Balbi (Lazio, Rome)	500.0	521546	H1ba	n/a (female)
+Italy	Italy	R81.SG	R81	Italy_Lazio_ImperialRoman_Roman	Viale Rossini (Necropoli Salaria) (Lazio, Metropolitan City of Rome)	100.0	520155	K1b1c	J-FGC21347
+Italy	Italy	R1292.SG	R1292	Italy_Lazio_PalazzodellaCancelleria_Medieval_Roman_possible	Palazzo della Cancelleria (Lazio, Rome, Campo Marzio)	950.0	515501	..	E-Y141223
+Italy	Italy	I13379.AG	I13379	Italy_Sicily_IA_a_IA_b_Sicani	Polizzello (Sicily, Caltanissetta)	-700.0	511251	H	n/a (female)
+Italy	Italy	TAQ008.AG	TAQ008	Italy_Lazio_IA_c_IA_d_Etruscan	Tarquinia (Lazio, Viterbo)	-201.0	499867	HV0	n/a (female)
+Italy	Italy	VIL006.AG	VIL006	Italy_Sardinia_IA_a_IA_b_Nuragic-1	Villamar (Sardinia, South Sardinia)	-672.0	480703	L2a1c3b1	n/a (female)
+Italy	Italy	MSR003.AG	MSR003	Italy_Sardinia_IA_a_IA_b_Punic-2	Monte Sirai (Sardinia, South Sardinia, Carbonia)	-550.0	474568	J1c3	n/a (female)
+Italy	Italy	CSN004.AG	CSN004	Italy_Tuscany_IA_b_IA_c_Etruscan	Casenovole (Tuscany, Grosseto)	-400.0	468507	X2b	J-Z38240
+Italy	Italy	CSN003.AG	CSN003	Italy_Tuscany_IA_c_Etruscan	Casenovole (Tuscany, Grosseto)	-281.0	463525	H1at1	R-Z2247
+Italy	Italy	I22096.AG	I22096	Italy_Sardinia_IA_a_IA_b_Punic_Nuragic	Tharros (Sardinia, Oristano, Cabras)	-632.0	462961	H1aj1	n/a (female)
+Italy	Italy	TAQ013.AG	TAQ013	Italy_Lazio_IA_c_IA_d_Etruscan	Tarquinia (Lazio, Viterbo)	-201.0	459322	U5a1a2a	R-M269
+Italy	Italy	VIL007.AG	VIL007	Italy_Sardinia_IA_b_Nuragic-1	Villamar (Sardinia, South Sardinia)	-459.0	458870	K1a3a	J-Z2331
+Italy	Italy	I7265.AG	I7265	Italy_Sicily_ImperialRoman_Sicilia	Lilybaeum-Via De Gasperi (Sicily, Trapani, Marsala)	218.0	447721	R0a	J-Y169874
+Italy	Italy	CL102.AG	CL102	Italy_Piedmont_North_EarlyMedieval_Lombards-1	Collegno (Piedmont, Turin)	600.0	423599	H1i2	n/a (female)
+Italy	Italy	I13382.AG	I13382	Italy_Sicily_IA_a_IA_b_Sicani	Polizzello (Sicily, Caltanissetta)	-700.0	422231	HV1a'b'c	G-Z3428
+Italy	Italy	VEN016.AG	VEN016	Italy_Basilicata_LateAntiquity_Roman	Venosa (Basilicata, Potenza)	700.0	418919	I1b	n/a (female)
+Italy	Italy	SNN003.AG	SNN003	Italy_Sardinia_Medieval	San Nicola Necropoli Esterna (Sardinia, Sassari)	1469.0	415511	H3f1	n/a (female)
+Italy	Italy	I7261.AG	I7261	Italy_Sicily_IA_b_IA_c_Punic	Lilybaeum-Via Gramsci (Sicily, Trapani, Marsala)	-350.0	410883	T2b32	G-Z1903
+Italy	Italy	VET010.AG	VET010	Italy_Tuscany_IA_a_IA_b_Etruscan	Vetulonia (Tuscany, Grosseto)	-653.0	406969	H58	n/a (female)
+Italy	Italy	f1R.SG	f1R	Italy_Campania_ImperialRoman_Roman	Pompeii (Campania, Naples)	79.0	397009	HV0a	A-V3663
+Italy	Italy	I13125.AG	I13125	Italy_Sicily_IA_a_IA_b_Sicani	Baucina-Monte Falcone (Sicily, Palermo)	-600.0	396317	H	G-Z1903
+Italy	Italy	AMC014.AG	AMC014	Italy_Sardinia_ImperialRoman_Roman	Aho Monte Carru (Sardinia, Sassari, Alghero)	205.0	377901	T2b	G-Z6802
+Italy	Italy	MSR002.AG	MSR002	Italy_Sardinia_IA_a_IA_b_Punic-2	Monte Sirai (Sardinia, South Sardinia, Carbonia)	-724.0	373217	H13b1	G-PF3177
+Italy	Italy	I7762.AG	I7762	Italy_Sicily_IA_a_IA_b_Punic	Motya (Mozia) (Sicily, Trapani, Marsala, San Pantaleo Island)	-626.0	370716	K1	R-DF81
+Italy	Italy	I3685.AG	I3685	Italy_Campania_ImperialRoman-2	Pompeii (Campania, Naples)	79.0	370647	U1a1	T-L208
+Italy	Italy	MAS002.AG	MAS002	Italy_Tuscany_LateAntiquity_ImperialRoman_Roman	Marsiliana d'Albegna (Tuscany, Grosseto)	312.0	359412	H74	R-M269
+Italy	Italy	ETR014.AG	ETR014	Italy_Tuscany_EarlyMedieval	Chiusi (Tuscany, Siena)	1006.0	357737	H26b	J-Z2331
+Italy	Italy	CL53.AG	CL53	Italy_Piedmont_North_EarlyMedieval_Lombards-2	Collegno (Piedmont, Turin)	600.0	336670	H11a	R-M269
+Italy	Italy	I21194.AG	I21194	Italy_Sicily_IA_c_Punic	Selinunte-Case Manuzza (Sicily, Trapani, Castelvetrano)	-294.0	336542	X3a	C-Y10490
+Italy	Italy	I22088.AG	I22088	Italy_Sardinia_Roman_IA_c_Punic_IA_d_Nuragic	Tharros (Sardinia, Oristano, Cabras)	-167.0	334274	H11	n/a (female)
+Italy	Italy	TAQ021.AG	TAQ021	Italy_Lazio_LateAntiquity_Roman	Tarquinia (Lazio, Viterbo)	386.0	330796	X1	J-Y16819
+Italy	Italy	PF24.SG	PF24	Italy_Pesaro_LateAntiquity	Pesaro (Marche, Pesaro e Urbino)	357.0	330099	..	n/a (sex unknown)
+Italy	Italy	TAQ006.AG	TAQ006	Italy_Lazio_IA_c_IA_d_Etruscan	Tarquinia (Lazio, Viterbo)	-201.0	322733	HV22	G-Y7538
+Italy	Italy	I13128.AG	I13128	Italy_Sicily_IA_a_IA_b_Sicani	Baucina-Monte Falcone (Sicily, Palermo)	-636.0	317240	T2b3+151	R-Y108036
+Italy	Italy	PN85.SG	PN85	Italy_Novilara_IA_Piceni	Novilara (Marche, Pesaro e Urbino)	-531.0	304610	..	n/a (sex unknown)
+Levant_Egypt	Egypt	JK2911.AG	JK2911	Egypt_AbusirelMeleq_ThirdIntermediatePeriod	Abusir-el Meleq (Middle Egypt, Beni Suef Governorate)	-652.0	520709	M1a1	J-M102
+Levant_Egypt	Israel	I11095.AG	I11095	Israel_Medieval-oNorthAfrica	Tell el-Hesi (Southern District, Ashkelon)	1550.0	703151	J2b1a	n/a (female)
+Levant_Egypt	Israel	I22260.AG	I22260	Israel_Phoenician	Akhziv (Upper Galilee, Akko)	-650.0	616759	I4b	E-CTS567
+Levant_Egypt	Israel	I11794.AG	I11794	Israel_Phoenician	Akhziv (Upper Galilee, Akko)	-592.0	576673	U1b3	E-CTS6667
+Levant_Egypt	Israel	I22252.AG	I22252	Israel_Phoenician	Akhziv (Upper Galilee, Akko)	-650.0	545696	I1b	n/a (female)
+Levant_Egypt	Israel	I22254.AG	I22254	Israel_Phoenician	Akhziv (Upper Galilee, Akko)	-650.0	491265	R2+13500	J-Y15152
+Levant_Egypt	Israel	I11094.AG	I11094	Israel_Medieval-oNorthAfrica	Tell el-Hesi (Southern District, Ashkelon)	1550.0	379613	J2b1a	n/a (female)
+Levant_Egypt	Israel	I22258.AG	I22258	Israel_Phoenician	Akhziv (Upper Galilee, Akko)	-650.0	372203	T2g2a	n/a (female)
+Levant_Egypt	Israel	I22256.AG	I22256	Israel_Phoenician	Akhziv (Upper Galilee, Akko)	-650.0	353516	W6	n/a (female)
+Levant_Egypt	Israel	I22253.AG	I22253	Israel_Phoenician	Akhziv (Upper Galilee, Akko)	-650.0	324584	R0a1+152	E-CTS567
+Levant_Egypt	Lebanon	SI-53.SG	SI-53	Lebanon_Medieval-4	Sidon (Liban-Sud, Saida)	1099.0	1126417	T2	R-Y278410
+Levant_Egypt	Lebanon	SI-45.SG	SI-45	Lebanon_Medieval	Sidon (Liban-Sud, Saida)	1252.0	1114173	J1d1a1	Q-Y6826
+Levant_Egypt	Lebanon	SFI-24.SG	SFI-24	Lebanon_ImperialRoman	Beirut	4.0	1095613	..	n/a (female)
+Levant_Egypt	Lebanon	SI-41.SG	SI-41	Lebanon_Medieval-1	Sidon (Liban-Sud, Saida)	1240.0	1093226	HV0a	R-FT66814
+Levant_Egypt	Lebanon	SFI-33.SG	SFI-33	Lebanon_ImperialRoman	Beirut	146.0	1089492	..	n/a (female)
+Levant_Egypt	Lebanon	SFI-34.SG	SFI-34	Lebanon_IA3	Beirut	-425.0	941546	..	J-Z18216
+Levant_Egypt	Lebanon	QED-7.SG	QED-7	Lebanon_LateAntiquity_ImperialRoman_Roman	Qornet ed-Deir (Keserwan-Jbeil, Kesrouan)	323.0	924091	HV1b	n/a (female)
+Levant_Egypt	Lebanon	R12229.SG	R12229	Lebanon_Medieval	Ej-Jaouze Tombs (Mount Lebanon)	485.0	904431	..	T-Y211139
+Levant_Egypt	Lebanon	SFI-15.SG	SFI-15	Lebanon_ImperialRoman	Beirut	-77.0	899330	..	G-M3422
+Levant_Egypt	Lebanon	QED-2.SG	QED-2	Lebanon_LateAntiquity_ImperialRoman_Roman	Qornet ed-Deir (Keserwan-Jbeil, Kesrouan)	340.0	869766	T1	T-CTS9882
+Levant_Egypt	Lebanon	SFI-50.SG	SFI-50	Lebanon_IA3	Beirut	-425.0	728186	..	n/a (female)
+Levant_Egypt	Lebanon	QED-4.SG	QED-4	Lebanon_Roman	Qornet ed-Deir (Keserwan-Jbeil, Kesrouan)	544.0	697422	U3b	n/a (female)
+Levant_Egypt	Lebanon	SFI-20.SG	SFI-20	Lebanon_Hellenistic	Beirut	-93.0	676000	..	n/a (female)
+Levant_Egypt	Lebanon	R3473.SG	R3473	Lebanon_Chhim_Medieval-o	Chhim (Mount Lebanon, Chouf, Iqlim el-Kharrub)	671.0	636585	..	n/a (female)
+Levant_Egypt	Lebanon	SFI-36.SG	SFI-36	Lebanon_IA3	Beirut	-425.0	612826	..	n/a (female)
+Levant_Egypt	Lebanon	SFI-56.SG	SFI-56	Lebanon_IA2	Beirut	-750.0	600554	..	n/a (female)
+Levant_Egypt	Lebanon	SI-42.SG	SI-42	Lebanon_Medieval	Sidon (Liban-Sud, Saida)	1225.0	571114	J1b1a1	T-Y6033
+Levant_Egypt	Lebanon	SI-39.SG	SI-39	Lebanon_Medieval-2	Sidon (Liban-Sud, Saida)	1248.0	548439	H5' 36	R-BY225074
+Levant_Egypt	Lebanon	SFI-45.SG	SFI-45	Lebanon_IA3	Beirut	-425.0	502154	..	J-Z1828
+Levant_Egypt	Lebanon	SI-38.SG	SI-38	Lebanon_Medieval	Sidon (Liban-Sud, Saida)	1150.0	498911	J1b4a1	E-L1250
+Levant_Egypt	Lebanon	SFI-42.SG	SFI-42	Lebanon_IA3	Beirut	-465.0	456613	..	J-Z1884
+Levant_Egypt	Lebanon	SFI-43.SG	SFI-43	Lebanon_IA3-1	Beirut	-537.0	452097	..	n/a (female)
+Levant_Egypt	Lebanon	SI-44.SG	SI-44	Lebanon_Medieval-3	Sidon (Liban-Sud, Saida)	1150.0	450736	HV1b	J-CTS900
+Levant_Egypt	Lebanon	SI-47.SG	SI-47	Lebanon_Medieval-2	Sidon (Liban-Sud, Saida)	1150.0	407892	H2a5	R-FT111242
+Levant_Egypt	Lebanon	R12245.SG	R12245	Lebanon_Medieval	Ej-Jaouze Tombs (Mount Lebanon)	620.0	399633	..	n/a (female)
+Levant_Egypt	Lebanon	SI-40.SG	SI-40	Lebanon_Medieval-5	Sidon (Liban-Sud, Saida)	1150.0	395465	U5a1g	R-SK2109
+Levant_Egypt	Lebanon	R12246.SG	R12246	Lebanon_Medieval	Ej-Jaouze Tombs (Mount Lebanon)	590.0	393975	..	n/a (female)
+Levant_Egypt	Lebanon	R12233.SG	R12233	Lebanon_Medieval	Ej-Jaouze Tombs (Mount Lebanon)	487.0	387227	..	n/a (female)
+Levant_Egypt	Lebanon	QED-12.SG	QED-12	Lebanon_LateAntiquity_Roman	Qornet ed-Deir (Keserwan-Jbeil, Kesrouan)	425.0	358586	H2a5	n/a (female)
+Levant_Egypt	Lebanon	SFI-35.SG	SFI-35	Lebanon_IA3	Beirut	-425.0	338569	..	I-L699
+Levant_Egypt	Syria	syr013.SG	syr013	Syria_Umayyad	TellQarassa (Al-Hasakah Governorate, Al Qamisil, Hasawiyah Fawgani)	715.0	1141070	R0a2	n/a (female)
+Levant_Egypt	Syria	R3361.SG	R3361	Syria_Medieval-oAfrica	Tell Masaikh (Syrian Middle Euphrates)	1222.0	764272	..	n/a (female)
+Levant_Egypt	Syria	R3359.SG	R3359	Syria_EarlyMedieval_Byzantine_Byzantine	Tell Masaikh (Syrian Middle Euphrates)	741.0	650083	..	J-Z2317
+North_Africa	Algeria	R10766.SG	R10766	Algeria_Numidia_Roman_Berber	Sitifis (Necropole Orientale)	114.0	1010970	..	G-FT54311
+North_Africa	Algeria	R10760.SG	R10760	Algeria_Numidia_Roman_Berber	Sitifis (Necropole Orientale)	31.0	857724	..	n/a (female)
+North_Africa	Algeria	R10770.SG	R10770	Algeria_Numidia_Roman_Berber	Sitifis (Necropole Orientale)	152.0	579726	..	E-M81
+North_Africa	Tunisia	I35287.TW	I35287	Tunisia_Punic	Carthage (Tunis)	-325.0	1136582	K1a30	E-FT79472
+North_Africa	Tunisia	I35344.TW	I35344	Tunisia_Punic	Carthage (Tunis)	-325.0	1105762	V15	G-Z27264
+North_Africa	Tunisia	I35327.TW	I35327	Tunisia_Punic	Carthage (Tunis)	-276.0	1093099	T2b37	J-L817
+North_Africa	Tunisia	I35328.TW	I35328	Tunisia_Punic	Carthage (Tunis)	-325.0	1089204	U6a7c1	n/a (female)
+North_Africa	Tunisia	I24215.AG.TW	I24215	Tunisia_Punic-oAfrica	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	-555.0	1087198	U6c1	n/a (female)
+North_Africa	Tunisia	I35286.TW	I35286	Tunisia_Punic	Carthage (Tunis)	-325.0	1068079	T2b3+151	T-Y3836
+North_Africa	Tunisia	I31735.TW	I31735	Tunisia_Punic-oAfrica	Carthage (Tunis)	-300.0	1026887	J2a2d	I-Y21971
+North_Africa	Tunisia	I35340.TW	I35340	Tunisia_Punic-oAfrica	Carthage (Tunis)	-325.0	960720	H5a	n/a (female)
+North_Africa	Tunisia	I35285.TW	I35285	Tunisia_Punic	Carthage (Tunis)	-325.0	932264	K1a4	R-Y5141
+North_Africa	Tunisia	R11780.SG	R11780	Tunisia_Punic	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	-597.0	895943	..	n/a (female)
+North_Africa	Tunisia	I24205.AG	I24205	Tunisia_Punic-oAfrica	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	-492.0	856165	U6a3e	T-Y28684
+North_Africa	Tunisia	I24208.AG	I24208	Tunisia_Punic	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	-457.0	854563	H1e6	G-FTA56155
+North_Africa	Tunisia	R11753.AG	R11753	Tunisia_Punic	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	-480.0	849794	H1ag	J-Z597
+North_Africa	Tunisia	R11746.SG	R11746	Tunisia_Punic-oAfrica1	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	-535.0	834063	..	R-PF6287
+North_Africa	Tunisia	I35325.TW	I35325	Tunisia_Punic	Carthage (Tunis)	-328.0	825879	H3	n/a (female)
+North_Africa	Tunisia	I24206.AG	I24206	Tunisia_Punic-oAfrica	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	-484.0	809757	H1v	E-Y24556
+North_Africa	Tunisia	I24194.AG	I24194	Tunisia_Punic	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	-550.0	804070	H1	E-PF6748
+North_Africa	Tunisia	I24494.AG	I24494	Tunisia_Punic	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	-514.0	802460	H1	n/a (female)
+North_Africa	Tunisia	I24193.AG	I24193	Tunisia_Punic	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	-542.0	802428	H1	n/a (female)
+North_Africa	Tunisia	I35339.TW	I35339	Tunisia_Punic	Carthage (Tunis)	-325.0	786851	H1bo	n/a (female)
+North_Africa	Tunisia	I24032.AG	I24032	Tunisia_Punic	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	-407.0	770968	H7a1	J-L283
+North_Africa	Tunisia	R11790.AG	R11790	Tunisia_Punic-oAfrica2	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	-275.0	739290	HV13a	n/a (female)
+North_Africa	Tunisia	I24213.AG	I24213	Tunisia_Punic	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	-431.0	734911	H41a	n/a (female)
+North_Africa	Tunisia	I24192.AG	I24192	Tunisia_Punic	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	-550.0	716751	T1b	n/a (female)
+North_Africa	Tunisia	R11791.AG	R11791	Tunisia_Punic	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	-553.0	707741	I5	n/a (female)
+North_Africa	Tunisia	R11759.SG	R11759	Tunisia_Punic-oAfrica1	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	-641.0	699064	..	n/a (female)
+North_Africa	Tunisia	R11749.SG	R11749	Tunisia_Punic	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	-550.0	695223	..	n/a (female)
+North_Africa	Tunisia	I28504.AG	I28504	Tunisia_Punic	Carthage (Tunis)	-387.0	693731	U4b1b1	R-M269
+North_Africa	Tunisia	I24047.AG	I24047	Tunisia_Punic	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	-550.0	685500	H74	J-Y14434
+North_Africa	Tunisia	R11776.AG	R11776	Tunisia_Punic	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	-549.0	673673	HV0+195	n/a (female)
+North_Africa	Tunisia	R11755.AG	R11755	Tunisia_Punic-oAfrica2	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	-393.0	667934	M1a1b1	n/a (female)
+North_Africa	Tunisia	I24189.AG	I24189	Tunisia_Punic	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	-550.0	666284	W4	n/a (female)
+North_Africa	Tunisia	R11778.AG	R11778	Tunisia_Punic-oAfrica2	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	-429.0	661707	L3e2	n/a (female)
+North_Africa	Tunisia	I35338.TW	I35338	Tunisia_Punic	Carthage (Tunis)	-325.0	653073	K1a	n/a (female)
+North_Africa	Tunisia	I35336.TW	I35336	Tunisia_Punic	Carthage (Tunis)	-320.0	632883	H5a	E-Y20282
+North_Africa	Tunisia	I28502.AG	I28502	Tunisia_Punic	Carthage (Tunis)	-274.0	582568	K1a+195	n/a (female)
+North_Africa	Tunisia	I24196.AG	I24196	Tunisia_Punic	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	-550.0	569834	X2b+226	G-Z6494
+North_Africa	Tunisia	I35342_d.TW	I35342	Tunisia_Punic	Carthage (Tunis)	-325.0	426160	T2c1f	J-BY162321
+North_Africa	Tunisia	I35345_d.TW	I35345	Tunisia_Punic	Carthage (Tunis)	-325.0	409599	H2a2	J-BY55757
