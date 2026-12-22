@@ -1,0 +1,6 @@
+hub_id	chrom	start_bp	end_bp	span_cm	imputed_members	norwich_member	total_carriers	n_sites_all99	group_any_opp	max_pair_opp	max_pair_label	forbidden_cyclic_pct	note
+chr4p_homologA_4person	4	8380857	11956720	5.3	I14741.AG.TW,I14903.AG,I13865.AG,ROQ7	none	4	521	0	0/817	I14741.AG.TW:I14903.AG	52.59	3 Erfurt-ME + 1 Tarrega_West (opposite homolog from ROQ2+SB676 in I14903)
+chr4p_homologB_4person_3site	4	11285331	15958951	5.88	I14903.AG,ROQ2,I13861.AG	SB676.SG	4	914	1	1/918	I14903.AG:I13861.AG	36.32	2 Erfurt-ME + 1 Tarrega_Iberian + Norwich SB676.SG (copies ts=+5.42/+2.50, tv=+1.15/+1.27)
+chr4p_distal_5person_2site	4	24700000	27600000	5.83	I14851.AG,ROQ1,ROQ4,I13861.AG,I13865.AG	none	5	180	0	11/731	ROQ4:I13865.AG	30.56	3 Erfurt-ME + 2 Tarrega_West nested inside 13.61 cM I14851/ROQ1/ROQ4 (opposite homolog from ROQ7 in I14851)
+chr12_4person_3site	12	83437183	94194922	8.62	I14852.AG.TW,ROQ4,ROQ7	SB676.SG	4	1916	1	8/2078	ROQ4:ROQ7	39.14	1 Erfurt-ME + 2 Tarrega_West + Norwich SB676.SG (ROQ4 copies ts=+3.22; ROQ7 ov_same_vs_opp ts=+17.33, tv=+6.34)
+chr18_5person_ME_EU	18	69972562	72202263	6.24	I13861.AG,I13865.AG,I14739.AG,I14903.AG,I14897.AG.TW	none	5	172	0	3/519	I13865.AG:I14897.AG.TW	43.02	4 Erfurt-ME quartet + Erfurt-EU I14897.AG.TW (opposite homolog from ROQ13 in I14903)

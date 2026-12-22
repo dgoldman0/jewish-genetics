@@ -151,6 +151,7 @@ def check_figures() -> None:
         "fig6_stage3b_bam_damage_and_roq12_audit",
         "fig7_stage4b_roman_short_ibd_and_qc",
         "fig8_stage4d_discovery_leads_and_chr9_trio",
+        "fig9_stage4e_loci_junctions_and_copies",
     ]
     for stem in expected:
         for ext in ("pdf", "png"):
@@ -330,6 +331,52 @@ def check_stage4d() -> None:
     print("[PASS] Suite 10: Stage 4d Queue B 7-genome audit, 11-window forensics, and chr9 1,200-year I12991->Erfurt-EU->Modern AJ haplotype verified.")
 
 
+def check_stage4e() -> None:
+    ps = pd.read_csv(OUT / "stage4e_panel_summary.tsv", sep="\t").set_index("metric")
+    assert str(ps.loc["panel_people_and_families", "value"]) == "54/49"
+    assert int(ps.loc["clean_measured_intervals", "value"]) == 946
+    assert str(ps.loc["diploid_fully_imputed_size3_loci", "value"]) == "24/24"
+
+    loci = pd.read_csv(OUT / "stage4e_loci_copies_audit.tsv", sep="\t")
+    assert len(loci) == 45
+    assert int((loci["size"] == 4).sum()) == 1
+    assert int((loci["n_sites"] >= 2).sum()) == 20
+    nn = loci[loci["has_norwich"] == 0]
+    assert len(nn) == 24 and (nn["diploid_verdict"] == "single_copy_supported").all()
+    assert (pd.to_numeric(nn["dip_opp_hom_any"]) == 0).all()
+    chr10 = loci[loci["locus"].str.startswith("2ecf967f80")].iloc[0]
+    assert float(chr10["ts_diff_hist"]) >= 12.0 and float(chr10["tv_diff_hist"]) >= 2.5
+    chr4_3s = loci[loci["locus"].str.startswith("25ff2f269d")].iloc[0]
+    assert float(chr4_3s["ts_diff_hist"]) >= 4.0 and float(chr4_3s["tv_diff_hist"]) >= 1.0 and chr4_3s["atlas_caveat"] == "ATLAS_SG_TV_skew"
+
+    junc = pd.read_csv(OUT / "stage4e_junctions_breakpoints_audit.tsv", sep="\t")
+    assert len(junc) == 83
+    imp_ov = junc[(junc["dip_all3_imp"] == 1) & (junc["geometry"] == "overlap")]
+    assert len(imp_ov) == 47
+    opp = imp_ov[imp_ov["diploid_junction_verdict"] == "overlap_opposite_copies"]
+    same = imp_ov[imp_ov["diploid_junction_verdict"] == "overlap_same_copy"]
+    assert len(opp) == 9 and len(same) == 27
+    assert int((pd.to_numeric(opp["ov_copies_ts_diff"], errors="coerce") < 0).sum()) == 8
+    r51 = junc[junc["junction"].str.startswith("e818fc8f10")].iloc[0]
+    assert r51["diploid_junction_verdict"] == "overlap_opposite_copies" and float(r51["dip_M_LR_rate"]) >= 0.05
+    chr14_hid = junc[junc["junction"].str.startswith("83e1a33c57")].iloc[0]
+    assert chr14_hid["diploid_junction_verdict"] == "overlap_same_copy" and float(chr14_hid["dip_M_LR_rate"]) <= 0.002
+
+    hubs = pd.read_csv(OUT / "stage4e_multicarrier_hubs.tsv", sep="\t").set_index("hub_id")
+    assert len(hubs) == 5
+    assert int(hubs.loc["chr4p_homologA_4person", "group_any_opp"]) == 0
+    assert int(hubs.loc["chr4p_homologB_4person_3site", "group_any_opp"]) <= 1
+    assert int(hubs.loc["chr4p_distal_5person_2site", "group_any_opp"]) == 0
+    assert int(hubs.loc["chr12_4person_3site", "group_any_opp"]) <= 1
+    assert int(hubs.loc["chr18_5person_ME_EU", "group_any_opp"]) == 0
+
+    flanks = pd.read_csv(OUT / "stage4e_carrier_flanks_summary.tsv", sep="\t")
+    assert len(flanks) == 60
+    car = pd.read_csv(OUT / "stage4e_ancient_carrier_screens.tsv", sep="\t")
+    assert len(car) >= 20
+    print("[PASS] Suite 11: Stage 4e automated locus, partner-switch, copies calibration, and 5 multi-carrier hubs verified.")
+
+
 def main() -> None:
     check_hygiene()
     check_provenance()
@@ -341,7 +388,8 @@ def main() -> None:
     check_stage4b()
     check_stage3c()
     check_stage4d()
-    print("\nALL 10 VERIFICATION SUITES PASSED.")
+    check_stage4e()
+    print("\nALL 11 VERIFICATION SUITES PASSED.")
 
 
 if __name__ == "__main__":

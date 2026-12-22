@@ -1,0 +1,11 @@
+metric	value	detail
+panel_release_sha256	3a5ef94c9e2e9fe4e7870eff11bab958211ce8af5d7efe413809402f6c7d954a	genetic-network-loci schema 1 canonical panel digest
+panel_people_and_families	54/49	54 unique ancient genomes in 49 independent family blocks
+clean_measured_intervals	946	Ringbauer-clean ancIBD intervals (>=220 SNPs/cM, non-centromeric; min 6 cM)
+independent_loci_counts	pairs=849,triples=44,quartets=1	45 independent size>=3 loci (20 cross-site triples, 1 Erfurt quartet, 24 intra-site triples)
+independent_junctions_and_recurrences	junctions=389,recurrences=4	max_gap=2 cM; 83 target junctions audited (4 recurrences/8 instances, 24 3-site, 5 pre-1190, 46 Erfurt-Tarrega)
+calls_npz_markers_and_outside_n	1133030/5844	MHC+chr8p23 masked AADR 2M markers; 5844 non-Jewish historical reference genomes (95 excluded)
+diploid_fully_imputed_size3_loci	24/24	All 24 fully-imputed size>=3 loci show 0 opposite homozygotes and 16.9-43.7% cyclic-forbidden sites
+gk_copies_calibration_non_norwich	ts>0:11/24,tv>0:13/24,both>0:8/24	genetic-kinship copies positive common-copy margin on 24 diploid-verified single-copy loci
+gk_copies_norwich_loci	ts>0:13/21,tv>0:4/21	21 Norwich-containing size>=3 loci (raw AADR TV affected by ATLAS .SG G/C skew; evaluate ts + diploid imputed pairs)
+diploid_imputed_overlap_junctions	same=27,opp=9,mixed=11	47 fully-imputed overlap junctions; copies ts>0 on 9/27 same-copy & ts<0 on 8/9 opposite-copy
