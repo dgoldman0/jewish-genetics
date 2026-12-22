@@ -2,7 +2,7 @@
 
 This standalone public-data study applies our medieval-plus-modern multi-carrier diploid IBD framework to open-access Latin American, Iberian, Italian, and Early Modern colonial datasets that had not been systematically screened against our `31` imputed 14th-century medieval Jewish burials (`7` 1348 CE Tàrrega + `24` 1349 CE Erfurt; `26` independent family blocks) and `146` clean `Behar 2013` modern Jewish genomes.
 
-All design gates and competing hypotheses are pre-registered in [`PLAN.md`](PLAN.md), and every public input archive carries verified byte counts and SHA-256 checksums in [`outputs/inputs.tsv`](outputs/inputs.tsv).
+All design gates and competing hypotheses are pre-registered in [`PLAN.md`](PLAN.md), every public input archive carries verified byte counts and SHA-256 checksums in [`outputs/inputs.tsv`](outputs/inputs.tsv), and the targeted manuscript is compiled at [`paper/converso_ibd_paper.pdf`](paper/converso_ibd_paper.pdf) ([`paper/converso_ibd_paper.tex`](paper/converso_ibd_paper.tex)).
 
 ---
 

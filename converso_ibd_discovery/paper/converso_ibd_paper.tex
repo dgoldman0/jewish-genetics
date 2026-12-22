@@ -1,0 +1,232 @@
+\documentclass[11pt]{article}
+
+\usepackage[margin=0.9in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{xcolor}
+\usepackage{natbib}
+\usepackage[colorlinks=true,linkcolor=blue!55!black,citecolor=blue!55!black,urlcolor=blue!55!black]{hyperref}
+
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\renewcommand{\topfraction}{0.85}
+\renewcommand{\bottomfraction}{0.75}
+\renewcommand{\textfraction}{0.10}
+\renewcommand{\floatpagefraction}{0.75}
+\setlength{\parskip}{0.42em}
+\setlength{\parindent}{0pt}
+\captionsetup{font=small,labelfont=bf}
+
+\title{\textbf{Medieval-Anchored Haplotype Sharing Reveals a Pan-Colonial \textit{Converso} Signature Across Latin America Embedded in the Western Jewish Network}}
+\author{Public-Data Population Genetics Analysis\\
+\small Repository Track: \texttt{converso\_ibd\_discovery}}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Forced conversions and expulsions across Iberia between 1391 and 1497 dispersed \textit{Converso} (\textit{Anusim}) lineages throughout the Spanish and Portuguese Americas. Detecting this low-fraction ($1\%\text{--}5\%$) ancestral layer through indirect painting against modern Mediterranean panels leaves open confounding from generic southern Iberian or North African background, and treats Sephardic and Ashkenazi references as separate historical silos. Here we screen $1{,}218$ whole-genome-sequenced individuals from the 1000 Genomes Project (Mexico, Colombia, Puerto Rico, Peru, Spain, Tuscany, and seven European, African-Atlantic, and out-of-region control cohorts), $100$ independent Latin American array genotypes from NCBI GEO \texttt{GSE21248} (Puerto Rico, Colombia, Dominican Republic, and Ecuador), and $234$ post-1300~CE archaeological burials from \texttt{AADR~v66.p1} directly against $31$ imputed 14th-century medieval Jewish burials ($7$ from 1348~CE T\`arrega, Catalonia; $24$ from 1349~CE Erfurt, Germany; $26$ independent family blocks) alongside $146$ modern Jewish genomes from Behar et~al.\ (2013). Using a phase-free diploid identity-by-descent (IBD) engine designed to avoid trio-phasing asymmetries across reference cohorts, we recover multi-carrier Jewish-specific haplotypes ($\ge 5.0$~cM, enriched $\ge 5\times$ in Jewish cohorts over $526$ European, Iberian, and Basque comparators) in $30/347$ ($8.6\%$) 1000 Genomes Latin Americans and $5/107$ ($4.7\%$) modern Spaniards versus $0/657$ across all seven negative-control groups (one-sided Fisher $p = 6.13 \times 10^{-15}$). For Sephardic- or Maghrebi-linked loci ($23/347$ Latin Americans versus $0/107$ Tuscan Italians, $p = 1.73 \times 10^{-3}$), normalizing by each population's autosomal European ancestry collapses Lima ($10.4\%$), Puerto Rico ($10.9\%$), and Medell\'in ($11.3\%$) onto a consistent per-European-genome density (Mexican-ancestry samples $18.3\%$), exceeding the general Spanish reference (\texttt{IBS}, $2.8\%$) by $4.34\times$ ($23/187.4$ versus $3/106.0$ European genome equivalents, exact $p = 5.10 \times 10^{-3}$). Independent replication in \texttt{GSE21248} ($216{,}679$ polarized SNPs, $r = 0.987$) recovers Sephardic- or T\`arrega-linked tracts in $11/99$ ($11.1\%$) Latin Americans across all four countries versus $5/500$ ($1.0\%$) matched-mask controls ($p = 3.23 \times 10^{-6}$), separating seven multi-locus colonial \textit{Converso} candidates ($2$~loci, $12.0\text{--}19.3$~cM) from an internal recent-Ashkenazi-admixed New York Puerto Rican benchmark ($22$~loci, $195.6$~cM). Every Iberian-ancestry cohort shares $2.4\text{--}4.5\times$ more medieval IBD with 1348~CE T\`arrega than with 1349~CE Erfurt, backed by raw un-imputed ancient reads ($18/18$ top tracts), and pooled modern Latin American loci split across Pan-Western haplotypes shared by both Iberian/Sephardic and Ashkenazi/Erfurt lineages ($24/47$, $51.1\%$), Iberian/Sephardic-only lineages ($11/47$, $23.4\%$), and Ashkenazi/Erfurt-only lineages ($12/47$, $25.5\%$). Screening $234$ post-1300~CE archaeological burials yields $0/234$ full-genome Jewish $f_4$ shifts, underscoring the need for diploid haplotype matching on low-fraction admixed ancestry and regional Andalusian, Extremaduran, and Portuguese diploid baselines to partition selective \textit{Converso} migration from southern Iberian port origins.
+\end{abstract}
+
+\section{Introduction}
+
+The anti-Jewish pogroms of 1391 across Castile and Aragon, the 1492 Alhambra Decree, and the 1497 forced conversion of Portuguese Jewry transformed tens of thousands of Iberian Jews into New Christians (\textit{Conversos} or \textit{Anusim}). Archival records of the Spanish and Portuguese Inquisitions document extensive early colonial emigration of New Christians across the Atlantic, seeking distance from local denunciations and \textit{limpieza de sangre} statutes in mainland Iberia. Over the past two decades, genetic studies have sought to measure the demographic footprint of this dispersal in both Iberia and the Americas. Early uniparental surveys inferred elevated Sephardic paternal ancestry across Iberia from Y-chromosome haplogroups shared with Levantine and North African populations \citep{adams2008}, an interpretation subsequently moderated as ancient DNA revealed pre-1492 Mediterranean and North African paternal diversity across the peninsula. Large autosomal haplotype-painting studies, notably the CANDELA survey of Latin America \citep{chaconduque2018} and fine-scale Iberian population-structure analyses \citep{bycroft2019}, documented widespread, low-level ($1\%\text{--}5\%$) eastern and southern Mediterranean ancestry across Spanish America alongside regional Sephardic-like affinities in Colombia, Mexico, Peru, Brazil, and Chile \citep{bryc2010}.
+
+Two methodological limits have constrained earlier autosomal \textit{Converso} screens. First, relying solely on modern Mediterranean, North African, and Sephardic proxy panels leaves ambiguity over how much of a low-fraction Latin American signal derives from pre-expulsion Iberian Jewish lineages versus generic southern Spanish, Canary Island, or Morisco/North African ancestry. Second, both academic pipelines and consumer ancestry frameworks have frequently treated Sephardic and Ashkenazi references as mutually exclusive source categories, assuming colonial \textit{Conversos} should match only Sephardic donors and treating Ashkenazi-matching tracts in the Americas as evidence of 19th- or 20th-century Eastern European Jewish immigration. Recent paleogenomic datasets from 14th-century Jewish cemeteries---including 1349~CE Erfurt in Thuringia \citep{waldman2022} and the July 1348~CE Les Roquetes mass grave in T\`arrega, Catalonia \citep{pallaresvina2026}---enable a direct alternative. Across the broader medieval European Jewish network, 1348~CE Catalonia and 1349~CE Erfurt share Pan-Western single-copy founder chromosomes alongside distinct Catalan-specific branches that survived broadly in modern North African and Ottoman Sephardic Jews.
+
+Here we combine $31$ imputed 14th-century medieval Jewish genomes ($7$ T\`arrega, $24$ Erfurt) with $146$ modern Jewish genomes \citep{behar2013} in a phase-free diploid multi-carrier IBD framework applied across $1{,}218$ whole-genome-sequenced 1000 Genomes individuals \citep{1000g2015}, $100$ independent Latin American individuals from NCBI GEO \texttt{GSE21248} \citep{bryc2010}, and $234$ post-1300~CE Early Modern and colonial archaeological burials from \texttt{AADR~v66.p1} \citep{mallick2024}. We test three pre-registered questions: whether multi-carrier Jewish-specific haplotypes anchored to pre-expulsion Iberia appear across Latin America above matched non-Jewish and admixed controls, how the Latin American carrier rate compares to modern Spain once scaled for autosomal European ancestry, and whether surviving Latin American \textit{Converso} chromosomes look exclusively Sephardic or reflect the braided Pan-Western medieval Jewish network.
+
+\section{Materials and Methods}
+
+\subsection{Public Cohorts and Provenance}
+
+All analyses use public genomic datasets with SHA-256 checksums recorded in the study manifest (\texttt{outputs/inputs.tsv}). Primary whole-genome targets and controls derive from the 1000 Genomes Phase~3 \texttt{1240k} GRCh37 reference panel ($1{,}218$ individuals across $13$ populations): four Latin American cohorts (\texttt{CLM} Medell\'in/Antioquia, Colombia, $n=94$; \texttt{PUR} Puerto Rico, $n=104$; \texttt{MXL} Mexican-ancestry in Los Angeles, $n=64$; \texttt{PEL} Lima, Peru, $n=85$; total $n=347$), two Southern European comparators (\texttt{IBS} Spain, $n=107$; \texttt{TSI} Tuscany, Italy, $n=107$), and seven negative-control cohorts spanning Northern Europe (\texttt{CEU} $n=99$, \texttt{GBR} $n=91$, \texttt{FIN} $n=99$), African-Atlantic admixed populations controlling for elevated admixed heterozygosity (\texttt{ASW} $n=61$, \texttt{ACB} $n=96$), and out-of-region controls (\texttt{CHB} $n=103$, \texttt{YRI} $n=108$; pooled controls $n=657$).
+
+Ancient Jewish anchors comprise $31$ unique diploid-imputed medieval burials (\texttt{GLIMPSE2} \citep{rubinacci2023} and \texttt{ancIBD} \citep{ringbauer2024} calls on the \texttt{1240k} GRCh37 grid, excluding technical replicate \texttt{I14852.AG}): $7$ burials from 1348~CE T\`arrega ($3$ \texttt{Tarrega\_Iberian}: \texttt{ROQ2}, \texttt{ROQ3}, \texttt{ROQ13}; $4$ \texttt{Tarrega\_West}: \texttt{ROQ1}, \texttt{ROQ4}, \texttt{ROQ5}, \texttt{ROQ7}) and $24$ burials from 1349~CE Erfurt ($15$ \texttt{Erfurt-ME}, $9$ \texttt{Erfurt-EU}). Close medieval relatives (1st--4th degree pairs \texttt{I14850}/\allowbreak\texttt{I14853}, \texttt{I14904}/\allowbreak\texttt{I13869}, \texttt{I14852}/\allowbreak\texttt{ROQ7}, \texttt{I13863}/\allowbreak\texttt{I14851}, and \texttt{ROQ2}/\allowbreak\texttt{ROQ13}) are collapsed into $26$ independent medieval family blocks when counting multi-carrier support. Modern Jewish and regional non-Jewish reference genotypes derive from \citet{behar2013} ($270{,}898$ Illumina GRCh37 SNPs): $87$ clean Western Mediterranean, North African, Italian, and Ashkenazi Jewish seeds ($31$ North African: $5$ Algerian, $15$ Moroccan, $5$ Tunisian, $6$ Libyan; $19$ Sephardic: $10$ Turkish, $9$ Bulgarian; $10$ Italian; $27$ Ashkenazi and French Jewish, excluding previously documented swap outlier \texttt{TunisiaJew6074}), $59$ Mizrahi/Caucasus Jews, plus $24$ Basque, $12$ Spanish, $77$ non-Jewish North African/Arabian, and $177$ non-Jewish Levantine specificity comparators.
+
+Independent Latin American replication uses NCBI GEO \texttt{GSE21248} \citep{bryc2010}, comprising $100$ Illumina Human610-Quad individuals ($26$ Colombian, $27$ Dominican, $20$ Ecuadorian, $27$ Puerto Rican) recruited through the New York Health Project Biorepository with four-grandparent country-of-origin reporting. Archaeological evaluation draws $234$ post-1300~CE non-Jewish burials ($\ge 50{,}000$ \texttt{1240k} SNPs, \texttt{PASS} or \texttt{PROVISIONAL\_PASS}) from \texttt{AADR~v66.p1~2M} \citep{mallick2024}, including $22$ Early Modern Portugal ($1300\text{--}1850$~CE), $11$ Late Medieval/Nazari Spain and Canary Islands, $23$ Early Modern Lazio/Sardinia, $23$ Ottoman Turkey/Serbia ($1388\text{--}1573$~CE), $25$ Colonial Americas (including \texttt{Mexico\_Colonial\_European}, \texttt{Peru\_Colonial\_Colonial}, and \texttt{Argentina\_Cordoba\_700BP-oEurope}), $68$ Early Modern Belgium ($1425\text{--}1700$~CE), $3$ admixed colonial Maryland burials, $2$ Late Islamic Portuguese burials, and $57$ Early Modern Cambridgeshire (England) controls.
+
+\subsection{Forensic Controls: Imputation Leakage and Phasing-Switch Symmetry}
+
+Before running production scans, two technical failure modes were audited directly. First, because \texttt{GLIMPSE2} imputes ancient genomes using the 1000 Genomes Phase~3 reference panel, matching imputed medieval genomes against 1000 Genomes targets could risk reference-donor copying. We therefore tested the $18$ longest Latin American and Spanish 1348~CE T\`arrega candidate tracts ($9.1\text{--}17.4$~cM) directly against raw, imputation-free pseudo-haploid T\`arrega calls (\texttt{PRJEB107193}), comparing inside-segment versus same-chromosome outside-segment mismatch rates on all SNPs and transversions. All $18/18$ tracts exhibit depressed raw mismatch ratios ($0.665\text{--}0.859$, $Z = +2.50$ to $+9.23$; e.g., Colombian \texttt{HG01351}~$\times$~\texttt{ROQ4} on \texttt{chr1:208.8--223.7~Mb}, $17.41$~cM, $3{,}906$ raw SNPs, ratio~$0.724$, $Z = +9.23$, transversion ratio~$0.735$ across $728$ transversions; Mexican \texttt{NA19679}~$\times$~\texttt{ROQ5} on \texttt{chr6}, $10.67$~cM, $2{,}012$ raw SNPs, ratio~$0.687$, $Z = +7.69$, transversion ratio~$0.701$), weighing against imputation-donor leakage.
+
+Second, a phased single-homolog pilot revealed strong phasing-switch asymmetry across 1000 Genomes cohorts: trio-phased and recently admixed populations (\texttt{CLM}, \texttt{PUR}, \texttt{MXL}, \texttt{PEL}, \texttt{IBS}) retained uninterrupted $5\text{--}15$~cM phased blocks, and unrelated cohorts (\texttt{TSI}, \texttt{GBR}) broke at switch errors before $5$~cM (\texttt{TSI} yielded $0/107$ non-centromeric phased hits across all $31$ medieval burials). All production comparisons therefore use a \textbf{phase-free unphased diploid IBD engine} so every 1000 Genomes and array cohort receives identical mathematical treatment. Mean autosomal heterozygosity in African-Atlantic controls (\texttt{ACB} $0.283$, \texttt{ASW} $0.288$) matches or exceeds Latin American cohorts (\texttt{CLM} $0.282$, \texttt{MXL} $0.278$, \texttt{PEL} $0.254$, \texttt{PUR} $0.289$), providing a direct empirical check against admixed-heterozygosity inflation.
+
+\subsection{Phase-Free Diploid IBD Calling, Multi-Carrier Specificity Gate, and Ancestry Scaling}
+
+Each autosome is split explicitly into euchromatic arms outside GRCh37 centromeres, the MHC (\texttt{chr6:25--35~Mb}), and the \texttt{chr8p23} inversion, breaking additionally at any physical jump $>2.0$~Mb or genetic map jump $>1.0$~cM. For every target--reference pair, exact vectorized sentinel differencing locates maximal intervals spanning $\ge 5.0$~cM with $\le 1$ diploid opposite homozygote ($\ge 400$ sites and $\ge 80$~SNPs/cM on the $1.1$M \texttt{1240k} medieval grid in Module~1; $\ge 150$ sites and $\ge 25$~SNPs/cM on the $262{,}207$-SNP \texttt{1240k}~$\cap$~\texttt{Behar} grid in Module~2, aligned to 1000 Genomes with chromosome-level allele-frequency correlation $r = 0.974\text{--}0.980$). Candidate intervals are scored on linkage-disequilibrium-thinned sites ($\ge 0.05$~cM spacing, European $\text{MAF} \ge 0.02$, minimum $35\text{--}40$ thinned sites) via a conservative diploid Cotterman IBD1 log-likelihood ratio using $p_c = \max(1 - f_{\text{EUR}}, 1 - f_{\text{all}})$ and $q_c = \max(f_{\text{EUR}}, f_{\text{all}})$ ($\epsilon = 0.002$), requiring $\text{LLR} \ge 10.0$ ($\ge 14.0$ at $\ge 8.0$~cM). Overlapping matches within the same individual and chromosome collapse into one distinct autosomal locus.
+
+To separate shared Iberian or pan-European background from Jewish-enriched haplotypes, every passing $\ge 5.0$~cM locus is cross-screened at the exact same coordinates using identical $\le 1$ opposite-homozygote compatibility against all $26$ independent medieval Jewish families, all $87$ Western/North African/Italian/Ashkenazi modern Jews ($113$ independent Jewish reference lineages total), all $289$ Northern European controls (\texttt{CEU}, \texttt{GBR}, \texttt{FIN}, excluding self), $107$ \texttt{IBS} (excluding self), $107$ \texttt{TSI} (excluding self), $24$ Basque ($526$ non-Jewish European comparators), and $211$ out-of-region controls (\texttt{CHB}, \texttt{YRI}). A locus passes the pre-registered \textbf{Jewish-specific multi-carrier gate} when carried by $\ge 2$ independent Jewish lineages across medieval families and modern Jews, present in $\le 2/289$ Northern Europeans and $0/211$ out-of-region controls, and enriched $\ge 5.0\times$ in Jewish lineages over the $526$ European/Iberian/Basque comparators. Passing loci are partitioned by reference carrier branches into \texttt{Sephardic\_Maghrebi\_Only} (T\`arrega, North African Jewish, or Sephardic Jewish carriers with zero Erfurt/Ashkenazi carriers), \texttt{Pan\_Jewish\_Seph\_and\_AJ} (both Sephardic/Maghrebi/T\`arrega and Ashkenazi/Erfurt carriers), and \texttt{Ashkenazi\_Erfurt\_Only}.
+
+Autosomal three-way continental ancestry (\texttt{EUR}, \texttt{AFR}, \texttt{NAT}) in 1000 Genomes was estimated via constrained linear projection on $35{,}000$ thinned \texttt{chr1--2} SNPs anchored by \texttt{IBS}, \texttt{YRI}, and the $12$ lowest-European \texttt{PEL} individuals. Per-European-genome carrier densities divide population carrier counts by total diploid European genome equivalents ($E = n \times \overline{f}_{\text{EUR}}$), evaluated against \texttt{IBS} via an exact one-sided binomial exposure test conditioned on $k_1 + k_2$.
+
+For Module~4 (\texttt{GSE21248}), \texttt{GPL8887} probe identifiers matched $270{,}711/270{,}898$ ($99.93\%$) \texttt{Behar} SNPs by \texttt{rsID}. Illumina \texttt{AA/AB/BB} calls were polarized against 1000 Genomes \texttt{CLM}+\texttt{PUR} ($n=198$), retaining high-call-rate ($\ge 0.95$) non-mid-frequency sites (excluding $0.42 \le f \le 0.58$) with clear allele orientation ($\le 0.12$ frequency difference and $\ge 0.08$ polarity margin), yielding $216{,}679$ polarized SNPs (median chromosome allele-frequency correlation $r = 0.9872$). All $500$ 1000 Genomes controls (\texttt{CEU}, \texttt{GBR}, \texttt{FIN}, \texttt{CHB}, \texttt{YRI}) were re-scored simultaneously on the identical $216{,}679$-SNP mask. For Module~3, $234$ post-1300~CE \texttt{AADR~v66.p1~2M} burials were streamed onto the $1.145$M autosomal grid to compute $5$-Mb block-jackknife $f_4(\text{Yoruba}, \text{Burial}; \text{Basque/Spanish.DG}, \text{Erfurt-ME})$ and $f_4(\text{Yoruba}, \text{Burial}; \text{Basque/Spanish.DG}, \text{Tarrega\_Iberian})$ statistics on transversions and all SNPs.
+
+\section{Results}
+
+\subsection{Phase-Free Diploid Enrichment in 1000 Genomes and Per-European-Genome Convergence}
+
+In Module~2 (phase-free diploid scanning against $87$ un-imputed modern Jewish genomes from \citet{behar2013}, free of ancient imputation and phasing confounders), $30/347$ ($8.6\%$) Latin American individuals and $5/107$ ($4.7\%$) modern Spaniards carry $\ge 1$ multi-carrier Jewish-specific locus, compared to $0/657$ ($0.0\%$) across all seven negative-control cohorts (\texttt{CEU} $0/99$, \texttt{GBR} $0/91$, \texttt{FIN} $0/99$, \texttt{ASW} $0/61$, \texttt{ACB} $0/96$, \texttt{CHB} $0/103$, \texttt{YRI} $0/108$; one-sided Fisher $p = 6.13 \times 10^{-15}$ for Latin America versus all controls; $p = 7.04 \times 10^{-9}$ versus Northern Europeans; $p = 4.97 \times 10^{-5}$ for \texttt{IBS} versus all controls; Table~\ref{tab:cohorts} and Fig.~\ref{fig:main}A). Restricting to Sephardic- or Maghrebi-linked Jewish-specific haplotypes recovers $23/347$ ($6.6\%$) Latin Americans (\texttt{MXL} $6/64$ [$9.4\%$], \texttt{PUR} $8/104$ [$7.7\%$], \texttt{CLM} $7/94$ [$7.4\%$], \texttt{PEL} $2/85$ [$2.4\%$]) and $3/107$ ($2.8\%$) Spaniards against $0/657$ controls ($p = 1.49 \times 10^{-11}$) and $0/107$ Tuscan Italians (\texttt{TSI}, $p = 1.73 \times 10^{-3}$; the two \texttt{TSI} carriers match Ashkenazi/Erfurt-only branches). Even prior to applying the specificity gate, raw diploid $\ge 5.0$~cM sharing with the $87$ modern Jewish genomes occurs in $34/94$ ($36.2\%$) \texttt{CLM}, $36/104$ ($34.6\%$) \texttt{PUR}, and $19/64$ ($29.7\%$) \texttt{MXL} versus $19/107$ ($17.8\%$) \texttt{IBS}, $3/107$ ($2.8\%$) \texttt{TSI}, $1/96$ ($1.0\%$) \texttt{ACB}, and $2/61$ ($3.3\%$) \texttt{ASW}.
+
+\begin{table}[t]
+\centering
+\caption{Phase-free diploid Jewish-specific haplotype carrier counts across 1000 Genomes Phase~3 (Modules~1 and~2) and independent \texttt{GSE21248} replication (Module~4). European ancestry fractions ($\overline{f}_{\text{EUR}}$) reflect three-way autosomal projection on \texttt{chr1--2}. Per-European-genome rates divide Sephardic/Maghrebi-linked carrier counts by diploid European genome equivalents ($n \times \overline{f}_{\text{EUR}}$).}
+\label{tab:cohorts}
+\footnotesize
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Population Cohort & $n$ & Mean & Jewish- & Sephardic / & Per EUR & T\`arrega & Erfurt \\
+ & & EUR & Specific & Maghrebi & Genome & (cM/pair) & (cM/pair) \\
+\midrule
+\multicolumn{8}{@{}l}{\textit{1000 Genomes Phase 3 (Modules 1 and 2)}} \\
+\texttt{MXL} (Mexico, LA) & 64 & 51.2\% & 10/64 (15.6\%) & 6/64 (9.4\%) & 18.3\% & 0.080 & 0.034 \\
+\texttt{CLM} (Medell\'in) & 94 & 66.1\% & 9/94 (9.6\%) & 7/94 (7.4\%) & 11.3\% & 0.149 & 0.033 \\
+\texttt{PUR} (Puerto Rico) & 104 & 70.6\% & 9/104 (8.7\%) & 8/104 (7.7\%) & 10.9\% & 0.115 & 0.047 \\
+\texttt{PEL} (Lima) & 85 & 22.6\% & 2/85 (2.4\%) & 2/85 (2.4\%) & 10.4\% & 0.044 & 0.010 \\
+\textbf{Pooled Latin America} & \textbf{347} & \textbf{54.0\%} & \textbf{30/347 (8.6\%)} & \textbf{23/347 (6.6\%)} & \textbf{12.3\%} & \textbf{0.101} & \textbf{0.032} \\
+\texttt{IBS} (Spain) & 107 & 99.1\% & 5/107 (4.7\%) & 3/107 (2.8\%) & 2.8\% & 0.078 & 0.018 \\
+\texttt{TSI} (Tuscany) & 107 & 97.1\% & 2/107 (1.9\%) & 0/107 (0.0\%) & 0.0\% & 0.000 & 0.000 \\
+Northern Europe (\texttt{CEU/GBR/FIN}) & 289 & 95.3\% & 0/289 (0.0\%) & 0/289 (0.0\%) & 0.0\% & 0.003 & 0.011 \\
+African-Atlantic (\texttt{ASW/ACB}) & 157 & 15.8\% & 0/157 (0.0\%) & 0/157 (0.0\%) & 0.0\% & 0.000 & 0.003 \\
+Out-of-Region (\texttt{CHB/YRI}) & 211 & --- & 0/211 (0.0\%) & 0/211 (0.0\%) & --- & 0.000 & 0.000 \\
+\midrule
+\multicolumn{8}{@{}l}{\textit{Independent Replication in \texttt{GSE21248} (Module 4, 216{,}679 Polarized SNPs)}} \\
+Puerto Rico$^\ast$ & 26 & --- & 3/26 (11.5\%) & 3/26 (11.5\%)$^\dagger$ & --- & --- & --- \\
+Colombia & 26 & --- & 2/26 (7.7\%) & 3/26 (11.5\%)$^\dagger$ & --- & --- & --- \\
+Dominican Republic & 27 & --- & 4/27 (14.8\%) & 3/27 (11.1\%)$^\dagger$ & --- & --- & --- \\
+Ecuador & 20 & --- & 3/20 (15.0\%) & 2/20 (10.0\%)$^\dagger$ & --- & --- & --- \\
+\textbf{Pooled \texttt{GSE21248}}$^\ast$ & \textbf{99} & --- & \textbf{12/99 (12.1\%)} & \textbf{11/99 (11.1\%)}$^\dagger$ & --- & --- & --- \\
+Matched-mask controls (5 cohorts) & 500 & --- & 6/500 (1.2\%) & 5/500 (1.0\%)$^\dagger$ & --- & --- & --- \\
+\bottomrule
+\end{tabular}
+
+\vspace{3pt}
+\parbox{\textwidth}{\scriptsize $^\ast$Excludes recent-Ashkenazi New York benchmark \texttt{GSM531197}. $^\dagger$Combined modern and medieval Sephardic/T\`arrega-linked carrier count on the identical 216{,}679-SNP polarized mask (one-sided Fisher $p = 3.23 \times 10^{-6}$).}
+\end{table}
+
+Normalizing Sephardic/Maghrebi-linked carrier rates by each population's estimated autosomal European ancestry reveals close cross-colony convergence (Table~\ref{tab:cohorts}, Fig.~\ref{fig:main}A). Raw carrier prevalence in Lima (\texttt{PEL}, $2.4\%$, $\overline{f}_{\text{EUR}} = 22.6\%$) sits well below Puerto Rico (\texttt{PUR}, $7.7\%$, $\overline{f}_{\text{EUR}} = 70.6\%$) and Medell\'in (\texttt{CLM}, $7.4\%$, $\overline{f}_{\text{EUR}} = 66.1\%$); scaling to full diploid European genome equivalents aligns Lima ($10.4\%$), Puerto Rico ($10.9\%$), and Medell\'in ($11.3\%$) onto nearly the same density, with Mexican-ancestry samples reaching $18.3\%$ ($\overline{f}_{\text{EUR}} = 51.2\%$). Pooled across all four Latin American cohorts, the per-European-genome Sephardic/Maghrebi-linked carrier rate ($23/187.4$ European genome equivalents, $12.3\%$) exceeds modern Spain (\texttt{IBS}, $3/106.0$, $2.8\%$) by $4.34\times$ (exact one-sided binomial exposure test $p = 5.10 \times 10^{-3}$; \texttt{MXL} $6.47\times$, $p = 7.41 \times 10^{-3}$; \texttt{CLM} $3.98\times$, $p = 0.035$; \texttt{PUR} $3.85\times$, $p = 0.034$; \texttt{PEL} $3.68\times$, $p = 0.171$ across $19.2$ European equivalents). Across all Jewish-specific loci, pooled Latin America exceeds \texttt{IBS} by $3.40\times$ per European genome ($30/187.4$ [$16.0\%$] versus $5/106.0$ [$4.7\%$], $p = 3.91 \times 10^{-3}$).
+
+\subsection{Medieval 1348~CE T\`arrega Polarity and Braided Pan-Western Branch Structure}
+
+Direct phase-free diploid scanning against the $31$ medieval Jewish burials on the $1.1$M \texttt{1240k} grid (Module~1) recovers a uniform Catalan-over-Erfurt polarity across all five Iberian-ancestry cohorts (Table~\ref{tab:cohorts}, Fig.~\ref{fig:main}C1). Mean $\ge 5.0$~cM sharing with 1348~CE T\`arrega exceeds 1349~CE Erfurt by $4.5\times$ in \texttt{CLM} ($0.149$ versus $0.033$~cM/pair), $4.4\times$ in \texttt{PEL} ($0.044$ versus $0.010$), $4.3\times$ in \texttt{IBS} ($0.078$ versus $0.018$), $2.4\times$ in \texttt{PUR} ($0.115$ versus $0.047$), and $2.4\times$ in \texttt{MXL} ($0.080$ versus $0.034$). Across \texttt{TSI} ($0/107$) and six of seven negative-control groups ($0/566$), mean T\`arrega sharing is $0.000$~cM/pair (\texttt{GBR} $0.009$~cM/pair from $1/91$). Within T\`arrega, \texttt{CLM} ($0.207$ versus $0.106$~cM/pair) and \texttt{MXL} ($0.099$ versus $0.065$) tilt toward local Iberian-shifted burials (\texttt{Tarrega\_Iberian}) over northern-French-shifted burials (\texttt{Tarrega\_West}), matching modern Ottoman Sephardic polarity and running opposite to modern Ashkenazi polarity.
+
+\begin{figure}[tp]
+\centering
+\includegraphics[width=0.94\textwidth]{../figures/fig1_converso_cohort_enrichment_and_replication.pdf}
+\caption{\textbf{Pan-colonial \textit{Converso} haplotype enrichment, independent \texttt{GSE21248} replication, medieval polarity, and Ashkenazi admixture separation.} (\textbf{A}) Phase-free diploid carrier rates against $87$ raw \citet{behar2013} modern Jewish genomes across $1{,}218$ 1000 Genomes individuals (solid bars: Sephardic/Maghrebi-linked; hatched tips: Ashkenazi/Erfurt-only; dashed outlines: Sephardic/Maghrebi-linked rate scaled per full diploid European genome equivalent). (\textbf{B}) Independent replication across four \texttt{GSE21248} Latin American populations (excluding recent-Ashkenazi benchmark \texttt{GSM531197}) versus $500$ 1000 Genomes controls scored on the identical $216{,}679$-SNP polarized mask (error bars: $95\%$ Wilson intervals). (\textbf{C1}) Mean $\ge 5.0$~cM diploid sharing on the $1.1$M \texttt{1240k} grid showing a $2.4\text{--}4.5\times$ T\`arrega-over-Erfurt excess across Latin America and Spain. (\textbf{C2}) Separation of colonial \textit{Converso} carriers ($1\text{--}2$~loci, $5\text{--}19$~cM) from recent Ashkenazi benchmark \texttt{GSM531197} ($22$~loci, $195.6$~cM) and Ashkenazi-admixed Finnish control \texttt{HG00181} ($0$~T\`arrega).}
+\label{fig:main}
+\end{figure}
+
+Decomposing the $32$ distinct Module~2 Jewish-specific loci across 1000 Genomes Latin America reveals that colonial \textit{Converso} tracts span both uniquely Iberian/Mediterranean and Pan-Western medieval branches: $16/32$ ($50.0\%$) are Pan-Western (shared with both Sephardic/Maghrebi/T\`arrega and Ashkenazi/Erfurt carriers), $8/32$ ($25.0\%$) are exclusively Sephardic/Maghrebi/T\`arrega-linked (absent in Erfurt and Ashkenazi references), and $8/32$ ($25.0\%$) match Ashkenazi/Erfurt references alone. Combined with Module~4's $15$ non-benchmark \texttt{GSE21248} modern loci ($8$ Pan-Western, $3$ Iberian/Sephardic-only, $4$ Ashkenazi/Erfurt-only), pooled modern Latin American loci split into $24/47$ ($51.1\%$) Pan-Western, $11/47$ ($23.4\%$) Iberian/Sephardic-only, and $12/47$ ($25.5\%$) Ashkenazi/Erfurt-only, yielding $35/47$ ($74.5\%$) carrying explicit Sephardic, Maghrebi, or Catalan medieval support.
+
+\subsection{Independent Replication in \texttt{GSE21248} and Multi-Locus Individual Profiles}
+
+Screening \texttt{GSE21248} across $216{,}679$ polarized SNPs reproduces the Latin American signal across both previously tested countries (Colombia, Puerto Rico) and two previously untested Caribbean and Andean cohorts (Dominican Republic, Ecuador; Table~\ref{tab:cohorts}, Fig.~\ref{fig:main}B). One New York-sampled Puerto Rican donor (\texttt{GSM531197}) provides an internal positive benchmark for recent Ashkenazi admixture, carrying $22$ distinct Jewish-specific loci across $16$ autosomes totaling $195.6$~cM ($13/22$ Ashkenazi/Erfurt-only; $0$ T\`arrega versus $2$ Erfurt families on the medieval scan), an order of magnitude above colonial \textit{Converso} tract burdens (Table~\ref{tab:candidates}, Fig.~\ref{fig:main}C2).
+
+Excluding \texttt{GSM531197}, $11/99$ ($11.1\%$) \texttt{GSE21248} individuals carry combined modern or medieval Sephardic/T\`arrega-linked Jewish-specific haplotypes---$3/26$ ($11.5\%$) Puerto Ricans, $3/26$ ($11.5\%$) Colombians, $3/27$ ($11.1\%$) Dominicans, and $2/20$ ($10.0\%$) Ecuadorians---compared to $5/500$ ($1.0\%$) matched-mask 1000 Genomes controls (\texttt{CEU} $2/99$, \texttt{GBR} $2/91$, \texttt{FIN} $1/99$, \texttt{CHB} $0/103$, \texttt{YRI} $0/108$; one-sided Fisher $p = 3.23 \times 10^{-6}$; versus Northern European controls alone $p = 2.53 \times 10^{-4}$).
+
+\begin{table}[t]
+\centering
+\caption{Multi-locus colonial \textit{Converso} candidates ($\ge 2$ distinct autosomal Jewish-specific loci across Modules~1, 2, and~4) contrasted with internal recent-Ashkenazi-admixed benchmarks. Sample prefixes distinguish \texttt{GSE21248} (\texttt{GSM}) from 1000 Genomes (\texttt{HG}).}
+\label{tab:candidates}
+\footnotesize
+\setlength{\tabcolsep}{4.2pt}
+\begin{tabular}{@{}lllrrrrl@{}}
+\toprule
+Individual & Cohort & Profile Class & Distinct & Total & Sephardic / & Max Jewish & Autosomes \\
+ & & & Loci & (cM) & T\`arrega & Lineages & \\
+\midrule
+\texttt{GSM531190} & Puerto Rico & Colonial \textit{Converso} & 2 & 19.28 & 2 & 2 & \texttt{chr1}, \texttt{chr7} \\
+\texttt{HG01374} & Medell\'in & Colonial \textit{Converso} & 2 & 16.03 & 2 & 2 & \texttt{chr5}, \texttt{chr8} \\
+\texttt{GSM531200} & Puerto Rico & Colonial \textit{Converso} & 2 & 15.44 & 2 & 2 & \texttt{chr2}, \texttt{chr15} \\
+\texttt{GSM531175} & Ecuador & Colonial \textit{Converso} & 2 & 14.50 & 1 & 4 & \texttt{chr1}, \texttt{chr11} \\
+\texttt{HG01104} & Puerto Rico & Colonial \textit{Converso} & 2 & 14.10 & 2 & 3 & \texttt{chr3}, \texttt{chr7} \\
+\texttt{HG01979} & Lima & Colonial \textit{Converso} & 2 & 12.15 & 1 & 4 & \texttt{chr2}, \texttt{chr3} \\
+\texttt{GSM531142} & Dominican Republic & Colonial \textit{Converso} & 2 & 12.00 & 1 & 6 & \texttt{chr3}, \texttt{chr11} \\
+\midrule
+\texttt{GSM531197} & Puerto Rico & Recent Ashkenazi & 22 & 195.56 & 9 & 6 & 16 autosomes \\
+\texttt{HG00181} & Finland & Ashkenazi-admixed & 2 & 16.45 & 1$^\ddagger$ & 3 & \texttt{chr9} \\
+\bottomrule
+\end{tabular}
+
+\vspace{3pt}
+\parbox{\textwidth}{\scriptsize $^\ddagger$\texttt{HG00181} carries $2.89$~cM/pair Ashkenazi and $1.62$~cM/pair Erfurt sharing against $0.00$~cM/pair T\`arrega and North African Jewish sharing.}
+\end{table}
+
+Combining Modules~1, 2, and~4 surfaces $7$ multi-locus colonial \textit{Converso} candidates spanning five countries (Table~\ref{tab:candidates}), including Dominican carrier \texttt{GSM531142} (\texttt{chr3:0.49--3.10~Mb}, $6.71$~cM, matched by $1$ North African Jew, $2$ T\`arrega families, and $3$ Erfurt families = $6$ independent Jewish lineages with $0/526$ non-Jewish Europeans; enrichment $55.9\times$) and Lima carrier \texttt{HG01979} (\texttt{chr3:93.9--104.9~Mb}, $6.10$~cM, matched by $2$ T\`arrega families, $1$ Erfurt family, and $1$ modern Sephardic Jew). Excluding \texttt{GSM531197}, all $61$ Latin American and Iberian Jewish-specific calls distribute broadly across $16/22$ autosomes (Fig.~\ref{fig:ideo}A), indicating a poly-locus multi-founder signature.
+
+\subsection{Post-1300~CE Archaeological Audit in \texttt{AADR~v66.p1}}
+
+Screening $234$ post-1300~CE Early Modern and colonial archaeological burials via $5$-Mb block-jackknife transversion $f_4(\text{Yoruba}, \text{Burial}; \text{Basque/Spanish.DG}, \text{Erfurt-ME})$ yields $0/234$ burials with a genome-wide Jewish or Levantine shift ($Z \ge +3.0$; Fig.~\ref{fig:ideo}B). All $22$ Early Modern Portuguese burials ($1300\text{--}1850$~CE, median $653{,}399$ SNPs) cluster tightly around the Western European baseline (mean $f_4 = -0.00124$, $\text{SD} = 0.00019$, max $Z = -3.04$), closely aligned with Early Modern Cambridgeshire controls ($n=57$, mean $-0.00123$) and Early Modern Belgium ($n=68$, mean $-0.00120$). Individual European-ancestry colonial burials---Colonial Mexico (\texttt{I8558.AG}, $1600$~CE, $Z = -7.10$), Colonial Peru (\texttt{LDC020.AG}, $Z = -2.29$), Colonial Argentina (\texttt{I34467.TW}, $Z = -3.32$), and an Iberian-profile Early Modern burial from Lazio (\texttt{R1289.SG}, $1425$~CE, $Z = -6.12$)---likewise fall within regional baselines. Four Early Modern Portuguese males carry haplogroup~J lineages (\texttt{J-CTS5338}, \texttt{J-Y60973}, \texttt{J-S18910}, \texttt{J-CTS5332}) and four carry haplogroup~E lineages (\texttt{E-M81}, \texttt{E-Z16661}, \texttt{E-Y282541}, \texttt{E-Y141317}) alongside unshifted autosomal genomes, echoing prior cautions against uniparental proxies for \textit{Converso} ancestry.
+
+\begin{figure}[tp]
+\centering
+\includegraphics[width=0.95\textwidth]{../figures/fig2_converso_ideogram_and_aadr_earlymodern.pdf}
+\caption{\textbf{Poly-locus autosomal distribution of modern \textit{Converso} haplotypes and Early Modern archaeological $f_4$ null.} (\textbf{A}) Ideogram of all $61$ Latin American and Spanish Jewish-specific calls across Modules~1, 2, and~4 (excluding \texttt{GSM531197}), spanning $16/22$ autosomes and colored by medieval-plus-modern branch membership. (\textbf{B}) Block-jackknife transversion $f_4(\text{Yoruba}, \text{Burial}; \text{Basque/Spanish.DG}, \text{Erfurt-ME})$ $Z$-scores across $234$ post-1300~CE archaeological burials ($0/234$ reaching $Z \ge +3.0$; black bars show cohort medians).}
+\label{fig:ideo}
+\end{figure}
+
+\section{Discussion}
+
+These results address both core questions posed by colonial \textit{Converso} genetics and highlight two adjustments to prevailing analytical practice. First, directly anchoring living Latin American chromosomes to 1348~CE Iberian Jewish burials and multi-carrier modern Jewish clusters recovers a consistent pan-colonial \textit{Converso} signal across six countries (Mexico, Colombia, Puerto Rico, Peru, the Dominican Republic, and Ecuador) against near-zero background in seven control cohorts and Tuscan Italians. Normalizing by European ancestry reveals that the European genomic fraction across Lima, Puerto Rico, and Medell\'in carries nearly identical Sephardic/Maghrebi-linked haplotype density ($10.4\%\text{--}11.3\%$; Mexican-ancestry samples $18.3\%$), exceeding the general Spanish reference (\texttt{IBS}, $2.8\%$) by $4.34\times$. Three non-exclusive demographic mechanisms align with this excess: selective emigration of New Christians away from Iberian inquisitorial oversight, colonial recruitment concentrated in southern and western Iberian departure ports (Andalusia, Extremadura, western Castile, and Portugal) where pre-1492 Jewish communities were densest, and colonial founder amplification during early population expansion. The broad dispersion of $61$ Latin American and Spanish tracts across $16/22$ autosomes, combined with European-scaled convergence in Lima alongside Caribbean and Colombian populations, weighs in favor of multi-family colonial \textit{Converso} entry across Spanish America over single-founder amplification in isolated valleys.
+
+Second, the internal branch structure of surviving Latin American tracts calls for stepping back from a rigid binary between colonial Sephardic and Ashkenazi genetic markers. Half of the modern Latin American Jewish-specific loci ($24/47$, $51.1\%$) are Pan-Western---carried simultaneously by Iberian, Sephardic, or Maghrebi lineages and Ashkenazi or Erfurt lineages---alongside an exclusively Iberian, Sephardic, and Maghrebi layer ($11/47$, $23.4\%$). Pre-1492 Iberian Jewry participated continuously in the wider medieval Western Mediterranean and Franco-Rhenish Jewish network, reinforced by the 1306 northern French expulsions into Iberia. Historical 16th-century \textit{Conversos} therefore carried both uniquely Iberian chromosomes and deep Pan-Western medieval Jewish chromosomes across the Atlantic. Consequently, an individual Ashkenazi-matching tract in a Latin American genome is compatible with either colonial \textit{Converso} inheritance or recent Eastern European Jewish admixture; distinguishing those histories relies on multi-locus tract burden and T\`arrega-versus-Erfurt polarity, as illustrated by the separation between two-locus colonial candidates ($12\text{--}19$~cM) and recent-Ashkenazi benchmark \texttt{GSM531197} ($22$~loci, $195.6$~cM). Screening pipelines that rely exclusively on Ashkenazi or Erfurt hubs overlook Iberian-specific \textit{Converso} chromosomes; screens restricted to small modern Sephardic panels miss Pan-Western colonial chromosomes whose highest surviving reference frequency sits in bottlenecked Ashkenazi or Erfurt lineages.
+
+Three limitations frame the interpretation and identify immediate next steps. First, open-access Iberian baselines remain limited to broad national cohorts (\texttt{IBS}); controlled-access regional datasets from Andalusia, Extremadura, Portugal, and dedicated \textit{Converso} descendant communities (such as Belmonte or Chuetas) are needed to quantify how much of the Americas-over-Spain excess reflects selective emigration versus regional Iberian port origins. Second, after $15\text{--}20$ post-conversion generations, recombination drift leaves zero surviving $\ge 5$~cM tracts in many descendants of a single $1\%\text{--}3\%$ \textit{Converso} ancestor, making reported carrier percentages conservative lower bounds on true genealogical descent. Third, because $0/234$ post-1300~CE archaeological burials show full-genome Jewish $f_4$ shifts, detecting low-fraction admixed \textit{Converso} ancestry in Early Modern Portuguese or colonial cemeteries will require high-coverage diploid imputation paired with the same phase-free multi-carrier framework developed here.
+
+\section*{Data Availability and Reproducibility}
+
+All inputs derive from public repositories: 1000 Genomes Phase~3 \texttt{1240k} reference panel, \citet{behar2013}, NCBI GEO \texttt{GSE21248} and \texttt{GPL8887}, \texttt{PRJEB107193} (1348~CE T\`arrega), and \texttt{AADR~v66.p1} (1349~CE Erfurt and post-1300~CE burials). Scripts, SHA-256 provenance manifests (\texttt{outputs/\allowbreak inputs.tsv}), summary tables, figures, and a standalone verification suite (\texttt{verify.py}, passing $6/6$ checks) are tracked in \texttt{converso\_ibd\_discovery/}.
+
+\begingroup
+\raggedright
+\small
+\setlength{\bibsep}{4pt}
+\begin{thebibliography}{12}
+
+\bibitem[1000 Genomes Project Consortium(2015)]{1000g2015}
+1000 Genomes Project Consortium (2015). A global reference for human genetic variation. \textit{Nature}, 526(7571), 68--74.
+
+\bibitem[Adams et~al.(2008)]{adams2008}
+Adams, S.~M., Bosch, E., Balaresque, P.~L., Ballereau, S.~J., Lee, A.~C., Arroyo, E., et~al.\ (2008). The genetic legacy of religious diversity and intolerance: paternal lineages of Christians, Jews, and Muslims in the Iberian Peninsula. \textit{American Journal of Human Genetics}, 83(6), 725--736.
+
+\bibitem[Behar et~al.(2013)]{behar2013}
+Behar, D.~M., Metspalu, M., Baran, Y., Kopelman, N.~M., Yunusbayev, B., Gladstein, A., et~al.\ (2013). No evidence from genome-wide data of a Khazar origin for the Ashkenazi Jews. \textit{Human Biology}, 85(6), 859--900.
+
+\bibitem[Bryc et~al.(2010)]{bryc2010}
+Bryc, K., Velez, C., Karafet, T., Moreno-Estrada, A., Reynolds, A., Auton, A., et~al.\ (2010). Genome-wide patterns of population structure and admixture among Hispanic/Latino populations. \textit{Proceedings of the National Academy of Sciences}, 107(Suppl.~2), 8954--8961.
+
+\bibitem[Bycroft et~al.(2019)]{bycroft2019}
+Bycroft, C., Fernandez-Rozadilla, C., Ruiz-Ponte, C., Quintela, I., Carracedo, \'A., Donnelly, P., \& Myers, S. (2019). Patterns of genetic differentiation and the footprints of historical migrations in the Iberian Peninsula. \textit{Nature Communications}, 10, 551.
+
+\bibitem[Chac\'on-Duque et~al.(2018)]{chaconduque2018}
+Chac\'on-Duque, J.-C., Adhikari, K., Fuentes-Guajardo, M., Mendoza-Revilla, J., Acu\~na-Alonzo, V., Barquera, R., et~al.\ (2018). Latin Americans show wide-spread Converso ancestry and imprint of local Native ancestry on physical appearance. \textit{Nature Communications}, 9, 5388.
+
+\bibitem[Mallick et~al.(2024)]{mallick2024}
+Mallick, S., Micco, A., Mah, M., Ringbauer, H., Lazaridis, I., Olalde, I., Patterson, N., \& Reich, D. (2024). The Allen Ancient DNA Resource (AADR) a curated compendium of ancient human genomes. \textit{Scientific Data}, 11, 182.
+
+\bibitem[Pallar\'es-Vi\~na et~al.(2026)]{pallaresvina2026}
+Pallar\'es-Vi\~na, L., Cuesta-Aguirre, D.~R., Campoy-Caballero, M.~R., Armentano, N., Colet, A., Malgosa, A., \& Santos, C.\ (2026). Uncovering a medieval pogrom: genetic history of a Jewish community in Catalonia (Spain). \textit{Genes}, 17(3), 358 (ENA accession \texttt{PRJEB107193}).
+
+\bibitem[Ringbauer et~al.(2024)]{ringbauer2024}
+Ringbauer, H., Huang, Y., Akbari, A., Mallick, S., Olalde, I., Patterson, N., \& Reich, D. (2024). Accurate detection of identity-by-descent segments in human ancient DNA. \textit{Nature Genetics}, 56(1), 143--151.
+
+\bibitem[Rubinacci et~al.(2023)]{rubinacci2023}
+Rubinacci, S., Hofmeister, R.~J., Sousa~da~Mota, B., \& Delaneau, O. (2023). Imputation of low-coverage sequencing data from 150,119 UK Biobank genomes. \textit{Nature Genetics}, 55(7), 1088--1090.
+
+\bibitem[Waldman et~al.(2022)]{waldman2022}
+Waldman, S., Backenroth, D., Harney, \'E., Flohr, S., Neff, N.~C., Buckley, G.~M., et~al.\ (2022). Genome-wide data from medieval German Jews show that the Ashkenazi founder event pre-dated the 14th century. \textit{Cell}, 185(25), 4703--4716.
+
+\end{thebibliography}
+\endgroup
+
+\end{document}

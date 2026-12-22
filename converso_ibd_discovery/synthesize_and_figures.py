@@ -420,13 +420,16 @@ def main() -> None:
     axA.bar(xa - 0.17, aj_extra, bottom=raw_seph, width=w, color="#93c5fd", edgecolor="#1e3a8a", lw=0.6, hatch="///",
             label="Additional Ashkenazi / Erfurt-only (%)")
     axA.bar(xa[:6] + 0.20, eur_norm[:6], width=0.28, color="none", edgecolor="#991b1b", lw=1.35, ls="--",
-            label="Seph/Maghrebi rate per 100%-European genome")
+            label="Sephardic/Maghrebi rate per European genome")
 
     for i in range(6):
         if raw_allj[i] > 0:
             axA.text(xa[i] - 0.17, raw_allj[i] + 0.35, f"{raw_allj[i]:.1f}%", ha="center", va="bottom", fontsize=6.2, color="#111827")
         if eur_norm[i] > 0:
-            axA.text(xa[i] + 0.20, eur_norm[i] + 0.35, f"{eur_norm[i]:.1f}%", ha="center", va="bottom", fontsize=6.2, color="#991b1b", fontweight="bold")
+            if i == 4:  # IBS: red bar sits below blue bar; align label cleanly right of stacked bar
+                axA.text(xa[i] + 0.22, eur_norm[i] + 0.35, f"{eur_norm[i]:.1f}%", ha="left", va="bottom", fontsize=6.2, color="#991b1b", fontweight="bold")
+            else:
+                axA.text(xa[i] + 0.20, eur_norm[i] + 0.35, f"{eur_norm[i]:.1f}%", ha="center", va="bottom", fontsize=6.2, color="#991b1b", fontweight="bold")
     axA.axvline(5.5, color="#475569", lw=0.9, ls=":")
     axA.text(9.0, 12.2, "LatAm vs. 7 Controls:\n30/347 (8.6%) vs. 0/657 (0.0%)\nFisher p = 6.1e-15",
              ha="center", va="center", fontsize=6.9, fontweight="bold", color="#92400e",
@@ -444,7 +447,7 @@ def main() -> None:
     # Panel B: Module 4 Independent GSE21248 Replication vs Matched-Mask 1000G Controls
     axB = fig1.add_subplot(gs1[0, 1])
     b_specs = [
-        ("GSE_Puerto_Rican_excl_AJ", "Puerto Rico\n(26, excl. AJ*)", "#d97706"),
+        ("GSE_Puerto_Rican_excl_AJ", "Puerto Rico*\n(26)", "#d97706"),
         ("GSE_Colombian", "Colombia\n(26)", "#d97706"),
         ("GSE_Dominican", "Dominican\nRep. (27)", "#d97706"),
         ("GSE_Ecuadorian", "Ecuador\n(20)", "#d97706"),
@@ -467,14 +470,14 @@ def main() -> None:
         top_y = b_vals[i] + b_hi[i] + 0.75
         axB.text(xb[i], top_y, f"{kn}\n({b_vals[i]:.1f}%)", ha="center", va="bottom", fontsize=6.3, color="#1f2937")
     axB.axvline(3.5, color="#475569", lw=0.9, ls=":")
-    axB.text(6.15, 34.5, "Pooled GSE21248 (excl. GSM531197):\n11/99 (11.1%) vs. 5/500 (1.0%), p = 3.2e-6",
+    axB.text(6.15, 34.5, "Pooled GSE21248 (*excl. GSM531197):\n11/99 (11.1%) vs. 5/500 (1.0%), p = 3.2e-6",
              ha="center", va="top", fontsize=6.8, fontweight="bold", color="#92400e",
              bbox=dict(boxstyle="round,pad=0.36", facecolor="#fffbeb", edgecolor="#fcd34d"))
-    axB.text(6.15, 22.8, "*GSM531197 (NYC PR)\n22 loci / 196 cM AJ\nplotted in Panel C2",
-             ha="center", va="top", fontsize=6.4, color="#1e3a8a",
+    axB.text(6.15, 22.8, "Benchmark GSM531197\n(NYC Puerto Rico: 22 loci,\n196 cM) shown in Panel C2",
+             ha="center", va="top", fontsize=6.2, color="#1e3a8a",
              bbox=dict(boxstyle="round,pad=0.32", facecolor="#eff6ff", edgecolor="#93c5fd"))
     axB.set_xticks(xb)
-    axB.set_xticklabels([lbl for _, lbl, _ in b_specs], fontsize=6.3)
+    axB.set_xticklabels([lbl for _, lbl, _ in b_specs], fontsize=6.0)
     axB.set_ylim(0, 38.5)
     axB.set_ylabel("Sephardic / Tàrrega-linked carriers (% ± 95% Wilson CI)")
     axB.set_title("B. Independent Replication in GSE21248 (216k Polarized SNPs, r=0.987)", loc="left")
@@ -504,10 +507,10 @@ def main() -> None:
     cls_counts = prof_df["profile_class"].value_counts().to_dict()
     cls_style = {
         "Multi_Locus_Converso_Candidate": ("#d97706", "D", 76, f"Multi-locus Converso candidate (>=2 loci, n={cls_counts.get('Multi_Locus_Converso_Candidate', 0)})"),
-        "Single_Locus_Seph_Tar_Carrier": ("#0f766e", "o", 40, f"Single-locus Seph/Tàrrega carrier (n={cls_counts.get('Single_Locus_Seph_Tar_Carrier', 0)})"),
-        "Single_Locus_AJ_Erf_Only": ("#94a3b8", "^", 38, f"Single-locus AJ/Erfurt-only carrier (n={cls_counts.get('Single_Locus_AJ_Erf_Only', 0)})"),
-        "Recent_Ashkenazi_Benchmark_NY": ("#dc2626", "*", 175, "Recent AJ benchmark (GSM531197, 22 loci)"),
-        "Ashkenazi_Admixed_Control_FIN": ("#1d4ed8", "s", 68, "AJ-admixed FIN control (HG00181, 0% Tar)"),
+        "Single_Locus_Seph_Tar_Carrier": ("#0f766e", "o", 40, f"Single-locus Sephardic/Tàrrega carrier (n={cls_counts.get('Single_Locus_Seph_Tar_Carrier', 0)})"),
+        "Single_Locus_AJ_Erf_Only": ("#94a3b8", "^", 38, f"Single-locus Ashkenazi/Erfurt-only carrier (n={cls_counts.get('Single_Locus_AJ_Erf_Only', 0)})"),
+        "Recent_Ashkenazi_Benchmark_NY": ("#dc2626", "*", 175, "Recent Ashkenazi benchmark (GSM531197, 22 loci)"),
+        "Ashkenazi_Admixed_Control_FIN": ("#1d4ed8", "s", 68, "Ashkenazi-admixed Finnish control (HG00181)"),
     }
     rng_p = np.random.default_rng(7)
     for cls, (col, mk, sz, leg) in cls_style.items():
@@ -521,14 +524,14 @@ def main() -> None:
         axC2.scatter(xv, yv, s=sz, c=col, marker=mk, edgecolors="#111827", lw=0.65, alpha=0.9, zorder=4, label=leg)
 
     ann_c2 = [
-        ("GSM531197", "GSM531197 (NYC PR)\n22 loci, 196 cM (AJ*)", (-8, 22), "right"),
-        ("HG00181", "HG00181 (FIN ctrl)\n2 loci, 16.5 cM (0% Tar)", (14, 14), "left"),
+        ("GSM531197", "GSM531197 (NYC PR)\n22 loci, 196 cM", (-8, 22), "right"),
+        ("HG00181", "HG00181 (Finland)\n2 loci, 16.5 cM (0 Tàrrega)", (26, 16), "left"),
         ("GSM531190", "GSM531190 (PR, 2 loci)", (10, -16), "left"),
         ("HG01374", "HG01374 (CLM, 2 loci)", (10, 12), "left"),
         ("HG01104", "HG01104 (PUR, 2 loci)", (-6, -18), "right"),
         ("HG01979", "HG01979 (PEL, 2 loci)", (-10, 14), "right"),
         ("GSM531142", "GSM531142 (DR, 2 loci)", (-6, -18), "right"),
-        ("GSM531175", "GSM531175 (EC, 2 loci)", (0, 24), "center"),
+        ("GSM531175", "GSM531175 (EC, 2 loci)", (-8, 26), "center"),
     ]
     prof_idx = prof_df.set_index("sample_id")
     for sid, txt, (dx, dy), ha in ann_c2:
@@ -622,7 +625,7 @@ def main() -> None:
         ("Ottoman_Turkey_Serbia", "Ottoman\nTurkey/Serbia (23)", "#d97706"),
         ("Colonial_Americas", "Colonial\nAmericas (25)", "#b45309"),
         ("Belgium_EarlyModern", "Belgium\n1425-1700 (68)", "#2563eb"),
-        ("England_EarlyModern_Ctrl", "England Ctrl\n1725 CE (57)", "#64748b"),
+        ("England_EarlyModern_Ctrl", "England Control\n1725 CE (57)", "#64748b"),
     ]
     rng_b = np.random.default_rng(11)
     for xi, (rkey, rlbl, col) in enumerate(role_order):
@@ -636,7 +639,7 @@ def main() -> None:
     ax2B.axhline(3.0, ls=":", lw=1.0, color="#dc2626", zorder=1)
     ax2B.text(6.42, 3.15, "Z = +3.0 full-genome Jewish/Levantine threshold (0 / 234 burials)",
               ha="right", va="bottom", fontsize=6.9, color="#b91c1c", fontweight="bold")
-    ax2B.text(0.02, 2.3, "0/22 Early Modern Portuguese & 0/234 post-1300 CE burials show full-genome Jewish f4 shift:\nlow-fraction (1%-5%) Converso tracts require diploid haplotype IBD rather than genome-wide f4",
+    ax2B.text(0.02, 2.3, "0/22 Early Modern Portuguese & 0/234 post-1300 CE burials show full-genome Jewish f4 shift:\nlow-fraction (1%-5%) Converso tracts require diploid haplotype IBD beyond genome-wide f4",
               ha="left", va="top", fontsize=6.9, color="#1f2937",
               bbox=dict(boxstyle="round,pad=0.35", facecolor="#f8fafc", edgecolor="#cbd5e1"))
     ax2B.set_xticks(range(len(role_order)))
@@ -652,7 +655,7 @@ def main() -> None:
     fig2.savefig(FIG / "fig2_converso_ideogram_and_aadr_earlymodern.pdf")
     fig2.savefig(FIG / "fig2_converso_ideogram_and_aadr_earlymodern.png", dpi=220)
 
-    print("Synthesis & Figures 1-2 completed cleanly.")
+    print("Synthesis & Figures 1-2 completed.")
     print(f"GSE21248 polarized SNPs: {int(qc4['n_polarized'].sum()):,}, median AF r={qc4['af_corr_gse_vs_clmpur'].median():.5f}")
     print(f"Catalog rows: {len(cat_df)}, Ideogram LatinAm+IBS calls: {len(ideo_df)} across {n_chrs_hit}/22 chromosomes")
     print("\n=== Multi-locus candidates & positive benchmarks ===")

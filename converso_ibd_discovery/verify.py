@@ -30,7 +30,7 @@ def check_hygiene() -> None:
     for p in sorted(HERE.rglob("*")):
         if not p.is_file() or "work" in p.parts or p.name == "verify.py":
             continue
-        if p.suffix in (".py", ".md", ".tsv"):
+        if p.suffix in (".py", ".md", ".tsv", ".tex"):
             txt = p.read_text(encoding="utf-8", errors="ignore").lower()
             for tok in FORBIDDEN_TOKENS:
                 assert tok not in txt, f"Hygiene FAIL: forbidden token {tok!r} in {p}"
@@ -110,7 +110,9 @@ def check_catalog_and_figures() -> None:
         for ext in ("pdf", "png"):
             p = FIG / f"{stem}.{ext}"
             assert p.exists() and p.stat().st_size > 20_000, f"Missing/tiny figure: {p}"
-    print("[PASS] Suite 6: Autosomal poly-locus catalog (16/22 chromosomes) and both PDF/PNG figures verified.")
+    for p in (HERE / "paper" / "converso_ibd_paper.tex", HERE / "paper" / "converso_ibd_paper.pdf"):
+        assert p.exists() and p.stat().st_size > 10_000, f"Missing/tiny paper deliverable: {p}"
+    print("[PASS] Suite 6: Autosomal poly-locus catalog (16/22 chromosomes), PDF/PNG figures, and compiled paper verified.")
 
 
 def main() -> None:
