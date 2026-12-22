@@ -1,0 +1,9 @@
+dataset_id	bytes	sha256	public_provenance
+1000g1240khdf5.tar.gz	912002741	540a5603b5f6046cabb68fedc0a6dc5b6eec0500ce7c16a3ea1d3851a837a49f	1000 Genomes Phase 3 WGS pre-extracted on 1240k GRCh37 grid (hapROH / ancIBD public reference; 2,504 genomes)
+Behar2013_khazar3.bed	120278715	25cd5e2f24d297565b22a26a84dabdfa4863688564885f925133e4cfd74ab6e0	Behar et al. (2013) Human Biology 85(6):859-900 public PLINK genotypes (1,774 genomes x 270,898 GRCh37 SNPs)
+Behar2013_khazar3.bim	7522220	14db779480560d75806d38fea3be0bdae9d2f8be4bc4ba8fec3b7a6b9e23fe27	Behar et al. (2013) public PLINK SNP manifest (270,898 GRCh37 SNPs)
+Behar2013_khazar3.fam	51650	6843a2933eab2bda057c8df642df31c3668eb6c7be2d7cbcfbbb4953654c9c26	Behar et al. (2013) public PLINK sample manifest (1,774 samples)
+AADR_v66.p1_2M.geno.zst	3798700047	298918b354106031b568d552e5655219a7e919c05c7f15060c5c7eb447c1bd92	Public AADR v66.p1 2M TGENO matrix (Reich Lab / Harvard Dataverse, DOI 10.7910/DVN/FFIDCW)
+PRJEB107193_Tarrega_11_called.npz	10305817	c63f90d298149a1e4fa36d91df2008f19996ff12cc1a8e824a5fed49ac091128	Public 1348 CE Tarrega PRJEB107193 (Pallares-Vina et al. 2026) 11-genome calls on AADR 2M 1.15M grid
+GSE21248_series_matrix.txt.gz	19761910	9ef4ce47097493e3c9ae7226963290e3988cbaacf857af8be2ae66810637e70e	NCBI GEO GSE21248 (Bryc et al. 2010 PNAS, PMID 20445096; 100 Hispanic/Latino Illumina 610-Quad hard calls)
+GPL8887_table.txt	20525469	b21e6744248e4625ba4f4dab93f8f2f603117a6a5a3cc05942f2b489fdeb8df2	NCBI GEO GPL8887 Illumina Human610-Quad v1.0 platform probe manifest (620,901 probes; 270,711 rsIDs matched to khazar3)

@@ -1,0 +1,10 @@
+role	n	med_snps	mean_z_basq_tar_tv	mean_z_basq_erf_tv	max_z_basq_erf_tv	n_z_gt3	n_raw_tract_carriers	tot_raw_tracts
+Colonial_Americas	25	602013.0	-1.7472	-1.45	1.2	0	22	867
+Colonial_USA_Admixed	3	383669.0	-1.4466666666666663	-2.0	-0.55	0	3	297
+Spain_Nazari_LateMed	11	106749.0	-1.5263636363636364	-2.243636363636364	0.01	0	6	168
+Portugal_LateIslamic	2	226654.5	-2.515	-2.55	-1.44	0	2	15
+Ottoman_Turkey_Serbia	23	831214.0	-2.524782608695652	-3.301304347826087	-0.83	0	23	1393
+England_EarlyModern_Ctrl	57	229105.0	-2.969298245614035	-4.439473684210527	-0.6	0	39	1286
+Belgium_EarlyModern	68	620336.5	-3.83	-5.634117647058823	-1.6	0	68	3083
+Italy_Lazio_Sardinia_EM	23	832933.0	-3.496521739130435	-5.703043478260869	-2.46	0	23	1656
+Portugal_EarlyModern	22	653399.0	-3.2795454545454548	-5.776363636363636	-3.04	0	22	1085

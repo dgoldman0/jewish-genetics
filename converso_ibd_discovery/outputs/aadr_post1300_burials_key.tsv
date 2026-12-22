@@ -1,0 +1,105 @@
+role	genetic_id	group_id	country	year_ce	snps_1240k	y_haplo	mt_haplo	z_basq_tar_tv	z_basq_erf_tv	z_eng_tar_tv	mean_p0_tar	mean_p0_erf
+Colonial_Americas	SJN003.SG.AG	Mexico_EarlyColonial	Mexico	1454.0	845737	E-Z1673	L3e1a1a	1.59	1.2	0.27	0.21125	0.20423
+Colonial_Americas	STM2.SG	SaintMartin_Colonial_African	Sint Maarten	1771.0	50995	E-M5557	L3d1b	-0.12	0.75	-1.38	0.21644	0.20602
+Colonial_Americas	SJN002.SG.AG	Mexico_EarlyColonial	Mexico	1535.0	729451	E-M4005	L3d1a1a	-0.22	0.56	0.4	0.21182	0.20523
+Colonial_Americas	I10860.AG	Mexico_Colonial_African	Mexico	1600.0	602013	n/a (female)	L3e2b+152	-0.29	0.41	-0.26	0.2142	0.20911
+Colonial_Americas	PAPV_118.SG	Panama_PreColonial	Panama	1340.0	141987	Q-M3	B2b	-1.42	-0.08	-3.37	0.18297	0.16919
+Colonial_Americas	STM1.SG	SaintMartin_Colonial_African	Sint Maarten	1650.0	242463	R-Y7771	L3b1a	1.23	-0.33	1.78	0.21818	0.20655
+Colonial_Americas	PAPV_167.SG	Panama_PreColonial	Panama	927.0	74657	Q-L54	B2d	-0.79	-0.4	-2.64	0.1838	0.1706
+Colonial_Americas	STM3.SG	SaintMartin_Colonial_African	Sint Maarten	1650.0	406681	n/a (female)	L2a1f	0.92	-0.4	0.36	0.21846	0.20756
+Colonial_Americas	PAPV_174.SG	Panama_PreColonial	Panama	1347.0	166304	Q-BZ1285	A2w	-1.42	-0.47	-3.48	0.18374	0.16884
+Colonial_Americas	SJN001.SG.AG	Mexico_EarlyColonial	Mexico	1539.0	786894	E-Z1893	L1b2a	-0.34	-0.66	-0.5	0.21111	0.20519
+Colonial_Americas	PAPV_146.SG	Panama_PreColonial	Panama	889.0	338499	Q-Y128058	A2af1a1	-3.03	-1.37	-7.27	0.18001	0.16681
+Colonial_Americas	PAPV_117.SG	Panama_PreColonial	Panama	1006.0	236585	Q-BZ1285	B2d	-0.87	-1.4	-3.03	0.17908	0.16669
+Colonial_Americas	PAPV_175.SG	Panama_PreColonial	Panama	713.0	95443	P-P226	A2af1b	-1.09	-1.4	-3.54	0.17372	0.16389
+Colonial_Americas	PAPV_114.SG	Panama_PreColonial	Panama	634.0	128145	Q-M3	A2af1a1	0.6	-1.5	-0.95	0.17694	0.16507
+Colonial_Americas	I8557.AG	Mexico_Colonial_Maya	Mexico	1600.0	675685	n/a (female)	A2+(64)	-2.65	-1.62	-6.3	0.17551	0.16925
+Colonial_Americas	I8559.AG	Mexico_Colonial_Maya	Mexico	1519.0	794747	Q-L54	R	-3.46	-1.66	-6.69	0.17478	0.16785
+Colonial_Americas	I10861.AG	Mexico_Colonial_Maya	Mexico	1600.0	669865	Q-M3	B2+16278	-3.34	-1.8	-7.41	0.17602	0.16979
+Colonial_Americas	PAPV_173.SG	Panama_PreColonial	Panama	1403.0	462658	Q-M3	B2d	-4.0	-2.22	-6.43	0.17653	0.16571
+Colonial_Americas	I8555.AG	Mexico_Colonial_Maya	Mexico	1562.0	778785	n/a (female)	A2+(64)	-2.65	-2.25	-6.95	0.17365	0.16724
+Colonial_Americas	LDC020.AG	Peru_Colonial_Colonial	Peru	1452.0	878646	Q-Z5915	..	-4.51	-2.29	-8.43	0.17075	0.16294
+Colonial_Americas	I10862.AG	Mexico_Colonial_Maya	Mexico	1600.0	569000	Q-L54	A2	-3.07	-2.6	-6.7	0.17472	0.16958
+Colonial_Americas	I10859.AG	Mexico_Colonial_Maya	Mexico	1600.0	743189	n/a (female)	B2	-2.92	-2.81	-7.45	0.17521	0.16885
+Colonial_Americas	I34467.TW	Argentina_Cordoba_700BP-oEurope	Argentina	1495.0	975478	Q-Z19432	C1b	-4.48	-3.32	-9.3	0.18011	0.16826
+Colonial_Americas	I10863.AG	Mexico_Colonial_Maya	Mexico	1600.0	788692	n/a (female)	A2m	-3.27	-3.49	-7.69	0.17491	0.16804
+Colonial_Americas	I8558.AG	Mexico_Colonial_European	Mexico	1600.0	839169	I-Y7153	X2d2	-4.08	-7.1	-5.45	0.16435	0.15883
+Italy_Lazio_Sardinia_EM	SNN003.AG	Italy_Sardinia_Medieval	Italy	1469.0	415511	n/a (female)	H3f1	-3.73	-2.46	-4.42	0.1664	0.1607
+Italy_Lazio_Sardinia_EM	R52.SG	Italy_Lazio_Medieval_EarlyModern	Italy	1350.0	651472	G-Z6228	T1a1	-2.85	-3.43	-4.12	0.17079	0.15878
+Italy_Lazio_Sardinia_EM	R56.SG	Italy_Lazio_Medieval_EarlyModern	Italy	1350.0	753634	n/a (female)	U5b3f	-2.87	-4.78	-5.81	0.17217	0.15933
+Italy_Lazio_Sardinia_EM	R1287.SG	Italy_Lazio_Medieval_EarlyModern	Italy	1425.0	857494	R-Y266910	T2b	-2.37	-4.94	-5.81	0.17092	0.15841
+Italy_Lazio_Sardinia_EM	R53.SG	Italy_Lazio_Medieval_EarlyModern	Italy	1350.0	907096	E-BY46455	U2e1c1	-2.95	-5.03	-5.73	0.17108	0.15916
+Italy_Lazio_Sardinia_EM	R1225.SG	Italy_Lazio_PalazzodellaCancelleria_Medieval-oAegean	Italy	1475.0	622317	J-BY103017	..	-3.27	-5.1	-4.38	0.17098	0.15874
+Italy_Lazio_Sardinia_EM	SNN001.AG	Italy_Sardinia_Medieval-1	Italy	1347.0	129218	E-BY14150	U5a1d2a	-3.56	-5.12	-3.2	0.16825	0.16261
+Italy_Lazio_Sardinia_EM	R61.SG	Italy_Lazio_Medieval_EarlyModern-oCentralEurope	Italy	1350.0	950150	R-Z2118	HV	-4.07	-5.17	-8.56	0.17139	0.15873
+Italy_Lazio_Sardinia_EM	R970.SG	Italy_Lazio_Medieval_EarlyModern-o	Italy	1650.0	608303	J-L25	J1b3	-3.65	-5.21	-5.54	0.17115	0.15884
+Italy_Lazio_Sardinia_EM	R57.SG	Italy_Lazio_Medieval_EarlyModern	Italy	1350.0	867096	n/a (female)	I1a1a3	-2.37	-5.32	-6.15	0.1727	0.1598
+Italy_Lazio_Sardinia_EM	SNN002.AG	Italy_Sardinia_Medieval-2	Italy	1346.0	140897	R1b	H1j2a	-3.37	-5.44	-3.28	0.16688	0.16246
+Italy_Lazio_Sardinia_EM	R1290.SG	Italy_Lazio_Medieval_EarlyModern	Italy	1348.0	840521	n/a (female)	H1c3a	-3.72	-5.52	-6.75	0.17072	0.15883
+Italy_Lazio_Sardinia_EM	R973.SG	Italy_Lazio_Medieval_EarlyModern	Italy	1650.0	839656	n/a (female)	HV+16311	-3.94	-5.55	-6.1	0.17201	0.15933
+Italy_Lazio_Sardinia_EM	R969.SG	Italy_Lazio_Medieval_EarlyModern	Italy	1650.0	1081831	J-FTB66281	U5b	-3.64	-5.75	-5.68	0.17135	0.1591
+Italy_Lazio_Sardinia_EM	R1286.SG	Italy_Lazio_Medieval_EarlyModern-oCentralEurope	Italy	1430.0	832933	I-FT151924	H1g1	-3.65	-5.91	-8.3	0.17154	0.15922
+Italy_Lazio_Sardinia_EM	R1223.SG	Italy_Lazio_PalazzodellaCancelleria_Medieval-oEurope	Italy	1475.0	557415	R-L135	..	-2.93	-5.99	-6.46	0.17099	0.15843
+Italy_Lazio_Sardinia_EM	R1289.SG	Italy_Lazio_Medieval_EarlyModern-oIberian	Italy	1425.0	694647	n/a (female)	K1a4a1	-4.62	-6.12	-7.31	0.17128	0.15843
+Italy_Lazio_Sardinia_EM	R55.SG	Italy_Lazio_Medieval_EarlyModern-oCentralEurope	Italy	1350.0	947027	G-FGC8346	J2b1a	-4.28	-6.88	-6.58	0.17006	0.15789
+Italy_Lazio_Sardinia_EM	R1221.SG	Italy_Lazio_Medieval_EarlyModern-oCentralEurope	Italy	1475.0	902265	J-Z32056	H1e2	-3.23	-6.93	-7.63	0.17292	0.16004
+Italy_Lazio_Sardinia_EM	R1219.SG	Italy_Lazio_Medieval_EarlyModern-oCentralEurope	Italy	1442.0	971012	E-V13	H11a	-5.21	-7.1	-9.12	0.17232	0.1595
+Italy_Lazio_Sardinia_EM	R1220.SG	Italy_Lazio_Medieval_EarlyModern-oCentralEurope	Italy	1475.0	800284	R-BY3483	T2f1a1	-4.13	-7.42	-8.16	0.17307	0.16029
+Italy_Lazio_Sardinia_EM	R1224.SG	Italy_Lazio_Medieval_EarlyModern-oCentralEurope	Italy	1475.0	821538	G-S18765	T2b4f	-1.8	-7.99	-6.54	0.17252	0.15957
+Italy_Lazio_Sardinia_EM	R1288.SG	Italy_Lazio_Medieval_EarlyModern-oCentralEurope	Italy	1425.0	851817	n/a (female)	I3a1	-4.21	-8.01	-8.0	0.17118	0.15856
+Ottoman_Turkey_Serbia	I20572.AG	Turkey_OttomanPeriod_ArabGraves	Turkey	1388.0	861755	J-PF5456	X2p	-1.26	-0.83	-3.15	0.16361	0.1566
+Ottoman_Turkey_Serbia	I20322_d.AG	Turkey_OttomanPeriod_ArabGraves	Turkey	1475.0	283772	T-L206	W9	-1.41	-1.08	-2.62	0.16305	0.1591
+Ottoman_Turkey_Serbia	BOG028.SG	Turkey_OttomanPeriod_Modern	Turkey	1450.0	828852	n/a (female)	HV1b3b	-1.61	-1.13	-4.46	0.17408	0.16213
+Ottoman_Turkey_Serbia	I4539.AG	Turkey_OttomanPeriod	Turkey	1513.0	778645	G-Y99680	T2a3	-2.17	-1.35	-2.73	0.16193	0.15649
+Ottoman_Turkey_Serbia	MA2195.SG	Turkey_OttomanPeriod_Ottoman-1	Turkey	1500.0	665475	n/a (female)	D4j	-2.05	-1.82	-5.99	0.17656	0.1626
+Ottoman_Turkey_Serbia	MA2196.SG	Turkey_OttomanPeriod_Ottoman-2	Turkey	1500.0	268199	n/a (female)	K	-1.72	-1.87	-3.85	0.17351	0.15984
+Ottoman_Turkey_Serbia	I4540.AG	Turkey_OttomanPeriod	Turkey	1540.0	825522	E-Y49668	R0a2	-2.6	-2.17	-4.99	0.16366	0.15706
+Ottoman_Turkey_Serbia	I20323.AG	Turkey_OttomanPeriod_ArabGraves	Turkey	1475.0	853328	n/a (female)	K1b1c	-3.17	-2.21	-5.85	0.16544	0.15814
+Ottoman_Turkey_Serbia	I20326.AG	Turkey_OttomanPeriod_ArabGraves	Turkey	1475.0	845411	J-Y209312	T2a1a	-0.9	-2.4	-3.74	0.16305	0.15616
+Ottoman_Turkey_Serbia	I20570.AG	Turkey_OttomanPeriod_ArabGraves	Turkey	1550.0	854180	n/a (female)	K1a	-0.83	-2.57	-3.54	0.16469	0.15776
+Ottoman_Turkey_Serbia	I14844.AG	Turkey_OttomanPeriod	Turkey	1564.0	847262	I-Y244790	H47a	-1.07	-3.04	-2.6	0.1617	0.15622
+Ottoman_Turkey_Serbia	I20328.AG	Turkey_OttomanPeriod_ArabGraves	Turkey	1551.0	835980	n/a (female)	J2b2	-3.0	-3.28	-5.45	0.16614	0.15928
+Ottoman_Turkey_Serbia	I14820.AG	Turkey_OttomanPeriod	Turkey	1560.0	824006	n/a (female)	U5b1b1+@16192	-3.29	-3.76	-5.66	0.16167	0.15525
+Ottoman_Turkey_Serbia	I20324.AG	Turkey_OttomanPeriod_ArabGraves	Turkey	1475.0	862077	n/a (female)	H13a1a1	-3.35	-3.86	-4.24	0.16456	0.15785
+Ottoman_Turkey_Serbia	R9662.SG	Serbia_OttomanPeriod_Ottoman	Serbia	1546.0	534809	n/a (female)	..	-4.27	-3.91	-7.61	0.17055	0.15748
+Ottoman_Turkey_Serbia	I20571.AG	Turkey_OttomanPeriod_ArabGraves	Turkey	1486.0	869151	J-Y79228	K1a12a1a	-1.48	-4.01	-5.07	0.16565	0.15845
+Ottoman_Turkey_Serbia	I20329.AG	Turkey_OttomanPeriod_ArabGraves	Turkey	1550.0	860209	n/a (female)	H43	-3.68	-4.47	-5.74	0.1664	0.15953
+Ottoman_Turkey_Serbia	I20327.AG	Turkey_OttomanPeriod_ArabGraves	Turkey	1550.0	853901	I-S25733	A17	-2.17	-4.5	-5.54	0.16474	0.15793
+Ottoman_Turkey_Serbia	I20325.AG	Turkey_OttomanPeriod_ArabGraves	Turkey	1475.0	822895	n/a (female)	HV14a	-1.38	-4.69	-3.78	0.16399	0.15776
+Ottoman_Turkey_Serbia	I20573.AG	Turkey_OttomanPeriod_ArabGraves	Turkey	1421.0	855772	N-A9416	U4a1d	-4.26	-5.2	-6.65	0.16426	0.15743
+Ottoman_Turkey_Serbia	R6737.SG	Serbia_OttomanPeriod_Ottoman	Serbia	1562.0	708099	n/a (female)	..	-4.95	-5.45	-9.72	0.16853	0.15623
+Ottoman_Turkey_Serbia	R3906.SG	Serbia_OttomanPeriod_Ottoman	Serbia	1559.0	539757	I-BY169301	..	-4.42	-5.76	-7.36	0.1704	0.15738
+Ottoman_Turkey_Serbia	I14823.AG	Turkey_OttomanPeriod	Turkey	1573.0	831214	R-Z325	T1a2	-3.03	-6.57	-5.06	0.16165	0.15548
+Portugal_EarlyModern	LP123_8.TW	Portugal_KingdomOfPortugal	Portugal	1350.0	143915	..	..	0.49	-3.04	-1.16	0.17043	0.16208
+Portugal_EarlyModern	LP117_10.TW	Portugal_KingdomOfPortugal	Portugal	1350.0	165401	E-M81	..	-1.71	-3.09	-4.27	0.17193	0.162
+Portugal_EarlyModern	LP114_4.TW	Portugal_KingdomOfPortugal	Portugal	1350.0	613136	..	..	-3.84	-3.94	-4.58	0.17308	0.16343
+Portugal_EarlyModern	LP114_5.TW	Portugal_KingdomOfPortugal	Portugal	1350.0	325151	J-CTS5338	..	-1.94	-4.02	-2.93	0.17412	0.16532
+Portugal_EarlyModern	LP111_3.TW	Portugal_KingdomOfPortugal	Portugal	1300.0	189487	..	..	-2.27	-4.56	-4.76	0.17309	0.16374
+Portugal_EarlyModern	LP112_9.TW	Portugal_KingdomOfPortugal	Portugal	1750.0	423720	..	..	-4.16	-4.99	-5.58	0.16994	0.16139
+Portugal_EarlyModern	LP123_6.TW	Portugal_KingdomOfPortugal	Portugal	1350.0	607830	Q-Y145415	..	-4.71	-5.18	-6.61	0.17592	0.16578
+Portugal_EarlyModern	LP116_10.TW	Portugal_KingdomOfPortugal	Portugal	1750.0	450968	E-Y282541	..	-3.45	-5.27	-5.16	0.1725	0.16244
+Portugal_EarlyModern	LP123_2.TW	Portugal_KingdomOfPortugal	Portugal	1350.0	666773	..	..	-3.03	-5.79	-5.47	0.17308	0.16349
+Portugal_EarlyModern	LP112_16.TW	Portugal_KingdomOfPortugal	Portugal	1350.0	555842	..	..	-3.48	-5.8	-6.38	0.17336	0.16401
+Portugal_EarlyModern	LP111_8.TW	Portugal_KingdomOfPortugal	Portugal	1750.0	749862	E-Z16661	..	-3.83	-5.87	-6.13	0.17135	0.16172
+Portugal_EarlyModern	LP114_3.TW	Portugal_KingdomOfPortugal	Portugal	1350.0	683027	J-Y60973	..	-3.29	-5.87	-4.5	0.17385	0.1638
+Portugal_EarlyModern	LP116_9.TW	Portugal_NapoleonicWar	Portugal	1850.0	985268	R-FGC8395	..	-5.6	-5.93	-10.16	0.17275	0.16077
+Portugal_EarlyModern	LP114_7.TW	Portugal_KingdomOfPortugal	Portugal	1300.0	640025	R-L52	..	-3.63	-5.99	-6.53	0.17286	0.16332
+Portugal_EarlyModern	LP113_4.TW	Portugal_KingdomOfPortugal	Portugal	1350.0	949091	J-S18910	..	-2.89	-6.32	-5.78	0.17066	0.16029
+Portugal_EarlyModern	LP113_9.TW	Portugal_KingdomOfPortugal	Portugal	1750.0	693049	J-CTS5332	..	-3.48	-6.76	-5.16	0.17336	0.16301
+Portugal_EarlyModern	LP113_1.TW	Portugal_KingdomOfPortugal	Portugal	1300.0	790685	E-Y141317	..	-4.27	-6.91	-6.14	0.17216	0.16246
+Portugal_EarlyModern	LP112_12.TW	Portugal_KingdomOfPortugal	Portugal	1750.0	1021927	..	..	-3.8	-7.11	-6.47	0.17281	0.16112
+Portugal_EarlyModern	LP115_8.TW	Portugal_KingdomOfPortugal	Portugal	1750.0	518001	..	..	-2.53	-7.24	-4.25	0.172	0.16217
+Portugal_EarlyModern	LP117_7.TW	Portugal_KingdomOfPortugal	Portugal	1350.0	745264	R-L151	..	-4.21	-7.6	-5.54	0.17276	0.16267
+Portugal_EarlyModern	LP117_11.TW	Portugal_NapoleonicWar	Portugal	1850.0	999090	I-BY128724	..	-3.44	-7.79	-6.97	0.17224	0.16134
+Portugal_EarlyModern	LP112_11.TW	Portugal_KingdomOfPortugal	Portugal	1750.0	796067	..	..	-3.08	-8.01	-6.28	0.1713	0.1612
+Spain_Nazari_LateMed	I3810.AG	Spain_NazariPeriod_African_Muslim	Spain	1550.0	106749	n/a (female)	L2e1	-0.22	0.01	-1.95	0.18591	0.18224
+Spain_Nazari_LateMed	I3809.AG	Spain_NazariPeriod_Muslim	Spain	1550.0	58508	R	U6a3b	-0.72	-0.13	-0.41	0.1667	0.1628
+Spain_Nazari_LateMed	I7423.AG	Spain_NazariPeriod_Muslim-o	Spain	1550.0	105225	R-L151	H20c	-1.28	-0.49	-3.04	0.16672	0.16318
+Spain_Nazari_LateMed	CAN.001.SG	Spain_PuntaAzul_LateMiddleAges	Spain	1315.0	138582	E-L19	..	-2.2	-0.85	-2.59	0.17683	0.16561
+Spain_Nazari_LateMed	I8146.AG	Spain_NazariPeriod_LateMuslim	Spain	1400.0	176319	n/a (female)	H3a1	-0.42	-1.89	-1.31	0.1718	0.16516
+Spain_Nazari_LateMed	CAN.042.SG	Spain_Cascajo_LateMiddleAges	Spain	1410.0	91676	E-L19	..	-1.94	-2.36	-1.16	0.17886	0.16747
+Spain_Nazari_LateMed	CAN.004.SG	Spain_PuntaAzul_MiddleAges	Spain	1345.0	102768	..	..	0.1	-2.39	-0.29	0.1788	0.16789
+Spain_Nazari_LateMed	CAN.008.SG	Spain_ElAgujero_LateMiddleAges	Spain	1367.0	85815	T-Y47963	..	-1.57	-2.63	-1.29	0.17529	0.16491
+Spain_Nazari_LateMed	I7424.AG	Spain_NazariPeriod_Muslim	Spain	1550.0	552403	n/a (female)	U5b1+16189+@16192	-1.78	-4.08	-4.27	0.16381	0.15897
+Spain_Nazari_LateMed	I3808.AG	Spain_NazariPeriod_Muslim	Spain	1550.0	593886	n/a (female)	H1	-3.06	-4.47	-3.73	0.16369	0.15896
+Spain_Nazari_LateMed	I7425.AG	Spain_NazariPeriod_Muslim	Spain	1550.0	723547	n/a (female)	W6	-3.7	-5.4	-5.21	0.16606	0.1606

@@ -1,0 +1,10 @@
+test_id	description	group_a	group_b	fisher_p_onesided
+T1_Mod2_LatAm_vs_All7Ctrl	1000G Mod2 JewSpec: Latin America vs All 7 Controls	30/347 (8.6%)	0/657 (0.0%)	6.13e-15
+T2_Mod2_LatAm_vs_NEUR	1000G Mod2 JewSpec: Latin America vs Northern Europe (CEU/GBR/FIN)	30/347 (8.6%)	0/289 (0.0%)	7.04e-09
+T3_Mod2_Seph_LatAm_vs_Ctrl	1000G Mod2 Seph/NAfr: Latin America vs All 7 Controls	23/347 (6.6%)	0/657 (0.0%)	1.49e-11
+T4_Mod2_Seph_LatAm_vs_TSI	1000G Mod2 Seph/NAfr: Latin America vs TSI Tuscany	23/347 (6.6%)	0/107 (0.0%)	1.73e-03
+T5_Mod2_Seph_CLMPURMXL_vs_IBS	1000G Mod2 Seph/NAfr: CLM+PUR+MXL vs IBS Spain (unscaled)	21/262 (8.0%)	3/107 (2.8%)	4.70e-02
+T6_Mod2_IBS_vs_All7Ctrl	1000G Mod2 JewSpec: IBS Spain vs All 7 Controls	5/107 (4.7%)	0/657 (0.0%)	4.97e-05
+T7_Comb_Seph_LatAm_vs_Ctrl	1000G Combined Mod1+Mod2 Seph/Tar: Latin America vs All 7 Controls	25/347 (7.2%)	1/657 (0.2%)	2.89e-11
+T8_Mod4_GSE_vs_500Ctrl	GSE21248 (excl AJ outlier GSM531197) Seph/Tar vs 500 1KG Controls on identical 216k mask	11/99 (11.1%)	5/500 (1.0%)	3.23e-06
+T9_Mod4_GSE_vs_NEURCtrl	GSE21248 (excl AJ outlier) Seph/Tar vs 289 1KG NEUR Controls on identical 216k mask	11/99 (11.1%)	5/289 (1.7%)	2.53e-04
