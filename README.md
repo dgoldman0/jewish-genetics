@@ -48,6 +48,12 @@ Standalone public ancient-DNA and population-genetics research repository invest
 
 The experiments compare repeated searches, stored measurements and CPU and GPU implementations against the same historical results.
 
+## Closed studies
+
+### [Converso ancestry and chromosome sharing](converso_ibd_discovery/README.md)
+
+In two Latin American datasets, a larger fraction of participants matched Jewish reference samples over short intervals than in the selected controls. The screens could not distinguish descent through Iberian converts from other sources of shared ancestry. The study closed on 22 December 2026 and the manuscript is retired. The [toolkit proposal](converso_ibd_discovery/TOOLKIT_IDEA.md) asks how to test whether several people inherited the same chromosome copy when ancient and modern samples supply different kinds of genetic evidence.
+
 ## Repository Conventions
 
 Choose a study directory by the question it answers. The numbers in existing study names preserve references to earlier work. The [directory map](study_paths.tsv) gives the current locations of studies cited under older paths.

@@ -1,0 +1,12 @@
+role	genetic_id	group_id	y_haplo	med_id	med_y	projected_branch	reported_depth
+Ottoman_Turkey_Serbia	I4539.AG	Turkey_OttomanPeriod	G-Y99680	ROQ4	G-PH1944*(xG-Y286694,G-Y107250)	G-Y99680	22
+Spain_Nazari_LateMed	I7423.AG	Spain_NazariPeriod_Muslim-o	R-L151	I13868.AG	R-L4	R-L151	22
+Portugal_EarlyModern	LP117_7.TW	Portugal_KingdomOfPortugal	R-L151	I13868.AG	R-L4	R-L151	22
+Portugal_EarlyModern	LP114_7.TW	Portugal_KingdomOfPortugal	R-L52	I13868.AG	R-L4	R-L52	20
+Colonial_Americas	STM2.SG	SaintMartin_Colonial_African	E-M5557	I14847.SG	E-Y6923	E-M5557	15
+Italy_Lazio_Sardinia_EM	SNN002.AG	Italy_Sardinia_Medieval-2	R1b	I14904.AG	R-Y35893	R1b	12
+Italy_Lazio_Sardinia_EM	SNN002.AG	Italy_Sardinia_Medieval-2	R1b	I13868.AG	R-L4	R1b	12
+Spain_Nazari_LateMed	I3809.AG	Spain_NazariPeriod_Muslim	R	I14904.AG	R-Y35893	R	10
+Spain_Nazari_LateMed	I3809.AG	Spain_NazariPeriod_Muslim	R	I13868.AG	R-L4	R	10
+Spain_Nazari_LateMed	I3809.AG	Spain_NazariPeriod_Muslim	R	I13866.AG	J-ZS2622	R	10
+Spain_Nazari_LateMed	I3809.AG	Spain_NazariPeriod_Muslim	R	I13864.AG	J-Y15223	R	10

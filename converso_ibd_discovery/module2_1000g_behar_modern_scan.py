@@ -1,25 +1,9 @@
 #!/usr/bin/env python3
-"""
-Crypto-Jewish / Converso IBD Discovery — Module 2 (Phase-Free Diploid Engine, runs on geekom):
-Strictly phase-free unphased diploid IBD scan of all 1,218 1000 Genomes Phase 3 WGS
-genomes (targets: CLM 94, PUR 104, MXL 64, PEL 85, IBS 107, TSI 107; controls:
-CEU 99, GBR 91, FIN 99, ACB 96, ASW 61, CHB 103, YRI 108) directly against all
-87 clean Behar 2013 Western Med / North African / Italian / Ashkenazi modern Jewish
-genomes (31 NAfrJ, 19 SephJ, 10 ItJ, 27 AJ/French; ZERO GLIMPSE2 imputation, ZERO
-1000G phasing bias!) across ~200k overlapping 1240k x khazar3 GRCh37 SNPs.
+"""Historical screen of 1,218 modern genomes against 87 Behar reference samples.
 
-Every verified >=5.0 cM (<=1 opp-hom, LLR>=10) diploid locus is immediately
-cross-screened using identical unphased diploid <=1 opp-hom criteria against:
-  - all 146 clean Behar 2013 modern Jewish genomes (NAfrJ, SephJ, ItJ, AJ, MizJ),
-  - all 26 independent medieval Jewish families (7 Tarrega + 24 Erfurt),
-  - all 289 1000G Northern Europeans (CEU+GBR+FIN), 107 IBS, 107 TSI, 211 CHB+YRI,
-  - Behar non-Jewish Basque (24), Spaniards (12), Maghreb/Arabia (77), Levant (177).
-
-Outputs (~/jewish-genetics/converso_ibd_discovery/work/module2/):
-  - module2_1000g_modern_jew_segments.tsv
-  - module2_1000g_modern_distinct_loci.tsv
-  - module2_1000g_sample_summary.tsv
-  - module2_1000g_pop_summary.tsv
+The seed genotypes came from modern panels. Secondary compatibility counts
+included imputed medieval genotypes. The resulting group labels are selection
+flags only. See README.md for their limitations.
 """
 from __future__ import annotations
 

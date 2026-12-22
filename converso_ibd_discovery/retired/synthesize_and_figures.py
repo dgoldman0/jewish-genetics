@@ -1,23 +1,5 @@
 #!/usr/bin/env python3
-"""
-Crypto-Jewish / Converso IBD Discovery — Synthesis & Publication Figures (Figures 1 & 2):
-Combines Modules 1-4 (1000G phase-free diploid medieval 1240k scan, 1000G phase-free
-diploid raw Behar 2013 modern Jewish scan, 3-way continental ancestry calibration,
-AADR v66.p1 2M post-1300 CE Early Modern/Colonial burial screen, and independent
-NCBI GEO GSE21248 Latin American replication) into compact tracked outputs and
-two publication-grade vector figures.
-
-Outputs:
-  - outputs/inputs.tsv
-  - outputs/cohort_carrier_summary.tsv
-  - outputs/jewish_specific_loci_catalog.tsv
-  - outputs/multi_locus_candidates_and_benchmarks.tsv
-  - outputs/aadr_post1300_group_summary.tsv
-  - outputs/aadr_post1300_burials_key.tsv
-  - outputs/statistical_tests_summary.tsv
-  - figures/fig1_converso_cohort_enrichment_and_replication.{pdf,png}
-  - figures/fig2_converso_ideogram_and_aadr_earlymodern.{pdf,png}
-"""
+"""Historical generator for the retired paper and claim tables. See retired/README.md."""
 from __future__ import annotations
 
 from pathlib import Path
@@ -30,7 +12,7 @@ import pandas as pd
 from scipy import stats
 
 HERE = Path(__file__).resolve().parent
-WORK = HERE / "work"
+WORK = HERE.parent / "work"
 OUT = HERE / "outputs"
 FIG = HERE / "figures"
 OUT.mkdir(parents=True, exist_ok=True)

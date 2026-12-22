@@ -1,33 +1,8 @@
 #!/usr/bin/env python3
-"""
-Crypto-Jewish / Converso IBD Discovery — Module 4 (Phase B, runs on geekom):
-Independent Latin American replication cohort from NCBI GEO GSE21248
-(Bryc et al. 2010 PNAS, Illumina 610-Quad hard calls in GSE21248_series_matrix.txt.gz
-+ GPL8887_table.txt: 26 Colombian, 27 Dominican, 20 Ecuadorian, 27 Puerto Rican = 100
-individuals — adding independent Colombian & Puerto Rican replication PLUS the first
-open-access screens of Dominican Republic and Ecuador in this framework).
+"""Historical comparison of the GSE21248 array cohort with 500 controls.
 
-Methodological rigor:
-  1. Exact rsID alignment onto khazar3.bim (270,711/270,898 overlap) intersected with
-     1240k GRCh37 SNPs (~198k SNPs).
-  2. Strict Illumina AA/AB/BB allele-polarity calibration against 1000G CLM+PUR (n=198):
-     retains only unambiguous non-mid-frequency SNPs (excluding 0.42 <= AF <= 0.58 and
-     requiring min(|af_gse - af_ref|, |(1-af_gse) - af_ref|) <= 0.12 with >=0.08 polarity
-     margin; verified post-alignment AF correlation r >= 0.99).
-  3. Identical phase-free unphased diploid IBD engine (arm-split outside centromeres/MHC,
-     <=1 opp-hom, conservative diploid Cotterman LLR >= 10) run simultaneously on BOTH
-     GSE21248 (100) AND 1000G controls (CEU 99, GBR 91, FIN 99, CHB 103, YRI 108) on the
-     exact same ~160k polarized SNP mask against:
-       (a) all 87 clean Behar 2013 Western/NAfr/Italian/Ashkenazi modern Jews, AND
-       (b) all 31 unique imputed medieval Jewish burials (26 independent families),
-     cross-screened with the exact same multi-carrier Jewish specificity gate.
-
-Outputs (~/jewish-genetics/converso_ibd_discovery/work/module4/):
-  - module4_gse21248_qc.tsv
-  - module4_gse21248_modern_distinct_loci.tsv
-  - module4_gse21248_medieval_distinct_loci.tsv
-  - module4_gse21248_sample_summary.tsv
-  - module4_gse21248_pop_summary.tsv
+This run used a different marker mask and thresholds from the first two
+screens. See README.md for the endpoint and excluded outlier.
 """
 from __future__ import annotations
 

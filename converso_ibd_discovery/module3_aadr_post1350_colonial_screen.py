@@ -1,32 +1,9 @@
 #!/usr/bin/env python3
-"""
-Crypto-Jewish / Converso IBD Discovery — Module 3 (runs on geekom):
-Post-1300 CE Early Modern & Colonial AADR v66.p1 2M archaeological burial screen.
-Streams the public AADR v66.p1 2M TGENO archive (~20 s) to extract:
-  - Early Modern Portugal (KingdomOfPortugal 1300-1750 CE, Islamic, NapoleonicWar)
-  - Late Medieval / Early Modern Spain (NazariPeriod/Morisco, Canary Islands, LateMiddleAges)
-  - Late Medieval / Early Modern Italy (Lazio_Medieval_EarlyModern incl. -oIberian, Sardinia)
-  - Ottoman-era Turkey & Serbia (1388-1573 CE)
-  - Colonial Americas (Mexico_Colonial/EarlyColonial, Peru_Colonial, Argentina-oEurope,
-    SaintMartin_Colonial, USA_Maryland_Historic_AfricanAmerican-oHighEuropean/_African_European)
-  - Early Modern Belgium (1425-1700 CE, Antwerp/Flanders corridor)
-  - Early Modern England control (Cambridgeshire Medieval/EarlyModern)
-  - Reference anchors: 11 Tarrega (PRJEB107193), 33 Erfurt, 6 Yoruba.DG, and modern Basque/Spanish.DG.
+"""Historical archaeological screen using public AADR v66.p1 and Tàrrega data.
 
-For every target burial (>=50,000 1240k SNPs), computes:
-  1. 5 Mb block-jackknife f4 statistics (all SNPs + transversions):
-       - f4(Yoruba, Burial; Spain_Basque_Ref, Tarrega_Iberian)
-       - f4(Yoruba, Burial; Spain_Basque_Ref, Erfurt_ME)
-       - f4(Yoruba, Burial; England_EarlyModern, Tarrega_Iberian)
-  2. Raw imputation-free AADR 2M pairwise kinship & sliding 10 cM window IBD screen
-     against all 31 imputed-tier medieval Jewish burials (7 Tarrega + 24 Erfurt),
-     reporting genome-wide mismatch ratio/Z and any raw >=10 cM candidate tract
-     passing both all-SNP and transversion drops.
-
-Outputs (~/jewish-genetics/converso_ibd_discovery/work/module3/):
-  - module3_aadr_post1350_f4_and_ibd.tsv
-  - module3_aadr_post1350_group_summary.tsv
-  - module3_aadr_post1350_raw_tracts.tsv
+The original group labels and dates are retained for auditing. The American
+selection also admitted precolonial samples. See README.md for the actual
+scope of the allele-frequency contrasts and sliding windows.
 """
 from __future__ import annotations
 
@@ -49,8 +26,8 @@ WORK.mkdir(parents=True, exist_ok=True)
 AADR_2M_ZST = HOME / "adna-cross-site-kinship" / "02_pacific" / "work" / "2M.geno.zst"
 AADR_2M_IND = HOME / "adna-cross-site-kinship" / "02_pacific" / "work" / "v66.p1_2M_compatibility.aadr.patch.PUB.ind"
 AADR_ANNO = HOME / "adna-cross-site-kinship" / "02_pacific" / "work" / "v66.p1_1240K.aadr.PUB.anno"
-SNP_GRID_NPZ = HOME / "dna-phase8" / "tarrega_1348_ibd_v1" / "work" / "tier1_full.npz"
-ROQ_NPZ = HOME / "dna-phase8" / "tarrega_1348_ibd_v1" / "work" / "roquetes_11_called.npz"
+SNP_GRID_NPZ = Path(os.environ["AADR_PUBLIC_GRID_NPZ"])
+ROQ_NPZ = Path(os.environ["TARREGA_PUBLIC_CALLS_NPZ"])
 
 TAR_IBE = {"ROQ2", "ROQ3", "ROQ13"}
 TAR_WEST = {"ROQ1", "ROQ4", "ROQ5", "ROQ7"}

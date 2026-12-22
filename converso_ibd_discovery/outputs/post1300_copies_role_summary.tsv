@@ -1,0 +1,10 @@
+study_role	n_euch_triples	n_ts_and_tv_pos	n_all4_omit_pos	n_strong_comb5	max_comb_diff
+Portugal_EarlyModern	41	1	0	0	1.592
+Spain_Nazari_LateMed	49	0	0	0	1.388
+Belgium_EarlyModern	157	2	0	0	1.301
+Italy_Lazio_Sardinia_EM	30	0	0	0	1.243
+England_EarlyModern_Ctrl	161	1	0	0	1.209
+Colonial_Americas	38	1	0	0	0.743
+Ottoman_Turkey_Serbia	22	0	0	0	0.658
+Portugal_LateIslamic	4	0	0	0	0.208
+Colonial_USA_Admixed	14	0	0	0	-1.085

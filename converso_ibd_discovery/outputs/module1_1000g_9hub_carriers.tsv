@@ -1,0 +1,2 @@
+hub_id	chrom	sample_id	pop	n_pinned	n_incomp	incomp_rate	max_compat_cm	max_compat_snps	hit_class
+H_chr18_MEEU	18	NA20772	TSI	1013	9	0.00888	2.53	470	full_core

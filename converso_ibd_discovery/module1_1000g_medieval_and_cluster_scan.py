@@ -1,32 +1,9 @@
 #!/usr/bin/env python3
-"""
-Crypto-Jewish / Converso IBD Discovery — Module 1 (Phase-Free Diploid Engine, runs on geekom):
-Strictly phase-free unphased diploid IBD scan of all 1,218 1000 Genomes Phase 3 WGS
-genomes on the 1240k GRCh37 grid (targets: CLM 94, PUR 104, MXL 64, PEL 85, IBS 107,
-TSI 107; controls: CEU 99, GBR 91, FIN 99, ACB 96, ASW 61, CHB 103, YRI 108) against
-all 31 unique imputed medieval Jewish burials (26 independent family blocks: 7 Tarrega
-[6 families] + 24 Erfurt [20 families]) plus Stage 4e/4f's 9 verified medieval hubs.
+"""Historical screen of 1,218 modern genomes against 31 imputed medieval genomes.
 
-Key methodological safeguards:
-  1. Strictly phase-free diploid IBS0 (<=1 opposite homozygote) + conservative LD-thinned
-     (>=0.05 cM) diploid Cotterman IBD1 LLR (>=10 at >=5 cM; >=14 at >=8 cM), eliminating
-     1000G trio/admixture phasing-switch asymmetry across TSI/GBR/FIN vs. CLM/PUR/IBS.
-  2. Explicit chromosome arm splitting at every GRCh37 centromere/MHC/chr8p23 masked
-     interval and at any >1.0 cM genetic map gap (zero centromere-spanning segments).
-  3. Independent family-block counting (collapsing close kin I14850+I14853, I14904+I13869,
-     I14852+ROQ7, I13863+I14851, ROQ2+ROQ13 into 26 medieval family blocks).
-  4. Exact unphased diploid cross-screen of every verified >=5 cM locus against:
-     - all 26 medieval Jewish families (Tarrega vs. Erfurt),
-     - all 146 clean Behar 2013 modern Jewish genomes (NAfrJ, SephJ, ItJ, AJ, MizJ),
-     - all 289 1000G Northern Europeans (CEU+GBR+FIN), 107 IBS, 107 TSI, 211 CHB+YRI,
-     - Behar non-Jewish Basque (24), Spaniards (12), Maghreb/Arabia (77), Levant (177).
-
-Outputs (~/jewish-genetics/converso_ibd_discovery/work/module1/):
-  - module1_1000g_medieval_segments.tsv
-  - module1_1000g_distinct_loci.tsv
-  - module1_1000g_sample_summary.tsv
-  - module1_1000g_pop_summary.tsv
-  - module1_1000g_9hub_carriers.tsv
+The screen used unphased diploid genotypes. The pass8 flag marks a stricter
+subset. The main count used the lower threshold. See README.md for the
+difference between pair scores and secondary compatibility checks.
 """
 from __future__ import annotations
 
