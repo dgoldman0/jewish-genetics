@@ -1,0 +1,4 @@
+target	testable_AA	testable_AB	testable_BB	clean_entries	clean_participants	aadr_entries	aadr_participants	shared_entries	clean_only_entries	aadr_only_entries	jaccard
+SB605.SG	14713	490	25825	104	151	91	142	41	63	50	0.2662
+SB676.SG	14713	494	25828	155	175	70	83	51	104	19	0.2931
+ALL	29426	984	51653	259	285	161	208	92	167	69	0.2805

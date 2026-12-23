@@ -1,0 +1,7 @@
+panel	target	direct_participants	direct_bray	direct_behar	indirect_via_erfurt_tarrega	both_direct_and_indirect	direct_only_new	indirect_only	union_participants_connected_to_norwich	union_bray	union_behar
+norwich_main_12cm	SB605.SG	151	130	21	13	6	145	7	158	137	21
+norwich_main_12cm	SB676.SG	175	160	15	4	3	172	1	176	161	15
+norwich_main_12cm	ALL	285	252	33	17	11	274	6	291	258	33
+norwich_exploratory_8cm	SB605.SG	151	130	21	35	19	132	16	167	145	22
+norwich_exploratory_8cm	SB676.SG	175	160	15	50	29	146	21	196	181	15
+norwich_exploratory_8cm	ALL	285	252	33	82	56	229	26	311	277	34
