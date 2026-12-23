@@ -1,0 +1,4 @@
+panel	measured_links	loci_pairs	loci_triples	loci_quartets	junctions_2cm	recurrences	n_extended_intervals	n_extended_participants	n_extended_pairs
+main	139	139	1	0	2	0	110	122	103
+exploratory_base	144	144	1	0	2	0	112	125	105
+exploratory_8cm	254	254	3	0	31	0	229	188	192

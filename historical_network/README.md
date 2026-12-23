@@ -36,6 +36,10 @@ The independent Genetic Network Discovery repository uses these public screens f
 
 The [calibration study](11_calibration/README.md) found a substantial excess of repeated historical matches even below 12 centimorgans. For medieval stretches from 8 to under 12 centimorgans, the pair-weighted rate of passing both marker checks was 42.7%, compared with 6.1% using other people from the same site, population stratum and assay. The cross-era sample had only ten intervals with measurable substitutes.
 
+## Expanding the exploratory panel to 8–12 cM
+
+The [8–12 cM exploratory panel evaluation](13_exploratory_8cm_panel/README.md) appends all 110 already-calibrated medieval 8–12 cM segments (80 pairs, 48 newly linked, 8 connecting Tàrrega and Erfurt) into a separate exploratory release (`254` links across `122` pairs; main `12 cM` network unchanged). Under 9,999 matched reassignments, single-hop reach gains remain largely geometric (`+63` monotone participants vs `+49.6` expected, `p = 0.0830`; `+59` undirected vs `+57.1` expected, `p = 0.4177`), whereas dual-carrier same-locus concordance more than doubles (`16` to `35` quartets, `+19` vs `+1.67`, `p = 0.0007`; `23` to `41` living participants, `p = 0.0007`) and removes the `I14903.AG` hub vulnerability (`16` quartets across `7` loci on holdout, `p = 0.0004`). All 19 newly added quartets across 5 new medieval pair-loci—including a second cross-site Tàrrega–Erfurt locus (`I14903.AG × ROQ2`, chromosome 4)—favor single-copy diploid inheritance on both all markers and transversions alone.
+
 ## When another comparison is worth making
 
 The [review of overlooked pairs](12_reconsideration/README.md) found a route back to one of the 26 supported pairs that the search from Tàrrega missed. Two people buried at Erfurt acquired a mutual contact in round 21. The complete archive records an 18.58-centimorgan match between them on a different chromosome from either of the two matches that suggested the comparison. The later quality filters retain the 18.58-centimorgan match and remove both clues.
