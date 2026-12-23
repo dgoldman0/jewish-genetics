@@ -1,0 +1,12 @@
+category	locus_label	chrom	start_cm	end_cm	length_cm	person_a	bridge_b	person_c	n99	c3_all	ibs0_ab	ibs0_bc	ibs0_ac	tv_n99	c3_tv	tv_ibs0_ac	llr_1v2_bridge	tv_llr_1v2_bridge	longest_zero_conflict_cm
+toolkit_triple_norwich	chr4_3site_norwich_tarrega_erfurt	4	27.0422	34.8819	7.84	SB676.SG	I14903.AG	ROQ2	2602	0	0	0	0	561	0	0	1007.81	197.29	7.84
+toolkit_triple_norwich	chr4_norwich_erfurt_erfurt	4	48.8178	57.2628	8.45	I13862.AG	SB605.SG	I13868.AG	2032	0	0	0	0	457	0	0	403.75	67.29	8.45
+toolkit_triple_norwich	chr15_norwich_erfurt_erfurt	15	75.5700	83.2100	7.64	I13864.AG	SB676.SG	I14736.AG	2247	0	0	0	0	452	0	0	970.00	215.40	7.64
+toolkit_triple_prior	chr10_erfurt_tarrega_trio	10	102.0300	118.4300	16.40	I13862.AG	I14738.SG	ROQ4	5243	0	0	0	0	1021	0	0	1617.74	333.34	16.40
+toolkit_triple_prior	chr3_erfurt_trio	3	168.4200	178.0600	9.64	I13867.AG	I14740.SG	I14852.AG.TW	3839	0	0	0	0	889	0	0	1443.19	366.29	9.64
+toolkit_triple_prior	chr10_erfurt_trio	10	20.7400	29.2000	8.46	I13865.AG	I14903.AG	I13868.AG	1272	0	0	0	0	239	0	0	216.73	42.43	8.46
+two_hop_contrast	chr4_opposite_copy_I14741_I14903_SB676	4	27.0422	33.0000	5.96	I14741.AG.TW	I14903.AG	SB676.SG	1707	117	0	0	117	362	21	21	-711.53	-130.68	1.51
+two_hop_contrast	chr4_opposite_copy_I14741_I14903_ROQ2	4	29.0000	33.0000	4.00	I14741.AG.TW	I14903.AG	ROQ2	985	61	0	0	61	212	10	10	-386.60	-67.76	1.08
+chr5_cluster	chr5_SB676_I13867_I14736	5	65.0700	73.7300	8.66	I13867.AG	SB676.SG	I14736.AG	3283	0	0	0	0	618	0	0	940.08	208.16	8.66
+chr5_cluster	chr5_I14903_SB676_I13867	5	65.0700	73.7300	8.66	I14903.AG	SB676.SG	I13867.AG	3292	41	0	0	41	627	10	10	195.88	39.71	5.85
+chr5_cluster	chr5_I14903_SB676_I14736	5	64.7600	73.7300	8.97	I14903.AG	SB676.SG	I14736.AG	3387	40	0	0	40	634	8	8	232.11	56.04	5.85

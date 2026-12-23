@@ -1,0 +1,5 @@
+panel	people	measured_links	linked_pairs	loci_pairs	loci_triples	loci_quartets	junctions_2cm	n_extended_intervals	n_extended_participants	n_extended_pairs	norwich_intervals	norwich_1hop_intervals	norwich_2hop_intervals	norwich_participants
+main	379	139	70	139	1	0	2	110	122	103	0	0	0	0
+norwich_main_12cm	381	164	84	164	1	0	4	123	135	116	13	13	0	17
+exploratory_8cm	379	254	122	254	3	0	31	229	188	192	0	0	0	0
+norwich_exploratory_8cm	381	318	149	318	6	0	54	359	222	241	130	89	41	82
