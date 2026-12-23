@@ -13,8 +13,8 @@ This study tests whether admitting those 110 already-calibrated medieval 8–12 
 
 ## Frozen Public Inputs
 
-1. Main portable panel: `genetic-networks/current/jewish.jsonl` (`379` people, `1,566` frozen Behar/Bray starting entries across `619` of `1,916` public participants, `139` links across `70` pairs).
-2. Prior exploratory panel: `genetic-networks/current/alternatives/jewish-exploratory.jsonl` (`144` links across `74` pairs, adding 5 calibrated cross-era 6–12 cM links from Study 10).
+1. Main portable panel (pinned pre-Norwich release): `genetic-networks/releases/da650205be64876c2617607b723ded141bec20ee7fe5d45eb8b24d343116dc5f/jewish.jsonl` (`379` people, `1,566` frozen Behar/Bray starting entries across `619` of `1,916` public participants, `139` links across `70` pairs).
+2. Prior exploratory panel (pinned pre-Norwich release): `genetic-networks/releases/da650205be64876c2617607b723ded141bec20ee7fe5d45eb8b24d343116dc5f/alternatives/jewish-exploratory.jsonl` (`144` links across `74` pairs, adding 5 calibrated cross-era 6–12 cM links from Study 10).
 3. Study 11 calibrated segment inventory: `../11_calibration/outputs/{people,catalog,observations,blocks}.tsv`.
 4. Toolkit: `genetic-network-discovery` (`python3 -B -m genetic_network` `placements`, `calibrate`, and `loci`).
 5. Diploid verification inputs on compute host (read-only, zero downloads): archived Bray Ashkenazi array (`BB_bray467_96k.npz`), historical 2M matrix (`medieval_jewish_and_hist_2m.npz`), `AADR v66.p1` marker table (`v66.p1_2M_compatibility.aadr.patch.PUB.snp`), and archived `GLIMPSE2` `te32` HDF5s (`ch1..22.h5`).

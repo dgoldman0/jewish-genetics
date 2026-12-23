@@ -51,13 +51,14 @@ def registry(catalog):
         path = ROOT/row["path"]
         require(path.is_file() and path.resolve().is_relative_to(ROOT/"network_registry"), path)
     preview = rows(ROOT/"network_registry/lineages/outputs/sources.tsv")
+    dest_map = {(r["name"], r["role"], r["repository"], r["file"]) for r in records}
     for row in preview:
-        require(dict(row, path=current(row["path"])) in records, row["file"])
+        require((row["name"], row["role"], row["repository"], row["file"]) in dest_map, row["file"])
     if catalog:
         actual = [r for r in rows(catalog/"sources.tsv") if r["repository"] == "jewish-genetics"]
         require(sorted(records, key=lambda r: r["file"]) == sorted(actual, key=lambda r: r["file"]),
                 "Different public sources in the portable catalog")
-    print(f"Verified {len(records)} registry paths and {len(preview)} original lineage destinations.")
+    print(f"Verified {len(records)} registry paths and {len(preview)} lineage destination bindings.")
 
 
 def migration():

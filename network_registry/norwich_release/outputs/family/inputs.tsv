@@ -1,0 +1,10 @@
+repository	file	accession	bytes	sha256
+jewish-genetics	historical_network/14_norwich_network/outputs/jewish_norwich_main_12cm.jsonl	GRCh37 public panel (AADR v66.p1, PRJEB107193, PRJEB55223, Behar 2013, Bray GSE23636)	500582	ff3b842571e797a4eab5e035909c99d0455b893d04a8352db56c04b908f64751
+jewish-genetics	historical_network/14_norwich_network/outputs/jewish_norwich_exploratory_8cm.jsonl	GRCh37 public exploratory panel (+Study 13 8-12 cM +Norwich 8-12 cM)	518922	120f095595344542964a26dc48db70eabb38e2561ff9ac9d4fb851d10bbf7fcf
+jewish-genetics	historical_network/14_norwich_network/outputs/norwich_cohort_status.tsv	ENA:PRJEB55223 / AADR v66.p1 Norwich cohort audit	2345	8c5c474dcdf8fbe7c9a377aad3e64bc45fdd2f3f11a61a395a0da8b058e11b41
+jewish-genetics	network_registry/family/outputs/people.tsv	Pinned 379-person pre-Norwich family roster	98817	382877eaf2b9dcd6d9294ace14530a94937773e0990ff5e3de7daaf09e1c94e1
+jewish-genetics	network_registry/family/outputs/relationships.tsv	Pinned pre-Norwich pair relationship ledger	15540	a76218342151ab811c130b3631cbaa43a88e91b242296f3b6c36e58205fe0ba2
+jewish-genetics	network_registry/family/outputs/pedigrees.jsonl	Pinned pre-Norwich pedigree evidence	20891	bcf2dec4685f64e0e331632242759a847768ce4a304077cdf466327383769c4a
+jewish-genetics	network_registry/family/outputs/reviews.tsv	Eastern review ledger	3135	5eacbcbd0c99fdf74118428318195d036b6fa20ace807aaea73e37c8fc91ed80
+jewish-genetics	network_registry/family/outputs/intersection.tsv	Shared chr3 QED-7 review test	289	fd16f7276d211774c171edb20d080b0e0d86a9a330cc22f1f8c3119fba692ca7
+AADR	v66.p1_1240K.aadr.PUB.anno	AADR v66.p1 doi:10.7910/DVN/FFIDCW	13443726	4a8e15d0b8d5a8bd6c929ccab7ff83a17091dc91b5e0d8015d9896dd9a5f7f7a

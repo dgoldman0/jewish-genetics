@@ -28,8 +28,9 @@ import sys
 HERE = Path(__file__).resolve().parent
 REPO_ROOT = HERE.parents[1]
 CAL_OUT = HERE.parent / "11_calibration" / "outputs"
+BASELINE_RELEASE = "da650205be64876c2617607b723ded141bec20ee7fe5d45eb8b24d343116dc5f"
 DEFAULT_TOOL = REPO_ROOT.parent / "genetic-network-discovery"
-DEFAULT_NETWORKS = REPO_ROOT.parent / "genetic-networks" / "current"
+DEFAULT_NETWORKS = REPO_ROOT.parent / "genetic-networks" / "releases" / BASELINE_RELEASE
 
 DRAWS = 9999
 SEED = 1348

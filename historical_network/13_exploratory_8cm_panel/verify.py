@@ -25,8 +25,9 @@ HERE = Path(__file__).resolve().parent
 REPO_ROOT = HERE.parents[1]
 OUT = HERE / "outputs"
 S14_OUT = REPO_ROOT / "modern_placement" / "14_dual_carrier_placement" / "outputs"
+BASELINE_RELEASE = "da650205be64876c2617607b723ded141bec20ee7fe5d45eb8b24d343116dc5f"
 DEFAULT_TOOL = REPO_ROOT.parent / "genetic-network-discovery"
-DEFAULT_NETWORKS = REPO_ROOT.parent / "genetic-networks" / "current"
+DEFAULT_NETWORKS = REPO_ROOT.parent / "genetic-networks" / "releases" / BASELINE_RELEASE
 
 FORBIDDEN_PRIV = (
     "child_wgs", "child_arr", "mom_arr", "fam_child", "fam_mother",
@@ -55,13 +56,14 @@ def read_tsv(path: Path) -> list[dict]:
 def suite1_hygiene_and_provenance(networks_dir: Path | None) -> None:
     inp = read_tsv(OUT / "inputs.tsv")
     assert len(inp) >= 7, f"Expected >=7 manifest entries, got {len(inp)}"
+    prefix = f"genetic-networks/releases/{BASELINE_RELEASE}/"
     for r in inp:
         assert len(r["sha256"]) == 64 and int(r["bytes"]) > 0
         if r["path"].startswith("historical_network/"):
             p = REPO_ROOT / r["path"]
             assert p.is_file() and sha256_file(p) == r["sha256"], f"Digest mismatch for {r['path']}"
-        elif networks_dir is not None and r["path"].startswith("genetic-networks/current/"):
-            p = networks_dir / r["path"].removeprefix("genetic-networks/current/")
+        elif networks_dir is not None and r["path"].startswith(prefix):
+            p = networks_dir / r["path"].removeprefix(prefix)
             if p.is_file():
                 assert sha256_file(p) == r["sha256"], f"Digest mismatch for {p}"
 

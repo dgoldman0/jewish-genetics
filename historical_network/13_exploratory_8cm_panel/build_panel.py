@@ -18,8 +18,9 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 REPO_ROOT = HERE.parents[1]
 CAL_OUT = HERE.parent / "11_calibration" / "outputs"
+BASELINE_RELEASE = "da650205be64876c2617607b723ded141bec20ee7fe5d45eb8b24d343116dc5f"
 DEFAULT_TOOL = REPO_ROOT.parent / "genetic-network-discovery"
-DEFAULT_NETWORKS = REPO_ROOT.parent / "genetic-networks" / "current"
+DEFAULT_NETWORKS = REPO_ROOT.parent / "genetic-networks" / "releases" / BASELINE_RELEASE
 
 PROTOCOL_8CM = (
     "reserved-autosomal-ibd1-v1"
@@ -175,8 +176,8 @@ def build(tool_dir: Path, networks_dir: Path, out_dir: Path) -> dict:
     write_tsv(out_dir / "added_8cm_segments.tsv", list(added_rows[0].keys()), added_rows)
 
     inputs_rows = [
-        dict(name="main_panel", path="genetic-networks/current/jewish.jsonl", bytes=main_path.stat().st_size, sha256=sha256_file(main_path)),
-        dict(name="exploratory_base_panel", path="genetic-networks/current/alternatives/jewish-exploratory.jsonl", bytes=exp_base_path.stat().st_size, sha256=sha256_file(exp_base_path)),
+        dict(name="main_panel", path=f"genetic-networks/releases/{BASELINE_RELEASE}/jewish.jsonl", bytes=main_path.stat().st_size, sha256=sha256_file(main_path)),
+        dict(name="exploratory_base_panel", path=f"genetic-networks/releases/{BASELINE_RELEASE}/alternatives/jewish-exploratory.jsonl", bytes=exp_base_path.stat().st_size, sha256=sha256_file(exp_base_path)),
         dict(name="study11_people", path="historical_network/11_calibration/outputs/people.tsv", bytes=people_path.stat().st_size, sha256=sha256_file(people_path)),
         dict(name="study11_catalog", path="historical_network/11_calibration/outputs/catalog.tsv", bytes=catalog_path.stat().st_size, sha256=sha256_file(catalog_path)),
         dict(name="study11_observations", path="historical_network/11_calibration/outputs/observations.tsv", bytes=obs_path.stat().st_size, sha256=sha256_file(obs_path)),

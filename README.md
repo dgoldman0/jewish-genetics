@@ -41,8 +41,8 @@ Standalone public ancient-DNA and population-genetics research repository invest
 
 ### [Historical network registry](network_registry/README.md)
 
-- **[Family evidence](network_registry/family/README.md)**. The main search includes 118 pairs. The registry distinguishes documented family links, measured segments and comparisons under review. The [source list](network_registry/sources.tsv) identifies the files used by the shared collection.
-- **[Y and mitochondrial lineage registry](network_registry/lineages/README.md)**. Among the 379 historical profiles, 347 have a reported lineage label and 300 have at least one label eligible for automatic matching. The register keeps 46 documented family relationships available, including relatives whose labels are missing or flagged. The [merge preview](network_registry/lineages/HANDOFF.md) checks all five panels.
+- **[Norwich-inclusive release](network_registry/norwich_release/README.md)**. Promotes the Norwich-inclusive `12 cM` panel (`381` profiles, `30` medieval roots, `164` measured links across `84` pairs) to the primary Jewish panel and the expanded `8 cM` panel (`318` links across `149` pairs) to its exploratory counterpart, exporting updated family records (`30` births, `57` arms, `197` pair records), `581` lineage observations (`SB605.SG` `H5c2`, `SB676.SG` `H3w`), the `norwich_leads.tsv` cohort audit (`SB696.SG` retained as a research lead, `SB604.SG` outstanding for recovery, `SB606.SG`/`SB671.SG` excluded based on Study 05's archived-genome duplication finding), and the updated `trees.tsv` (`H5c2 -> H5c`).
+- **[Pre-Norwich family baseline](network_registry/family/README.md)** and **[lineage baseline](network_registry/lineages/README.md)**. Preserved intact at the 379-profile Erfurt–Tàrrega baseline (`118` main family pairs, `578` lineage records across `347` reported / `300` unflagged profiles, and five-panel preview) so earlier studies remain reproducible. The [source list](network_registry/sources.tsv) tracks the active catalog exports.
 
 ### [Computing costs and reproducibility](acceleration/README.md)
 
