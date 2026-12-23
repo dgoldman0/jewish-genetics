@@ -1,24 +1,28 @@
 #!/usr/bin/env python3
 """
 Stage 1 of Study 5 (runs on geekom):
-  1. Sequentially stream all 6 public 1190 CE Norwich Chapelfield shotgun BAMs (PRJEB55223:
-     SB606, SB671, SB696, SB605, SB676, SB604), verify ENA MD5 + SHA-256 provenance, measure
+  1. Sequentially stream public 1190 CE Norwich Chapelfield shotgun BAMs (PRJEB55223:
+     SB606, SB671, SB696, SB605, SB676), verify ENA MD5 + SHA-256 provenance, measure
      empirical read-end deamination curves, and perform fast parallel per-chromosome terminal
      BQ=2 damage masking (with automatic chr-prefix normalization to GRCh37 1..22,X).
   2. Call clean damage-masked genotypes on the exact 1,145,078 AADR 2M autosomal SNPs directly
      from each masked BAM to verify Gate 1 (elimination of AADR's -4.4% Norwich transition bias
      and >98% transversion concordance against AADR v66.p1).
   3. Impute each masked Norwich BAM via GLIMPSE2 v2.1.0 (chr1-22 + sex-ploidy chrX) using the
-     preserved Study 3 1000G Phase 3 GRCh37 binary chunks, ligate, and delete raw/masked BAMs
-     immediately after each burial finishes.
-  4. Merge with the 32 preserved Study 3 imputed Tàrrega+Erfurt BCFs (38 total medieval Jewish
-     genomes), run official ancIBD v0.8 + unphased diploid GP-Cotterman uHMM across all 207 new
-     Norwich pairs, verify the published Norwich 3-sister pedigree (SB606/SB671/SB696), and output
-     the complete 6x6 cross-stratum diploid ancIBD matrix (Tarrega_Iberian, Tarrega_West,
-     Erfurt_I14852, Erfurt_ME_core, Erfurt_EU, Norwich_1190).
+     preserved Study 3 1000G Phase 3 GRCh37 binary chunks, ligate, and store all compact derived
+     caches (clean2m calls, ligated BCFs, ancIBD HDF5s, provenance/QC metadata, SHA-256 manifest)
+     in ~/jewish-genetics/shared_public/derived_calls/norwich_prjeb55223/ (symlinked into work/).
+     Raw and masked BAMs stay on disk by default; pass --release-bams to remove them only after
+     durable derived caches are verified and recorded.
+  4. Merge with the 32 preserved Study 3 imputed Tàrrega+Erfurt BCFs (37 total medieval Jewish
+     genomes), run official ancIBD v0.8 + unphased diploid GP-Cotterman uHMM across all new
+     Norwich pairs, verify the published Norwich identity controls, and output the complete 6x6
+     cross-stratum diploid ancIBD matrix (Tarrega_Iberian, Tarrega_West, Erfurt_I14852,
+     Erfurt_ME_core, Erfurt_EU, Norwich_1190).
 """
 from __future__ import annotations
 
+import argparse
 import csv
 import hashlib
 import os
@@ -37,14 +41,32 @@ from cyvcf2 import VCF
 
 HOME = Path.home()
 HERE = Path(__file__).resolve().parent
+REPO_ROOT = HERE.parents[1]
+for _p in (str(REPO_ROOT), str(HOME / "jewish-genetics")):
+    if _p not in sys.path:
+        sys.path.insert(0, _p)
+from derived_cache import (
+    bind_durable_dir,
+    bind_durable_file,
+    default_derived_root,
+    release_inputs_if_verified,
+    resolve_existing_path,
+    verify_and_record_derived,
+)
+
 WORK = HERE / "work"
 OUT = HERE / "outputs"
 STUDY3_DIR = HERE.parent / "03_diploid_imputation_ancibd"
 STUDY3_WORK = STUDY3_DIR / "work"
-STUDY3_LIG = STUDY3_WORK / "glimpse2" / "ligated"
 STUDY3_OUT = STUDY3_DIR / "outputs"
 
 SHARED = HOME / "jewish-genetics" / "shared_public"
+DERIVED_ROOT = default_derived_root()
+DERIVED_DIR = DERIVED_ROOT / "norwich_prjeb55223"
+STUDY3_LIG = resolve_existing_path(
+    STUDY3_WORK / "glimpse2" / "ligated",
+    DERIVED_ROOT / "te32_glimpse2" / "ligated",
+)
 PANEL_DIR = SHARED / "refs" / "1000g_phase3_b37"
 REF_BIN_DIR = PANEL_DIR / "glimpse2_ref"
 CHUNKS_DIR = PANEL_DIR / "glimpse2_chunks"
@@ -62,12 +84,11 @@ G_PHASE = str(GLIMPSE_DIR / "GLIMPSE2_phase_static")
 G_LIGATE = str(GLIMPSE_DIR / "GLIMPSE2_ligate_static")
 
 BAM_TMP = WORK / "norwich_bams_tmp"
-NOR_LIG = WORK / "norwich_ligated"
+NOR_LIG = DERIVED_DIR / "ligated"
+CLEAN2M_DIR = DERIVED_DIR / "clean2m"
 MERGED_DIR = WORK / "merged38"
-H5_38_DIR = WORK / "ancibd_h5_38"
+H5_38_DIR = DERIVED_DIR / "ancibd_h5_38"
 IBD_RAW = WORK / "ancibd_raw_38"
-for d in (WORK, OUT, BAM_TMP, NOR_LIG, MERGED_DIR, H5_38_DIR, IBD_RAW):
-    d.mkdir(parents=True, exist_ok=True)
 
 # Process smallest first so early QC/header/damage output verifies immediately!
 NORWICH_MANIFEST = [
@@ -492,10 +513,11 @@ def _build_h5_aut(ch: int) -> tuple[int, int]:
     return ch, len(pos_l)
 
 
-def merge_38_and_build_h5():
+def merge_38_and_build_h5(nor_sids: list[str] | None = None):
     """Merge Study 3 te32 + completed Norwich ligated BCFs -> all38.chr{c}.bcf -> 1240k ancIBD HDF5s."""
-    print("\n=== STAGE 1B: Merging 32 Tàrrega/Erfurt + 5 Norwich BCFs & Building 37-Genome HDF5s ===", flush=True)
-    nor_sids = [x[0] for x in NORWICH_MANIFEST]
+    if nor_sids is None:
+        nor_sids = [x[0] for x in NORWICH_MANIFEST]
+    print(f"\n=== STAGE 1B: Merging 32 Tàrrega/Erfurt + {len(nor_sids)} Norwich BCFs & Building HDF5s ===", flush=True)
 
     def merge_one_chr(ch: str) -> str:
         out_bcf = MERGED_DIR / f"all38.chr{ch}.bcf"
@@ -771,9 +793,67 @@ def run_uhmm_norwich(samples: list[str]):
     print(df_u.head(30).to_string(index=False))
 
 
-def main():
+def configure_storage(derived_root_override: str | None = None):
+    """Initialize durable derived_calls paths and compatibility symlinks in work/."""
+    global DERIVED_ROOT, DERIVED_DIR, NOR_LIG, CLEAN2M_DIR, H5_38_DIR, STUDY3_LIG
+    DERIVED_ROOT = default_derived_root(derived_root_override)
+    DERIVED_DIR = DERIVED_ROOT / "norwich_prjeb55223"
+    STUDY3_LIG = resolve_existing_path(
+        STUDY3_WORK / "glimpse2" / "ligated",
+        DERIVED_ROOT / "te32_glimpse2" / "ligated",
+    )
+    for d in (WORK, OUT, BAM_TMP, MERGED_DIR, IBD_RAW):
+        d.mkdir(parents=True, exist_ok=True)
+    NOR_LIG = bind_durable_dir(DERIVED_DIR / "ligated", WORK / "norwich_ligated")
+    CLEAN2M_DIR = bind_durable_dir(DERIVED_DIR / "clean2m")
+    H5_38_DIR = bind_durable_dir(DERIVED_DIR / "ancibd_h5_38", WORK / "ancibd_h5_38")
+
+
+def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
+    ap = argparse.ArgumentParser(description="Norwich PRJEB55223 damage-masked calling, GLIMPSE2 imputation, and ancIBD.")
+    ap.add_argument(
+        "--derived-dir",
+        default=None,
+        help="Override durable derived_calls root (default: $DERIVED_CALLS_DIR or ~/jewish-genetics/shared_public/derived_calls).",
+    )
+    ap.add_argument(
+        "--release-bams",
+        action="store_true",
+        help="Delete raw and masked BAMs per sample ONLY after durable clean2m and ligated BCFs are verified and recorded.",
+    )
+    ap.add_argument(
+        "--samples",
+        nargs="*",
+        default=None,
+        help="Optional subset of Norwich sample IDs to process (e.g., SB605.SG SB676.SG).",
+    )
+    ap.add_argument(
+        "--skip-downstream",
+        action="store_true",
+        help="Stop after per-sample QC, clean 2M calls, GLIMPSE2 ligation, and durable archive verification.",
+    )
+    return ap.parse_args(argv)
+
+
+def main(argv: list[str] | None = None):
+    args = parse_args(argv)
+    configure_storage(args.derived_dir)
     t0 = time.time()
-    print("=== STAGE 1A: Sequential Norwich BAM QC, Terminal Masking, Clean 2M Calls & GLIMPSE2 ===", flush=True)
+
+    selected_manifest = list(NORWICH_MANIFEST)
+    if args.samples:
+        wanted = set(args.samples)
+        valid = {x[0] for x in NORWICH_MANIFEST}
+        unknown = wanted - valid
+        if unknown:
+            raise ValueError(f"Unknown Norwich sample IDs: {sorted(unknown)} (valid: {sorted(valid)})")
+        selected_manifest = [x for x in NORWICH_MANIFEST if x[0] in wanted]
+
+    print(
+        f"=== STAGE 1A: Sequential Norwich BAM QC, Terminal Masking, Clean 2M Calls & GLIMPSE2 "
+        f"({len(selected_manifest)} sample(s); durable={DERIVED_DIR}; release_bams={args.release_bams}) ===",
+        flush=True,
+    )
     snp_grid = load_2m_snp_grid()
     en = np.load(str(EN_NPZ), allow_pickle=True)
     en_ids = [str(x) for x in en["genetic_id"]]
@@ -785,18 +865,41 @@ def main():
     qc_rows = []
     clean_2m = {}
 
-    for sid, run_acc, exp_bytes, exp_md5, url in NORWICH_MANIFEST:
+    for sid, run_acc, exp_bytes, exp_md5, url in selected_manifest:
         t_s = time.time()
-        all_lig_ok = all((NOR_LIG / f"norwich_{sid}.chr{c}.bcf.csi").exists() for c in CHRS_ALL)
-        prov_f = NOR_LIG / f"norwich_{sid}.prov.tsv"
-        qc_f = NOR_LIG / f"norwich_{sid}.qc.tsv"
-        g2m_f = NOR_LIG / f"norwich_{sid}.clean2m.npy"
+        lig_bcfs = [NOR_LIG / f"norwich_{sid}.chr{c}.bcf" for c in CHRS_ALL]
+        all_lig_ok = all(p.exists() and p.with_name(p.name + ".csi").exists() for p in lig_bcfs)
+        prov_f = CLEAN2M_DIR / f"norwich_{sid}.prov.tsv"
+        qc_f = CLEAN2M_DIR / f"norwich_{sid}.qc.tsv"
+        g2m_npz = CLEAN2M_DIR / f"norwich_{sid}.clean2m.npz"
+        legacy_prov = NOR_LIG / f"norwich_{sid}.prov.tsv"
+        legacy_qc = NOR_LIG / f"norwich_{sid}.qc.tsv"
+        legacy_npy = NOR_LIG / f"norwich_{sid}.clean2m.npy"
 
-        if all_lig_ok and prov_f.exists() and qc_f.exists() and g2m_f.exists():
-            print(f"\n[{sid}] Already imputed + called, reusing verified outputs.", flush=True)
+        if all_lig_ok and prov_f.exists() and qc_f.exists() and g2m_npz.exists():
+            print(f"\n[{sid}] Already imputed + called in durable archive, reusing verified outputs.", flush=True)
             prov_rows.append(list(csv.DictReader(prov_f.open(), delimiter="\t"))[0])
             qc_rows.append(list(csv.DictReader(qc_f.open(), delimiter="\t"))[0])
-            clean_2m[sid] = np.load(str(g2m_f))
+            with np.load(str(g2m_npz)) as z:
+                clean_2m[sid] = z["geno"]
+            verify_and_record_derived(
+                DERIVED_ROOT, DERIVED_DIR, [g2m_npz, prov_f, qc_f] + lig_bcfs, origin="05_norwich_network_dates_diaspora"
+            )
+            continue
+        if all_lig_ok and legacy_prov.exists() and legacy_qc.exists() and legacy_npy.exists():
+            print(f"\n[{sid}] Migrating existing ligated/clean2m outputs into durable archive.", flush=True)
+            g_old = np.load(str(legacy_npy))
+            tmp_npz = g2m_npz.with_name(g2m_npz.name + ".tmp.npz")
+            np.savez_compressed(str(tmp_npz), geno=g_old)
+            tmp_npz.replace(g2m_npz)
+            shutil.copy2(legacy_prov, prov_f)
+            shutil.copy2(legacy_qc, qc_f)
+            prov_rows.append(list(csv.DictReader(prov_f.open(), delimiter="\t"))[0])
+            qc_rows.append(list(csv.DictReader(qc_f.open(), delimiter="\t"))[0])
+            clean_2m[sid] = g_old
+            verify_and_record_derived(
+                DERIVED_ROOT, DERIVED_DIR, [g2m_npz, prov_f, qc_f] + lig_bcfs, origin="05_norwich_network_dates_diaspora"
+            )
             continue
 
         print(f"\n[{sid}] Streaming {exp_bytes/1e9:.2f} GB BAM ({run_acc}) from ENA...", flush=True)
@@ -805,9 +908,23 @@ def main():
         masked_bam = BAM_TMP / f"{sid}.masked.bam"
         masked_bai = BAM_TMP / f"{sid}.masked.bam.bai"
 
-        n_b, md5_h, sha_h = download_and_hash(url, raw_bam, exp_md5)
-        # Index locally with samtools -@ 8 (avoids extra ENA HTTP 403 throttling on .bai fetches)
-        run_cmd([SAMTOOLS, "index", "-@", "8", str(raw_bam)])
+        if raw_bam.exists() and raw_bam.stat().st_size == exp_bytes:
+            h_md5 = hashlib.md5()
+            h_sha = hashlib.sha256()
+            with raw_bam.open("rb") as f:
+                while chunk := f.read(16 * 1024 * 1024):
+                    h_md5.update(chunk)
+                    h_sha.update(chunk)
+            md5_h, sha_h, n_b = h_md5.hexdigest(), h_sha.hexdigest(), exp_bytes
+            if md5_h != exp_md5:
+                n_b, md5_h, sha_h = download_and_hash(url, raw_bam, exp_md5)
+            else:
+                print(f"  [{sid}] Reusing verified local raw BAM ({raw_bam}).", flush=True)
+        else:
+            n_b, md5_h, sha_h = download_and_hash(url, raw_bam, exp_md5)
+        if not raw_bai.exists():
+            # Index locally with samtools -@ 8 (avoids extra ENA HTTP 403 throttling on .bai fetches)
+            run_cmd([SAMTOOLS, "index", "-@", "8", str(raw_bam)])
 
         qc = qc_and_damage_norwich(sid, raw_bam)
         print(f"  [{sid}] cov={qc['est_aut_cov']}x, sex={qc['sex_call']}, chr_prefix={qc['has_chr_prefix']}, "
@@ -815,13 +932,12 @@ def main():
               f"3'G->A=[{qc['ga_3p_p1']}%, {qc['ga_3p_p2']}%] -> trim={qc['trim_bp']}bp", flush=True)
 
         mask_bam_parallel(raw_bam, masked_bam, qc["has_chr_prefix"], qc["trim_bp"])
-        # Delete raw BAM immediately before GLIMPSE2 to keep disk minimal!
-        raw_bam.unlink(missing_ok=True)
-        raw_bai.unlink(missing_ok=True)
 
         # Call clean damage-masked 2M genotypes & verify Gate 1 against AADR!
         g_clean = call_clean_norwich_2m(sid, masked_bam, snp_grid)
-        np.save(str(g2m_f), g_clean)
+        tmp_g2m = g2m_npz.with_name(g2m_npz.name + ".tmp.npz")
+        np.savez_compressed(str(tmp_g2m), geno=g_clean)
+        tmp_g2m.replace(g2m_npz)
         clean_2m[sid] = g_clean
 
         # Compare clean calls vs AADR on Ti, Tv, and specifically C/T + G/A sites (affected by ATLAS BQ<30 recalibration)!
@@ -848,31 +964,60 @@ def main():
         })
         print(f"  [Gate 1 {sid}] clean 2M={int(vc.sum()):,} | AADR Ti-Tv={qc['aadr_ti_minus_tv']:+.4f} (C/T+G/A={a_p0_ctga:.4f}) -> CLEAN Ti-Tv={qc['clean_ti_minus_tv']:+.4f} (C/T+G/A={c_p0_ctga:.4f}) | TV conc={tv_conc:.4f}", flush=True)
 
-        # Impute with GLIMPSE2 v2.1.0!
+        # Impute with GLIMPSE2 v2.1.0 directly into durable NOR_LIG!
         impute_one_norwich(sid, masked_bam, qc["sex_call"])
-        masked_bam.unlink(missing_ok=True)
-        masked_bai.unlink(missing_ok=True)
 
         prov = {
             "public_dataset": f"PRJEB55223_{run_acc}_{sid}",
             "bytes": n_b, "sha256": sha_h,
-            "note": f"Public 1190 CE Norwich shotgun BAM (MD5 {md5_h}; streamed, terminal-masked {qc['trim_bp']}bp, GLIMPSE2-imputed, deleted)",
+            "note": f"Public 1190 CE Norwich shotgun BAM (MD5 {md5_h}; terminal-masked {qc['trim_bp']}bp, GLIMPSE2-imputed, archived in derived_calls)",
         }
         pd.DataFrame([prov]).to_csv(prov_f, sep="\t", index=False)
         pd.DataFrame([qc]).to_csv(qc_f, sep="\t", index=False)
         prov_rows.append(prov)
         qc_rows.append(qc)
-        print(f"  [{sid}] Completed & cleaned BAMs in {(time.time()-t_s)/60:.1f} min.", flush=True)
 
-    pd.DataFrame(prov_rows).to_csv(OUT / "inputs.tsv", sep="\t", index=False)
-    pd.DataFrame(qc_rows).to_csv(OUT / "norwich_damage_and_aadr_gate.tsv", sep="\t", index=False)
+        # Verify all durable derived outputs before optionally releasing raw/masked BAMs!
+        release_inputs_if_verified(
+            release_enabled=args.release_bams,
+            raw_paths=[raw_bam, raw_bai, masked_bam, masked_bai],
+            durable_root=DERIVED_ROOT,
+            cohort_dir=DERIVED_DIR,
+            required_derived=[g2m_npz, prov_f, qc_f] + lig_bcfs,
+            origin="05_norwich_network_dates_diaspora",
+            label=sid,
+        )
+        print(f"  [{sid}] Completed in {(time.time()-t_s)/60:.1f} min.", flush=True)
+
+    full_cohort = len(selected_manifest) == len(NORWICH_MANIFEST)
+    combined_name = "norwich6_clean_2m.npz" if full_cohort else f"norwich_{len(selected_manifest)}_clean_2m.npz"
+    combined_npz = DERIVED_DIR / combined_name
+    tmp_combined = combined_npz.with_name(combined_npz.name + ".tmp.npz")
     np.savez_compressed(
-        WORK / "norwich6_clean_2m.npz",
-        genetic_id=np.array([x[0] for x in NORWICH_MANIFEST], dtype=object),
-        geno=np.stack([clean_2m[x[0]] for x in NORWICH_MANIFEST], axis=0),
+        str(tmp_combined),
+        genetic_id=np.array([x[0] for x in selected_manifest], dtype=object),
+        geno=np.stack([clean_2m[x[0]] for x in selected_manifest], axis=0),
     )
+    tmp_combined.replace(combined_npz)
+    verify_and_record_derived(
+        DERIVED_ROOT, DERIVED_DIR, [combined_npz], origin="05_norwich_network_dates_diaspora"
+    )
+    if full_cohort:
+        bind_durable_file(combined_npz, WORK / "norwich6_clean_2m.npz")
+        pd.DataFrame(prov_rows).to_csv(OUT / "inputs.tsv", sep="\t", index=False)
+        pd.DataFrame(qc_rows).to_csv(OUT / "norwich_damage_and_aadr_gate.tsv", sep="\t", index=False)
 
-    samples = merge_38_and_build_h5()
+    if args.skip_downstream:
+        print(f"\nStage 1A durable archive build completed cleanly in {(time.time()-t0)/60:.1f} min!", flush=True)
+        return
+
+    samples = merge_38_and_build_h5([x[0] for x in selected_manifest])
+    verify_and_record_derived(
+        DERIVED_ROOT,
+        DERIVED_DIR,
+        [H5_38_DIR / f"ch{c}.h5" for c in range(1, 23)],
+        origin="05_norwich_network_dates_diaspora",
+    )
     run_ancibd_3site(samples)
     run_uhmm_norwich(samples)
     print(f"\nStage 1 completed cleanly in {(time.time()-t0)/60:.1f} min!", flush=True)

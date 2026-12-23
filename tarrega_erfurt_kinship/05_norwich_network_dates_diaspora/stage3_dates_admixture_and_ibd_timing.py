@@ -103,7 +103,10 @@ def build_clean_dataset():
     roq_g = roq["merged_geno"].astype(np.uint8)
     roq_sex = {"ROQ4": "M", "ROQ2": "M", "ROQ3": "F", "ROQ13": "F", "ROQ5": "F", "ROQ7": "M", "ROQ1": "M"}
 
-    nor = np.load(str(WORK / "norwich6_clean_2m.npz"), allow_pickle=True)
+    nor_path = WORK / "norwich6_clean_2m.npz"
+    if not nor_path.exists():
+        nor_path = HOME / "jewish-genetics" / "shared_public" / "derived_calls" / "norwich_prjeb55223" / "norwich6_clean_2m.npz"
+    nor = np.load(str(nor_path), allow_pickle=True)
     nor_ids = [f"{str(x)}_CLEAN" for x in nor["genetic_id"]]
     nor_g = nor["geno"].astype(np.uint8)
     nor_sex = {"SB604.SG_CLEAN": "M", "SB605.SG_CLEAN": "F", "SB676.SG_CLEAN": "M",

@@ -23,7 +23,9 @@ Outputs:
 """
 from __future__ import annotations
 
+import argparse
 import collections
+import csv
 import gzip
 import hashlib
 import json
@@ -31,6 +33,7 @@ import math
 import os
 import shutil
 import subprocess
+import sys
 import time
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor, as_completed
 from pathlib import Path
@@ -44,18 +47,29 @@ from scipy import stats
 
 HOME = Path.home()
 HERE = Path(__file__).resolve().parent
+REPO_ROOT = HERE.parent
+for _p in (str(REPO_ROOT), str(HOME / "jewish-genetics")):
+    if _p not in sys.path:
+        sys.path.insert(0, _p)
+from derived_cache import (
+    bind_durable_dir,
+    default_derived_root,
+    release_inputs_if_verified,
+    resolve_existing_path,
+    verify_and_record_derived,
+)
+
 WORK = HERE / "work"
 OUT = HERE / "outputs"
 S4B = WORK / "stage4b"
 DL_DIR = S4B / "dl_tmp"
 MASK_DIR = S4B / "masked_tmp"
 G_DIR = S4B / "glimpse2_tmp"
-NPZ_DIR = S4B / "imputed_npz"
-QC_DIR = S4B / "qc_json"
+DERIVED_ROOT = default_derived_root()
+DERIVED_S4B = DERIVED_ROOT / "medieval_jewish_kinship_stage4b"
+NPZ_DIR = DERIVED_S4B / "imputed_npz"
+QC_DIR = DERIVED_S4B / "qc_json"
 H5_DIR = S4B / "h5_49"
-
-for d in (WORK, OUT, S4B, DL_DIR, MASK_DIR, G_DIR, NPZ_DIR, QC_DIR, H5_DIR):
-    d.mkdir(parents=True, exist_ok=True)
 
 BIO_BIN = HOME / "jewish-genetics" / "tools" / "mamba_bio" / "bin"
 SAMTOOLS = str(BIO_BIN / "samtools")
@@ -72,7 +86,10 @@ HS37_FA = REFS_DIR / "hs37d5" / "hs37d5.fa"
 PANEL_DIR = REFS_DIR / "1000g_phase3_b37"
 REF_BIN_DIR = PANEL_DIR / "glimpse2_ref"
 CHUNKS_DIR = PANEL_DIR / "glimpse2_chunks"
-TE32_H5_DIR = HOME / "jewish-genetics" / "tarrega_erfurt_kinship" / "03_diploid_imputation_ancibd" / "work" / "ancibd_h5"
+TE32_H5_DIR = resolve_existing_path(
+    HOME / "jewish-genetics" / "tarrega_erfurt_kinship" / "03_diploid_imputation_ancibd" / "work" / "ancibd_h5",
+    DERIVED_ROOT / "te32_glimpse2" / "ancibd_h5",
+)
 HIST_NPZ = WORK / "medieval_jewish_and_hist_2m.npz"
 AADR_2M_SNP = HOME / "jewish-genetics" / "shared_public" / "v66.p1_2M_compatibility.aadr.patch.PUB.snp"
 ROSTER_TSV = OUT / "historical_roster.tsv"
@@ -934,9 +951,44 @@ def perm_test_two_groups(vals_a: np.ndarray, vals_b: np.ndarray, n_perm: int = 2
     return obs_diff, p_perm, p_mw
 
 
-def main() -> None:
+def configure_storage(derived_root_override: str | None = None) -> None:
+    global DERIVED_ROOT, DERIVED_S4B, NPZ_DIR, QC_DIR, TE32_H5_DIR
+    DERIVED_ROOT = default_derived_root(derived_root_override)
+    DERIVED_S4B = DERIVED_ROOT / "medieval_jewish_kinship_stage4b"
+    TE32_H5_DIR = resolve_existing_path(
+        HOME / "jewish-genetics" / "tarrega_erfurt_kinship" / "03_diploid_imputation_ancibd" / "work" / "ancibd_h5",
+        DERIVED_ROOT / "te32_glimpse2" / "ancibd_h5",
+    )
+    for d in (WORK, OUT, S4B, DL_DIR, MASK_DIR, G_DIR, H5_DIR):
+        d.mkdir(parents=True, exist_ok=True)
+    NPZ_DIR = bind_durable_dir(DERIVED_S4B / "imputed_npz", S4B / "imputed_npz")
+    QC_DIR = bind_durable_dir(DERIVED_S4B / "qc_json", S4B / "qc_json")
+
+
+def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
+    ap = argparse.ArgumentParser(description="Stage 4b 17-genome Roman/LA/EM GLIMPSE2 imputation with durable derived_calls archival.")
+    ap.add_argument(
+        "--derived-dir",
+        default=None,
+        help="Override durable derived_calls root (default: $DERIVED_CALLS_DIR or ~/jewish-genetics/shared_public/derived_calls).",
+    )
+    ap.add_argument(
+        "--release-bams",
+        action="store_true",
+        help="Delete raw downloads and masked BAMs per sample ONLY after durable imputed_npz and qc_json are verified.",
+    )
+    return ap.parse_args(argv)
+
+
+def main(argv: list[str] | None = None) -> None:
+    args = parse_args(argv)
+    configure_storage(args.derived_dir)
     t_start = time.time()
-    print("=== Stage 4b: 17-Genome Roman/LA/EM Diploid Imputation & Short-IBD Cross-Era Test ===", flush=True)
+    print(
+        f"=== Stage 4b: 17-Genome Roman/LA/EM Diploid Imputation & Short-IBD Cross-Era Test "
+        f"(durable={DERIVED_S4B}; release_bams={args.release_bams}) ===",
+        flush=True,
+    )
     s32_ids, te32_meta = load_te32_metadata()
     s4b_ids = [r[0] for r in STAGE4B_MANIFEST]
     print(f"Loaded te32 metadata ({len(s32_ids)} genomes, {sum(m['n'] for m in te32_meta.values()):,} autosomal SNPs).", flush=True)
@@ -980,25 +1032,26 @@ def main() -> None:
             pending_fut = None
 
         # Prepare BAM (align if FASTQ, else use BAM directly)
+        raw_release_paths: list[Path] = []
         if str(dl_path).endswith(".fastq.gz"):
             raw_bam = MASK_DIR / f"{gid}.aligned.bam"
             align_fastq_to_hs37(gid, racc, dl_path, raw_bam)
-            dl_path.unlink(missing_ok=True)
-            dl_path.with_name(dl_path.name + ".provenance").unlink(missing_ok=True)
+            raw_release_paths.extend([dl_path, dl_path.with_name(dl_path.name + ".provenance")])
         else:
             raw_bam = dl_path
 
         masked_bam = MASK_DIR / f"{gid}.masked.bam"
         bam_qc = qc_and_mask_bam(gid, raw_bam, masked_bam, trim_bp=2)
-        # Immediately delete raw BAM + bai to keep peak temp disk low
-        raw_bam.unlink(missing_ok=True)
-        raw_bam.with_name(raw_bam.name + ".bai").unlink(missing_ok=True)
-        raw_bam.with_name(raw_bam.name + ".provenance").unlink(missing_ok=True)
+        raw_release_paths.extend([
+            raw_bam,
+            raw_bam.with_name(raw_bam.name + ".bai"),
+            raw_bam.with_name(raw_bam.name + ".provenance"),
+            masked_bam,
+            masked_bam.with_name(masked_bam.name + ".bai"),
+        ])
 
-        # GLIMPSE2 imputation + compact extraction
+        # GLIMPSE2 imputation + compact extraction directly into durable NPZ_DIR
         imp_qc = impute_and_extract_genome(gid, masked_bam, te32_meta)
-        masked_bam.unlink(missing_ok=True)
-        masked_bam.with_name(masked_bam.name + ".bai").unlink(missing_ok=True)
 
         # Polarity-aligned raw AADR 2M concordance
         conc_qc = compute_raw_aadr_concordance(gid, te32_meta, aadr)
@@ -1014,7 +1067,17 @@ def main() -> None:
             "bytes": n_bytes, "md5": md5, "sha256": sha, "url": url,
             **bam_qc, **imp_qc, **conc_qc,
         }
-        (QC_DIR / f"{gid}.json").write_text(json.dumps(rec, indent=2))
+        qc_path = QC_DIR / f"{gid}.json"
+        qc_path.write_text(json.dumps(rec, indent=2))
+        release_inputs_if_verified(
+            release_enabled=args.release_bams,
+            raw_paths=raw_release_paths,
+            durable_root=DERIVED_ROOT,
+            cohort_dir=DERIVED_S4B,
+            required_derived=[NPZ_DIR / f"{gid}.npz", qc_path],
+            origin="medieval_jewish_kinship_stage4b",
+            label=gid,
+        )
 
     dl_exec.shutdown(wait=True)
 
@@ -1227,7 +1290,13 @@ def main() -> None:
 
     pd.DataFrame(test_rows).to_csv(OUT / "stage4b_cohort_tests.tsv", sep="\t", index=False)
 
-    # Clean up large temporary merged H5s (keep compact imputed_npz ~200 MB for reproducibility)
+    # Verify all 17 durable imputed_npz + qc_json checkpoints before removing temporary merged H5s
+    verify_and_record_derived(
+        DERIVED_ROOT,
+        DERIVED_S4B,
+        [p for r in STAGE4B_MANIFEST for p in (NPZ_DIR / f"{r[0]}.npz", QC_DIR / f"{r[0]}.json")],
+        origin="medieval_jewish_kinship_stage4b",
+    )
     shutil.rmtree(H5_DIR, ignore_errors=True)
 
     # Print crisp console summary

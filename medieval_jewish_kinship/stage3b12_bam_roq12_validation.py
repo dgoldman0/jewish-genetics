@@ -4,8 +4,11 @@ Medieval Jewish Kinship Discovery & Pedigree Validation — Stage 3b-1 & 3b-2 (o
 Targeted Raw-BAM Validation, ROQ12 Diploid Imputation (chr1-22 + chrX), 3-Grave Tàrrega Pedigree,
 Direct Read-Level Ancient-DNA Damage Stratification, Multi-Read IBS0, and Male chrX Contamination Audits.
 
-Polite geekom sharing: caps concurrency at <=12 threads, deletes raw FASTQs and BAMs immediately
-after alignment/pileup/imputation, and never modifies shared Study 3 te32 H5/BCF caches.
+Polite geekom sharing: caps concurrency at <=12 threads, stores durable ROQ12 ligated BCFs
+under ~/jewish-genetics/shared_public/derived_calls/medieval_jewish_kinship_stage3b/
+(symlinked into work/), retains raw FASTQs and BAMs by default (pass --release-bams to release
+them only after durable outputs are verified and recorded), and never modifies shared Study 3
+te32 H5/BCF caches.
 
 Outputs:
   - outputs/stage3b_inputs.tsv
@@ -19,6 +22,7 @@ Outputs:
 """
 from __future__ import annotations
 
+import argparse
 import collections
 import csv
 import gzip
@@ -27,6 +31,7 @@ import math
 import os
 import shutil
 import subprocess
+import sys
 import time
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor, as_completed
 from pathlib import Path
@@ -39,6 +44,17 @@ from cyvcf2 import VCF
 
 HOME = Path.home()
 HERE = Path(__file__).resolve().parent
+REPO_ROOT = HERE.parent
+for _p in (str(REPO_ROOT), str(HOME / "jewish-genetics")):
+    if _p not in sys.path:
+        sys.path.insert(0, _p)
+from derived_cache import (
+    bind_durable_dir,
+    default_derived_root,
+    release_inputs_if_verified,
+    resolve_existing_path,
+)
+
 WORK = HERE / "work"
 OUT = HERE / "outputs"
 B3B_DIR = WORK / "stage3b"
@@ -46,13 +62,11 @@ FQ_DIR = B3B_DIR / "fq_tmp"
 BAM_DIR = B3B_DIR / "bams_tmp"
 MASK_DIR = B3B_DIR / "bams_masked"
 G_DIR = B3B_DIR / "glimpse2"
-LIG_DIR = G_DIR / "ligated"
+DERIVED_ROOT = default_derived_root()
+DERIVED_S3B = DERIVED_ROOT / "medieval_jewish_kinship_stage3b"
+LIG_DIR = DERIVED_S3B / "roq12_ligated"
 H5_33_DIR = B3B_DIR / "h5_te33"
 
-for d in (WORK, OUT, B3B_DIR, FQ_DIR, BAM_DIR, MASK_DIR, G_DIR, LIG_DIR, H5_33_DIR):
-    d.mkdir(parents=True, exist_ok=True)
-
-REPO_ROOT = HERE.parent
 BIO_BIN = HOME / "jewish-genetics" / "tools" / "mamba_bio" / "bin"
 SAMTOOLS = str(BIO_BIN / "samtools")
 BCFTOOLS = str(BIO_BIN / "bcftools")
@@ -68,7 +82,10 @@ HS37_FA = REFS_DIR / "hs37d5" / "hs37d5.fa"
 PANEL_DIR = REFS_DIR / "1000g_phase3_b37"
 REF_BIN_DIR = PANEL_DIR / "glimpse2_ref"
 CHUNKS_DIR = PANEL_DIR / "glimpse2_chunks"
-TE32_H5_DIR = HOME / "jewish-genetics" / "tarrega_erfurt_kinship" / "03_diploid_imputation_ancibd" / "work" / "ancibd_h5"
+TE32_H5_DIR = resolve_existing_path(
+    HOME / "jewish-genetics" / "tarrega_erfurt_kinship" / "03_diploid_imputation_ancibd" / "work" / "ancibd_h5",
+    DERIVED_ROOT / "te32_glimpse2" / "ancibd_h5",
+)
 ROQ_NPZ = HOME / "jewish-genetics" / "shared_public" / "aadr_cache" / "roquetes_11_called.npz"
 TIER1_NPZ = HOME / "jewish-genetics" / "shared_public" / "aadr_cache" / "tier1_full.npz"
 AADR_2M_SNP = HOME / "jewish-genetics" / "shared_public" / "v66.p1_2M_compatibility.aadr.patch.PUB.snp"
@@ -226,8 +243,6 @@ def align_tarrega_bam(sid: str, runs: list[tuple], prov_rows: list[dict]) -> Pat
     dedup.replace(final_bam)
     merged.unlink(missing_ok=True)
     run_cmd([SAMTOOLS, "index", "-@4", str(final_bam)])
-    for _, _, _, fq in fqs:
-        fq.unlink(missing_ok=True)
     print(f"[Tàrrega BAM] Built {final_bam.name} ({final_bam.stat().st_size/1e6:.1f} MB) in {time.time()-t0:.1f}s", flush=True)
     return final_bam
 
@@ -985,9 +1000,43 @@ def simulate_pedigree_roq12(obs_tracts_uhmm: list[float], obs_tracts_anc: list[f
     return rows
 
 
-def main() -> None:
+def configure_storage(derived_root_override: str | None = None) -> None:
+    global DERIVED_ROOT, DERIVED_S3B, LIG_DIR, TE32_H5_DIR
+    DERIVED_ROOT = default_derived_root(derived_root_override)
+    DERIVED_S3B = DERIVED_ROOT / "medieval_jewish_kinship_stage3b"
+    TE32_H5_DIR = resolve_existing_path(
+        HOME / "jewish-genetics" / "tarrega_erfurt_kinship" / "03_diploid_imputation_ancibd" / "work" / "ancibd_h5",
+        DERIVED_ROOT / "te32_glimpse2" / "ancibd_h5",
+    )
+    for d in (WORK, OUT, B3B_DIR, FQ_DIR, BAM_DIR, MASK_DIR, G_DIR, H5_33_DIR):
+        d.mkdir(parents=True, exist_ok=True)
+    LIG_DIR = bind_durable_dir(DERIVED_S3B / "roq12_ligated", G_DIR / "ligated")
+
+
+def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
+    ap = argparse.ArgumentParser(description="Stage 3b-1 & 3b-2 raw-BAM validation and ROQ12 GLIMPSE2 imputation.")
+    ap.add_argument(
+        "--derived-dir",
+        default=None,
+        help="Override durable derived_calls root (default: $DERIVED_CALLS_DIR or ~/jewish-genetics/shared_public/derived_calls).",
+    )
+    ap.add_argument(
+        "--release-bams",
+        action="store_true",
+        help="Delete raw FASTQs, raw/masked BAMs, and temporary te33 H5s ONLY after durable ROQ12 ligated BCFs are verified.",
+    )
+    return ap.parse_args(argv)
+
+
+def main(argv: list[str] | None = None) -> None:
+    args = parse_args(argv)
+    configure_storage(args.derived_dir)
     t0 = time.time()
-    print("=== Stage 3b-1 & 3b-2: Raw-BAM Validation, ROQ12 Imputation & 3-Grave Tàrrega Pedigree ===", flush=True)
+    print(
+        f"=== Stage 3b-1 & 3b-2: Raw-BAM Validation, ROQ12 Imputation & 3-Grave Tàrrega Pedigree "
+        f"(durable={DERIVED_S3B}; release_bams={args.release_bams}) ===",
+        flush=True,
+    )
 
     # 1. Download & align Tàrrega (4 individuals) + download Erfurt BAMs (5 individuals)
     prov_rows: list[dict] = []
@@ -1512,12 +1561,17 @@ def main() -> None:
 
     pd.DataFrame(bam_audit_rows).to_csv(OUT / "stage3b_bam_damage_ibs0_audit.tsv", sep="\t", index=False)
 
-    # 8. Immediate storage cleanup of all raw BAMs and temporary FASTQs (keep only compact ROQ12 BCFs & te33 H5s? Wait: delete te33 H5s too since Study 3 has te32 and ROQ12 BCFs are only ~30 MB!)
-    print("[Cleanup] Removing temporary raw BAMs, FASTQs, and te33 H5 intermediates...", flush=True)
-    shutil.rmtree(FQ_DIR, ignore_errors=True)
-    shutil.rmtree(BAM_DIR, ignore_errors=True)
-    shutil.rmtree(MASK_DIR, ignore_errors=True)
-    shutil.rmtree(H5_33_DIR, ignore_errors=True)
+    # 8. Verify durable ROQ12 ligated BCFs in derived_calls/ before optionally releasing temporary raw FASTQs/BAMs/te33 H5s
+    roq12_bcfs = [LIG_DIR / f"roq12.chr{ch}.bcf" for ch in [str(c) for c in range(1, 23)] + ["X"]]
+    release_inputs_if_verified(
+        release_enabled=args.release_bams,
+        raw_paths=[FQ_DIR, BAM_DIR, MASK_DIR, H5_33_DIR],
+        durable_root=DERIVED_ROOT,
+        cohort_dir=DERIVED_S3B,
+        required_derived=roq12_bcfs,
+        origin="medieval_jewish_kinship_stage3b",
+        label="ROQ12",
+    )
     print(f"=== Stage 3b-1 & 3b-2 DONE in {(time.time()-t0)/60:.1f} min ===", flush=True)
 
 

@@ -1,17 +1,23 @@
 """Stage 3 of 03_diploid_imputation_ancibd (runs on geekom):
 1. Terminal damage-mask BAM base qualities (BQ=2 on damaged ends per empirical bam_qc_damage.tsv).
-2. Run GLIMPSE2 v2.1.0 imputation + ligation across all 32 Tàrrega + Erfurt BAMs (chr1-22 + chrX).
-3. Stream the 3 high-coverage 1190 CE Norwich shotgun BAMs (SB604, SB605, SB676) one-by-one into
-   GLIMPSE2, ligate, merge into all35.chr{c}.bcf, and delete each Norwich BAM immediately.
+2. Run GLIMPSE2 v2.1.0 imputation + ligation across all 32 Tàrrega + Erfurt BAMs (chr1-22 + chrX),
+   storing durable ligated BCFs under ~/jewish-genetics/shared_public/derived_calls/te32_glimpse2/
+   (symlinked into work/glimpse2/ligated/).
+3. Optionally stream the 3 high-coverage 1190 CE Norwich shotgun BAMs (SB604, SB605, SB676)
+   one-by-one into GLIMPSE2, storing durable ligated BCFs in shared_public/derived_calls/norwich_prjeb55223/.
+   Raw and masked BAMs stay on disk by default; pass --release-bams to remove them only after
+   durable ligated BCFs are verified and recorded.
 4. Run imputation quality & technical-replicate concordance gate -> outputs/imputation_qc.tsv.
 """
 from __future__ import annotations
 
+import argparse
 import csv
 import hashlib
 import os
 import shutil
 import subprocess
+import sys
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
@@ -22,6 +28,17 @@ import pysam
 
 HOME = Path.home()
 STUDY_DIR = Path(__file__).resolve().parent
+REPO_ROOT = STUDY_DIR.parents[1]
+for _p in (str(REPO_ROOT), str(HOME / "jewish-genetics")):
+    if _p not in sys.path:
+        sys.path.insert(0, _p)
+from derived_cache import (
+    bind_durable_dir,
+    default_derived_root,
+    release_inputs_if_verified,
+    verify_and_record_derived,
+)
+
 WORK_DIR = STUDY_DIR / "work"
 OUT_DIR = STUDY_DIR / "outputs"
 MANIFEST_PATH = STUDY_DIR / "ena_manifest.tsv"
@@ -40,15 +57,17 @@ CHUNKS_DIR = PANEL_DIR / "glimpse2_chunks"
 HS37_FA = HOME / "jewish-genetics" / "shared_public" / "refs" / "hs37d5" / "hs37d5.fa"
 HAPROH_REF = HOME / "jewish-genetics" / "shared_public" / "haproh_ref" / "1000g1240khdf5" / "all1240"
 
+DERIVED_ROOT = default_derived_root()
+DERIVED_TE32 = DERIVED_ROOT / "te32_glimpse2"
+DERIVED_NOR = DERIVED_ROOT / "norwich_prjeb55223"
+
 BAM_ERF_DIR = WORK_DIR / "bams_erfurt"
 BAM_TAR_DIR = WORK_DIR / "bams_tarrega"
 BAM_MASK_DIR = WORK_DIR / "bams_masked"
 BAM_NOR_TMP = WORK_DIR / "bams_norwich_tmp"
 G_WORK = WORK_DIR / "glimpse2"
-LIG_DIR = G_WORK / "ligated"
-
-for d in (BAM_MASK_DIR, BAM_NOR_TMP, G_WORK, LIG_DIR):
-    d.mkdir(parents=True, exist_ok=True)
+LIG_DIR = DERIVED_TE32 / "ligated"
+NOR_LIG_DIR = DERIVED_NOR / "ligated"
 
 
 def run_cmd(cmd: list[str] | str, shell: bool = False):
@@ -171,28 +190,32 @@ def impute_batch(batch_tag: str, bamlist_path: Path, samples_ploidy_x: Path, chr
     print(f"[GLIMPSE2 {batch_tag}] Ligation complete across {len(chrs)} chromosomes.", flush=True)
 
 
-def stream_norwich_one(row: dict, chrs: list[str]) -> tuple[dict, dict]:
-    """Download one Norwich shotgun BAM, check QC/damage, impute chr1-22+X, delete BAM immediately."""
+def stream_norwich_one(row: dict, chrs: list[str], release_bams: bool = False) -> tuple[dict, dict]:
+    """Download one Norwich shotgun BAM, check QC/damage, impute chr1-22+X into durable derived_calls."""
     sid = row["sample_id"]
-    out_prefix = LIG_DIR / f"norwich_{sid}"
-    all_done = all((LIG_DIR / f"norwich_{sid}.chr{c}.bcf.csi").exists() for c in chrs)
+    out_prefix = NOR_LIG_DIR / f"norwich_{sid}"
+    lig_bcfs = [NOR_LIG_DIR / f"norwich_{sid}.chr{c}.bcf" for c in chrs]
+    all_done = all(p.exists() and p.with_name(p.name + ".csi").exists() for p in lig_bcfs)
 
-    import sys
-    sys.path.insert(0, str(STUDY_DIR))
+    if str(STUDY_DIR) not in sys.path:
+        sys.path.insert(0, str(STUDY_DIR))
     import stage1_prepare_data as s1
 
-    prov_cache = LIG_DIR / f"norwich_{sid}.provenance"
-    qc_cache = LIG_DIR / f"norwich_{sid}.qc.tsv"
+    prov_cache = NOR_LIG_DIR / f"norwich_{sid}.provenance"
+    qc_cache = NOR_LIG_DIR / f"norwich_{sid}.qc.tsv"
     if all_done and prov_cache.exists() and qc_cache.exists():
         n, md5, sha = prov_cache.read_text().strip().split("\t")
         with qc_cache.open() as f:
             qc_row = list(csv.DictReader(f, delimiter="\t"))[0]
-        print(f"[Norwich {sid}] Already imputed, reusing ligated BCFs.", flush=True)
+        verify_and_record_derived(
+            DERIVED_ROOT, DERIVED_NOR, [prov_cache, qc_cache] + lig_bcfs, origin="03_diploid_imputation_ancibd"
+        )
+        print(f"[Norwich {sid}] Already imputed in durable archive, reusing ligated BCFs.", flush=True)
         return {
             "public_dataset": f"{row['study_accession']}_{row['run_accession']}_{sid}",
             "bytes": int(n),
             "sha256": sha,
-            "note": f"Public 1190 CE Norwich shotgun BAM (streamed & deleted post-GLIMPSE2, MD5 {md5})",
+            "note": f"Public 1190 CE Norwich shotgun BAM (MD5 {md5}; imputed and archived in derived_calls)",
         }, qc_row
 
     bam_path = BAM_NOR_TMP / f"{sid}.bam"
@@ -218,16 +241,26 @@ def stream_norwich_one(row: dict, chrs: list[str]) -> tuple[dict, dict]:
 
     impute_batch(sid, bl, px, chrs, out_prefix)
 
-    # Delete huge Norwich BAMs immediately
-    for p in (bam_path, bam_path.with_name(bam_path.name + ".bai"), BAM_NOR_TMP / f"{sid}.masked.bam", BAM_NOR_TMP / f"{sid}.masked.bam.bai"):
-        if p.is_symlink() or p.exists():
-            p.unlink()
-    print(f"[Norwich {sid}] Imputed & deleted temporary shotgun BAM ({(time.time()-t0)/60:.1f} min).", flush=True)
+    release_inputs_if_verified(
+        release_enabled=release_bams,
+        raw_paths=[
+            bam_path,
+            bam_path.with_name(bam_path.name + ".bai"),
+            BAM_NOR_TMP / f"{sid}.masked.bam",
+            BAM_NOR_TMP / f"{sid}.masked.bam.bai",
+        ],
+        durable_root=DERIVED_ROOT,
+        cohort_dir=DERIVED_NOR,
+        required_derived=[prov_cache, qc_cache] + lig_bcfs,
+        origin="03_diploid_imputation_ancibd",
+        label=sid,
+    )
+    print(f"[Norwich {sid}] Imputed in {(time.time()-t0)/60:.1f} min.", flush=True)
     return {
         "public_dataset": f"{row['study_accession']}_{row['run_accession']}_{sid}",
         "bytes": n,
         "sha256": sha,
-        "note": f"Public 1190 CE Norwich shotgun BAM (streamed & deleted post-GLIMPSE2, MD5 {md5})",
+        "note": f"Public 1190 CE Norwich shotgun BAM (MD5 {md5}; imputed and archived in derived_calls)",
     }, qc_row
 
 
@@ -308,7 +341,40 @@ def run_imputation_qc(chrs_aut: list[str], bcf_prefix: str = "te32"):
             print(f"  {r['sample_id']:14s}: GP>=0.99={r['frac_gp99']:.4f} ({r['n_gp99']:,}), GP>=0.95={r['frac_gp95']:.4f}, het99={r['het_rate_gp99']:.4f}")
 
 
-def main():
+def configure_storage(derived_root_override: str | None = None):
+    global DERIVED_ROOT, DERIVED_TE32, DERIVED_NOR, LIG_DIR, NOR_LIG_DIR
+    DERIVED_ROOT = default_derived_root(derived_root_override)
+    DERIVED_TE32 = DERIVED_ROOT / "te32_glimpse2"
+    DERIVED_NOR = DERIVED_ROOT / "norwich_prjeb55223"
+    for d in (BAM_MASK_DIR, BAM_NOR_TMP, G_WORK):
+        d.mkdir(parents=True, exist_ok=True)
+    LIG_DIR = bind_durable_dir(DERIVED_TE32 / "ligated", G_WORK / "ligated")
+    NOR_LIG_DIR = bind_durable_dir(DERIVED_NOR / "ligated")
+
+
+def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
+    ap = argparse.ArgumentParser(description="Study 3 GLIMPSE2 imputation with durable derived_calls archival.")
+    ap.add_argument(
+        "--derived-dir",
+        default=None,
+        help="Override durable derived_calls root (default: $DERIVED_CALLS_DIR or ~/jewish-genetics/shared_public/derived_calls).",
+    )
+    ap.add_argument(
+        "--release-bams",
+        action="store_true",
+        help="Delete masked/temporary BAMs ONLY after ligated BCFs are verified and recorded in derived_calls.",
+    )
+    ap.add_argument(
+        "--include-norwich",
+        action="store_true",
+        help="Also stream high-coverage Norwich shotgun BAMs (alternative to INCLUDE_NORWICH=1).",
+    )
+    return ap.parse_args(argv)
+
+
+def main(argv: list[str] | None = None):
+    args = parse_args(argv)
+    configure_storage(args.derived_dir)
     t0 = time.time()
     with (OUT_DIR / "bam_qc_damage.tsv").open() as f:
         qc_rows = list(csv.DictReader(f, delimiter="\t"))
@@ -338,20 +404,28 @@ def main():
     chrs = [str(c) for c in range(1, 23)] + ["X"]
     chrs_aut = [str(c) for c in range(1, 23)]
 
-    # 2. Impute all 32 Tàrrega + Erfurt genomes
+    # 2. Impute all 32 Tàrrega + Erfurt genomes directly into durable LIG_DIR
     impute_batch("te32", bamlist_32, ploidy_x_32, chrs, LIG_DIR / "te32")
 
-    # Clean up masked BAM copies once te32 is imputed
-    shutil.rmtree(BAM_MASK_DIR, ignore_errors=True)
+    te32_bcfs = [LIG_DIR / f"te32.chr{c}.bcf" for c in chrs]
+    release_inputs_if_verified(
+        release_enabled=args.release_bams,
+        raw_paths=[BAM_MASK_DIR],
+        durable_root=DERIVED_ROOT,
+        cohort_dir=DERIVED_TE32,
+        required_derived=te32_bcfs,
+        origin="03_diploid_imputation_ancibd",
+        label="te32",
+    )
 
-    # 3. Optional Norwich streaming (skipped by default when ENA throttles 77 GB shotgun BAMs; enable via INCLUDE_NORWICH=1)
-    include_norwich = os.environ.get("INCLUDE_NORWICH", "0") == "1"
+    # 3. Optional Norwich streaming (skipped by default; enable via --include-norwich or INCLUDE_NORWICH=1)
+    include_norwich = args.include_norwich or os.environ.get("INCLUDE_NORWICH", "0") == "1"
     if include_norwich:
         with MANIFEST_PATH.open() as f:
             nor_rows = [r for r in csv.DictReader(f, delimiter="\t") if r["cohort"] == "Norwich_1190"]
         nor_inputs, nor_qcs = [], []
         for nr in sorted(nor_rows, key=lambda x: int(x["bytes"])):
-            inp_rec, q_rec = stream_norwich_one(nr, chrs)
+            inp_rec, q_rec = stream_norwich_one(nr, chrs, release_bams=args.release_bams)
             nor_inputs.append(inp_rec)
             nor_qcs.append(q_rec)
         with (OUT_DIR / "inputs.tsv").open() as f:
@@ -380,9 +454,9 @@ def main():
                 return
             inputs = [
                 str(LIG_DIR / f"te32.chr{ch}.bcf"),
-                str(LIG_DIR / f"norwich_SB604.SG.chr{ch}.bcf"),
-                str(LIG_DIR / f"norwich_SB605.SG.chr{ch}.bcf"),
-                str(LIG_DIR / f"norwich_SB676.SG.chr{ch}.bcf"),
+                str(NOR_LIG_DIR / f"norwich_SB604.SG.chr{ch}.bcf"),
+                str(NOR_LIG_DIR / f"norwich_SB605.SG.chr{ch}.bcf"),
+                str(NOR_LIG_DIR / f"norwich_SB676.SG.chr{ch}.bcf"),
             ]
             tmp_bcf = out_bcf.with_name(out_bcf.name + ".tmp.bcf")
             run_cmd([BCFTOOLS, "merge", "-m", "none", "-Ob", "-o", str(tmp_bcf), "--threads", "2"] + inputs)
@@ -391,6 +465,12 @@ def main():
         with ThreadPoolExecutor(max_workers=6) as ex:
             for fut in as_completed([ex.submit(merge_one, c) for c in chrs]):
                 fut.result()
+        verify_and_record_derived(
+            DERIVED_ROOT,
+            DERIVED_TE32,
+            [LIG_DIR / f"all35.chr{c}.bcf" for c in chrs],
+            origin="03_diploid_imputation_ancibd",
+        )
         run_imputation_qc(chrs_aut, bcf_prefix="all35")
     else:
         run_imputation_qc(chrs_aut, bcf_prefix="te32")

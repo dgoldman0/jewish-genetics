@@ -23,11 +23,12 @@ HOME = Path.home()
 HERE = Path(__file__).resolve().parent
 WORK = HERE / "work"
 OUT = HERE / "outputs"
-H5_38_DIR = WORK / "ancibd_h5_38"
+SHARED = Path(os.environ.get("JEWISH_GENETICS_SHARED", str(HOME / "jewish-genetics/shared_public")))
+DERIVED_NOR = SHARED / "derived_calls" / "norwich_prjeb55223"
+H5_38_DIR = WORK / "ancibd_h5_38" if (WORK / "ancibd_h5_38").exists() else (DERIVED_NOR / "ancibd_h5_38")
 STUDY3_DIR = HERE.parent / "03_diploid_imputation_ancibd"
 STUDY3_WORK = STUDY3_DIR / "work"
 STUDY3_OUT = STUDY3_DIR / "outputs"
-SHARED = Path(os.environ.get("JEWISH_GENETICS_SHARED", str(HOME / "jewish-genetics/shared_public")))
 AADR_CACHE = Path(os.environ.get("AADR_PUBLIC_CACHE", str(SHARED / "aadr_cache")))
 TIER1_NPZ = AADR_CACHE / "tier1_full.npz"
 

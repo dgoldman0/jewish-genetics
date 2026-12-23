@@ -25,13 +25,15 @@ HOME = Path.home()
 HERE = Path(__file__).resolve().parent
 WORK = HERE / "work"
 OUT = HERE / "outputs"
-H5_38_DIR = WORK / "ancibd_h5_38"
+SHARED = Path(os.environ.get("JEWISH_GENETICS_SHARED", str(HOME / "jewish-genetics/shared_public")))
+DERIVED_NOR = SHARED / "derived_calls" / "norwich_prjeb55223"
+H5_38_DIR = WORK / "ancibd_h5_38" if (WORK / "ancibd_h5_38").exists() else (DERIVED_NOR / "ancibd_h5_38")
+NOR_CLEAN_2M_NPZ = WORK / "norwich6_clean_2m.npz" if (WORK / "norwich6_clean_2m.npz").exists() else (DERIVED_NOR / "norwich6_clean_2m.npz")
 STUDY1_DIR = HERE.parent / "01_within_cohort_standing"
 STUDY3_DIR = HERE.parent / "03_diploid_imputation_ancibd"
 STUDY3_WORK = STUDY3_DIR / "work"
 STUDY3_OUT = STUDY3_DIR / "outputs"
 
-SHARED = Path(os.environ.get("JEWISH_GENETICS_SHARED", str(HOME / "jewish-genetics/shared_public")))
 AADR_CACHE = Path(os.environ.get("AADR_PUBLIC_CACHE", str(SHARED / "aadr_cache")))
 TIER1_NPZ = AADR_CACHE / "tier1_full.npz"
 TIER2_NPZ = AADR_CACHE / "tier2_matched.npz"
@@ -452,7 +454,7 @@ def run_part2b_behar2013_strata():
     r_ids = [str(x) for x in roq["individuals"]]; r_g = roq["merged_geno"][:, kh_idx]
     en = np.load(str(EN_NPZ), allow_pickle=True)
     e_ids = [str(x) for x in en["genetic_id"]]; e_g = en["aut_geno"][:, kh_idx]
-    nor = np.load(str(WORK / "norwich6_clean_2m.npz"), allow_pickle=True)
+    nor = np.load(str(NOR_CLEAN_2M_NPZ), allow_pickle=True)
     n_ids = [str(x) for x in nor["genetic_id"]]; n_g = nor["geno"][:, kh_idx]
 
     def pf_mat(mat):

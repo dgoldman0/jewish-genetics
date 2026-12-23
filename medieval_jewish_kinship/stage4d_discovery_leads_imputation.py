@@ -29,13 +29,16 @@ Outputs:
 """
 from __future__ import annotations
 
+import argparse
 import collections
+import csv
 import hashlib
 import json
 import math
 import os
 import shutil
 import subprocess
+import sys
 import threading
 import time
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor, as_completed
@@ -50,22 +53,34 @@ from scipy import stats
 
 HOME = Path.home()
 HERE = Path(__file__).resolve().parent
+REPO_ROOT = HERE.parent
+for _p in (str(REPO_ROOT), str(HOME / "jewish-genetics")):
+    if _p not in sys.path:
+        sys.path.insert(0, _p)
+from derived_cache import (
+    bind_durable_dir,
+    default_derived_root,
+    release_inputs_if_verified,
+    resolve_existing_path,
+    verify_and_record_derived,
+)
+
 WORK = HERE / "work"
 OUT = HERE / "outputs"
 S4D = WORK / "stage4d"
 DL_DIR = S4D / "dl_tmp"
 MASK_DIR = S4D / "masked_tmp"
 G_DIR = S4D / "glimpse2_tmp"
-NPZ_DIR = S4D / "imputed_npz"
-QC_DIR = S4D / "qc_json"
+DERIVED_ROOT = default_derived_root()
+DERIVED_S4B = DERIVED_ROOT / "medieval_jewish_kinship_stage4b"
+DERIVED_S4D = DERIVED_ROOT / "medieval_jewish_kinship_stage4d"
+NPZ_DIR = DERIVED_S4D / "imputed_npz"
+QC_DIR = DERIVED_S4D / "qc_json"
 H5_DIR = S4D / "h5_56"
 ACCEL_TMP = S4D / "accel_audit_tmp"
 
-S4B_NPZ_DIR = WORK / "stage4b" / "imputed_npz"
-S4B_QC_DIR = WORK / "stage4b" / "qc_json"
-
-for d in (WORK, OUT, S4D, DL_DIR, MASK_DIR, G_DIR, NPZ_DIR, QC_DIR, H5_DIR, ACCEL_TMP):
-    d.mkdir(parents=True, exist_ok=True)
+S4B_NPZ_DIR = resolve_existing_path(WORK / "stage4b" / "imputed_npz", DERIVED_S4B / "imputed_npz")
+S4B_QC_DIR = resolve_existing_path(WORK / "stage4b" / "qc_json", DERIVED_S4B / "qc_json")
 
 BIO_BIN = HOME / "jewish-genetics" / "tools" / "mamba_bio" / "bin"
 SAMTOOLS = str(BIO_BIN / "samtools")
@@ -88,7 +103,10 @@ HS37_FA = REFS_DIR / "hs37d5" / "hs37d5.fa"
 PANEL_DIR = REFS_DIR / "1000g_phase3_b37"
 REF_BIN_DIR = PANEL_DIR / "glimpse2_ref"
 CHUNKS_DIR = PANEL_DIR / "glimpse2_chunks"
-TE32_H5_DIR = HOME / "jewish-genetics" / "tarrega_erfurt_kinship" / "03_diploid_imputation_ancibd" / "work" / "ancibd_h5"
+TE32_H5_DIR = resolve_existing_path(
+    HOME / "jewish-genetics" / "tarrega_erfurt_kinship" / "03_diploid_imputation_ancibd" / "work" / "ancibd_h5",
+    DERIVED_ROOT / "te32_glimpse2" / "ancibd_h5",
+)
 HIST_NPZ = WORK / "medieval_jewish_and_hist_2m.npz"
 AADR_2M_SNP = HOME / "jewish-genetics" / "shared_public" / "v66.p1_2M_compatibility.aadr.patch.PUB.snp"
 ROSTER_TSV = OUT / "historical_roster.tsv"
@@ -1273,9 +1291,47 @@ def audit_focal_windows(s56_ids: list[str], tracts_ver: pd.DataFrame, aadr: dict
     return pd.DataFrame(win_rows), pd.DataFrame(sub_rows)
 
 
-def main() -> None:
+def configure_storage(derived_root_override: str | None = None) -> None:
+    global DERIVED_ROOT, DERIVED_S4B, DERIVED_S4D, NPZ_DIR, QC_DIR, S4B_NPZ_DIR, S4B_QC_DIR, TE32_H5_DIR
+    DERIVED_ROOT = default_derived_root(derived_root_override)
+    DERIVED_S4B = DERIVED_ROOT / "medieval_jewish_kinship_stage4b"
+    DERIVED_S4D = DERIVED_ROOT / "medieval_jewish_kinship_stage4d"
+    S4B_NPZ_DIR = resolve_existing_path(WORK / "stage4b" / "imputed_npz", DERIVED_S4B / "imputed_npz")
+    S4B_QC_DIR = resolve_existing_path(WORK / "stage4b" / "qc_json", DERIVED_S4B / "qc_json")
+    TE32_H5_DIR = resolve_existing_path(
+        HOME / "jewish-genetics" / "tarrega_erfurt_kinship" / "03_diploid_imputation_ancibd" / "work" / "ancibd_h5",
+        DERIVED_ROOT / "te32_glimpse2" / "ancibd_h5",
+    )
+    for d in (WORK, OUT, S4D, DL_DIR, MASK_DIR, G_DIR, H5_DIR, ACCEL_TMP):
+        d.mkdir(parents=True, exist_ok=True)
+    NPZ_DIR = bind_durable_dir(DERIVED_S4D / "imputed_npz", S4D / "imputed_npz")
+    QC_DIR = bind_durable_dir(DERIVED_S4D / "qc_json", S4D / "qc_json")
+
+
+def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
+    ap = argparse.ArgumentParser(description="Stage 4d Queue B GLIMPSE2 imputation with durable derived_calls archival.")
+    ap.add_argument(
+        "--derived-dir",
+        default=None,
+        help="Override durable derived_calls root (default: $DERIVED_CALLS_DIR or ~/jewish-genetics/shared_public/derived_calls).",
+    )
+    ap.add_argument(
+        "--release-bams",
+        action="store_true",
+        help="Delete raw downloads and masked BAMs per sample ONLY after durable imputed_npz and qc_json are verified.",
+    )
+    return ap.parse_args(argv)
+
+
+def main(argv: list[str] | None = None) -> None:
+    args = parse_args(argv)
+    configure_storage(args.derived_dir)
     t_start = time.time()
-    print("=== Stage 4d: Queue B (7 Capture Leads) Diploid Imputation, ancIBD, & 11-Window Forensic Audit ===", flush=True)
+    print(
+        f"=== Stage 4d: Queue B (7 Capture Leads) Diploid Imputation, ancIBD, & 11-Window Forensic Audit "
+        f"(durable={DERIVED_S4D}; release_bams={args.release_bams}) ===",
+        flush=True,
+    )
     s32_ids, te32_meta = load_te32_metadata()
     s4d_ids = [r[0] for r in STAGE4D_MANIFEST]
 
@@ -1333,27 +1389,29 @@ def main() -> None:
         else:
             pending_fut = None
 
+        raw_release_paths: list[Path] = []
         if str(dl_path).endswith(".fastq.gz"):
             raw_bam = MASK_DIR / f"{gid}.aligned.bam"
             align_fastq_to_hs37(gid, racc, dl_path, raw_bam)
-            dl_path.unlink(missing_ok=True)
-            dl_path.with_name(dl_path.name + ".provenance").unlink(missing_ok=True)
+            raw_release_paths.extend([dl_path, dl_path.with_name(dl_path.name + ".provenance")])
         else:
             raw_bam = dl_path
 
         masked_bam = MASK_DIR / f"{gid}.masked.bam"
         bam_qc = qc_and_mask_bam(gid, raw_bam, masked_bam, trim_bp=2)
-        raw_bam.unlink(missing_ok=True)
-        raw_bam.with_name(raw_bam.name + ".bai").unlink(missing_ok=True)
-        raw_bam.with_name(raw_bam.name + ".provenance").unlink(missing_ok=True)
+        raw_release_paths.extend([
+            raw_bam,
+            raw_bam.with_name(raw_bam.name + ".bai"),
+            raw_bam.with_name(raw_bam.name + ".provenance"),
+            masked_bam,
+            masked_bam.with_name(masked_bam.name + ".bai"),
+        ])
 
         # Pre-flight bit-exact audit of accelerated GLIMPSE2 on very first masked genome
         if use_accel is None:
             use_accel = verify_accelerated_glimpse2(gid, masked_bam)
 
         imp_qc = impute_and_extract_genome(gid, masked_bam, te32_meta, use_accel=bool(use_accel))
-        masked_bam.unlink(missing_ok=True)
-        masked_bam.with_name(masked_bam.name + ".bai").unlink(missing_ok=True)
 
         conc_qc = compute_raw_aadr_concordance(gid, te32_meta, aadr)
         print(
@@ -1369,7 +1427,17 @@ def main() -> None:
             "used_accel_glimpse2": bool(use_accel),
             **bam_qc, **imp_qc, **conc_qc,
         }
-        (QC_DIR / f"{gid}.json").write_text(json.dumps(rec, indent=2))
+        qc_path = QC_DIR / f"{gid}.json"
+        qc_path.write_text(json.dumps(rec, indent=2))
+        release_inputs_if_verified(
+            release_enabled=args.release_bams,
+            raw_paths=raw_release_paths,
+            durable_root=DERIVED_ROOT,
+            cohort_dir=DERIVED_S4D,
+            required_derived=[NPZ_DIR / f"{gid}.npz", qc_path],
+            origin="medieval_jewish_kinship_stage4d",
+            label=gid,
+        )
 
     dl_exec.shutdown(wait=True)
 
@@ -1506,7 +1574,13 @@ def main() -> None:
     win_df.to_csv(OUT / "stage4d_focal_windows_audit.tsv", sep="\t", index=False)
     sub_df.to_csv(OUT / "stage4d_focal_subwindows_1cm.tsv", sep="\t", index=False)
 
-    # Clean up large temporary merged H5s
+    # Verify all durable Stage 4d imputed_npz + qc_json checkpoints before removing temporary merged H5s
+    verify_and_record_derived(
+        DERIVED_ROOT,
+        DERIVED_S4D,
+        [p for r in STAGE4D_MANIFEST for p in (NPZ_DIR / f"{r[0]}.npz", QC_DIR / f"{r[0]}.json")],
+        origin="medieval_jewish_kinship_stage4d",
+    )
     shutil.rmtree(H5_DIR, ignore_errors=True)
 
     # Console summary
