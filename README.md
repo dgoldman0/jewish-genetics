@@ -4,8 +4,6 @@ Standalone public ancient-DNA and population-genetics research repository invest
 
 ## Active Study Tracks
 
-- **[1348 CE Tàrrega diaspora haplotypes](tarrega_diaspora_haplotypes/README.md)**. Applies phased `1000 Genomes` haplotype screening, raw un-imputed `PRJEB107193` read checks (replicated across separate WGS and capture libraries), Behar/Tartu and `GH_272` specificity audits, genome-wide carrier profiling, `GSE21248` replication, and a `2,270`-genome ancient Mediterranean `AADR v66.p1` screen across four candidate regions surviving the closed Converso study. On `chr2q37.3`, a `5.05 cM` single-copy haplotype passes all five pre-registered gates, linking 1348 CE Tàrrega (`ROQ2`, `ROQ4`) and 1325 CE Erfurt (`I14739.AG`) to `ItalyJew7`, `Morocco_Jew_14`, `Morocco_Jew_6`, and Puerto Rican `HG01191` (`0/5,007` other `1000G` haplotypes, `0/272` `GH_272`, `0` pre-medieval `AADR` carriers). Interior zero-conflict cores on `chr3q11` (`4.76–5.49 cM`: `ROQ2`, 1325 CE Erfurt `I13870.AG`, `sephardic6tur`, Peruvian `HG01979`, Spaniard `HG02236`, Colombian `HG01271`) and `chr7q31` (`4.85–5.29 cM`: `ROQ3`, `ROQ4`, `sephardic10tur`, `Morocco_Jew_12`, Colombian `HG01136`, Spaniard `HG01528`) add two more multi-branch haplotypes, alongside two Behar-unsampled `chr1q31` Tàrrega haplotypes (`ROQ2 × ROQ13` across `HG01174`, `HG01070`, `HG01365`; `ROQ4` `12.62 cM` in `HG01311`). Genome-wide phased counts in `HG01191`, `HG01979`, and `HG01136` (`3` strict-rare tracts, `15.9–20.4 cM`) fall well below recent-Ashkenazi benchmark `HG00181` (`14` tracts, `98.2 cM`), leaving exact migration dates and conversion routes open.
-
 - **[Historical kinship around the eastern Mediterranean](eastern_mediterranean/02_historical_search/README.md)**. Direct segment tests recovered all 13 archive-listed pairs in the 1000–1850 CE panel. None of 7,169 comparisons between eastern settlements or with the medieval Jewish samples yielded a recurrent interval. A [follow-up using the original reads](eastern_mediterranean/03_interval_validation/README.md) found 253.5 centimorgans of sharing across nine chromosomes in two women buried at Sveta Ana, Croatia. A single fourth- or fifth-degree relationship fits, as do several pedigrees with two connections. The Syrian pair at Tell Qarassa North shows local similarity on chromosome 9. Their degree of kinship remains open. Egyptian nuclear coverage remains a gap.
 
 - **[Ottoman Palestine and the eastern Mediterranean](eastern_mediterranean/01_ottoman_palestine/README.md)**. The historical screen recovered two sisters at Tell el-Hesi and six documented pairs in Anatolia. None of 2,138 comparisons between eastern burials and the medieval Jewish samples reached the segment test. Eighteen initial matches to modern eastern Jewish pairs included twelve with enough markers for a second check. None repeated across both marker sets.
@@ -49,6 +47,12 @@ Standalone public ancient-DNA and population-genetics research repository invest
 ### [Computing costs and reproducibility](acceleration/README.md)
 
 The experiments compare repeated searches, stored measurements and CPU and GPU implementations against the same historical results.
+
+## Studies under review
+
+### [Tàrrega and modern chromosome matches](tarrega_diaspora_haplotypes/README.md)
+
+**Catalog and historical conclusions withdrawn on 22 December 2026.** In two sequencing libraries from Tàrrega burial ROQ2, observed alleles agree more often with the same estimated chromosome 2 copy of a Puerto Rican participant. Incomplete tests and errors in segment detection leave shared inheritance unresolved across all six comparisons. The study retains these leads and [six ancient samples flagged by the screen](tarrega_diaspora_haplotypes/outputs/ancient_screen_flags.tsv).
 
 ## Closed studies
 

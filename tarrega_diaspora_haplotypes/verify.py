@@ -1,138 +1,183 @@
 #!/usr/bin/env python3
-"""Standalone verification script for tarrega_diaspora_haplotypes/.
-
-Audits all tracked TSV outputs, pre-registered gate arithmetic, recombination
-map cross-checks, WGS/capture library replication, genome-wide carrier counts,
-GSE21248 polarity correlations, AADR Mediterranean counts, and inputs.tsv
-provenance formatting without requiring raw genotype caches.
-"""
-from __future__ import annotations
-
+"""Audit saved Tàrrega records without scoring genotypes or certifying inheritance."""
+import argparse
+from collections import Counter
 import csv
+from hashlib import sha256
 from pathlib import Path
+import re
+from textwrap import dedent
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "outputs"
-
-REQUIRED_FILES = [
-    "inputs.tsv",
-    "loci_summary.tsv",
-    "loci_map_crosscheck.tsv",
-    "loci_library_replication.tsv",
-    "loci_binned_profiles.tsv",
-    "loci_pairwise_edges.tsv",
-    "loci_top_carriers_1000g.tsv",
-    "loci_top_carriers_behar.tsv",
-    "loci_extended_carriers.tsv",
-    "genomewide_carrier_summary.tsv",
-    "genomewide_phased_jewish_segments.tsv",
-    "gse21248_locus_screen.tsv",
-    "aadr_mediterranean_region_summary.tsv",
-    "aadr_mediterranean_top20_per_locus.tsv",
-]
+MANIFEST_SHA256 = "07c22caf7f52a342a85f4a65a42c76f020e9079e625c2b5c94624671840c6161"
+PILOT_SHA256 = "67d6a96a9dbf6b02fe619530f4f0106389957ff96ad9a0fbc7b9ab0556c8c207"
 
 
-def load_tsv(name: str) -> list[dict[str, str]]:
-    p = OUT / name
-    assert p.is_file(), f"Missing output file: {p}"
-    with p.open(encoding="utf-8", newline="") as f:
-        return list(csv.DictReader(f, delimiter="\t"))
+def require(ok, detail):
+    if not ok:
+        raise ValueError(detail)
 
 
-def main() -> None:
-    for fn in REQUIRED_FILES:
-        assert (OUT / fn).is_file(), f"Missing required file {fn}"
+def rows(name):
+    with (OUT / name).open(encoding="utf-8", newline="") as stream:
+        return list(csv.DictReader(stream, delimiter="\t"))
 
-    # 1. Verify inputs.tsv provenance manifest (strictly public, valid 64-hex SHA-256)
-    inp = load_tsv("inputs.tsv")
-    assert len(inp) >= 16, f"Expected >= 16 public inputs, got {len(inp)}"
-    for r in inp:
-        assert int(r["bytes"]) > 0, f"Invalid byte size for {r['dataset_id']}"
-        assert len(r["sha256"]) == 64 and all(c in "0123456789abcdef" for c in r["sha256"]), f"Bad sha256 {r}"
-        assert "/home/" not in r["public_provenance"] and "/media/" not in r["public_provenance"], f"Private path in inputs.tsv: {r}"
 
-    # 2. Verify loci_summary.tsv and pre-registered gate consistency
-    lsum = load_tsv("loci_summary.tsv")
-    assert len(lsum) == 6, f"Expected 6 candidate rows, got {len(lsum)}"
-    by_id = {r["locus_id"]: r for r in lsum}
-    assert by_id["L1_chr2q37_HG01191"]["verdict"] == "PASS_ALL_5_GATES"
-    assert by_id["L3_chr3q11_HG01979"]["verdict"] == "FAIL_G4"
-    assert by_id["L4_chr7q31_HG01136"]["verdict"] == "FAIL_G4"
-    for r in lsum:
-        gates = [int(r[f"G{k}_{nm}"]) for k, nm in [(1, "raw"), (2, "copy"), (3, "span"), (4, "jew"), (5, "rare")]]
-        if all(gates):
-            assert r["verdict"] == "PASS_ALL_5_GATES", r
-        else:
-            exp = "FAIL_" + "_".join(f"G{k}" for k, ok in enumerate(gates, 1) if not ok)
-            assert r["verdict"] == exp, f"Gate/verdict mismatch for {r['locus_id']}: {r['verdict']} vs {exp}"
-        assert int(r["G1_raw"]) == 1 and int(r["G5_rare"]) == 1, f"All 6 loci expected raw+rare pass: {r['locus_id']}"
+def archive():
+    """Check the 8b82c7f snapshot. Only upstream metadata is available here."""
+    require(sha256((OUT / "original_files.tsv").read_bytes()).hexdigest() == MANIFEST_SHA256,
+            "Original file manifest changed")
+    files = rows("original_files.tsv")
+    require(len(files) == len({r["path"] for r in files}) == 19, "Incomplete snapshot")
+    scripts = {}
+    for r in files:
+        data = (HERE / r["path"]).read_bytes()
+        require((len(data), sha256(data).hexdigest()) == (int(r["bytes"]), r["sha256"]), r["path"])
+        if r["path"].endswith(".py"):
+            scripts[r["path"]] = data.decode("utf-8").splitlines()
+    inputs = rows("inputs.tsv")
+    require(len(inputs) == 16, "Upstream file count")
+    for r in inputs:
+        require(int(r["bytes"]) > 0 and re.fullmatch("[a-f0-9]{64}", r["sha256"]), r["dataset_id"])
+        require(not any(p in r["public_provenance"] for p in ("/home/", "/media/")), r["dataset_id"])
+    return scripts
 
-    # 3. Verify independent genetic map consistency (< 0.02 cM discrepancy across all 3 maps)
-    maps = load_tsv("loci_map_crosscheck.tsv")
-    assert len(maps) == 6
+
+def review_loci():
+    summary = rows("loci_summary.tsv")
+    loci = {r["locus_id"]: r for r in summary}
+    review = rows("locus_review.tsv")
+    require(len(loci) == len(summary) == len(review) == 6, "Expected six comparisons")
+    require({r["locus_id"] for r in review} == set(loci), "Different comparisons in review")
+    reasons = {
+        "HG01174": "copy_and_reference_checks_failed",
+        "HG01070": "copy_span_and_reference_checks_failed",
+        "HG01311": "copy_test_unavailable_span_and_reference_checks_failed",
+        "HG01191": "incomplete_copy_test",
+        "HG01979": "window_changed_reference_check_failed",
+        "HG01136": "window_changed_reference_check_failed",
+    }
+    for r in review:
+        old = loci[r["locus_id"]]
+        require(all(r[k] == old[k] for k in ("target_id", "primary_roq", "core_lo", "core_hi")), r)
+        gates = ("G1_raw", "G2_copy", "G3_span", "G4_jew", "G5_rare")
+        failed = [key[:2] for key in gates if old[key] == "0"]
+        label = "FAIL_" + "_".join(failed) if failed else "PASS_ALL_5_GATES"
+        require(label == old["verdict"] == r["original_verdict"], r)
+        require(bool(failed) == (r["target_id"] != "HG01191"), r)
+        require(r["current_status"] == "exploratory_only" and r["review_reason"] == reasons[r["target_id"]], r)
+
+    # The inclusive run only exported three of four planned spaced contrasts and two of four TV contrasts.
+    lead = loci["L1_chr2q37_HG01191"]
+    for subset, saved in (("thin", {"opp_anc", "opp_mod", "sep_mod"}), ("tv", {"opp_anc", "opp_mod"})):
+        prefix = f"joint_{subset}_1v_"
+        require({k[len(prefix):] for k in lead if k.startswith(prefix)} == saved, prefix)
+    require(sha256((OUT / "chr2_pilot_comparisons.tsv").read_bytes()).hexdigest() == PILOT_SHA256,
+            "Pilot transcription changed")
+    for r in rows("chr2_pilot_comparisons.tsv"):
+        require(r["chrom"] == lead["chrom"] and r["start_bp_inclusive"] == lead["core_lo"]
+                and r["end_bp_exclusive"] == lead["core_hi"], "Pilot endpoint convention changed")
+    return loci
+
+
+def observed_data(loci):
+    maps = rows("loci_map_crosscheck.tsv")
+    require(len(maps) == 6 and {r["locus_id"] for r in maps} == set(loci), "Map coverage")
     for r in maps:
-        vals = [float(r["cm_1000g_h5"]), float(r["cm_b37_gmap"]), float(r["cm_aadr_t1"])]
-        assert max(vals) - min(vals) < 0.02, f"Genetic map discrepancy on {r['locus_id']}: {vals}"
+        lengths = [float(r[k]) for k in ("cm_1000g_h5", "cm_b37_gmap", "cm_aadr_t1")]
+        require(max(lengths) - min(lengths) < 0.02, r["locus_id"])
 
-    # 4. Verify separate WGS and capture replication on every primary ROQ anchor
-    libs = load_tsv("loci_library_replication.tsv")
-    for r in lsum:
-        lid = r["locus_id"]
-        proq = r["primary_roq"]
-        sub = {x["library"]: x for x in libs if x["locus_id"] == lid and x["roq_id"] == proq}
-        assert {"merged", "wgs", "capture"} <= set(sub.keys()), f"Missing library rows for {lid}/{proq}"
-        for lib in ("merged", "wgs", "capture"):
-            assert float(sub[lib]["llr_raw_best"]) > float(sub[lib]["llr_raw_other"]), f"Library flip {lid}/{proq}/{lib}"
-            assert float(sub[lib]["llr_raw_tv_best"]) > 0.0, f"Non-positive TV LLR {lid}/{proq}/{lib}"
+    libs = rows("loci_library_replication.tsv")
+    for lid, old in loci.items():
+        sub = [r for r in libs if r["locus_id"] == lid and r["roq_id"] == old["primary_roq"]]
+        require(len(sub) == 3 and {r["library"] for r in sub} == {"merged", "wgs", "capture"}, lid)
+        for r in sub:
+            require(r["best_hap"] == old["best_hap"] and float(r["ratio_best"]) < float(r["ratio_other"]), r)
+            require(float(r["llr_raw_best"]) > float(r["llr_raw_other"]) and float(r["llr_raw_tv_best"]) > 0, r)
 
-    # 5. Verify extended interior-core carrier table
-    ext = load_tsv("loci_extended_carriers.tsv")
-    ext_map = {(r["locus_id"], r["entity_id"]): r for r in ext}
-    assert int(ext_map[("L1_chr2q37_interior", "ROQ2")]["core_conflicts"]) == 0
-    assert int(ext_map[("L1_chr2q37_interior", "ItalyJew7")]["core_conflicts"]) == 0
-    assert int(ext_map[("L1_chr2q37_interior", "Morocco_Jew_14")]["core_conflicts"]) == 0
-    assert float(ext_map[("L1_chr2q37_interior", "ROQ4")]["unbroken_cm"]) >= 3.5
-    assert float(ext_map[("L1_chr2q37_interior", "I14739.AG")]["unbroken_cm"]) >= 2.5
-    assert int(ext_map[("L3_chr3q11_interior", "I13870.AG")]["core_conflicts"]) == 0
-    assert float(ext_map[("L3_chr3q11_interior", "I13870.AG")]["unbroken_cm"]) >= 7.0
-    assert int(ext_map[("L3_chr3q11_interior", "sephardic6tur")]["core_conflicts"]) <= 1
-    assert float(ext_map[("L3_chr3q11_interior", "HG02236_hap1")]["unbroken_cm"]) >= 3.5
-    assert int(ext_map[("L4_chr7q31_interior", "ROQ3")]["core_conflicts"]) == 0
-    assert int(ext_map[("L4_chr7q31_interior", "sephardic10tur")]["core_conflicts"]) == 0
-    assert int(ext_map[("L4_chr7q31_interior", "Morocco_Jew_12")]["core_conflicts"]) <= 1
-    assert float(ext_map[("L4_chr7q31_interior", "ROQ4")]["unbroken_cm"]) >= 4.0
+    edges = [r for r in rows("loci_pairwise_edges.tsv") if r["chrom"] == "2"]
+    require(all(r["sample_a"] == "HG01191_hap0" for r in edges), "Chromosome 2 pair identities")
+    full = {r["sample_b"]: (int(r["min_diffs"]), int(r["n_snps"])) for r in edges}
+    require(full["ItalyJew7"] == (0, 318) and full["Morocco_Jew_14"] == (1, 318), full)
+    interior = {r["entity_id"]: (int(r["core_conflicts"]), int(r["core_n"]))
+                for r in rows("loci_extended_carriers.tsv") if r["locus_id"] == "L1_chr2q37_interior"}
+    for person, counts in {"ROQ2": (0, 1084), "ROQ4": (29, 1028), "I14739.AG": (20, 824),
+                           "ItalyJew7": (0, 216), "Morocco_Jew_14": (0, 218)}.items():
+        require(interior[person] == counts, person)
 
-    # 6. Verify genome-wide summary matches segment table counts
-    gw_sum = load_tsv("genomewide_carrier_summary.tsv")
-    gw_seg = load_tsv("genomewide_phased_jewish_segments.tsv")
-    assert len(gw_sum) == 17
-    for r in gw_sum:
-        sid = r["sample_id"]
-        sub = [x for x in gw_seg if x["sample_id"] == sid]
-        assert len(sub) == int(r["n_all_jew_ge5cm"]), f"Segment count mismatch for {sid}"
-        strict = [x for x in sub if int(x["is_strict_rare_jew"]) == 1]
-        assert len(strict) == int(r["n_strict_rare_jew"]), f"Strict count mismatch for {sid}"
-    gw_by_id = {r["sample_id"]: r for r in gw_sum}
-    assert int(gw_by_id["HG00181"]["n_strict_rare_jew"]) == 14
-    assert int(gw_by_id["HG01191"]["n_strict_rare_jew"]) == 3
-    assert int(gw_by_id["HG01311"]["n_strict_rare_jew"]) == 7
 
-    # 7. Verify GSE21248 polarity correlations & 0/100 carrier counts
-    gse = load_tsv("gse21248_locus_screen.tsv")
-    assert len(gse) == 60, f"Expected 60 top-10 GSE rows, got {len(gse)}"
-    for r in gse:
-        assert float(r["af_corr_clmpur"]) >= 0.98, f"Low GSE polarity r: {r}"
-        assert int(r["opp_hom"]) >= 20, f"Unexpected low opp_hom in GSE21248: {r}"
+def modern_screens(loci):
+    segments = rows("genomewide_phased_jewish_segments.tsv")
+    totals = rows("genomewide_carrier_summary.tsv")
+    strict = [r for r in segments if r["is_strict_rare_jew"] == "1"]
+    require(len(totals) == 17 and len(segments) == 47 and len(strict) == 46, "Genome-wide counts")
+    require(all(r["seed_opp"] == "1" for r in segments), "Initial pair conflict counts")
+    for table, field in ((segments, "n_all_jew_ge5cm"), (strict, "n_strict_rare_jew")):
+        counts = Counter(r["sample_id"] for r in table)
+        for r in totals:
+            require(int(r[field]) == counts[r["sample_id"]], r["sample_id"])
+    gse = rows("gse21248_locus_screen.tsv")
+    require(Counter(r["locus_id"] for r in gse) == {lid: 10 for lid in loci}, "GSE21248 top tens")
+    require(min(int(r["opp_hom"]) for r in gse) == 20, "GSE21248 minimum conflicts")
+    require(all(float(r["af_corr_clmpur"]) >= 0.98 for r in gse), "GSE21248 alignment")
 
-    # 8. Verify AADR Mediterranean screen
-    aadr_reg = load_tsv("aadr_mediterranean_region_summary.tsv")
-    aadr_top = load_tsv("aadr_mediterranean_top20_per_locus.tsv")
-    assert len(aadr_reg) == 40 and len(aadr_top) == 100
-    l3_top1 = [r for r in aadr_top if r["locus_id"] == "L3_chr3q11_HG01979_core" and int(r["rank"]) == 1][0]
-    assert l3_top1["gid"] == "I13870.AG" and float(l3_top1["llr_all"]) > 70.0 and float(l3_top1["llr_tv"]) > 20.0
 
-    print("ALL CHECKS PASSED: tarrega_diaspora_haplotypes verified (14 output tables, 6 loci, 17 GW carriers, 100 GSE21248, 2,270 AADR ancient genomes).")
+def ancient_screen():
+    ranked = rows("aadr_mediterranean_top20_per_locus.tsv")
+    regional = rows("aadr_mediterranean_region_summary.tsv")
+    require(len(ranked) == 100 and len(regional) == 40, "Ancient screen coverage")
+    # A regional winner by all-site score can miss the transversion cutoff.
+    hits = [r for r in ranked if float(r["llr_all"]) >= 20 and float(r["ratio_all"]) <= 0.65
+            and r["llr_tv"] and float(r["llr_tv"]) > 0]
+    fields = "locus_id region gid group_id year_ce rank n_all n_tv llr_all ratio_all llr_tv".split()
+    require([{k: r[k] for k in fields} for r in hits] == rows("ancient_screen_flags.tsv"),
+            "Ancient flags differ from ranked records")
+    require(len(hits) == 6 and sum(int(r["year_ce"]) < 0 for r in hits) == 5, "Ancient flag count")
+    counts = Counter((r["locus_id"], r["region"]) for r in hits)
+    scored = Counter()
+    for r in regional:
+        key = (r["locus_id"], r["region"])
+        require(counts[key] == int(r["n_strong_hits"]), key)
+        scored[r["locus_id"]] += int(r["n_scored"])
+    require(sum(int(r["n_strong_hits"]) for r in regional) == len(hits), "Unaccounted ancient flag")
+    require(sorted(scored.values()) == [1974, 1998, 2177, 2208, 2270], "Ancient denominators")
+
+
+def replay(scripts):
+    """Run only the two hash-checked excerpts on synthetic markers. No genotype files or script entry points."""
+    import numpy as np
+
+    # Use the frozen implementation itself. The full modules require unrelated data libraries.
+    scope = {"np": np}
+    source = scripts["audit_genomewide_and_gse21248.py"]
+    exec("\n".join(source[107:143]), scope)
+    find = scope["find_hap_vs_dip_segments"]
+    bp = np.arange(500) * 10_000
+    cm = np.linspace(0, 6, 500)
+    opp = np.zeros(500, dtype=bool)
+    require(find(opp, bp, cm) == [], "Expected the archived search to miss the perfect block")
+    opp[250] = True
+    require(find(opp, bp, cm) == [(0, 499, 6.0, 1)], "Expected the archived one-conflict block")
+
+    idx = np.arange(21)
+    scope = dict(np=np, idx_ph=idx, opp_ph=idx == 10, w_pos=idx * 1000, w_cm=idx * 0.5, lo=0, hi=20_000)
+    source = scripts["audit_four_loci.py"]
+    exec(dedent("\n".join(source[731:741])), scope)
+    require(scope["best_span"] == (5.0, 0, 10_000, 11), "Expected inclusion of the conflict at 10,000 bp")
+    print("Reproduced both archived search errors on synthetic markers.")
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--replay", action="store_true", help="replay the two synthetic examples with NumPy")
+    args = parser.parse_args()
+    sources = archive()
+    comparisons = review_loci()
+    observed_data(comparisons)
+    modern_screens(comparisons)
+    ancient_screen()
+    if args.replay:
+        replay(sources)
+    print("Record audit passed. 19 original files unchanged, six exploratory comparisons, six ancient flags.")
+    print("The audit does not validate inherited segments, ancestry or dates.")

@@ -1,0 +1,4 @@
+chrom	start_bp_inclusive	end_bp_exclusive	markers	n_sites	llr_opp_roq2	llr_opp_hg01191	llr_separate_hg01191	llr_separate_roq2	llr_independent
+2	237577306	240217116	all	158	113.50	154.22	76.22	17.52	115.42
+2	237577306	240217116	spaced_0.05_cm	52	44.17	49.24	22.95	2.35	33.24
+2	237577306	240217116	transversions	30	32.16	19.95	12.22	-1.62	16.52

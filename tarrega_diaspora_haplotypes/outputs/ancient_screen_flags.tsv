@@ -1,0 +1,7 @@
+locus_id	region	gid	group_id	year_ce	rank	n_all	n_tv	llr_all	ratio_all	llr_tv
+L1_chr2q37_HG01191	France	I15028.AG	France_EBA	-2268	1	731	112	22.77	0.6325	7.56
+L2a_chr1q31_HG01174	Iberia	DolmenAnsiao96B.SG	Portugal_LN_C	-3500	1	1063	203	46.02	0.58	10.12
+L3_chr3q11_HG01979_core	Medieval_Jewish_Ref	I13870.AG	Germany_Medieval_Jewish-lowEastEU	1325	1	461	76	71.15	0.4761	21.39
+L4_chr7q31_HG01136_core	Iberia	I10287.AG	Spain_MLN	-2950	1	1076	194	44.8	0.5893	7.8
+L4_chr7q31_HG01136_core	North_Africa	I24032.AG	Tunisia_Punic	-407	3	1025	184	35.01	0.6097	8.78
+L4_chr7q31_HG01136_core	France	2H07.SG	France_GrandEst_MLN	-3234	8	589	103	22.26	0.6195	4.5
