@@ -1,0 +1,2 @@
+adaptive_kinship_version	implementation_sha256	mode	partitions_run	total_cross_scored	total_tier_a	total_tier_b	total_tier_c	total_cross_joint_12cm	total_cross_stable_12cm	total_cross_genome_only	total_elapsed_sec
+0.2.0	cb18c39fc383db449cf0b56066a0f7127d35de26dff38e3e89dc31dd3771acdf	full_18_partitions	18	110572	0	0	330	0	0	18	236.14

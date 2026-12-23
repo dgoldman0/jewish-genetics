@@ -1,0 +1,7 @@
+check	metric	value	threshold	passed
+manifest_coverage	aadr=3531,carrion=184,roquetes=6,norwich_clean2m=2	3723	3723	1
+carrion_polarity_flips	same_pol=711580,miss=439059	0	0	1
+norwich_clean2m_vs_aadr_SB605.SG	n_all=984135,n_tv=185724,conc_all=0.921137	0.929223	>=0.880000	1
+norwich_clean2m_vs_aadr_SB676.SG	n_all=961800,n_tv=165899,conc_all=0.912372	0.918432	>=0.880000	1
+tarrega_roq7_vs_erfurt_i14852_tv_mismatch	n_tv=45810,mm_if_flipped=0.850229	0.149771	<0.250000	1
+carrion_vs_aadr_roman_iberia_tv_af_r	n_sites_min10=136761,n_aadr=112,n_carrion=184	0.971782	>=0.950000	1
