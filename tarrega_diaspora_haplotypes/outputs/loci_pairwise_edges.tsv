@@ -1,0 +1,13 @@
+locus	chrom	span	sample_a	sample_b	best_haps	min_diffs	n_snps	diff_pct
+L2_chr1q31_PUR_pairs	1	192.52-194.22Mb	HG01174	HG01070	h1-h1	13	548	2.372
+L2_chr1q31_PUR_pairs	1	187.75-198.75Mb	HG01174	HG01070	h1-h1	742	3252	22.817
+L2_chr1q31_PUR_pairs	1	192.52-194.22Mb	HG01174	HG01311	h0-h0	77	548	14.051
+L2_chr1q31_PUR_pairs	1	187.75-198.75Mb	HG01174	HG01311	h0-h0	700	3252	21.525
+L2_chr1q31_PUR_pairs	1	192.52-194.22Mb	HG01070	HG01311	h0-h1	145	548	26.46
+L2_chr1q31_PUR_pairs	1	187.75-198.75Mb	HG01070	HG01311	h0-h1	815	3252	25.062
+L1_chr2q37_HG01191	2	237577306-240217116	HG01191_hap0	ItalyJew7	opp_best=0;opp_other=33;opp_roq99=0	0	318	5.165
+L1_chr2q37_HG01191	2	237577306-240217116	HG01191_hap0	Morocco_Jew_14	opp_best=1;opp_other=37;opp_roq99=0	1	318	5.277
+L1_chr2q37_HG01191	2	237577306-240217116	HG01191_hap0	Morocco_Jew_6	opp_best=14;opp_other=43;opp_roq99=5	14	318	3.837
+L1_chr2q37_HG01191	2	237577306-240217116	HG01191_hap0	sephardic5tur	opp_best=45;opp_other=35;opp_roq99=11	45	318	1.24
+L3_chr3q11_HG01979	3	93973213-103843936	HG01979_hap1	sephardic6tur	opp_best=5;opp_other=68;opp_roq99=1	5	569	5.489
+L4_chr7q31_HG01136	7	122011039-130667258	HG01136_hap1	sephardic10tur	opp_best=8;opp_other=89;opp_roq99=3	8	621	5.285

@@ -1,0 +1,101 @@
+n_all	n_tv	is_diploid	opp_hom	n_hom	opp_tv	mm_all	ratio_all	z_all	ratio_tv	llr_all	llr_tv	locus_id	gid	mid	region	country	group_id	locality	year_ce	snps_1240k	rank
+731	112	0	99	731	11	0.1354	0.6325	5.19	0.4689	22.77	7.56	L1_chr2q37_HG01191	I15028.AG	I15028	France	France	France_EBA	Port Blanc (Bretagne Region, Morbihan Department, Lorient Arrondissement, Saint-Pierre Quiberon)	-2268	811431	1
+666	96	0	89	666	12	0.1336	0.6661	4.32	0.643	17.29	3.36	L1_chr2q37_HG01191	GLN269.AG	GLN269	France	France	France_Yonne_N	Gurgy Les Noisats (Bourgogne-Franche-Comté Region, Yonne Department, Auxerre Arrondissement)	-4600	792866	2
+426	65	0	50	426	5	0.1174	0.5827	4.33	0.41	15.21	4.85	L1_chr2q37_HG01191	GLN322.AG	GLN322	France	France	France_Yonne_N	Gurgy Les Noisats (Bourgogne-Franche-Comté Region, Yonne Department, Auxerre Arrondissement)	-4775	478923	3
+264	33	0	38	264	3	0.1439	0.625	3.33	0.4229	13.76	3.34	L1_chr2q37_HG01191	I14739.AG	I14739	Medieval_Jewish_Ref	Germany	Germany_Medieval_Jewish-lowEastEU	Erfurt (Thuringia, Erfurt, Ackerhof)	1325	330347	4
+698	104	0	102	698	18	0.1461	0.6829	4.37	0.8713	13.08	-4.34	L1_chr2q37_HG01191	I4531.AG	I4531	Aegean_Anatolia	Turkey	Turkey_LateAntiquity_ImperialRoman	Cedit (Samsun, İlkadım)	285	780176	5
+659	104	0	83	659	12	0.1259	0.6626	4.2	0.6097	11.35	2.94	L1_chr2q37_HG01191	GLN309.AG	GLN309	France	France	France_Yonne_N	Gurgy Les Noisats (Bourgogne-Franche-Comté Region, Yonne Department, Auxerre Arrondissement)	-4625	794359	6
+901	136	0	156	901	22	0.1731	0.7325	4.47	0.7159	9.49	2.24	L1_chr2q37_HG01191	Nea3.SG	Nea3	Aegean_Anatolia	Greece	Greece_NeaNikomedeia_EN	Nea Nikomedeia (Macedonia, Veroia)	-6268	1149573	7
+158	26	0	17	158	3	0.1076	0.5058	3.23	0.6088	8.68	0.74	L1_chr2q37_HG01191	GLN232B.AG	GLN232B	France	France	France_Yonne_N	Gurgy Les Noisats (Bourgogne-Franche-Comté Region, Yonne Department, Auxerre Arrondissement)	-4614	199973	8
+621	92	0	82	621	12	0.132	0.662	4.21	0.5732	8.42	3.36	L1_chr2q37_HG01191	ELT006.AG	ELT006	Iberia	Spain	Spain_MLN	Cova de Els Trocs (Aragón, Huesca, Bisaurri)	-3859	711686	9
+727	111	0	116	727	20	0.1596	0.72	4.03	0.7972	7.55	-1.69	L1_chr2q37_HG01191	ALM019.AG	ALM019	Iberia	Spain	Spain_EBA	La Almoloya (Murcia, Pliego)	-1996	843266	10
+268	42	0	30	268	9	0.1119	0.6174	2.95	0.9069	7.42	-1.32	L1_chr2q37_HG01191	I3270.AG	I3270	Iberia	Spain	Spain_C_IA_c	Las Yurdinas II (Basque Country, Álava, Peñacerrada-Urizaharra)	-2900	285152	11
+873	131	0	132	873	14	0.1512	0.7132	4.39	0.4989	7.42	7.81	L1_chr2q37_HG01191	I35344.TW	I35344	North_Africa	Tunisia	Tunisia_Punic	Carthage (Tunis)	-325	1105762	12
+468	78	0	58	468	9	0.1239	0.7063	2.93	0.6566	6.96	2.11	L1_chr2q37_HG01191	OBN011.AG	OBN011	France	France	France_GrandEst_BasRhin_MN	Obernai (Grand Est Region, Bas-Rhin Department, Sélestat Arrondissement)	-4599	561531	13
+418	63	0	53	418	11	0.1268	0.6644	3.33	0.7271	6.76	0.63	L1_chr2q37_HG01191	GRG056.AG	GRG056	France	France	France_Yonne_MN	Gurgy Les Noisats (Bourgogne-Franche-Comté Region, Yonne Department, Auxerre Arrondissement)	-4500	464944	14
+718	107	0	115	718	15	0.1602	0.7546	3.41	0.6353	6.62	4.23	L1_chr2q37_HG01191	R137.SG	R137	Italy	Italy	Italy_Lazio_LateAntiquity_Roman	Marcellino & Pietro (Lazio, Rome)	400	913445	15
+552	89	0	78	552	14	0.1413	0.7608	2.68	0.9522	6.59	-2.09	L1_chr2q37_HG01191	GLN268A.AG	GLN268A	France	France	France_Yonne_N	Gurgy Les Noisats (Bourgogne-Franche-Comté Region, Yonne Department, Auxerre Arrondissement)	-4600	620108	16
+363	62	0	52	363	9	0.1433	0.6867	3.07	0.7241	5.01	-0.94	L1_chr2q37_HG01191	I10942.AG	I10942	Iberia	Gibraltar	Gibraltar_EN	Europa 1 (Gibraltar)	-5000	377281	17
+173	29	0	26	173	6	0.1503	0.7222	1.87	0.7615	4.94	1.66	L1_chr2q37_HG01191	PN44.SG	PN44	Italy	Italy	Italy_Novilara_IA_Piceni	Novilara (Marche, Pesaro e Urbino)	-649	222698	18
+900	136	0	129	900	17	0.1433	0.7204	4.18	0.6034	4.69	4.22	L1_chr2q37_HG01191	ktg004.SG	ktg004	North_Africa	Morocco	Morocco_KafTahtelGhar_Iberomaurusian	Kaf Taht el-Ghar (Mediterranean coast, Jebal Gharghez, between Mechrouha and Yarrhite)	-5099	1146029	19
+241	37	0	32	241	4	0.1328	0.7308	1.97	0.6722	3.24	1.36	L1_chr2q37_HG01191	OBN001.AG	OBN001	France	France	France_GrandEst_BasRhin_MN-o	Obernai (Grand Est Region, Bas-Rhin Department, Sélestat Arrondissement)	-4659	252319	20
+1063	203	0	143	1063	23	0.1345	0.58	7.53	0.5536	46.02	10.12	L2a_chr1q31_HG01174	DolmenAnsiao96B.SG	DolmenAnsiao96B	Iberia	Portugal	Portugal_LN_C	Dolmen Ansião (Leiria, Ansião)	-3500	965219	1
+905	164	0	125	905	19	0.1381	0.6469	5.53	0.6443	16.58	3.1	L2a_chr1q31_HG01174	R70.SG	R70	Italy	Italy	Italy_Lazio_ImperialRoman_Roman-oLevant	ANAS necropolis (Lazio, Rome, Acilia)	200	843186	2
+1073	202	0	153	1073	22	0.1426	0.6712	5.59	0.5782	14.96	6.35	L2a_chr1q31_HG01174	R436.SG	R436	Italy	Italy	Italy_Lazio_ImperialRoman_Roman	Palestrina Antina (Lazio, Rome)	100	946096	3
+648	119	0	101	648	21	0.1559	0.6594	4.82	0.7504	14.43	0.78	L2a_chr1q31_HG01174	I13393.AG	I13393	Italy	Italy	Italy_Sicily_IA_a_IA_b_Sicani	Polizzello (Sicily, Caltanissetta)	-700	792234	4
+833	160	0	135	833	24	0.1621	0.6797	5.17	0.687	13.19	3.62	L2a_chr1q31_HG01174	R1550.SG	R1550	Italy	Italy	Italy_Lazio_ImperialRoman_Roman-oLevant	Monterotondo (Lazio, Rome)	136	742867	5
+255	46	0	35	255	9	0.1373	0.5549	4.07	0.6832	11.05	-0.04	L2a_chr1q31_HG01174	WET429.SG	WET429	France	France	France_GrandEst_HautRhin_IA	Wettholsheim-Ricoh (Grand Est Region, Haut-Rhin Department, Mulhouse Arrondissement)	-226	150403	6
+813	159	0	131	813	24	0.1611	0.7004	4.67	0.668	9.42	4.24	L2a_chr1q31_HG01174	R11561.SG	R11561	France	France	France_GrandEst_LateAntiquity_ImperialRoman_Roman	Pons Saravi-Marxberg (Grand Est Region, Moselle Department, Sarrebourg Arrondissement)	275	750502	7
+169	32	0	18	169	2	0.1065	0.5057	3.32	0.2788	8.28	4.75	L2a_chr1q31_HG01174	LP111_3.TW	LP111_3	Iberia	Portugal	Portugal_KingdomOfPortugal	Santarém - Rua dos Barcos (Oeste e Vale do Tejo)	1300	189487	8
+320	68	0	45	320	12	0.1406	0.6341	3.49	0.7855	7.9	-0.7	L2a_chr1q31_HG01174	cch151.SG	cch151	Aegean_Anatolia	Turkey	Turkey_Catalhoyuk_LN	Çatalhöyük (Konya, Çumra)	-6388	293262	9
+290	52	0	41	290	6	0.1414	0.6433	3.22	0.6136	7.67	1.99	L2a_chr1q31_HG01174	BERG157-7.SG	BERG157-7	France	France	France_Occitanie_Aude_MN	Saulager (Occitanie Region, Aude Department, Carcassonne Arrondissement, Bergheim)	-4162	301553	10
+466	90	0	70	466	15	0.1502	0.6538	4.08	0.7449	7.55	0.99	L2a_chr1q31_HG01174	I6569.AG	I6569	Levant_Egypt	Jordan	Jordan_LBA	Baq'ah (Balqa, Ardhah)	-1350	658215	11
+582	106	0	92	582	13	0.1581	0.7218	3.55	0.542	7.52	7.93	L2a_chr1q31_HG01174	I11249.AG	I11249	Iberia	Spain	Spain_MLN	Jentilarri (Basque Country, Gipuzkoa, Beasain)	-3100	724538	12
+260	52	0	30	260	4	0.1154	0.5483	3.76	0.4826	7.5	1.58	L2a_chr1q31_HG01174	ALM071.AG	ALM071	Iberia	Spain	Spain_EBA_Argar	La Almoloya (Murcia, Pliego)	-1875	345542	13
+357	75	0	45	357	8	0.1261	0.6428	3.33	0.5817	7.37	1.53	L2a_chr1q31_HG01174	I22252.AG	I22252	Levant_Egypt	Israel	Israel_Phoenician	Akhziv (Upper Galilee, Akko)	-650	545696	14
+282	89	0	38	282	14	0.1348	0.6214	3.35	0.8431	4.7	-2.55	L2a_chr1q31_HG01174	XAN014.AG	XAN014	Aegean_Anatolia	Greece	Greece_Crete_LBA	Chania (Crete)	-1275	340166	15
+227	49	0	35	227	14	0.1542	0.6631	2.79	0.9032	4.51	-1.67	L2a_chr1q31_HG01174	CBT002.AG	CBT002	Aegean_Anatolia	Turkey	Turkey_C	Çamlıbel-Tarlası (Çorum, Boğazkale)	-3579	305768	16
+170	31	0	22	170	7	0.1294	0.6213	2.53	0.8481	4.48	-0.7	L2a_chr1q31_HG01174	I1271.AG	I1271	Iberia	Spain	Spain_C	El Mirador Cave (Castilla y León, Burgos, Atapuerca)	-2450	242585	17
+850	159	0	150	850	19	0.1765	0.7172	4.71	0.4833	3.59	12.63	L2a_chr1q31_HG01174	I3985.AG	I3985	Levant_Egypt	Jordan	Jordan_LBA	Baq'ah (Balqa, Ardhah)	-1330	899973	18
+185	38	0	20	185	4	0.1081	0.5609	2.92	0.5395	3.17	0.52	L2a_chr1q31_HG01174	PF19.SG	PF19	Italy	Italy	Italy_Pesaro_LateAntiquity	Pesaro (Marche, Pesaro e Urbino)	600	167151	19
+588	127	0	95	588	23	0.1616	0.6891	4.17	0.8318	2.52	-3.06	L2a_chr1q31_HG01174	CBT016.AG	CBT016	Aegean_Anatolia	Turkey	Turkey_C	Çamlıbel-Tarlası (Çorum, Boğazkale)	-3588	731221	20
+226	58	0	37	226	7	0.1637	0.7708	1.79	0.5805	-2.04	2.71	L2c_chr1q31_HG01311	ART004.AG	ART004	Aegean_Anatolia	Turkey	Turkey_C	Arslantepe (Malatya, Battalgazi)	-3682	103491	1
+393	73	0	61	393	15	0.1552	0.7997	1.95	1.106	-2.36	-4.17	L2c_chr1q31_HG01311	PNU76.SG	PNU76	Italy	Italy	Italy_Sirolo_IA_Piceni	Sirolo (Marche, Ancona)	-641	130431	2
+226	41	0	40	226	10	0.177	0.7707	1.88	0.9839	-3.13	-3.89	L2c_chr1q31_HG01311	CGG_2_023668.SG	CGG_2_023668	France	France	France_Les_Moidons_IA_LaTene	Les_Moidons (Bourgogne_Franche_Compt)	-604	140272	3
+306	63	0	44	306	6	0.1438	0.7511	2.12	0.5017	-3.17	1.76	L2c_chr1q31_HG01311	I0584.AG	I0584	Iberia	Spain	Spain_C	El Mirador Cave (Castilla y León, Burgos, Atapuerca)	-2450	158987	4
+1926	392	0	315	1926	59	0.1636	0.763	5.43	0.7551	-3.7	2.9	L2c_chr1q31_HG01311	I3875.AG	I3875	France	France	France_EBA_BellBeaker	Dolmen du Villard (Provence-Alpes-Côte d'Azur Region, Alpes-de-Haute-Provence Department, Barcelonnette Arrondissement, Le Lauzet-Ubaye)	-2035	790116	5
+573	122	0	80	573	18	0.1396	0.841	1.7	0.9672	-4.12	-3.14	L2c_chr1q31_HG01311	I9010.AG	I9010	Aegean_Anatolia	Greece	Greece_Apatheia_BA	Apatheia (Peloponnese, Galatas)	-1300	242208	6
+245	50	0	45	245	7	0.1837	0.8259	1.46	0.5662	-4.92	3.29	L2c_chr1q31_HG01311	SID006.AG	SID006	Italy	Italy	Italy_Sardinia_C	S'isteridolzu (Sardinia, Sassari, Ossi)	-2713	121585	7
+235	45	0	40	235	8	0.1702	0.8579	1.08	1.1076	-4.97	-3.15	L2c_chr1q31_HG01311	I0861.AG.BY	I0861	Levant_Egypt	Israel	Israel_Natufian	Raqefet Cave (Haifa District)	-10750	120724	8
+442	81	0	75	442	16	0.1697	0.7987	2.2	0.9925	-5.69	-3.92	L2c_chr1q31_HG01311	BOU40.SG	BOU40	France	France	France_Occitanie_Gard_AvendelaBoucle_N	Aven de la Boucle (Occitanie Region, Gard Department, Corconne)	-3299	143446	9
+429	87	0	82	429	9	0.1911	0.7909	2.45	0.6163	-5.69	1.8	L2c_chr1q31_HG01311	I6420.AG	I6420	Aegean_Anatolia	Greece	Greece_BA	Proskynas (Central Greece, Phthiotis, Lokroi)	-1547	198976	10
+165	40	0	32	165	3	0.1939	0.8377	1.14	0.3508	-6.64	2.55	L2c_chr1q31_HG01311	CGG_2_023688.SG	CGG_2_023688	France	France	France_Les_Moidons_IA_Hallstatt	Les_Moidons (Bourgogne_Franche_Compt)	-604	106399	11
+245	54	0	46	245	12	0.1878	0.912	0.7	1.0856	-7.17	-4.91	L2c_chr1q31_HG01311	ASH029.AG	ASH029	Levant_Egypt	Israel	Israel_LBA	Ashkelon (Southern District, Ashkelon)	-1563	112382	12
+398	82	0	69	398	17	0.1734	0.7984	2.12	1.0063	-7.28	-5.33	L2c_chr1q31_HG01311	I4247.AG	I4247	Iberia	Spain	Spain_C	Camino de las Yeseras (Madrid, San Fernando de Henares)	-2352	196343	13
+250	43	0	43	250	6	0.172	0.8366	1.31	0.7588	-7.37	-0.43	L2c_chr1q31_HG01311	FRM001.AG	FRM001	France	France	France_Mesolithic	Farman (Île-de-France, Paris)	-8014	111009	14
+265	50	0	48	265	13	0.1811	0.8395	1.37	0.9229	-7.54	-2.48	L2c_chr1q31_HG01311	I1187.AG	I1187	Levant_Egypt	Israel	Israel_C	Peki'in (Upper Galilee, Akko)	-4384	127004	15
+251	46	0	46	251	8	0.1833	0.8386	1.35	0.8646	-7.7	-0.92	L2c_chr1q31_HG01311	CMO003.AG	CMO003	Iberia	Spain	Spain_BA	Cerro del Morrón (Murcia, Moratalla)	-1650	131732	16
+182	36	0	43	182	11	0.2363	0.9962	0.03	0.9047	-8.11	-0.84	L2c_chr1q31_HG01311	I10263.AG	I10263	Levant_Egypt	Israel	Israel_MLBA	Tel Megiddo (Jezreel Valley)	-1550	103783	17
+196	42	0	38	196	10	0.1939	0.9609	0.28	1.1353	-8.15	-4.02	L2c_chr1q31_HG01311	I6543.AG	I6543	Iberia	Spain	Spain_C	Camino de las Yeseras (Madrid, San Fernando de Henares)	-2150	109257	18
+408	90	0	75	408	15	0.1838	0.8807	1.24	0.6988	-8.32	3.71	L2c_chr1q31_HG01311	I16183.AG	I16183	Italy	Italy	Italy_Sardinia_N	Anghelu Ruju (Sardinia, Sassari Province)	-3214	185109	19
+314	63	0	66	314	11	0.2102	0.8573	1.44	0.694	-8.36	0.76	L2c_chr1q31_HG01311	I12649.AG	I12649	Iberia	Spain	Spain_Medieval_Islamic	Carrer Sagunto 49 (Valencia)	1200	142721	20
+461	76	0	52	461	6	0.1128	0.4761	6.27	0.2774	71.15	21.39	L3_chr3q11_HG01979_core	I13870.AG	I13870	Medieval_Jewish_Ref	Germany	Germany_Medieval_Jewish-lowEastEU	Erfurt (Thuringia, Erfurt, Ackerhof)	1325	373700	1
+1739	307	0	451	1739	77	0.2593	0.9146	2.24	0.8614	55.84	16.77	L3_chr3q11_HG01979_core	skh001.SG	skh001	North_Africa	Morocco	Morocco_MN	Skhirat-Rouazi (Atlantic shore, 30 km southwest Rabat)	-4405	1144309	2
+474	75	0	96	474	16	0.2025	0.7975	2.57	0.8994	27.19	5.14	L3_chr3q11_HG01979_core	I14737.AG	I14737	Medieval_Jewish_Ref	Germany	Germany_Medieval_Jewish-lowEastEU	Erfurt (Thuringia, Erfurt, Ackerhof)	1346	391553	3
+516	82	0	101	516	22	0.1957	0.7922	2.7	1.0029	25.48	0.83	L3_chr3q11_HG01979_core	CGG_2_022041.SG	CGG_2_022041	Iberia	Spain	Spain_MonterreyEstiviel_MigrationPeriod_Visigoth	Monterrey-Estiviel (Menorca)	395	322708	4
+1058	175	0	210	1058	36	0.1985	0.8823	2.06	1.0076	21.89	-7.19	L3_chr3q11_HG01979_core	I24205.AG	I24205	North_Africa	Tunisia	Tunisia_Punic-oAfrica	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	-492	856165	5
+514	114	0	99	514	17	0.1926	0.9206	0.93	0.7076	9.59	7.29	L3_chr3q11_HG01979_core	TAF010_d.AG	TAF010	North_Africa	Morocco	Morocco_Iberomaurusian	Taforalt Cave (Oriental, Cercle d'Aklim, Tafoughalt, Lotissement Riyad Al Istiyaf)	-12699	410381	6
+530	102	0	98	530	21	0.1849	0.8437	1.91	1.0756	8.32	-4.67	L3_chr3q11_HG01979_core	I22862.AG	I22862	North_Africa	Tunisia	Tunisia_N-1	Dukanet el Ketif (Kairouan, Al-Bahayr)	-5100	436881	7
+1147	191	0	255	1147	41	0.2223	0.9217	1.49	0.9857	4.13	-6.41	L3_chr3q11_HG01979_core	LP113_1.TW	LP113_1	Iberia	Portugal	Portugal_KingdomOfPortugal	Santarém - Rua dos Barcos (Oeste e Vale do Tejo)	1300	790685	8
+170	29	0	38	170	6	0.2235	0.8439	1.22	0.9326	1.06	-0.69	L3_chr3q11_HG01979_core	IAM.7.WGC.SG	IAM.7	North_Africa	Morocco	Morocco_EN	Ifri n’Amr o’Moussa (Oued Beth Basin, Zemmour Plateau, near Khemisset)	-4921	127186	9
+1168	233	0	276	1168	51	0.2363	0.9468	1.05	0.8845	0.84	7.66	L3_chr3q11_HG01979_core	TAF014.AG	TAF014	North_Africa	Morocco	Morocco_Iberomaurusian	Taforalt Cave (Oriental, Cercle d'Aklim, Tafoughalt, Lotissement Riyad Al Istiyaf)	-12550	872214	10
+161	20	0	31	161	2	0.1925	0.8488	1.04	0.362	-1.33	2.34	L3_chr3q11_HG01979_core	FIL004.AG	FIL004	Italy	Italy	Italy_Sardinia_C	Filigosa, t 1 (Sardinia, Nuoro, Macomer)	-3205	126206	11
+159	26	0	31	159	5	0.195	0.9178	0.54	1.2283	-1.97	-2.39	L3_chr3q11_HG01979_core	LP115_3.TW	LP115_3	Iberia	Portugal	Portugal_Islamic	Loulé - Hospital da Misericordia	1200	117801	12
+1469	248	0	371	1469	57	0.2526	0.9775	0.51	0.9645	-4.65	4.56	L3_chr3q11_HG01979_core	LP117_11.TW	LP117_11	Iberia	Portugal	Portugal_NapoleonicWar	Santarém - Castelo de Abrantes (Abrantes e Alferrarede)	1850	999090	13
+162	26	0	41	162	10	0.2531	1.0378	-0.27	1.7732	-4.94	-3.2	L3_chr3q11_HG01979_core	I13578.AG	I13578	Aegean_Anatolia	Greece	Greece_Kastrouli_BA	Kastrouli (Desfina, Phokis, near Delphi)	-1312	151111	14
+406	75	0	93	406	15	0.2291	0.9654	0.39	0.9642	-4.99	-1.06	L3_chr3q11_HG01979_core	TAF012.AG	TAF012	North_Africa	Morocco	Morocco_Iberomaurusian	Taforalt Cave (Oriental, Cercle d'Aklim, Tafoughalt, Lotissement Riyad Al Istiyaf)	-12505	297180	15
+157	23	0	30	157	5	0.1911	0.9924	0.05	1.039	-5.19	-0.71	L3_chr3q11_HG01979_core	BIS130.SG	BIS130	France	France	France_GrandEst_HautRhin_EBA	Bischwihr-Muehlacker (Grand Est Region, Haut-Rhin Department, Colmar Arrondissement)	-1900	165423	16
+172	32	0	35	172	4	0.2035	1.0	0.0	0.8012	-5.32	-0.76	L3_chr3q11_HG01979_core	KFH2.AG	KFH2	Levant_Egypt	Israel	Israel_PPNB_LN	Kefar-Hahoresh (Northern District, Yizre'el)	-7641	131901	17
+179	40	0	42	179	8	0.2346	1.0752	-0.53	1.0621	-6.55	-0.25	L3_chr3q11_HG01979_core	NST010.AG	NST010	Aegean_Anatolia	Greece	Greece_NeaStyra_EBA	Nea Styra (Thessalia-Central Greece, Stereas Elladas)	-2631	157756	18
+373	57	0	89	373	11	0.2386	0.9127	1.0	0.8919	-6.93	0.45	L3_chr3q11_HG01979_core	IAM.6.SG	IAM.6	North_Africa	Morocco	Morocco_EN	Ifri n’Amr o’Moussa (Oued Beth Basin, Zemmour Plateau, near Khemisset)	-4852	242212	19
+159	31	0	36	159	6	0.2264	1.0512	-0.34	1.1115	-6.95	-2.13	L3_chr3q11_HG01979_core	QUIN58.SG	QUIN58	France	France	France_Occitanie_Aude_EMBA	Quinquiris (Occitanie Region, Aude Department, Carcassonne Arrondissement, Castelnaudary)	-1650	134323	20
+1076	194	0	147	1076	27	0.1366	0.5893	7.4	0.5912	44.8	7.8	L4_chr7q31_HG01136_core	I10287.AG	I10287	Iberia	Spain	Spain_MLN	Cova de la Guineu (Catalonia, Barcelona, Font-rubí)	-2950	788575	1
+1589	280	0	246	1589	43	0.1548	0.6631	7.41	0.65	37.51	7.32	L4_chr7q31_HG01136_core	I8208.AG.TW	I8208	Iberia	Spain	Spain_LateArchaic_Classical_Hellenistic-oAegean	Necrópolis Granada (Catalonia, Girona, Empúries)	-276	1109814	2
+1025	184	0	138	1025	24	0.1346	0.6097	6.65	0.5611	35.01	8.78	L4_chr7q31_HG01136_core	I24032.AG	I24032	North_Africa	Tunisia	Tunisia_Punic	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	-407	770968	3
+1322	236	0	200	1322	39	0.1513	0.6562	6.84	0.7319	34.23	1.88	L4_chr7q31_HG01136_core	LP128_3.TW	LP128_3	Iberia	Portugal	Portugal_C	Leiria - Cova das Lapas (Largo das Catacumbas)	-3075	935441	4
+1295	222	0	201	1295	35	0.1552	0.6611	6.75	0.6543	32.28	6.13	L4_chr7q31_HG01136_core	I0410.SG	I0410	Iberia	Spain	Spain_EN	Cova de Els Trocs (Aragón, Huesca, Bisaurri)	-5156	921159	5
+658	116	0	86	658	16	0.1307	0.607	5.28	0.7211	24.61	-0.23	L4_chr7q31_HG01136_core	OBN004.AG	OBN004	France	France	France_GrandEst_BasRhin_MN	Obernai (Grand Est Region, Bas-Rhin Department, Sélestat Arrondissement)	-4578	509714	6
+985	177	0	160	985	35	0.1624	0.6626	6.04	0.7835	24.01	-2.8	L4_chr7q31_HG01136_core	I22113.AG	I22113	Italy	Italy	Italy_Sardinia_Roman_IA_c_Punic_IA_d_Nuragic-oNorthAfrica	Tharros (Sardinia, Oristano, Cabras)	-181	755554	7
+589	103	0	94	589	16	0.1596	0.6195	5.44	0.5982	22.26	4.5	L4_chr7q31_HG01136_core	2H07.SG	2H07	France	France	France_GrandEst_MLN	Mont-Aimé-hypogée-2 (Grand Est Region, Marne Department, Épernay Arrondissement)	-3234	412968	8
+744	148	0	121	744	26	0.1626	0.6908	4.68	0.7247	21.15	2.67	L4_chr7q31_HG01136_core	GLN285B.AG	GLN285B	France	France	France_Yonne_N	Gurgy Les Noisats (Bourgogne-Franche-Comté Region, Yonne Department, Auxerre Arrondissement)	-4125	576633	9
+1153	206	0	183	1153	30	0.1587	0.6923	5.7	0.5969	20.67	7.76	L4_chr7q31_HG01136_core	CL63.AG	CL63	Italy	Italy	Italy_Piedmont_North_EarlyMedieval_Lombards-2	Collegno (Piedmont, Turin)	600	856827	10
+1336	230	0	213	1336	40	0.1594	0.6858	6.32	0.7685	20.03	-2.57	L4_chr7q31_HG01136_core	HGC001.AG	HGC001	Aegean_Anatolia	Greece	Greece_Crete_HgCharalambos_EMBA	Lasithi (Crete, Ierapetra, Schinokapsala, Vornospilia)	-2124	987798	11
+1149	202	0	200	1149	40	0.1741	0.7035	5.76	0.7941	17.76	-2.94	L4_chr7q31_HG01136_core	I8197.AG	I8197	Iberia	Spain	Spain_C	Sima del Ángel (Andalusia, Córdoba, Lucena)	-2700	855236	12
+581	96	0	91	581	14	0.1566	0.646	4.83	0.6405	17.63	2.53	L4_chr7q31_HG01136_core	R12245.SG	R12245	Levant_Egypt	Lebanon	Lebanon_Medieval	Ej-Jaouze Tombs (Mount Lebanon)	620	399633	13
+1124	199	0	205	1124	40	0.1824	0.718	5.52	0.8051	16.6	-4.17	L4_chr7q31_HG01136_core	I22866.AG	I22866	North_Africa	Tunisia	Tunisia_N-2	Dukanet el Ketif (Kairouan, Al-Bahayr)	-4777	854716	14
+1046	186	0	167	1046	24	0.1597	0.6995	5.29	0.5395	14.79	10.51	L4_chr7q31_HG01136_core	I4305.AG	I4305	France	France	France_MN-1	Clos de Roque (Provence-Alpes-Cote d'Azur Region, Var Department, Brignoles Arrondissement, Saint-Maximin-La-Sainte-Baume)	-4730	799085	15
+590	112	0	98	590	20	0.1661	0.704	4.0	0.7501	12.35	1.03	L4_chr7q31_HG01136_core	I7265.AG	I7265	Italy	Italy	Italy_Sicily_ImperialRoman_Sicilia	Lilybaeum-Via De Gasperi (Sicily, Trapani, Marsala)	218	447721	16
+311	50	0	46	311	7	0.1479	0.6271	3.65	0.6221	11.0	1.41	L4_chr7q31_HG01136_core	VEN005.AG	VEN005	Italy	Italy	Italy_Basilicata_LateAntiquity_Roman	Venosa (Basilicata, Potenza)	700	220321	17
+1068	191	0	184	1068	37	0.1723	0.7116	5.33	0.7502	10.83	0.17	L4_chr7q31_HG01136_core	ROUQV.SG	ROUQV	France	France	France_Occitanie_Aude_LN_EMBA	Grotte-du-Rouquet (Occitanie Region, Aude Department, Narbonne Arrondissement, La Clape)	-3209	724305	18
+1649	292	0	280	1649	47	0.1698	0.7242	6.2	0.6603	10.72	6.59	L4_chr7q31_HG01136_core	CGG_2_022425.SG	CGG_2_022425	France	France	France_Bucy_le_Long_IA_LaTene	Bucy_le_Long (Aisne_Haut_de_France)	-640	1130578	19
+586	130	0	91	586	22	0.1553	0.6722	4.35	0.7412	9.82	-1.07	L4_chr7q31_HG01136_core	SFI-43.SG	SFI-43	Levant_Egypt	Lebanon	Lebanon_IA3-1	Beirut	-537	452097	20
