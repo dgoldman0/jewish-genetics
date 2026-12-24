@@ -319,6 +319,7 @@ ROQ3	ROQ3	TW_WGS	F	n/a (female)	-	..	J1c1f	PASS	NA	pallares_2026_s1_zip	0.98	NA
 ROQ4	ROQ4	TW_WGS	M	G-PH1944*(xG-Y286694,G-Y107250)	G1a1a1b2b	..	M1a1b1c	PASS	NA	pallares_2026_s1_zip	0.99	1.0
 ROQ5	ROQ5	TW_WGS	F	n/a (female)	-	..	L2a1c+16129	PASS	NA	pallares_2026_s1_zip	0.99	NA
 ROQ7	ROQ7	TW_WGS	M	E-Y231455	E2a~*	..	R0a4	PASS	NA	pallares_2026_s1_zip	1	1.0
+SB604.SG	SB604	Shotgun	M	..	..	SB604A2_S2_L002	J1c5c1	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
 SB605.SG	SB605	Shotgun	F	n/a (female)	n/a (female)	n/a (female)	H5c2	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
 SB676.SG	SB676	Shotgun	M	..	..	SB676_S1_L004	H3w	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA
 SBL001.AG	SBL001	1240k	F	n/a (female)	n/a (female)	n/a (female)	X2b4a	Pass	..	v66.p1_1240K.aadr.PUB.anno	NA	NA

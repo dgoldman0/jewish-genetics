@@ -26,6 +26,7 @@ I13863.AG.TW	I14852.AG.TW	2	0.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	N
 I13863.AG.TW	I14853.AG	2	19.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	1	1	measured_only	10_network_update
 I13863.AG.TW	I14903.AG	2	0.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	3	5	1	measured_only	10_network_update
 I13863.AG.TW	ROQ7	2	23.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	2	1	measured_only	10_network_update
+I13863.AG.TW	SB604.SG	2	125.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	1	1	1	measured_only	17_sb604_19panel_screen
 I13863.AG.TW	SB605.SG	2	125.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	2	3	1	measured_only	14_norwich_network
 I13863.AG.TW	SB676.SG	2	125.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	1	1	1	measured_only	14_norwich_network
 I13864.AG	I13865.AG	2	0.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	1	1	measured_only	13_exploratory_8cm_panel
@@ -50,6 +51,7 @@ I13865.AG	I14897.AG.TW	2	22.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pas
 I13865.AG	I14903.AG	2	0.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	3	1	measured_only	10_network_update
 I13865.AG	I14904.AG	2	19.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	1	1	measured_only	10_network_update
 I13865.AG	ROQ4	2	23.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	2	1	measured_only	13_exploratory_8cm_panel
+I13865.AG	SB604.SG	2	125.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	2	1	measured_only	17_sb604_19panel_screen
 I13865.AG	SB605.SG	2	125.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	3	1	measured_only	14_norwich_network
 I13865.AG	SB676.SG	2	125.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	1	1	measured_only	14_norwich_network
 I13866.AG	I13869.AG	2	34.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	1	1	measured_only	13_exploratory_8cm_panel
@@ -69,6 +71,7 @@ I13867.AG	I14852.AG.TW	2	0.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0
 I13867.AG	I14853.AG	2	19.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	1	1	measured_only	13_exploratory_8cm_panel
 I13867.AG	I14897.AG.TW	2	22.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	1	1	measured_only	13_exploratory_8cm_panel
 I13867.AG	I14903.AG	2	0.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	2	1	measured_only	13_exploratory_8cm_panel
+I13867.AG	SB604.SG	2	125.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	1	4	1	measured_only	17_sb604_19panel_screen
 I13867.AG	SB605.SG	2	125.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	2	1	measured_only	14_norwich_network
 I13867.AG	SB676.SG	2	125.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	4	1	measured_only	14_norwich_network
 I13868.AG	I13869.AG	2	34.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	2	1	measured_only	10_network_update
@@ -88,6 +91,7 @@ I14736.AG	I14741.AG.TW	2	16.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pas
 I14736.AG	I14897.AG.TW	2	22.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	1	1	measured_only	10_network_update
 I14736.AG	I14903.AG	2	0.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	1	1	measured_only	10_network_update
 I14736.AG	ROQ7	2	23.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	0.7498	0.6819	fail	0	1	1	screen_segment	medieval_jewish_kinship stage3b autosomal read check + 06_replay fail
+I14736.AG	SB604.SG	2	125.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	1	1	1	measured_only	17_sb604_19panel_screen
 I14736.AG	SB605.SG	2	125.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	3	7	1	measured_only	14_norwich_network
 I14736.AG	SB676.SG	2	125.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	2	1	measured_only	14_norwich_network
 I14738.SG	I14740.SG	2	22.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	1	2	1	measured_only	10_network_update
@@ -124,21 +128,25 @@ I14850.AG	ROQ7	2	2.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	1	1	m
 I14850.AG	SB605.SG	2	146.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	1	1	measured_only	14_norwich_network
 I14851.AG	I14903.AG	2	21.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	3	4	1	measured_only	10_network_update
 I14851.AG	ROQ4	2	2.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	1	1	measured_only	10_network_update
+I14851.AG	SB604.SG	2	146.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	1	2	1	measured_only	17_sb604_19panel_screen
 I14852.AG.TW	I14897.AG.TW	2	22.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	1	1	measured_only	13_exploratory_8cm_panel
 I14852.AG.TW	I7833.AG	1	985.0	none	unknown	0	NA	NA	NA	NA	0	NA	NA	NA	0	NA	NA	NA	0	1	1	measured_only	10_network_update
 I14852.AG.TW	ROQ2	2	23.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	1	2	1	measured_only	10_network_update
 I14852.AG.TW	ROQ4	2	23.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	2	1	measured_only	13_exploratory_8cm_panel
 I14852.AG.TW	ROQ7	2	23.0	none	unknown	1	NA	NA	stable	stable	1	survey	160896	27282	1	NA	NA	pass	16	19	1	screen_segment	02_historical_search stable + diaspora_survey stable
+I14852.AG.TW	SB604.SG	2	125.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	1	1	1	measured_only	17_sb604_19panel_screen
 I14852.AG.TW	SB605.SG	2	125.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	2	3	1	measured_only	14_norwich_network
 I14852.AG.TW	SB676.SG	2	125.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	1	3	1	measured_only	14_norwich_network
 I14853.AG	I14897.AG.TW	2	3.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	2	1	measured_only	13_exploratory_8cm_panel
 I14853.AG	I14898.AG	2	9.0	1.0d siblings	unknown	1	NA	NA	stable	stable	NA	survey	36785	6556	1	NA	NA	NA	0	0	1	recorded	AADR v66.p1 1.0d siblings + 02_historical_search stable + diaspora_survey stable
 I14853.AG	I14903.AG	2	19.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	1	1	measured_only	13_exploratory_8cm_panel
 I14853.AG	I14904.AG	2	0.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	1	1	measured_only	13_exploratory_8cm_panel
+I14853.AG	SB604.SG	2	144.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	1	1	measured_only	17_sb604_19panel_screen
 I14853.AG	SB676.SG	2	144.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	1	2	1	measured_only	14_norwich_network
 I14897.AG.TW	I14903.AG	2	22.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	1	1	measured_only	13_exploratory_8cm_panel
 I14897.AG.TW	I14904.AG	2	3.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	pass	2	2	1	measured_only	10_network_update
 I14897.AG.TW	ROQ4	2	1.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	1	1	measured_only	13_exploratory_8cm_panel
+I14897.AG.TW	SB604.SG	2	147.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	2	3	1	measured_only	17_sb604_19panel_screen
 I14897.AG.TW	SB605.SG	2	147.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	1	1	1	measured_only	14_norwich_network
 I14903.AG	I4613.AG	1	725.0	none	unknown	1	score	unfitted	NA	NA	0	dated	285245	45330	0	NA	NA	NA	0	0	0	time_review	05_discovery score
 I14903.AG	ROQ2	2	23.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	1	1	measured_only	13_exploratory_8cm_panel
@@ -188,10 +196,14 @@ ROQ13	ROQ2	2	0.0	none	unknown	1	segment	none	NA	NA	NA	dated	412683	70628	0	0.741
 ROQ2	ROQ3	2	0.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	1	1	measured_only	13_exploratory_8cm_panel
 ROQ2	SB676.SG	2	148.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	1	1	measured_only	14_norwich_network
 ROQ3	SB676.SG	2	148.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	1	1	1	measured_only	14_norwich_network
+ROQ4	SB604.SG	2	148.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	1	2	1	measured_only	17_sb604_19panel_screen
 ROQ4	SB676.SG	2	148.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	2	1	measured_only	14_norwich_network
 ROQ5	ROQ7	2	0.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	1	1	measured_only	13_exploratory_8cm_panel
+ROQ7	SB604.SG	2	148.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	2	2	1	measured_only	17_sb604_19panel_screen
 ROQ7	SB605.SG	2	148.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	1	1	measured_only	14_norwich_network
 ROQ7	SB676.SG	2	148.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	3	4	1	measured_only	14_norwich_network
+SB604.SG	SB605.SG	2	0.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	5	7	1	measured_only	17_sb604_19panel_screen
+SB604.SG	SB676.SG	2	0.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	18	23	1	measured_only	17_sb604_19panel_screen
 SB605.SG	SB676.SG	2	0.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	5	9	1	measured_only	14_norwich_network
 TGB023.AG	TGH015.AG	0	0.0	1.0d siblings	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 1.0d siblings
 TGH015.AG	TGH016.AG	0	0.0	3.0d	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 3.0d

@@ -364,6 +364,7 @@
 {"assay":"Shotgun","date":"500-1000 CE","id":"ldo060.SG","kind":"person","mean_ce":"750.0","reserved":false,"review":"mt_unknown,X_unknown,damage_unknown","root":false,"site":"Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)"}
 {"assay":"Shotgun","date":"500-1000 CE","id":"ldo254.SG","kind":"person","mean_ce":"750.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)"}
 {"assay":"Shotgun","date":"450-500 CE","id":"snb018.SG","kind":"person","mean_ce":"475.0","reserved":false,"review":"mt_unknown","root":false,"site":"Sandby Borg (Kalmar län, Mörbylånga)"}
+{"assay":"Shotgun","date":"1150-1250 CE","id":"SB604.SG","kind":"person","mean_ce":"1200.0","reserved":false,"review":"mt_unknown,damage_unknown","root":true,"site":"Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)"}
 {"a":"I13862.AG","b":"I13866.AG","kind":"link","ref":"06/4","span":[1,62637994,77890207,"91.3435","106.3095"]}
 {"a":"I13862.AG","b":"I13869.AG","kind":"link","ref":"06/603","span":[10,43567798,56943548,"62.7776","80.5097"]}
 {"a":"I13862.AG","b":"I14738.SG","kind":"link","ref":"06/601","span":[10,78712361,95144508,"101.2469","120.7278"]}
@@ -3968,6 +3969,39 @@
 {"a":"B0301","b":"B0454","kind":"entry","origin":"I14903.AG","seed":"S40940","span":[22,29695929,37714023,"34","46"]}
 {"a":"B0126","b":"B0215","kind":"entry","origin":"I14738.SG","seed":"S41031","span":[22,36140683,44651571,"42","54"]}
 {"a":"B0203","b":"B0372","kind":"entry","origin":"I13863.AG.TW","seed":"S41217","span":[22,45662848,49553568,"58","70"]}
+{"a":"I13863.AG.TW","b":"SB604.SG","kind":"link","ref":"17/sb604/71","span":[14,42796970,58046193,"38.8205","53.9131"]}
+{"a":"I13867.AG","b":"SB604.SG","kind":"link","ref":"17/sb604/35","span":[5,156682353,167055936,"161.9324","174.1023"]}
+{"a":"I14736.AG","b":"SB604.SG","kind":"link","ref":"17/sb604/32","span":[5,134600902,151467672,"137.8867","157.8618"]}
+{"a":"I14851.AG","b":"SB604.SG","kind":"link","ref":"17/sb604/69","span":[14,34599346,52280724,"32.0718","46.3822"]}
+{"a":"I14852.AG.TW","b":"SB604.SG","kind":"link","ref":"17/sb604/86","span":[20,5816858,12688384,"18.8965","32.4443"]}
+{"a":"I14897.AG.TW","b":"SB604.SG","kind":"link","ref":"17/sb604/9","span":[2,127265656,139057484,"144.6568","157.8742"]}
+{"a":"I14897.AG.TW","b":"SB604.SG","kind":"link","ref":"17/sb604/16","span":[3,70606921,142960273,"93.9329","152.8923"]}
+{"a":"ROQ4","b":"SB604.SG","kind":"link","ref":"17/sb604/22","span":[4,75650094,89885086,"89.0742","103.7773"]}
+{"a":"ROQ7","b":"SB604.SG","kind":"link","ref":"17/sb604/44","span":[9,78800114,90410222,"75.0600","92.1129"]}
+{"a":"ROQ7","b":"SB604.SG","kind":"link","ref":"17/sb604/70","span":[14,40536474,59243338,"37.7930","55.2291"]}
+{"a":"SB604.SG","b":"SB605.SG","kind":"link","ref":"17/sb604/2","span":[1,223117960,234205662,"241.2530","253.9400"]}
+{"a":"SB604.SG","b":"SB605.SG","kind":"link","ref":"17/sb604/15","span":[3,63463754,127209361,"83.7482","138.3130"]}
+{"a":"SB604.SG","b":"SB605.SG","kind":"link","ref":"17/sb604/42","span":[8,99113687,121854269,"110.3257","128.2765"]}
+{"a":"SB604.SG","b":"SB605.SG","kind":"link","ref":"17/sb604/51","span":[10,10430275,114549196,"22.9917","137.9458"]}
+{"a":"SB604.SG","b":"SB605.SG","kind":"link","ref":"17/sb604/83","span":[19,35597215,50180266,"60.0863","80.7136"]}
+{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/1","span":[1,14629281,22629188,"30.5052","46.5288"]}
+{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/4","span":[2,23384933,38882875,"47.1796","65.1720"]}
+{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/6","span":[2,74342567,133777866,"101.7344","152.6705"]}
+{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/23","span":[4,134197468,177560766,"138.9388","183.7894"]}
+{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/25","span":[5,53319517,77910931,"62.9211","89.0117"]}
+{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/43","span":[9,18940950,38711068,"38.7789","64.1342"]}
+{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/47","span":[9,90769826,106566612,"92.5197","107.4365"]}
+{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/53","span":[10,86960078,100753727,"112.0687","126.7750"]}
+{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/54","span":[10,114942198,127181992,"139.0748","161.1475"]}
+{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/58","span":[11,6189084,45305682,"12.4536","64.5473"]}
+{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/61","span":[12,58750680,89714404,"73.0781","102.8692"]}
+{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/66","span":[13,47438574,69082007,"49.3476","63.4263"]}
+{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/67","span":[13,99858263,115103150,"94.0862","125.7046"]}
+{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/76","span":[15,96737869,102398060,"125.9930","141.3460"]}
+{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/77","span":[16,16633572,24853115,"35.0097","48.7082"]}
+{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/79","span":[17,49733,5975043,"0.1375","14.7192"]}
+{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/84","span":[20,5697947,40279109,"18.2686","58.4114"]}
+{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/87","span":[20,58011875,62579209,"94.6604","107.6110"]}
 {"kind":"proposal","origin":"I14898.AG","peers":null,"seeds":[],"source":"07_incremental","span":[2,142636460,153219118,"161","169"],"target":"I14852.AG.TW"}
 {"kind":"proposal","origin":"I14898.AG","peers":null,"seeds":[],"source":"07_incremental","span":[1,18575088,22842041,"39","47"],"target":"I13867.AG"}
 {"kind":"proposal","origin":"I14898.AG","peers":null,"seeds":[],"source":"07_incremental","span":[3,55736867,62048629,"73","81"],"target":"I13863.AG.TW"}

@@ -1,24 +1,30 @@
-# Norwich-inclusive Jewish network release (`norwich_release`)
+# Three-Norwich-Root Jewish Network Release (`norwich_release`)
 
-This release promotes the Norwich-inclusive `12 cM` panel from [Study 14](../../historical_network/14_norwich_network/README.md) to the primary Jewish panel (`381` historical profiles, `30` medieval roots, `164` measured links across `84` pairs) and the expanded Norwich-inclusive `8 cM` panel to its exploratory counterpart (`318` measured links across `149` pairs), alongside updated family evidence, Y and mitochondrial lineage files, cohort leads, and PhyloTree reference paths. The earlier 379-person registry exports in [../family/](../family/README.md) and [../lineages/](../lineages/README.md) remain preserved untouched for historical baseline reproduction.
+This release promotes the three-Norwich-root `12 cM` panel from [Study 17](../../historical_network/17_sb604_19panel_screen/README.md) to the primary Jewish panel (`382` historical profiles, `31` medieval roots including `SB604.SG`, `SB605.SG`, and `SB676.SG`, `197` measured links across `94` pairs, `1,566` frozen modern entries) and its expanded `8 cM` counterpart (`367` measured links across `161` pairs), alongside updated family evidence, archive lineage observations, the BAM-derived `SB604.SG` `YFull` supplemental marker call, six-genome Norwich cohort leads, and the extended PhyloTree + YFull reference tree. Earlier 379-person registry exports in [../family/](../family/README.md) and [../lineages/](../lineages/README.md) remain untouched for historical baseline reproduction, and direct modern Norwich entries stay staged inside [Study 15](../../historical_network/15_norwich_modern_screen/README.md) and [Study 18](../../historical_network/18_sb604_19panel_modern_snowball/README.md).
 
 ## Release inventory
 
 | Artifact group | Key files | Summary |
 |---|---|---|
-| Promoted panels | [panel.jsonl](outputs/panels/panel.jsonl), [exploratory.jsonl](outputs/panels/exploratory.jsonl) | `381` people (`+SB605.SG`, `+SB676.SG`), `30` roots, `1,916` participants, `1,566` entries, `912` proposals; `164` main links (`84` pairs) and `318` exploratory links (`149` pairs) |
-| Family evidence | [people.tsv](outputs/family/people.tsv), [relationships.tsv](outputs/family/relationships.tsv), [pedigrees.jsonl](outputs/family/pedigrees.jsonl), [exploratory.jsonl](outputs/family/exploratory.jsonl) | `381` roster rows, `30` medieval birth ranges (`+SB605.SG`, `+SB676.SG` `1050–1250 CE`), `57` preserved family arms, updated main/exploratory segment counts across every linked or reviewed pair, `31` eastern reviews, and chr3 QED-7 test |
-| Lineage evidence | [annotations.tsv](outputs/lineages/annotations.tsv), [observations.tsv](outputs/lineages/observations.tsv), [counts.tsv](outputs/lineages/counts.tsv), [connections.tsv](outputs/lineages/connections.tsv), [bindings.tsv](outputs/lineages/bindings.tsv) | `381` archive/supplement annotations (`581` observations: `SB605.SG` `mt = H5c2`, `SB676.SG` `mt = H3w` unflagged, `SB676.SG` `Y` uncertain with stray manual library flag `SB676_S1_L004`) |
-| Cohort leads | [norwich_leads.tsv](outputs/norwich_leads.tsv) | Full six-genome `PRJEB55223` audit: `SB605.SG`/`SB676.SG` admitted, `SB696.SG` retained as a documented research lead (`Questionable`), `SB604.SG` outstanding for recovery, `SB606.SG`/`SB671.SG` excluded based on Study 05's archived-genome duplication finding |
-| Reference trees | [trees.tsv](outputs/trees.tsv) | Extends the `37_carpathian_migration` tree table with exact PhyloTree RSRS 17.2 path `mt H5c2 -> H5c` (depth `15`) so both `SB605.SG` (`H5c2`) and `SB676.SG` (`H3w`) project into `context/merged/projection.jsonl` |
+| Promoted panels | [panel.jsonl](outputs/panels/panel.jsonl), [exploratory.jsonl](outputs/panels/exploratory.jsonl) | `382` people (`+SB604.SG`, `+SB605.SG`, `+SB676.SG`), `31` roots, `1,916` participants, `1,566` frozen entries, `912` proposals; `197` main links (`94` pairs) and `367` exploratory links (`161` pairs) |
+| Family evidence | [people.tsv](outputs/family/people.tsv), [relationships.tsv](outputs/family/relationships.tsv), [pedigrees.jsonl](outputs/family/pedigrees.jsonl), [exploratory.jsonl](outputs/family/exploratory.jsonl) | `382` roster rows, `31` medieval birth ranges (`+SB604.SG`, `+SB605.SG`, `+SB676.SG` `1050–1250 CE`), `57` preserved family arms, updated main/exploratory segment counts across every linked or reviewed pair, `31` eastern reviews, and chr3 QED-7 test |
+| Archive lineage evidence | [annotations.tsv](outputs/lineages/annotations.tsv), [observations.tsv](outputs/lineages/observations.tsv), [counts.tsv](outputs/lineages/counts.tsv), [connections.tsv](outputs/lineages/connections.tsv), [bindings.tsv](outputs/lineages/bindings.tsv) | `382` archive/supplement annotations (`583` observations: `SB604.SG` `mt = J1c5c1` unflagged, `SB605.SG` `mt = H5c2` unflagged, `SB676.SG` `mt = H3w` unflagged; stray AADR manual Y library strings for `SB604.SG` and `SB676.SG` conservatively flagged) |
+| Supplemental Y call | [supplemental_lineages.tsv](outputs/lineages/supplemental_lineages.tsv) | BAM-derived `method = markers` YFull call for `SB604.SG` (`J-ZS4306`, `YFull 12.03`, `support = supported`, `346` derived / `0` ancestral SNPs across 18 steps; all `3` covered daughter clades ancestral across `53` reads) |
+| Cohort leads | [norwich_leads.tsv](outputs/norwich_leads.tsv) | Full six-genome `PRJEB55223` audit: `SB604.SG`/`SB605.SG`/`SB676.SG` admitted, `SB696.SG` retained as a documented research lead (`Questionable`), `SB606.SG`/`SB671.SG` excluded based on Study 05's archived-genome duplication finding |
+| Reference trees | [trees.tsv](outputs/trees.tsv) | Extends `45_medieval_nw_europe/outputs/trees.tsv` (`4,983` rows) to `4,988` rows with verified PhyloTree RSRS 17.2 (`mt J1c5c`, `mt J1c5c1`) and YFull (`Y J-ZS4312`, `Y J-Y6384`, `Y J-ZS4306`) paths |
 
 ## Reproduction and verification
 
 Run from `network_registry/norwich_release/`:
 
 ```sh
-python3 -B build.py --mt-xml ../../../adna-cross-site-kinship/21_lineage_branches/work/refs/mt.xml
-python3 -B verify.py --tool ../../../genetic-network-discovery --mt-xml ../../../adna-cross-site-kinship/21_lineage_branches/work/refs/mt.xml
+python3 -B build.py \
+  --mt-xml ../../../adna-cross-site-kinship/21_lineage_branches/work/refs/mt.xml \
+  --y-json ../../../adna-cross-site-kinship/21_lineage_branches/work/refs/y.json
+python3 -B verify.py \
+  --tool ../../../genetic-network-discovery \
+  --mt-xml ../../../adna-cross-site-kinship/21_lineage_branches/work/refs/mt.xml \
+  --y-json ../../../adna-cross-site-kinship/21_lineage_branches/work/refs/y.json
 ```
 
-Pass `--annotation /path/to/v66.p1_1240K.aadr.PUB.anno` to additionally recheck the `SB605.SG` and `SB676.SG` rows directly against the public `AADR v66.p1` annotation file.
+Pass `--annotation /path/to/v66.p1_1240K.aadr.PUB.anno` to additionally recheck the `SB604.SG`, `SB605.SG`, and `SB676.SG` rows directly against the public `AADR v66.p1` annotation file.
