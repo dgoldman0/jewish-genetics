@@ -1,0 +1,8 @@
+control_label	id1	id2	overlap	tv	reg_ratio	reg_z	reg_z_tv	triggered
+within_jewish_1st	I14850.AG	I14853.AG	163637	30990	0.751309	34.1695	24.373	1
+within_jewish_2nd_xsite	I14852.AG.TW	ROQ7	159715	27193	0.911455	12.1768	7.5832	1
+within_jewish_tarrega	ROQ13	ROQ2	403579	69497	0.967998	4.9099	3.6665	0
+within_jewish_erfurt	I13863.AG.TW	I14851.AG	131206	24559	0.953212	6.2012	4.3581	0
+within_jewish_erfurt2	I14741.AG.TW	I14903.AG	198262	36930	0.975468	3.4687	2.5545	0
+within_jewish_norwich_74cM	SB605.SG	SB676.SG	707999	119221	0.982466	2.7769	1.9537	0
+internal_aadr_1st_deg	I20140.AG	I20141.AG	327596	61338	0.781836	32.677	24.7554	1

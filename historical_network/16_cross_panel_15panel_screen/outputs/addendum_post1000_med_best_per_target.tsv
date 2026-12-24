@@ -1,0 +1,32 @@
+target_id	master_id	master_in_17p	country	mean_ce	locality	scoring_mode	best_root	best_overlap_tv	best_reg_ratio	best_reg_ratio_tv	best_reg_z	best_reg_z_tv	triggered	norwich_best_root	norwich_reg_z	norwich_reg_z_tv	max_hmm_coinc_ge8_cm
+ETR014.AG	ETR014	0	Italy	1006.0	Chiusi (Tuscany, Siena)	all_and_tv	ROQ4	28397	0.994142	0.998127	0.8118	0.165	0	SB676.SG	0.3051	-0.699	0.0
+R1285.SG	R1285	0	Italy	1015.0	Palazzo della Cancelleria (Lazio, Rome, Campo Marzio)	all_and_tv	ROQ3	67084	0.992113	0.989319	1.2055	1.2402	0	SB676.SG	1.0561	-0.0784	0.0
+ETR003.AG	ETR003	0	Italy	1073.0	Chiusi (Tuscany, Siena)	all_and_tv	I14904.AG	20114	0.989499	0.987862	1.3321	0.9316	0	SB676.SG	0.0832	-0.723	0.0
+ORD010.SG	ORD010	0	Italy	1080.0	Herdonia (Apulia, Foggia, Ordona)	all_and_tv	I14901.AG	4439	0.981034	0.975605	1.5145	0.9469	0	SB605.SG	-0.0232	-0.4698	0.0
+TAQ022.AG	TAQ022	0	Italy	1091.0	Tarquinia (Lazio, Viterbo)	all_and_tv	I14738.SG	61880	0.991625	0.993082	1.2548	0.7735	0	SB605.SG	0.647	0.4277	0.0
+R58.SG	R58	0	Italy	1100.0	Villa Magna (Lazio, Rome)	all_and_tv	I14901.AG	5746	0.98831	1.005982	1.046	-0.2652	0	SB605.SG	0.5451	1.337	0.0
+R65.SG	R65	0	Italy	1100.0	Villa Magna (Lazio, Rome)	all_and_tv	I14851.AG	41325	0.994779	0.99593	0.7472	0.4042	0	SB605.SG	-0.2862	-0.4558	0.0
+R64.SG	R64	0	Italy	1110.0	Villa Magna (Lazio, Rome)	all_and_tv	I14851.AG	40903	0.994638	0.985439	0.7668	1.4421	0	SB676.SG	0.5984	0.4106	0.0
+VK536.SG	VK536	0	Italy	1150.0	Cancarro (Apulia, Foggia)	tv_only_dsminus	ROQ7	28860	0.996286	0.984963	0.5088	1.3411	0	SB676.SG	0.4545	0.5605	0.0
+VK537.SG	VK537	0	Italy	1150.0	Cancarro (Apulia, Foggia)	tv_only_dsminus	I13863.AG.TW	47708	0.995884	0.981325	0.5979	1.9513	0	SB605.SG	-0.3063	0.0434	0.0
+VK538.SG	VK538	0	Italy	1150.0	Cancarro (Apulia, Foggia)	tv_only_dsminus	I13864.AG	51666	0.996968	0.988275	0.4445	1.2472	0	SB676.SG	0.5559	0.6045	0.0
+SI-53.SG	SI-53	0	Lebanon	1099.0	Sidon (Liban-Sud, Saida)	tv_only_dsminus	I14904.AG	77784	1.001842	0.987591	-0.281	1.475	0	SB605.SG	-0.4266	-0.0289	0.0
+SI-38.SG	SI-38	0	Lebanon	1150.0	Sidon (Liban-Sud, Saida)	tv_only_dsminus	ROQ5	26892	0.994695	0.975977	0.7169	2.0953	0	SB605.SG	0.5247	0.7151	0.0
+SI-40.SG	SI-40	0	Lebanon	1150.0	Sidon (Liban-Sud, Saida)	tv_only_dsminus	I13865.AG	23701	0.997247	0.983367	0.3547	1.3482	0	SB605.SG	0.0335	0.9316	0.0
+SI-44.SG	SI-44	0	Lebanon	1150.0	Sidon (Liban-Sud, Saida)	tv_only_dsminus	SB605.SG	48395	0.996471	0.98435	0.5202	1.6476	0	SB605.SG	0.5202	1.6476	0.0
+SI-47.SG	SI-47	0	Lebanon	1150.0	Sidon (Liban-Sud, Saida)	tv_only_dsminus	I14897.AG.TW	28300	0.997238	0.982102	0.3603	1.5631	0	SB676.SG	-0.1862	0.0215	0.0
+I12032.AG	I12032	1	Spain	558.0	Pla de l'Horta (Catalonia, Girona, Sarrià de Ter)	all_and_tv	I13867.AG	18735	0.991397	0.981729	1.0845	1.3494	0	SB605.SG	0.746	-0.0703	0.0
+I12516.AG	I12516	0	Spain	1013.0	Plaza Parroquial (Valencian Community, Castellón, Vinaròs)	all_and_tv	I14853.AG	23948	0.991875	0.97994	1.0713	1.6388	0	SB605.SG	0.5138	-0.7283	0.0
+I10852.AG	I10852	0	Spain	1042.0	Sant Juilà de Ramis (Catalonia, Girona)	all_and_tv	I14853.AG	18070	0.990284	0.98966	1.2127	0.7551	0	SB676.SG	-0.2413	-1.619	0.0
+I7498.AG	I7498	0	Spain	1050.0	Cueva Romero (Andalusia, Granada, Huéscar)	all_and_tv	I14741.AG.TW	44735	0.992828	0.998755	1.0403	0.1271	0	SB605.SG	0.2064	-0.0838	0.0
+I7499.AG	I7499	0	Spain	1050.0	Cueva Romero (Andalusia, Granada, Huéscar)	all_and_tv	SB605.SG	78237	0.993069	0.994019	1.0722	0.7185	0	SB605.SG	1.0722	0.7185	0.0
+I10853.AG	I10853	0	Spain	1074.0	Sant Juilà de Ramis (Catalonia, Girona)	all_and_tv	I14851.AG	12217	0.987849	1.002649	1.3884	-0.1644	0	SB605.SG	-0.5233	-0.7089	0.0
+I12514.AG	I12514	0	Spain	1096.0	Palau Castell de Betxí (Valencian Community, Castellón, Betxí)	all_and_tv	ROQ13	27230	0.993341	0.995421	0.9216	0.3999	0	SB676.SG	-0.2662	-1.1583	0.0
+I8366.TW	I8366	1	Turkey	600.0	İznik-Basilica (Marmara, Bursa, İznik)	all_and_tv	ROQ2	103367	0.99718	1.000675	0.4432	-0.0863	0	SB676.SG	-0.2951	-0.2827	0.0
+I8369.TW	I8369	1	Turkey	600.0	İznik-Basilica (Marmara, Bursa, İznik)	all_and_tv	I14898.AG	11556	0.988499	0.997375	1.2867	0.1603	0	SB676.SG	0.4986	0.0572	14.94
+I4532.DG	I4532	1	Turkey	728.0	Dara (Mardin, Artuklu)	all_and_tv	ROQ3	94722	0.993941	0.99406	0.9476	0.7488	0	SB676.SG	0.0759	0.3849	0.0
+I4533.AG	I4533	1	Turkey	834.0	Dara (Mardin, Artuklu)	all_and_tv	I13865.AG	48635	0.994046	0.995096	0.8711	0.5101	0	SB605.SG	0.4214	-0.401	0.0
+I14791.AG	I14791	0	Turkey	1008.0	Oylum Höyük (Southeast Turkey, Kilis)	all_and_tv	ROQ3	43921	0.994362	0.99567	0.8289	0.4447	0	SB605.SG	-0.2758	-0.5593	0.0
+I14648.AG	I14648	0	Turkey	1099.0	Tilbeşar Höyük (Southeast Turkey, Gaziantep, Oğuzeli)	all_and_tv	I14901.AG	5680	0.989701	1.02071	0.9242	-0.9155	0	SB676.SG	0.2729	0.1686	0.0
+I20140.AG	I20140	0	Turkey	1100.0	Stratonikeia-and-Lagina (Muğla, Yatağan)	all_and_tv	I14898.AG	8917	0.994214	0.982392	0.6006	0.9481	0	SB605.SG	-0.2591	-1.6233	0.0
+I20141.AG	I20141	0	Turkey	1100.0	Stratonikeia-and-Lagina (Muğla, Yatağan)	all_and_tv	I14853.AG	44025	0.990729	0.986629	1.3404	1.3474	0	SB605.SG	-0.3657	0.0984	0.0

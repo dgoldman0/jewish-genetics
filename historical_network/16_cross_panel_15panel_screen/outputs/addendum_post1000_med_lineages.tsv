@@ -1,0 +1,20 @@
+root_id	root_site	root_mean_ce	target_id	target_country	target_locality	target_mean_ce	system	finding	state	root_branch	target_branch	shared_node	n17_nonroot_carriers
+I13864.AG	Erfurt (Thuringia, Erfurt, Ackerhof)	1325.0	I4532.DG	Turkey	Dara (Mardin, Artuklu)	728.0	Y	compatible	descendant	J-Y15223	J-PF5116	J-PF5116	2
+I14901.AG	Erfurt (Thuringia, Erfurt, Ackerhof)	1325.0	SI-44.SG	Lebanon	Sidon (Liban-Sud, Saida)	1150.0	mt	compatible	descendant	HV1b2	HV1b	HV1b	2
+I13868.AG	Erfurt (Thuringia, Erfurt, Ackerhof)	1325.0	ETR003.AG	Italy	Chiusi (Tuscany, Siena)	1073.0	Y	compatible	descendant	R-L4	R-L51	R-L51	8
+I13868.AG	Erfurt (Thuringia, Erfurt, Ackerhof)	1325.0	I12032.AG	Spain	Pla de l'Horta (Catalonia, Girona, Sarrià de Ter)	558.0	Y	compatible	descendant	R-L4	R-L51	R-L51	8
+I13868.AG	Erfurt (Thuringia, Erfurt, Ackerhof)	1325.0	I20140.AG	Turkey	Stratonikeia-and-Lagina (Muğla, Yatağan)	1100.0	Y	compatible	descendant	R-L4	R-L51	R-L51	8
+I13866.AG	Erfurt (Thuringia, Erfurt, Ackerhof)	1325.0	ETR014.AG	Italy	Chiusi (Tuscany, Siena)	1006.0	Y	compatible	descendant	J-ZS2622	J-Z2331	J-Z2331	11
+SB605.SG	Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)	1200.0	I7499.AG	Spain	Cueva Romero (Andalusia, Granada, Huéscar)	1050.0	mt	compatible	descendant	H5c2	H5	H5	27
+I13864.AG	Erfurt (Thuringia, Erfurt, Ackerhof)	1325.0	TAQ022.AG	Italy	Tarquinia (Lazio, Viterbo)	1091.0	mt	compatible	descendant	H3p	H	H	79
+I13868.AG	Erfurt (Thuringia, Erfurt, Ackerhof)	1325.0	TAQ022.AG	Italy	Tarquinia (Lazio, Viterbo)	1091.0	mt	compatible	descendant	H1as2	H	H	79
+I13869.AG	Erfurt (Thuringia, Erfurt, Ackerhof)	1291.0	TAQ022.AG	Italy	Tarquinia (Lazio, Viterbo)	1091.0	mt	compatible	descendant	H11b1	H	H	79
+ROQ13	Tarrega_LesRoquetes_FS54	1348.0	TAQ022.AG	Italy	Tarquinia (Lazio, Viterbo)	1091.0	mt	compatible	descendant	H1bo	H	H	79
+SB605.SG	Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)	1200.0	TAQ022.AG	Italy	Tarquinia (Lazio, Viterbo)	1091.0	mt	compatible	descendant	H5c2	H	H	79
+SB676.SG	Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)	1200.0	TAQ022.AG	Italy	Tarquinia (Lazio, Viterbo)	1091.0	mt	compatible	descendant	H3w	H	H	79
+I13864.AG	Erfurt (Thuringia, Erfurt, Ackerhof)	1325.0	VK538.SG	Italy	Cancarro (Apulia, Foggia)	1150.0	mt	compatible	descendant	H3p	H+16291	H	79
+I13868.AG	Erfurt (Thuringia, Erfurt, Ackerhof)	1325.0	VK538.SG	Italy	Cancarro (Apulia, Foggia)	1150.0	mt	compatible	descendant	H1as2	H+16291	H	79
+I13869.AG	Erfurt (Thuringia, Erfurt, Ackerhof)	1291.0	VK538.SG	Italy	Cancarro (Apulia, Foggia)	1150.0	mt	compatible	descendant	H11b1	H+16291	H	79
+ROQ13	Tarrega_LesRoquetes_FS54	1348.0	VK538.SG	Italy	Cancarro (Apulia, Foggia)	1150.0	mt	compatible	descendant	H1bo	H+16291	H	79
+SB605.SG	Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)	1200.0	VK538.SG	Italy	Cancarro (Apulia, Foggia)	1150.0	mt	compatible	descendant	H5c2	H+16291	H	79
+SB676.SG	Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)	1200.0	VK538.SG	Italy	Cancarro (Apulia, Foggia)	1150.0	mt	compatible	descendant	H3w	H+16291	H	79

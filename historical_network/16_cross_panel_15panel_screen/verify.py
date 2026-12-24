@@ -120,6 +120,25 @@ def main() -> None:
         require(int(r["forced_20seed_priority_votes"]) == 0, f"Unexpected priority votes: {r}")
         require(float(r["sb676_gp99_oh_rate"]) >= 0.07, f"Unexpected diploid OH rate: {r}")
 
+    # 6b. Post-1000 CE Mediterranean addendum (31 distinct targets from 34 unpaneled AADR rows)
+    add_roster = read_tsv("addendum_post1000_med_roster.tsv")
+    add_lin = read_tsv("addendum_post1000_med_lineages.tsv")
+    add_ctrl = read_tsv("addendum_post1000_med_controls.tsv")
+    add_best = read_tsv("addendum_post1000_med_best_per_target.tsv")
+    add_stab = read_tsv("addendum_post1000_med_stability_hmm.tsv")
+    add_raw = read_tsv("addendum_post1000_med_raw_audit.tsv")
+    add_prov = {r["key"]: r["value"] for r in read_tsv("addendum_post1000_med_provenance.tsv")}
+    require(len(add_roster) == 31 and len(add_best) == 31, f"Expected 31 addendum targets, got {len(add_roster)}/{len(add_best)}")
+    require(sum(1 for r in add_roster if r["master_in_17p"] == "0") == 26, "Expected 26 targets absent from 17-panel release")
+    require(sum(1 for r in add_best if r["scoring_mode"] == "all_and_tv") == 23, "Expected 23 UDG-treated targets")
+    require(sum(1 for r in add_best if r["scoring_mode"] == "tv_only_dsminus") == 8, "Expected 8 ds.minus targets")
+    require(sum(int(r["triggered"]) for r in add_best) == 0, "Unexpected addendum cross-panel trigger")
+    require(len(add_lin) == 19 and all(r["state"] not in ("same_branch", "same_label") for r in add_lin), "Unexpected addendum lineage count/state")
+    require(len(add_ctrl) == 7 and sum(int(r["triggered"]) for r in add_ctrl) == 3, "Addendum control count mismatch")
+    require(len(add_raw) == 1 and add_raw[0]["verdict"] == "REJECTED_ARTIFACT" and float(add_raw[0]["ratio_tv_vs_chr_bg"]) >= 0.98, "Addendum raw audit mismatch")
+    require(add_prov["adaptive_kinship_version"] == "0.2.0" and int(add_prov["udg_pairs_scored"]) == 690 and int(add_prov["dsminus_tv_pairs_scored"]) == 240, "Addendum provenance mismatch")
+    require(len(add_stab) >= 70, f"Unexpected addendum stability row count: {len(add_stab)}")
+
     # 7. Check prose epistemic restraint & public hygiene across docs and scripts
     for doc_name in ("DESIGN.md", "README.md"):
         txt = (HERE / doc_name).read_text(encoding="utf-8")
@@ -137,7 +156,8 @@ def main() -> None:
     print(
         f"VERIFIED Study 16: 3,723 profiles, 18 partitions, {tot_scored:,}/{tot_possible:,} cross-panel pairs scored, "
         f"998 lineage matches (330 Tier-C), 6/6 Gate-1 checks, 392/412 regional controls, 18/18 close Jewish controls, "
-        f"2/2 Stage-3 windows rejected -> 0 validated cross-panel >=12 cM links."
+        f"2/2 Stage-3 windows rejected; post-1000 CE Mediterranean addendum verified (31 targets, 930 pairs, 19 ancestral lineages, "
+        f"1/1 raw-marker rejection) -> 0 validated cross-panel >=12 cM links."
     )
 
 

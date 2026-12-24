@@ -1,0 +1,13 @@
+key	value
+adaptive_kinship_version	0.2.0
+aadr_anno_sha256	4a8e15d0b8d5a8bd6c929ccab7ff83a17091dc91b5e0d8015d9896dd9a5f7f7a
+net_merged_sha256	b8c3250f134ab70da6475f911a559cb75a19ae574e05adc07b68ef6c4e09e343
+net_projection_sha256	d46c88556979753b04563147e6b0ab17c6fa93f455db8673dc3c42f137804cb5
+unpaneled_rows	34
+distinct_targets	31
+truly_new_targets_not_in_17p	26
+udg_pairs_scored	690
+dsminus_tv_pairs_scored	240
+gate1_sb605_tv_conc	0.929223
+gate1_sb676_tv_conc	0.918432
+gate1_roq7_i14852_tv_mm	0.149771

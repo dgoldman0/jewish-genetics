@@ -1,0 +1,32 @@
+genetic_id	master_id	master_in_17p	country	mean_ce	date	snps_1240k	sex	mt_haplogroup	y_terminal	y_isogg	aadr_group	locality	pub	damage
+ETR014.AG	ETR014	0	Italy	1006.0	"""987-1030 calCE (1043±19 BP, MAMS-42831)"""	357737	M	H26b	J-Z2331	J1a2a1a2d2b~	Italy_Tuscany_EarlyMedieval	Chiusi (Tuscany, Siena)	PosthKrauseSciAdv2021	0
+R1285.SG	R1285	0	Italy	1015.0	"""978-1120 calCE (1025±25 BP, UCIAMS-213634)"""	804594	M	T2c1a	C-V3918	C1a2a1	Italy_Lazio_Medieval_EarlyModern	Palazzo della Cancelleria (Lazio, Rome, Campo Marzio)	AntonioPritchardScience2019	0
+ETR003.AG	ETR003	0	Italy	1073.0	"""997-1153 calCE (986±19 BP, MAMS-42832)"""	267861	M	HV0	R-L51	R1b1a1b1a	Italy_Tuscany_EarlyMedieval	Chiusi (Tuscany, Siena)	PosthKrauseSciAdv2021	0
+ORD010.SG	ORD010	0	Italy	1080.0	"""995-1156 calCE (984±25 BP, UBA-45176)"""	700322	F	X2i	n/a (female)	n/a (female)	Italy_Apulia_Medieval	Herdonia (Apulia, Foggia, Ordona)	AneliPaganiMolBiolEvol2022	0
+TAQ022.AG	TAQ022	0	Italy	1091.0	"""1023-1156 calCE (972±21 BP, MAMS-43993)"""	614036	F	H	n/a (female)	n/a (female)	Italy_Lazio_EarlyMedieval	Tarquinia (Lazio, Viterbo)	PosthKrauseSciAdv2021	0
+R58.SG	R58	0	Italy	1100.0	700-1500 CE	967597	M	H1c3	R-Y24832	R1b1a1b1a1a1c1a	Italy_Lazio_Medieval_EarlyModern	Villa Magna (Lazio, Rome)	AntonioPritchardScience2019	0
+R65.SG	R65	0	Italy	1100.0	1050-1150 CE	1043504	F	T2b	n/a (female)	n/a (female)	Italy_Lazio_Medieval_EarlyModern	Villa Magna (Lazio, Rome)	AntonioPritchardScience2019	0
+R64.SG	R64	0	Italy	1110.0	1070-1150 calCE	1035882	M	HV0a	G-Z6228	G2a2a1a2a1b1~	Italy_Lazio_Medieval_EarlyModern	Villa Magna (Lazio, Rome)	AntonioPritchardScience2019	0
+VK536.SG	VK536	0	Italy	1150.0	1000-1300 CE	748805	F	H3h6	n/a (female)	n/a (female)	Italy_Apulia_Medieval	Cancarro (Apulia, Foggia)	MargaryanWillerslevNature2020	1
+VK537.SG	VK537	0	Italy	1150.0	1000-1300 CE	871500	F	V	n/a (female)	n/a (female)	Italy_Apulia_Medieval-2	Cancarro (Apulia, Foggia)	MargaryanWillerslevNature2020	1
+VK538.SG	VK538	0	Italy	1150.0	1000-1300 CE	825164	M	H+16291	L-YP5671	L1a1b3a	Italy_Apulia_Medieval-1	Cancarro (Apulia, Foggia)	MargaryanWillerslevNature2020	1
+SI-53.SG	SI-53	0	Lebanon	1099.0	1030-1161 calCE (949±29 BP)	1126417	M	T2	R-Y278410	R1b1a1b1a1a2c1	Lebanon_Medieval-4	Sidon (Liban-Sud, Saida)	HaberTyler-SmithAJHG2019	1
+SI-38.SG	SI-38	0	Lebanon	1150.0	1000-1300 CE	498911	M	J1b4a1	E-L1250	E1b1b1a1b2	Lebanon_Medieval	Sidon (Liban-Sud, Saida)	HaberTyler-SmithAJHG2019	1
+SI-40.SG	SI-40	0	Lebanon	1150.0	1000-1300 CE	395465	M	U5a1g	R-SK2109	R1b1a1b1a1a2a	Lebanon_Medieval-5	Sidon (Liban-Sud, Saida)	HaberTyler-SmithAJHG2019	1
+SI-44.SG	SI-44	0	Lebanon	1150.0	1000-1300 CE	450736	M	HV1b	J-CTS900	J2a1a1a2b2a3b~	Lebanon_Medieval-3	Sidon (Liban-Sud, Saida)	HaberTyler-SmithAJHG2019	1
+SI-47.SG	SI-47	0	Lebanon	1150.0	1000-1300 CE	407892	M	H2a5	R-FT111242	R1b1a1b1a1a	Lebanon_Medieval-2	Sidon (Liban-Sud, Saida)	HaberTyler-SmithAJHG2019	1
+I12032.AG	I12032	1	Spain	558.0	416-700 CE	218633	M	C4a1a+195	R-L51	R1b1a1b1a	Spain_LateAntiquity	Pla de l'Horta (Catalonia, Girona, Sarrià de Ter)	OlaldeReichScience2019	0
+I12516.AG	I12516	0	Spain	1013.0	"""899-1147 calCE (1030±30 BP, Beta-372984)"""	437511	F	U5b2b2	n/a (female)	n/a (female)	Spain_Medieval_Islamic	Plaza Parroquial (Valencian Community, Castellón, Vinaròs)	OlaldeReichScience2019	0
+I10852.AG	I10852	0	Spain	1042.0	"""990-1154 calCE (1010±30 BP, Beta-458692)"""	314156	F	H6c	n/a (female)	n/a (female)	Spain_Medieval	Sant Juilà de Ramis (Catalonia, Girona)	OlaldeReichScience2019	0
+I7498.AG	I7498	0	Spain	1050.0	1000-1100 CE	747790	M	H3a1	E-BY3880	E1b1b1a1b1	Spain_Medieval_Islamic_Zira	Cueva Romero (Andalusia, Granada, Huéscar)	OlaldeReichScience2019	0
+I7499.AG	I7499	0	Spain	1050.0	1000-1100 CE	859310	F	H5	n/a (female)	n/a (female)	Spain_Medieval_Islamic_Zira	Cueva Romero (Andalusia, Granada, Huéscar)	OlaldeReichScience2019	0
+I10853.AG	I10853	0	Spain	1074.0	"""993-1155 calCE (990±30 BP, Beta-448950)"""	255611	M	U4a1	E-M78	E1b1b1a1	Spain_Medieval	Sant Juilà de Ramis (Catalonia, Girona)	OlaldeReichScience2019	0
+I12514.AG	I12514	0	Spain	1096.0	"""1025-1160 calCE (960±30 BP, Beta-459794)"""	515948	M	HV0+195	J-Y21862	J2a1a1a2b1b4~	Spain_Medieval_Islamic	Palau Castell de Betxí (Valencian Community, Castellón, Betxí)	OlaldeReichScience2019	0
+I8366.TW	I8366	1	Turkey	600.0	500-700 CE	1105174	M	T2g1	E-Y37092	E1b1b1a1b1	Turkey_Medieval_Byzantine	İznik-Basilica (Marmara, Bursa, İznik)	AkbariReichNature2026	0
+I8369.TW	I8369	1	Turkey	600.0	500-700 CE	1114102	F	U8b1a1	n/a (female)	n/a (female)	Turkey_Medieval_Byzantine	İznik-Basilica (Marmara, Bursa, İznik)	LazaridisReichScience2022	0
+I4532.DG	I4532	1	Turkey	728.0	"""672-820 calCE (1265±20 BP, PSUAMS-3061)"""	1140289	M	N1a3a	J-PF5116	J2a1a	Turkey_EarlyMedieval_Byzantine	Dara (Mardin, Artuklu)	RohlandReichGenomeRes2022	0
+I4533.AG	I4533	1	Turkey	834.0	"""774-884 calCE (1200±15 BP, PSUAMS-4142)"""	792488	M	X4	J-Y147362	J1a2b1b2~	Turkey_EarlyMedieval_Byzantine	Dara (Mardin, Artuklu)	LazaridisReichScience2022	0
+I14791.AG	I14791	0	Turkey	1008.0	"""992-1025 calCE (1040±15 BP, PSUAMS-7861)"""	637279	F	N3a	n/a (female)	n/a (female)	Turkey_EarlyMedieval_Byzantine	Oylum Höyük (Southeast Turkey, Kilis)	LazaridisReichScience2022	0
+I14648.AG	I14648	0	Turkey	1099.0	"""1031-1158 calCE (955±20 BP, PSUAMS-6840)"""	789210	F	T1a7	n/a (female)	n/a (female)	Turkey_Medieval_Byzantine	Tilbeşar Höyük (Southeast Turkey, Gaziantep, Oğuzeli)	LazaridisReichScience2022	0
+I20140.AG	I20140	0	Turkey	1100.0	"""1031-1158 calCE (955±15 BP, PSUAMS-8565)"""	681129	M	X2e1a	R-L51	R1b1a1b1a	Turkey_Medieval_Byzantine	Stratonikeia-and-Lagina (Muğla, Yatağan)	LazaridisReichScience2022	0
+I20141.AG	I20141	0	Turkey	1100.0	1000-1200 CE	792185	M	X2e1a	R-FGC24138	R1b1a1b1a	Turkey_Medieval_Byzantine	Stratonikeia-and-Lagina (Muğla, Yatağan)	LazaridisReichScience2022	0

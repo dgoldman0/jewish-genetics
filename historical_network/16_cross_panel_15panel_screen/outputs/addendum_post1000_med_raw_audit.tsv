@@ -1,0 +1,2 @@
+id1	id2	chrom	start_cm	end_cm	len_cm	n_all_in	ratio_all_vs_chr_bg	n_tv_in	ratio_tv_vs_chr_bg	verdict
+SB676.SG	I8369.TW	7	15.16	30.1	14.94	4240	0.9888	915	1.0071	REJECTED_ARTIFACT
