@@ -18,5 +18,5 @@ jewish	context	jewish-genetics	network_registry/norwich_release/outputs/lineages
 jewish	context	jewish-genetics	network_registry/norwich_release/outputs/lineages/erfurt_labels.tsv	context/jewish/erfurt_labels.tsv
 jewish	context	jewish-genetics	network_registry/norwich_release/outputs/lineages/erfurt_overlap.tsv	context/jewish/erfurt_overlap.tsv
 jewish	context	jewish-genetics	network_registry/norwich_release/outputs/norwich_leads.tsv	context/jewish/norwich_leads.tsv
-merged	context	jewish-genetics	network_registry/norwich_release/outputs/lineages/supplemental_lineages.tsv	context/supplemental/prjeb55223_sb604_y.tsv
+merged	context	jewish-genetics	network_registry/norwich_release/outputs/lineages/supplemental_lineages.tsv	context/supplemental/prjeb55223_norwich_y.tsv
 merged	context	jewish-genetics	network_registry/norwich_release/outputs/trees.tsv	context/merged/trees.tsv

@@ -192,6 +192,7 @@ OBT-3.SG	OBT-56.SG	1.0d	unknown	recorded	0	0	0	0	1	1	missing	unresolved
 PTL013.AG	TGH058.AG	3.0d	unknown	recorded	0	0	0	0	1	1	missing	unresolved
 R10499.SG	R10501.SG	2.5d	unknown	recorded	0	0	1	1	1	1	different_label	unresolved
 R32.SG	ROQ3	none	unknown	measured_only	0	1	0	1	0	1	missing	different_label
+ROQ12	ROQ2	none	unknown	screen_segment	0	0	0	1	1	1	missing	different_label
 ROQ13	ROQ2	none	unknown	screen_segment	5	9	1	1	1	1	missing	different_label
 ROQ2	ROQ3	none	unknown	measured_only	0	1	0	1	0	1	missing	different_label
 ROQ2	SB676.SG	none	unknown	measured_only	0	1	0	1	0	1	unresolved	different_label

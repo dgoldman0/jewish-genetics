@@ -192,6 +192,7 @@ OBT-3.SG	OBT-56.SG	0	0.0	1.0d	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0
 PTL013.AG	TGH058.AG	0	25.0	3.0d	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	0	0	recorded	AADR v66.p1 3.0d
 R10499.SG	R10501.SG	0	9.0	2.5d	unknown	1	NA	NA	NA	stable	NA	survey	409552	84294	1	NA	NA	NA	0	0	1	recorded	AADR v66.p1 2.5d + diaspora_survey stable
 R32.SG	ROQ3	1	848.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	1	1	measured_only	10_network_update
+ROQ12	ROQ2	2	0.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	0.8093	0.7496	NA	0	0	1	screen_segment	medieval_jewish_kinship stage3b autosomal read check
 ROQ13	ROQ2	2	0.0	none	unknown	1	segment	none	NA	NA	NA	dated	412683	70628	0	0.7411	0.7182	pass	5	9	1	screen_segment	medieval_jewish_kinship stage3b autosomal read check + 05_discovery segment
 ROQ2	ROQ3	2	0.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	1	1	measured_only	13_exploratory_8cm_panel
 ROQ2	SB676.SG	2	148.0	none	unknown	0	NA	NA	NA	NA	NA	NA	NA	NA	0	NA	NA	NA	0	1	1	measured_only	14_norwich_network

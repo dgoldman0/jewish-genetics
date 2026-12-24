@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Build the three-Norwich-root Jewish network release bundle under
+Build the three-Norwich-root + ROQ12 Jewish network release bundle under
 network_registry/norwich_release/outputs/, preserving the earlier 379-person
 network_registry/family/ and network_registry/lineages/ baselines intact.
 
@@ -37,7 +37,11 @@ PRIOR_FAMILY = REG_ROOT / "family" / "outputs"
 PRIOR_LINEAGES = REG_ROOT / "lineages" / "outputs"
 STUDY14_OUT = REPO_ROOT / "historical_network" / "14_norwich_network" / "outputs"
 STUDY17_OUT = REPO_ROOT / "historical_network" / "17_sb604_19panel_screen" / "outputs"
-DEFAULT_BASE_TREES = REPO_ROOT.parent / "adna-cross-site-kinship" / "45_medieval_nw_europe" / "outputs" / "trees.tsv"
+STUDY18_OUT = REPO_ROOT / "historical_network" / "18_sb604_19panel_modern_snowball" / "outputs"
+MJK_OUT = REPO_ROOT / "medieval_jewish_kinship" / "outputs"
+SB676_YPATH = OUT / "lineages" / "sb676_yfull_path.tsv"
+SB676_YSUMMARY = OUT / "lineages" / "sb676_yfull_summary.json"
+DEFAULT_BASE_TREES = REPO_ROOT.parent / "adna-cross-site-kinship" / "48_steppe_altai" / "outputs" / "trees.tsv"
 
 AADR_ID = "v66.p1_1240K.aadr.PUB.anno"
 AADR_ACCESSION = "AADR v66.p1 doi:10.7910/DVN/FFIDCW"
@@ -51,14 +55,53 @@ SUPP_SHA256 = "49cfcf5abde6aedeea2e628beef3883190995ae172f4ccea3438b3b11a8b3ff9"
 
 MT_XML_SHA256 = "6f517e79d3148abee3cb670017caa919f507d531d0493b6bd7f3f83140294de8"
 Y_JSON_SHA256 = "b8d6da25c4061cffbb276c3839369a2e046d9677a70b06214642ce460132ce86"
-BASE_TREES_SHA256 = "dc350ee31547a1d970b93a0eed1030c2b56d6a32ffb36ac05bb800aa54ab1b0f"
+BASE_TREES_SHA256 = "b1a94439fa048a2915456839caec728fc2e36146dd78e6ef28fd0c1b770e5028"
+
+# Audited AADR v66.p1 clerical typos where col 36 (y_manual) repeats a verbatim token from col 45 (Libraries).
+# Pinned exclusively to AADR_SHA256; checked verbatim against col 45 whenever --annotation is supplied.
+AADR_V66P1_LIBRARY_Y_MANUAL = frozenset({
+    ("SB604.SG", "SB604A2_S2_L002"),
+    ("SB676.SG", "SB676_S1_L004"),
+})
 
 NORWICH_2_IDS = {"SB605.SG", "SB676.SG"}
 NORWICH_IDS = {"SB604.SG", "SB605.SG", "SB676.SG"}
-TARREGA_IDS = {"ROQ2", "ROQ3", "ROQ4", "ROQ5", "ROQ7", "ROQ13"}
+TARREGA_IDS = {"ROQ2", "ROQ3", "ROQ4", "ROQ5", "ROQ7", "ROQ12", "ROQ13"}
 
-# Verified AADR v66.p1 .anno rows for SB604.SG, SB605.SG, and SB676.SG (BraceBarnesCurrBiol2022)
-NORWICH_FAMILY_ROWS = [
+ROQ12_PANEL_PERSON = dict(
+    kind="person",
+    id="ROQ12",
+    site="Tarrega_LesRoquetes_FS164",
+    mean_ce="1348.0",
+    date="1348 CE (July pogrom mass grave)",
+    assay="TW_WGS",
+    review="none",
+    root=True,
+    reserved=False,
+)
+
+# Verified AADR v66.p1 .anno rows for SB604.SG, SB605.SG, SB676.SG + PRJEB107193 Table S1/S6 + Stage 3b for ROQ12
+ADDED_FAMILY_ROWS = [
+    dict(
+        id="ROQ12",
+        master_id="ROQ12",
+        skeletal_code="ROQ'07 FS164 UE 1213",
+        root="1",
+        sex="F",
+        site="Tarrega_LesRoquetes_FS164",
+        mean_ce="1348.0",
+        date="1348 CE (July pogrom mass grave)",
+        assay="TW_WGS",
+        review="none",
+        build="GRCh37",
+        source="PRJEB107193",
+        publication="PallaresVina2026_PRJEB107193",
+        damage="0.1302",
+        mt="[0.9444243,0.997688]",
+        x="NA",
+        hapcon="NA",
+        warning="NA",
+    ),
     dict(
         id="SB604.SG",
         master_id="SB604",
@@ -121,7 +164,22 @@ NORWICH_FAMILY_ROWS = [
     ),
 ]
 
-NORWICH_ANNOTATION_ROWS = [
+ADDED_ANNOTATION_ROWS = [
+    dict(
+        genetic_id="ROQ12",
+        master_id="ROQ12",
+        assay="TW_WGS",
+        sex="F",
+        y="n/a (female)",
+        y_isogg="-",
+        y_manual="..",
+        mt="K1a1b1a",
+        assessment="PASS",
+        warnings="NA",
+        input_id=SUPP_ID,
+        mt_quality="0.96",
+        y_quality="NA",
+    ),
     dict(
         genetic_id="SB604.SG",
         master_id="SB604",
@@ -169,7 +227,15 @@ NORWICH_ANNOTATION_ROWS = [
     ),
 ]
 
-NORWICH_BIRTHS = [
+ADDED_BIRTHS = [
+    dict(
+        kind="birth",
+        person="ROQ12",
+        early=1248,
+        late=1348,
+        sex="F",
+        source="PRJEB107193 burial in 1348, possible age 0 to 100",
+    ),
     dict(
         kind="birth",
         person="SB604.SG",
@@ -195,6 +261,18 @@ NORWICH_BIRTHS = [
         source="AADR v66.p1 burial range 1150-1250 CE, possible age 0 to 100",
     ),
 ]
+
+ROQ12_ROQ2_ARM = dict(
+    kind="arm",
+    a="ROQ12",
+    b="ROQ2",
+    evidence="screen_segment",
+    copy="unknown",
+    markers=None,
+    parent="unknown",
+    detection=None,
+    source="medieval_jewish_kinship stage3b autosomal read check",
+)
 
 
 def require(cond: bool, msg: str) -> None:
@@ -233,6 +311,17 @@ def load_jsonl(data: bytes) -> list[dict]:
     return [json.loads(line) for line in data.decode("utf8").splitlines() if line.strip()]
 
 
+def insert_roq12_into_panel(raw: bytes, new_name: str) -> bytes:
+    recs = load_jsonl(raw)
+    header = dict(recs[0], name=new_name)
+    people = [r for r in recs[1:] if r["kind"] == "person"]
+    rest = [r for r in recs[1:] if r["kind"] != "person"]
+    require(not any(p["id"] == "ROQ12" for p in people), "ROQ12 already present in base panel")
+    people.append(dict(ROQ12_PANEL_PERSON))
+    people.sort(key=lambda r: r["id"])
+    return encode_jsonl([header, *people, *rest])
+
+
 def build_observations(annotation_rows: list[dict]) -> list[dict]:
     calls = []
     for r in sorted(annotation_rows, key=lambda x: x["genetic_id"]):
@@ -251,7 +340,13 @@ def build_observations(annotation_rows: list[dict]) -> list[dict]:
             if archive and r["warnings"] != "..":
                 flags.append(r["warnings"])
             if y and r["y_manual"] != "..":
-                flags.append("Review manual Y annotation " + r["y_manual"])
+                is_audited_lib_typo = (
+                    archive
+                    and source_sha == AADR_SHA256
+                    and (who, r["y_manual"]) in AADR_V66P1_LIBRARY_Y_MANUAL
+                )
+                if not is_audited_lib_typo:
+                    flags.append("Review manual Y annotation " + r["y_manual"])
             title = (accession + " " + AADR_ID) if archive else (accession + (" Table S10" if y else " Table S6"))
             resolution = (
                 ("automatic terminal notation" if y else "archive mtDNA label")
@@ -278,54 +373,103 @@ def build_observations(annotation_rows: list[dict]) -> list[dict]:
 
 
 def build_supplemental_y() -> bytes:
-    """Build supplemental_lineages.tsv in exact genetic-networks supplemental_lineages.py schema for SB604.SG."""
-    ypath_file = STUDY17_OUT / "sb604_yfull_path.tsv"
-    ypath_bytes = ypath_file.read_bytes()
-    rows = read_tsv_bytes(ypath_bytes)
-    path_rows = [r for r in rows if r["role"] == "path"]
-    child_rows = [r for r in rows if r["role"] == "child_of_tip"]
-    tip = next(r for r in path_rows if r["branch"] == "J-ZS4306")
+    """Build supplemental_lineages.tsv in exact genetic-networks supplemental_lineages.py schema for SB604.SG & SB676.SG."""
+    # 1. SB604.SG (Study 17)
+    ypath_604 = STUDY17_OUT / "sb604_yfull_path.tsv"
+    ypath_604_bytes = ypath_604.read_bytes()
+    rows_604 = read_tsv_bytes(ypath_604_bytes)
+    path_604 = [r for r in rows_604 if r["role"] == "path"]
+    child_604 = [r for r in rows_604 if r["role"] == "child_of_tip"]
+    tip_604 = next(r for r in path_604 if r["branch"] == "J-ZS4306")
 
-    n_total = sum(int(r["n_snps_total"]) for r in path_rows)
-    n_cov = sum(int(r["n_snps_cov"]) for r in path_rows)
-    n_der = sum(int(r["n_der_snps"]) for r in path_rows)
-    n_anc = sum(int(r["n_anc_snps"]) for r in path_rows)
-    n_der_tv = sum(int(r["n_der_tv"]) for r in path_rows)
-    n_der_reads = sum(int(r["der_reads"]) for r in path_rows)
-    n_child_anc = sum(int(r["n_anc_snps"]) for r in child_rows)
-    n_child_reads = sum(int(r["anc_reads"]) for r in child_rows)
-    require(n_der == 346 and n_anc == 0 and int(tip["n_der_snps"]) == 10 and n_child_anc == 8,
-            f"Unexpected SB604 YFull path counts: der={n_der}, anc={n_anc}, child_anc={n_child_anc}")
+    n604_tot = sum(int(r["n_snps_total"]) for r in path_604)
+    n604_cov = sum(int(r["n_snps_cov"]) for r in path_604)
+    n604_der = sum(int(r["n_der_snps"]) for r in path_604)
+    n604_anc = sum(int(r["n_anc_snps"]) for r in path_604)
+    n604_dtv = sum(int(r["n_der_tv"]) for r in path_604)
+    n604_dr = sum(int(r["der_reads"]) for r in path_604)
+    n604_ca = sum(int(r["n_anc_snps"]) for r in child_604)
+    n604_cr = sum(int(r["anc_reads"]) for r in child_604)
+    require(n604_der == 346 and n604_anc == 0 and int(tip_604["n_der_snps"]) == 10 and n604_ca == 8,
+            f"Unexpected SB604 YFull path counts: der={n604_der}, anc={n604_anc}, child_anc={n604_ca}")
+    s1_604 = json.loads((STUDY17_OUT / "sb604_stage1_summary.json").read_text(encoding="utf8"))
 
-    s1 = json.loads((STUDY17_OUT / "sb604_stage1_summary.json").read_text(encoding="utf8"))
-    supp_rows = [dict(
-        genetic_id="SB604.SG",
-        master_id="SB604",
-        system="Y",
-        assay="Shotgun",
-        method="markers",
-        branch="J-ZS4306",
-        tree="YFull",
-        version="12.03",
-        resolution="Direct BAM YFull pileup (GRCh37; basal J-ZS4306* with all 3 covered daughter clades ancestral)",
-        support="supported",
-        flags="[]",
-        source_accession="ENA:PRJEB55223 doi:10.1016/j.cub.2022.08.036 (Study 17 sb604_yfull_path.tsv)",
-        source_run="ERR10077611",
-        source_sha256=sha(ypath_bytes),
-        build="GRCh37",
-        orientation="forward",
-        supporting_ref=f"sb604_yfull_path.tsv:SB604.SG:der_snps={n_der};der_tv={n_der_tv};der_reads={n_der_reads};tip_der={tip['n_der_snps']}",
-        conflicting_ref=f"sb604_yfull_path.tsv:SB604.SG:path_anc_snps={n_anc};child_anc_snps={n_child_anc};child_anc_reads={n_child_reads}",
-        missing_ref=f"sb604_yfull_path.tsv:SB604.SG:path_uncovered={n_total - n_cov}",
-        callable_ref=f"sb604_yfull_path.tsv:SB604.SG:path_cov={n_cov}/{n_total};yfull_tested={s1['yfull_snps_tested']};bam_cov=14.17x",
-        qc_tier="HIGH",
-    )]
+    # 2. SB676.SG (direct chrY BAM pileup, E -> E-FGC56002 across 14 trunk-to-tip steps)
+    ypath_676_bytes = SB676_YPATH.read_bytes()
+    rows_676 = read_tsv_bytes(ypath_676_bytes)
+    path_676 = [r for r in rows_676 if r["role"] == "path" and int(r["depth"]) >= 7]
+    child_676 = [r for r in rows_676 if r["role"] == "child_of_tip"]
+    tip_676 = next(r for r in path_676 if r["branch"] == "E-FGC56002")
+
+    n676_tot = sum(int(r["n_snps_total"]) for r in path_676)
+    n676_cov = sum(int(r["n_snps_cov"]) for r in path_676)
+    n676_der = sum(int(r["n_der_snps"]) for r in path_676)
+    n676_anc = sum(int(r["n_anc_snps"]) for r in path_676)
+    n676_dtv = sum(int(r["n_der_tv"]) for r in path_676)
+    n676_dr = sum(int(r["der_reads"]) for r in path_676)
+    n676_ca = sum(int(r["n_anc_snps"]) for r in child_676)
+    n676_cr = sum(int(r["anc_reads"]) for r in child_676)
+    require(
+        len(path_676) == 14 and n676_der == 317 and n676_anc == 0
+        and int(tip_676["n_der_snps"]) == 1 and int(tip_676["der_reads"]) == 6
+        and n676_ca == 5 and n676_cr == 17,
+        f"Unexpected SB676 YFull path counts: steps={len(path_676)}, der={n676_der}, anc={n676_anc}, child={n676_ca}/{n676_cr}",
+    )
+    s_676 = json.loads(SB676_YSUMMARY.read_text(encoding="utf8"))
+
+    supp_rows = [
+        dict(
+            genetic_id="SB604.SG",
+            master_id="SB604",
+            system="Y",
+            assay="Shotgun",
+            method="markers",
+            branch="J-ZS4306",
+            tree="YFull",
+            version="12.03",
+            resolution="Direct BAM YFull pileup (GRCh37; basal J-ZS4306* with all 3 covered daughter clades ancestral)",
+            support="supported",
+            flags="[]",
+            source_accession="ENA:PRJEB55223 doi:10.1016/j.cub.2022.08.036 (Study 17 sb604_yfull_path.tsv)",
+            source_run="ERR10077611",
+            source_sha256=sha(ypath_604_bytes),
+            build="GRCh37",
+            orientation="forward",
+            supporting_ref=f"sb604_yfull_path.tsv:SB604.SG:der_snps={n604_der};der_tv={n604_dtv};der_reads={n604_dr};tip_der={tip_604['n_der_snps']}",
+            conflicting_ref=f"sb604_yfull_path.tsv:SB604.SG:path_anc_snps={n604_anc};child_anc_snps={n604_ca};child_anc_reads={n604_cr}",
+            missing_ref=f"sb604_yfull_path.tsv:SB604.SG:path_uncovered={n604_tot - n604_cov}",
+            callable_ref=f"sb604_yfull_path.tsv:SB604.SG:path_cov={n604_cov}/{n604_tot};yfull_tested={s1_604['yfull_snps_tested']};bam_cov=14.17x",
+            qc_tier="HIGH",
+        ),
+        dict(
+            genetic_id="SB676.SG",
+            master_id="SB676",
+            system="Y",
+            assay="Shotgun",
+            method="markers",
+            branch="E-FGC56002",
+            tree="YFull",
+            version="12.03",
+            resolution="Direct BAM YFull pileup (GRCh37; basal E-FGC56002* with covered daughter clades E-Y142748/E-Y71067 and sibling clades E-M123/E-Y35934/E-Y65865/E-PF2075 ancestral)",
+            support="supported",
+            flags="[]",
+            source_accession="ENA:PRJEB55223 doi:10.1016/j.cub.2022.08.036 (norwich_release sb676_yfull_path.tsv)",
+            source_run="ERR10077615",
+            source_sha256=sha(ypath_676_bytes),
+            build="GRCh37",
+            orientation="forward",
+            supporting_ref=f"sb676_yfull_path.tsv:SB676.SG:der_snps={n676_der};der_tv={n676_dtv};der_reads={n676_dr};tip_der={tip_676['n_der_snps']};tip_reads={tip_676['der_reads']}",
+            conflicting_ref=f"sb676_yfull_path.tsv:SB676.SG:path_anc_snps={n676_anc};child_anc_snps={n676_ca};child_anc_reads={n676_cr}",
+            missing_ref=f"sb676_yfull_path.tsv:SB676.SG:path_uncovered={n676_tot - n676_cov}",
+            callable_ref=f"sb676_yfull_path.tsv:SB676.SG:path_cov={n676_cov}/{n676_tot};yfull_tested={s_676['yfull_snps_tested']};bam_cov=6.20x;chry_cov=3.49x",
+            qc_tier="HIGH",
+        ),
+    ]
     return encode_tsv(supp_rows)
 
 
 def build_norwich_leads() -> bytes:
-    """Update Study 14's six-genome PRJEB55223 audit to reflect SB604.SG admission in Study 17."""
+    """Update Study 14's six-genome PRJEB55223 audit to reflect SB604.SG admission and SB676.SG YFull recovery."""
     rows = read_tsv(STUDY14_OUT / "norwich_cohort_status.tsv")
     require(len(rows) == 6, "Expected 6 Norwich cohort status rows")
     updated = []
@@ -338,8 +482,15 @@ def build_norwich_leads() -> bytes:
                 "Distinct Pass-release high-coverage male genome (14.17x BAM depth, 7.31x chrX) recovered via "
                 "AWS S3 SRA Normalized (ERR10077611), damage-masked clean2m calls, and GLIMPSE2 diploid imputation "
                 "(99.81% GP>=0.99); Study 17 admitted 33 main (>=12 cM) and 16 clean_strict exploratory (8-12 cM) "
-                "links; AADR stray manual Y string conservatively flagged in archive observations alongside "
-                "direct BAM YFull J-ZS4306* call in supplemental_lineages.tsv."
+                "links; direct BAM YFull J-ZS4306* call attached in supplemental_lineages.tsv alongside audited "
+                "AADR v66.p1 Libraries-token exemption for stray manual Y string SB604A2_S2_L002."
+            )
+        elif row["genetic_id"] == "SB676.SG":
+            row["rationale"] = (
+                "Distinct Pass-release high-coverage male genome (6.20x BAM depth, 6.51x chrX, 3.49x callable chrY); "
+                "rebuilt with damage-masked clean2m calls and GLIMPSE2 diploid imputation (99.35% GP>=0.99); "
+                "direct BAM YFull E-FGC56002* call (ERR10077615) attached in supplemental_lineages.tsv alongside "
+                "audited AADR v66.p1 Libraries-token exemption for stray manual Y string SB676_S1_L004."
             )
         updated.append(row)
     return encode_tsv(updated)
@@ -377,12 +528,14 @@ def verify_norwich_against_aadr(annotation_path: Path) -> None:
     found = {}
     cols = dict(genetic_id=0, master_id=2, skeletal_code=3, pub=5, bp=10, date=12, site=15,
                 assay=21, sex=30, y=34, y_isogg=35, y_manual=36, mt=38, mt_q=39, damage=40,
-                x=42, hapcon=43, assessment=47, warnings=48)
+                x=42, hapcon=43, libraries=45, assessment=47, warnings=48)
     for row in csv.reader(io.StringIO(raw.decode("utf8"), newline=""), delimiter="\t", strict=True):
         if row and row[0].strip() in NORWICH_IDS:
             found[row[0].strip()] = {k: row[i].strip() for k, i in cols.items()}
     require(set(found) == NORWICH_IDS, "Missing Norwich rows in AADR .anno")
-    for fam, ann in zip(NORWICH_FAMILY_ROWS, NORWICH_ANNOTATION_ROWS, strict=True):
+    nor_fam = [r for r in ADDED_FAMILY_ROWS if r["id"] in NORWICH_IDS]
+    nor_ann = [r for r in ADDED_ANNOTATION_ROWS if r["genetic_id"] in NORWICH_IDS]
+    for fam, ann in zip(nor_fam, nor_ann, strict=True):
         r = found[fam["id"]]
         require(r["master_id"] == fam["master_id"] == ann["master_id"], fam["id"])
         require(r["skeletal_code"] == fam["skeletal_code"] and r["site"] == fam["site"], fam["id"])
@@ -392,6 +545,12 @@ def verify_norwich_against_aadr(annotation_path: Path) -> None:
         require(r["x"] == fam["x"] and r["hapcon"] == fam["hapcon"] and r["warnings"] == fam["warning"], fam["id"])
         require(r["y"] == ann["y"] and r["y_isogg"] == ann["y_isogg"] and r["y_manual"] == ann["y_manual"], fam["id"])
         require(r["mt"] == ann["mt"] and r["assessment"] == ann["assessment"] and r["warnings"] == ann["warnings"], fam["id"])
+        if (fam["id"], r["y_manual"]) in AADR_V66P1_LIBRARY_Y_MANUAL:
+            lib_tokens = {tok.strip() for tok in r["libraries"].strip('"').split(",") if tok.strip()}
+            require(
+                r["y"] == ".." and r["y_manual"] in lib_tokens,
+                f"Exempted y_manual {r['y_manual']!r} not verbatim in Libraries {lib_tokens!r} for {fam['id']}",
+            )
 
 
 def build_trees(base_trees_path: Path, mt_xml_path: Path | None, y_json_path: Path | None) -> bytes:
@@ -406,7 +565,7 @@ def build_trees(base_trees_path: Path, mt_xml_path: Path | None, y_json_path: Pa
         found_mt = {}
         def walk(elem, parent=None, depth=0):
             name = elem.attrib.get("name")
-            if name in ("H5c2", "H3w", "J1c5", "J1c5c", "J1c5c1"):
+            if name in ("H5c2", "H3w", "J1c5", "J1c5c", "J1c5c1", "K1a1b1a"):
                 found_mt[name] = (parent, depth)
             for child in elem:
                 if child.tag == "haplogroup":
@@ -418,27 +577,34 @@ def build_trees(base_trees_path: Path, mt_xml_path: Path | None, y_json_path: Pa
             "J1c5": ("J1c", 14),
             "J1c5c": ("J1c5", 15),
             "J1c5c1": ("J1c5c", 16),
+            "K1a1b1a": ("K1a1b1", 20),
         }, f"Unexpected mt.xml paths: {found_mt}")
 
     if y_json_path is not None:
         y_bytes = y_json_path.read_bytes()
         require(sha(y_bytes) == Y_JSON_SHA256, "Unexpected y.json digest")
         ydata = json.loads(y_bytes.decode("utf8"))
-        for par, chld in (("J-Y15152", "J-ZS4336"), ("J-ZS4336", "J-ZS4312"), ("J-ZS4312", "J-Y6384"), ("J-Y6384", "J-ZS4306")):
+        for par, chld in (
+            ("J-Y15152", "J-ZS4336"), ("J-ZS4336", "J-ZS4312"), ("J-ZS4312", "J-Y6384"), ("J-Y6384", "J-ZS4306"),
+            ("E-Z830", "E-PF1962"), ("E-PF1962", "E-PF2025"), ("E-PF2025", "E-PF1974"),
+            ("E-PF1974", "E-PF1987"), ("E-PF1987", "E-PF1952"), ("E-PF1952", "E-FGC56002"),
+        ):
             require(chld in ydata.get(par, []), f"Missing Y edge {par} -> {chld} in y.json")
 
     existing = {(r["system"], r["branch"]): (r["parent"], r["depth"]) for r in rows}
     require(existing.get(("mt", "H5c2")) == ("H5c", "15") and existing.get(("mt", "H3w")) == ("H3", "13"),
             "Missing H5c2 or H3w in base trees.tsv")
-    require(existing.get(("mt", "J1c5")) == ("J1c", "14"), "Missing J1c5 parent in base trees.tsv")
-    require(existing.get(("Y", "J-ZS4336")) == ("J-Y15152", "26"), "Missing J-ZS4336 parent in base trees.tsv")
+    require(existing.get(("mt", "J1c5c1")) == ("J1c5c", "16") and existing.get(("mt", "K1a1b1a")) == ("K1a1b1", "20"),
+            "Missing J1c5c1 or K1a1b1a in base trees.tsv")
+    require(existing.get(("Y", "J-ZS4306")) == ("J-Y6384", "29") and existing.get(("Y", "E-PF1962")) == ("E-Z830", "16"),
+            "Missing J-ZS4306 or E-PF1962 in base trees.tsv")
 
     additions = [
-        dict(system="mt", branch="J1c5c", parent="J1c5", depth="15"),
-        dict(system="mt", branch="J1c5c1", parent="J1c5c", depth="16"),
-        dict(system="Y", branch="J-ZS4312", parent="J-ZS4336", depth="27"),
-        dict(system="Y", branch="J-Y6384", parent="J-ZS4312", depth="28"),
-        dict(system="Y", branch="J-ZS4306", parent="J-Y6384", depth="29"),
+        dict(system="Y", branch="E-PF2025", parent="E-PF1962", depth="17"),
+        dict(system="Y", branch="E-PF1974", parent="E-PF2025", depth="18"),
+        dict(system="Y", branch="E-PF1987", parent="E-PF1974", depth="19"),
+        dict(system="Y", branch="E-PF1952", parent="E-PF1987", depth="20"),
+        dict(system="Y", branch="E-FGC56002", parent="E-PF1952", depth="21"),
     ]
     for add in additions:
         k = (add["system"], add["branch"])
@@ -457,34 +623,45 @@ def build(
     if annotation_path is not None:
         verify_norwich_against_aadr(annotation_path)
 
-    # 1. Panels (382 profiles, 31 medieval roots, 1,566 frozen modern entries, 197 main / 367 exploratory links)
-    main_raw = (STUDY17_OUT / "jewish_norwich3_main_12cm.jsonl").read_bytes()
-    exp_raw = (STUDY17_OUT / "jewish_norwich3_exploratory_8cm.jsonl").read_bytes()
-    main_recs = load_jsonl(main_raw)
-    exp_recs = load_jsonl(exp_raw)
-    main_bytes = encode_jsonl(main_recs)
-    exp_bytes = encode_jsonl(exp_recs)
-    require(main_bytes == main_raw and exp_bytes == exp_raw, "Non-canonical Study 17 panel JSONL")
+    # 1. Panels (383 profiles, 32 medieval roots including ROQ12, 1,918 protocol-matched modern entries,
+    #    197 main / 367 exploratory links)
+    main_base = (STUDY18_OUT / "jewish_norwich3_main_12cm_direct.jsonl").read_bytes()
+    exp_base = (STUDY18_OUT / "jewish_norwich3_exploratory_8cm_direct.jsonl").read_bytes()
+    main_bytes = insert_roq12_into_panel(
+        main_base,
+        "Erfurt, Tàrrega, and Norwich / 4b+4d+norwich+roq12 / main + direct 3-Norwich modern entries",
+    )
+    exp_bytes = insert_roq12_into_panel(
+        exp_base,
+        "Erfurt, Tàrrega, and Norwich / 4b+4d+8cm+norwich+roq12 / exploratory + direct 3-Norwich modern entries",
+    )
+    main_recs = load_jsonl(main_bytes)
+    exp_recs = load_jsonl(exp_bytes)
     main_digest = sha(main_bytes)
     exp_digest = sha(exp_bytes)
 
     main_people = {r["id"]: r for r in main_recs if r["kind"] == "person"}
     exp_people = {r["id"]: r for r in exp_recs if r["kind"] == "person"}
-    require(main_people == exp_people and len(main_people) == 382, "Expected 382 identical people across panels")
+    require(main_people == exp_people and len(main_people) == 383, "Expected 383 identical people across panels")
     roots = {pid for pid, rec in main_people.items() if rec["root"]}
-    require(len(roots) == 31 and NORWICH_IDS <= roots, "Expected 31 roots including SB604.SG, SB605.SG, SB676.SG")
-    require(sum(r["kind"] == "entry" for r in main_recs) == 1566 and sum(r["kind"] == "entry" for r in exp_recs) == 1566,
-            "Expected 1,566 frozen modern entries")
+    require(len(roots) == 32 and NORWICH_IDS <= roots and "ROQ12" in roots,
+            "Expected 32 roots including SB604.SG, SB605.SG, SB676.SG, and ROQ12")
+    require(sum(r["kind"] == "entry" for r in main_recs) == 1918 and sum(r["kind"] == "entry" for r in exp_recs) == 1918,
+            "Expected 1,918 protocol-matched modern entries (1,566 Erfurt/Tarrega + 352 direct Norwich)")
+    require(not any(r["origin"] == "ROQ12" for r in main_recs if r["kind"] == "entry"),
+            "ROQ12 must carry 0 modern placement entries")
+    require(not any("ROQ12" in (r["a"], r["b"]) for r in exp_recs if r["kind"] == "link"),
+            "ROQ12 must carry 0 imputed segment links")
 
     main_counts = Counter(tuple(sorted((r["a"], r["b"]))) for r in main_recs if r["kind"] == "link")
     exp_counts = Counter(tuple(sorted((r["a"], r["b"]))) for r in exp_recs if r["kind"] == "link")
     require(sum(main_counts.values()) == 197 and len(main_counts) == 94, "Unexpected main link counts")
     require(sum(exp_counts.values()) == 367 and len(exp_counts) == 161, "Unexpected exploratory link counts")
 
-    # 2. Family roster (382 people)
+    # 2. Family roster (383 people)
     prior_people = read_tsv(PRIOR_FAMILY / "people.tsv")
     require(len(prior_people) == 379, "Expected 379 prior people")
-    people_rows = sorted(prior_people + NORWICH_FAMILY_ROWS, key=lambda r: r["id"])
+    people_rows = sorted(prior_people + ADDED_FAMILY_ROWS, key=lambda r: r["id"])
     people_by_id = {r["id"]: r for r in people_rows}
     require(people_by_id.keys() == main_people.keys(), "Family people roster mismatch with panels")
     for pid, r in people_by_id.items():
@@ -492,19 +669,21 @@ def build(
         require(r["root"] == str(int(p["root"])) and all(r[k] == p[k] for k in ("site", "assay", "mean_ce", "date", "review")),
                 f"Profile mismatch for {pid}")
 
-    # 3. Family pedigrees (31 births + 57 arms = 88 records, bound to each panel)
+    # 3. Family pedigrees (32 births + 58 arms = 90 records, bound to each panel)
     prior_peds = load_jsonl((PRIOR_FAMILY / "pedigrees.jsonl").read_bytes())
     prior_births = [{k: v for k, v in r.items() if k != "release"} for r in prior_peds if r["kind"] == "birth"]
     prior_arms = [{k: v for k, v in r.items() if k != "release"} for r in prior_peds if r["kind"] == "arm"]
     require(len(prior_births) == 28 and len(prior_arms) == 57, "Expected 28 prior births and 57 prior arms")
-    all_births = sorted(prior_births + NORWICH_BIRTHS, key=lambda r: r["person"])
-    require({r["person"] for r in all_births} == roots, "Birth records must cover all 31 roots")
-    ped_main_bytes = encode_jsonl([dict(r, release=main_digest) for r in all_births + prior_arms])
-    ped_exp_bytes = encode_jsonl([dict(r, release=exp_digest) for r in all_births + prior_arms])
+    all_births = sorted(prior_births + ADDED_BIRTHS, key=lambda r: r["person"])
+    all_arms = sorted(prior_arms + [ROQ12_ROQ2_ARM], key=lambda r: (r["a"], r["b"]))
+    require({r["person"] for r in all_births} == roots, "Birth records must cover all 32 roots")
+    ped_main_bytes = encode_jsonl([dict(r, release=main_digest) for r in all_births + all_arms])
+    ped_exp_bytes = encode_jsonl([dict(r, release=exp_digest) for r in all_births + all_arms])
 
-    # 4. Family relationships (123 prior pairs + Study 13 + Study 14 + Study 17 newly linked pairs)
+    # 4. Family relationships (123 prior pairs + Study 13/14/17 newly linked pairs + ROQ12 x ROQ2 Stage 3b read-checked arm)
     prior_rels = {(r["a"], r["b"]): dict(r) for r in read_tsv(PRIOR_FAMILY / "relationships.tsv")}
-    all_pairs = sorted(prior_rels.keys() | main_counts.keys() | exp_counts.keys())
+    roq12_pair = ("ROQ12", "ROQ2")
+    all_pairs = sorted(prior_rels.keys() | main_counts.keys() | exp_counts.keys() | {roq12_pair})
     rel_rows = []
     for a, b in all_pairs:
         require(a < b, f"Unsorted pair {(a, b)}")
@@ -516,6 +695,33 @@ def build(
             if mc > 0 or ec > 0:
                 row["replicated"] = "1"
             rel_rows.append(row)
+        elif (a, b) == roq12_pair:
+            rel_rows.append(dict(
+                a="ROQ12",
+                b="ROQ2",
+                medieval_starts="2",
+                mean_gap_years="0.0",
+                family="none",
+                parent="unknown",
+                genome="0",
+                dated="NA",
+                omitted_chromosomes="NA",
+                eastern="NA",
+                survey="NA",
+                regional_direct_trigger="NA",
+                marker_source="NA",
+                markers="NA",
+                transversions="NA",
+                recurring_screen="0",
+                read_ratio="0.8093",
+                read_ratio_tv="0.7496",
+                replay="NA",
+                main_segments="0",
+                exploratory_segments="0",
+                replicated="1",
+                evidence="screen_segment",
+                source="medieval_jewish_kinship stage3b autosomal read check",
+            ))
         else:
             gap = abs(Decimal(people_by_id[a]["mean_ce"]) - Decimal(people_by_id[b]["mean_ce"]))
             if "SB604.SG" in (a, b):
@@ -558,15 +764,19 @@ def build(
     family_people_bytes = encode_tsv(people_rows)
     family_rel_bytes = encode_tsv(rel_rows)
 
+    stage3b_audit = MJK_OUT / "stage3b_bam_damage_ibs0_audit.tsv"
     family_inputs_rows = [
-        dict(repository="jewish-genetics", file="historical_network/17_sb604_19panel_screen/outputs/jewish_norwich3_main_12cm.jsonl",
-             accession="GRCh37 public panel (AADR v66.p1, PRJEB107193, PRJEB55223 [SB604/SB605/SB676], Behar 2013, Bray GSE23636)",
-             bytes=len(main_bytes), sha256=main_digest),
-        dict(repository="jewish-genetics", file="historical_network/17_sb604_19panel_screen/outputs/jewish_norwich3_exploratory_8cm.jsonl",
-             accession="GRCh37 public exploratory panel (+Study 13 8-12 cM +Study 14 & Study 17 Norwich 8-12 cM)",
-             bytes=len(exp_bytes), sha256=exp_digest),
+        dict(repository="jewish-genetics", file="historical_network/18_sb604_19panel_modern_snowball/outputs/jewish_norwich3_main_12cm_direct.jsonl",
+             accession="GRCh37 public panel (AADR v66.p1, PRJEB107193, PRJEB55223 [SB604/SB605/SB676], Behar 2013, Bray GSE23636; protocol-matched +352 direct Norwich entries)",
+             bytes=len(main_base), sha256=sha(main_base)),
+        dict(repository="jewish-genetics", file="historical_network/18_sb604_19panel_modern_snowball/outputs/jewish_norwich3_exploratory_8cm_direct.jsonl",
+             accession="GRCh37 public exploratory panel (+Study 13 8-12 cM +Study 14/17 Norwich +Study 15/18 direct Norwich entries)",
+             bytes=len(exp_base), sha256=sha(exp_base)),
+        dict(repository="jewish-genetics", file="medieval_jewish_kinship/outputs/stage3b_bam_damage_ibs0_audit.tsv",
+             accession="PRJEB107193 ROQ12 x ROQ2 Stage 3b raw BAM autosomal read check (FS 164 x FS 166)",
+             bytes=stage3b_audit.stat().st_size, sha256=sha(stage3b_audit.read_bytes())),
         dict(repository="jewish-genetics", file="network_registry/norwich_release/outputs/norwich_leads.tsv",
-             accession="ENA:PRJEB55223 / AADR v66.p1 6-genome Norwich cohort audit (updated Study 17)",
+             accession="ENA:PRJEB55223 / AADR v66.p1 6-genome Norwich cohort audit (updated with SB604.SG & SB676.SG YFull)",
              bytes=len(norwich_leads_bytes), sha256=sha(norwich_leads_bytes)),
         dict(repository="jewish-genetics", file="network_registry/family/outputs/people.tsv",
              accession="Pinned 379-person pre-Norwich family roster",
@@ -587,14 +797,14 @@ def build(
     ]
     family_inputs_bytes = encode_tsv(family_inputs_rows)
 
-    # 5. Lineage context (382 archive annotations, 583 archive observations, + BAM-derived supplemental_lineages.tsv)
+    # 5. Lineage context (383 archive annotations, 584 archive observations, + 2 BAM-derived supplemental Y calls)
     prior_ann = read_tsv(PRIOR_LINEAGES / "annotations.tsv")
     require(len(prior_ann) == 379, "Expected 379 prior lineage annotations")
-    ann_rows = sorted(prior_ann + NORWICH_ANNOTATION_ROWS, key=lambda r: r["genetic_id"])
+    ann_rows = sorted(prior_ann + ADDED_ANNOTATION_ROWS, key=lambda r: r["genetic_id"])
     ann_bytes = encode_tsv(ann_rows)
 
     calls = build_observations(ann_rows)
-    require(len(calls) == 583, f"Expected 583 archive lineage observations, got {len(calls)}")
+    require(len(calls) == 584, f"Expected 584 archive lineage observations, got {len(calls)}")
     obs_tsv_rows = [
         {k: json.dumps(v, ensure_ascii=False) if k == "flags" else (".." if v is None else v) for k, v in c.items()}
         for c in calls
@@ -641,7 +851,7 @@ def build(
 
     # Connections table matching rel_rows 1-to-1
     lookup = {(c["person"], c["system"]): c for c in calls}
-    arms_pairs = {tuple(sorted((r["a"], r["b"]))) for r in prior_arms}
+    arms_pairs = {tuple(sorted((r["a"], r["b"]))) for r in all_arms}
     conn_rows = []
     for r in rel_rows:
         a, b = r["a"], r["b"]
@@ -668,7 +878,7 @@ def build(
     erfurt_labels_bytes = (PRIOR_LINEAGES / "erfurt_labels.tsv").read_bytes()
     erfurt_overlap_bytes = (PRIOR_LINEAGES / "erfurt_overlap.tsv").read_bytes()
 
-    ypath_file = STUDY17_OUT / "sb604_yfull_path.tsv"
+    ypath_604 = STUDY17_OUT / "sb604_yfull_path.tsv"
     lineage_inputs_rows = [
         dict(input_id=AADR_ID, public_source_accession=AADR_ACCESSION, size_bytes=AADR_BYTES, sha256=AADR_SHA256),
         dict(input_id=SUPP_ID, public_source_accession=SUPP_ACCESSION, size_bytes=SUPP_BYTES, sha256=SUPP_SHA256),
@@ -692,12 +902,16 @@ def build(
              sha256=sha((PRIOR_LINEAGES / "annotations.tsv").read_bytes())),
         dict(input_id="historical_network/17_sb604_19panel_screen/outputs/sb604_yfull_path.tsv",
              public_source_accession="ENA:PRJEB55223 ERR10077611 Study 17 direct BAM YFull pileup",
-             size_bytes=ypath_file.stat().st_size,
-             sha256=sha(ypath_file.read_bytes())),
+             size_bytes=ypath_604.stat().st_size,
+             sha256=sha(ypath_604.read_bytes())),
+        dict(input_id="network_registry/norwich_release/outputs/lineages/sb676_yfull_path.tsv",
+             public_source_accession="ENA:PRJEB55223 ERR10077615 direct BAM YFull pileup",
+             size_bytes=SB676_YPATH.stat().st_size,
+             sha256=sha(SB676_YPATH.read_bytes())),
     ]
     lineage_inputs_bytes = encode_tsv(lineage_inputs_rows)
 
-    # 6. Updated PhyloTree RSRS 17.2 + YFull tree table (+ mt J1c5c/J1c5c1, + Y J-ZS4312/J-Y6384/J-ZS4306)
+    # 6. Updated PhyloTree RSRS 17.2 + YFull tree table (48_steppe_altai 5,137 + 5 SB676.SG E-PF2025..E-FGC56002 = 5,142 rows)
     trees_bytes = build_trees(base_trees_path, mt_xml_path, y_json_path)
 
     return {
@@ -730,9 +944,9 @@ def build(
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--base-trees", type=Path, default=DEFAULT_BASE_TREES)
-    ap.add_argument("--annotation", type=Path, help="Optional AADR v66.p1 .anno to cross-check Norwich rows")
+    ap.add_argument("--annotation", type=Path, help="Optional AADR v66.p1 .anno to cross-check Norwich rows & Libraries tokens")
     ap.add_argument("--mt-xml", type=Path, help="Optional PhyloTree RSRS 17.2 mt.xml to verify mtDNA paths")
-    ap.add_argument("--y-json", type=Path, help="Optional YFull y.json to verify J-ZS4306 path")
+    ap.add_argument("--y-json", type=Path, help="Optional YFull y.json to verify J-ZS4306 & E-FGC56002 paths")
     ap.add_argument("--out", type=Path, default=OUT)
     args = ap.parse_args()
 

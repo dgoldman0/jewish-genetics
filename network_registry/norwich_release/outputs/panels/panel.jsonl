@@ -1,4 +1,4 @@
-{"build":"GRCh37","evidence":"2b3d5c065de6bb76c3ba55d325724956047d59fc127344f85712ae03c162cac1","kind":"panel","min_cm":"4","name":"Erfurt, Tàrrega, and Norwich / 4b+4d+norwich / main","previous":"1d1d1467c24e5b0c23fbb3c11ea58d5002daaccfb5bf2b55ecd263216daf9c5a","protocol":"reserved-autosomal-ibd1-v1","revision":"84b17c9e727cbe067fb5edbe1e38a2ae18d186c8","schema":1}
+{"build":"GRCh37","evidence":"2b3d5c065de6bb76c3ba55d325724956047d59fc127344f85712ae03c162cac1","kind":"panel","min_cm":"4","name":"Erfurt, Tàrrega, and Norwich / 4b+4d+norwich+roq12 / main + direct 3-Norwich modern entries","previous":"1d1d1467c24e5b0c23fbb3c11ea58d5002daaccfb5bf2b55ecd263216daf9c5a","protocol":"reserved-autosomal-ibd1-v1","revision":"84b17c9e727cbe067fb5edbe1e38a2ae18d186c8","schema":1}
 {"assay":"1240k","date":"600-700 CE","id":"A1806.AG","kind":"person","mean_ce":"650.0","reserved":false,"review":"mt_unknown","root":false,"site":"Szarvas-Kovács-halom-8 / 1 (Békés County, Szarvas)"}
 {"assay":"1240k","date":"700-800 CE","id":"A1810.AG","kind":"person","mean_ce":"750.0","reserved":false,"review":"mt_unknown","root":false,"site":"Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)"}
 {"assay":"1240k","date":"400-500 CE","id":"A181015.AG","kind":"person","mean_ce":"450.0","reserved":false,"review":"mt_unknown","root":false,"site":"Kecskemét-Mindszenti-dűlő-2 (Bács-Kiskun County, Kecskemét)"}
@@ -110,6 +110,7 @@
 {"assay":"1240k","date":"172-405 calCE (1844±25 BP, SUERC-132757)","id":"I19910.AG","kind":"person","mean_ce":"196.0","reserved":false,"review":"none","root":false,"site":"East Kent Access Road (England, Kent, Ramsgate)"}
 {"assay":"1240K,Twist1.4M","date":"200-1 BCE","id":"I19991.AG.TW","kind":"person","mean_ce":"-101.0","reserved":false,"review":"none","root":false,"site":"Monte Bernorio (Castilla y León, Palencia, Villarén de Valdivia)"}
 {"assay":"1240k","date":"27 BCE - 476 CE","id":"I20000.AG","kind":"person","mean_ce":"224.0","reserved":false,"review":"warning","root":false,"site":"Camandras-and-Dalagöz (Muğla, Yatağan)"}
+{"assay":"1240k","date":"1444-1618 calCE (400±20 BP, PSUAMS-8836)","id":"I20571.AG","kind":"person","mean_ce":"1486.0","reserved":false,"review":"none","root":false,"site":"Çapalıbağ (Aegean, Muğla, Yatağan )"}
 {"assay":"1240k","date":"400-600 CE","id":"I20661.AG","kind":"person","mean_ce":"500.0","reserved":false,"review":"warning","root":false,"site":"West Heslerton (England, North Yorkshire, Vale of Pickering)"}
 {"assay":"1240k","date":"400-600 CE","id":"I20668.AG","kind":"person","mean_ce":"500.0","reserved":false,"review":"none","root":false,"site":"West Heslerton (England, North Yorkshire, Vale of Pickering)"}
 {"assay":"1240k","date":"394-208 calBCE (2260±20 BP, PSUAMS-10202)","id":"I20752.AG","kind":"person","mean_ce":"-306.0","reserved":false,"review":"none","root":false,"site":"Köröm-Kápolnadomb (Jász-Nagykun-Szolnok County, Szolnok)"}
@@ -122,16 +123,21 @@
 {"assay":"1240k","date":"144 calBCE - 15 calCE (2052±16 BP) [R_Combine: (2030±20 BP, PSUAMS-9200), (2080±23 BP, RTD-11157)]","id":"I21850.AG","kind":"person","mean_ce":"-46.0","reserved":false,"review":"none","root":false,"site":"Caserma Tukory (Sicily, Palermo)"}
 {"assay":"1240k","date":"174-49 calBCE (2105±20 BP, PSUAMS-9207)","id":"I21964.AG","kind":"person","mean_ce":"-115.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Tharros (Sardinia, Oristano, Cabras)"}
 {"assay":"1240k","date":"343-1 calBCE (2105±35 BP, SUERC-33543)","id":"I22060.AG","kind":"person","mean_ce":"-124.0","reserved":false,"review":"warning","root":false,"site":"East Coast Pipeline (field 9) (England, East Riding of Yorkshire, Thornholme)"}
+{"assay":"1240k","date":"361-177 calBCE (2200±20 BP, PSUAMS-8838)","id":"I22119.AG","kind":"person","mean_ce":"-275.0","reserved":false,"review":"none","root":false,"site":"Tharros (Sardinia, Oristano, Cabras)"}
 {"assay":"1240k","date":"541-402 calBCE (2400±20 BP, PSUAMS-9238)","id":"I22122.AG","kind":"person","mean_ce":"-469.0","reserved":false,"review":"none","root":false,"site":"Tharros (Sardinia, Oristano, Cabras)"}
 {"assay":"1240k","date":"538-399 calBCE (2390±20 BP, PSUAMS-11777)","id":"I24208.AG","kind":"person","mean_ce":"-457.0","reserved":false,"review":"none","root":false,"site":"Kerkouene (Nabeul, Dar Allosh, Ezzahra)"}
 {"assay":"1240k","date":"515-392 calBCE (2370±20 BP, PSUAMS-11778)","id":"I24213.AG","kind":"person","mean_ce":"-431.0","reserved":false,"review":"none","root":false,"site":"Kerkouene (Nabeul, Dar Allosh, Ezzahra)"}
 {"assay":"1240k","date":"149 calBCE - 18 calCE (2052±19 BP) [R_Combine: (2041±42 BP, RTD-11183), (2055±20 BP, PSUAMS-9226)]","id":"I24554.AG","kind":"person","mean_ce":"-48.0","reserved":false,"review":"none","root":false,"site":"Birgi (Sicily, Trapani, Marsala)"}
 {"assay":"1240k","date":"386-207 calBCE (2244±18 BP) [R_Combine: (2255±20 BP, PSUAMS-9227), (2202±39 BP, RTD-11184)]","id":"I24555.AG","kind":"person","mean_ce":"-288.0","reserved":false,"review":"none","root":false,"site":"Birgi (Sicily, Trapani, Marsala)"}
+{"assay":"1240k","date":"1-200 CE","id":"I26707.AG","kind":"person","mean_ce":"100.0","reserved":false,"review":"none","root":false,"site":"Trogir-Dragulin (Split-Dalmatia County, Grad Trogir)"}
+{"assay":"1240k","date":"300-600 CE","id":"I26709.AG","kind":"person","mean_ce":"450.0","reserved":false,"review":"none","root":false,"site":"Trogir-Dobrić (Split-Dalmatia County, Općina Marina)"}
 {"assay":"1240k","date":"200-300 CE","id":"I26752.AG","kind":"person","mean_ce":"250.0","reserved":false,"review":"none","root":false,"site":"Osijek (Osijek-Baranja County, Grad Osijek, Trg B Josipa Jelačića)"}
+{"assay":"1240k","date":"200-300 CE","id":"I26753.AG","kind":"person","mean_ce":"250.0","reserved":false,"review":"none","root":false,"site":"Osijek (Osijek-Baranja County, Grad Osijek, Trg B Josipa Jelačića)"}
 {"assay":"1240k","date":"300-450 CE","id":"I26762.AG","kind":"person","mean_ce":"375.0","reserved":false,"review":"none","root":false,"site":"Sisak-Pogorelec (Sisak-Moslavina County, Grad Sisak)"}
 {"assay":"1240k","date":"300-450 CE","id":"I26763.AG","kind":"person","mean_ce":"375.0","reserved":false,"review":"warning","root":false,"site":"Sisak-Pogorelec (Sisak-Moslavina County, Grad Sisak)"}
 {"assay":"1240k","date":"300-450 CE","id":"I26764.AG","kind":"person","mean_ce":"375.0","reserved":false,"review":"none","root":false,"site":"Sisak-Pogorelec (Sisak-Moslavina County, Grad Sisak)"}
 {"assay":"1240k","date":"600-800 CE","id":"I26766.AG","kind":"person","mean_ce":"700.0","reserved":false,"review":"warning","root":false,"site":"Sipar (Istria County, Umag Municipality, Zambratija)"}
+{"assay":"1240k","date":"383-201 calBCE (2225±25 BP, PSUAMS-9814)","id":"I26932.AG","kind":"person","mean_ce":"-280.0","reserved":false,"review":"none","root":false,"site":"Calle Mármoles (Andalusia, Málaga)"}
 {"assay":"1240k","date":"400-100 BCE","id":"I27017.AG","kind":"person","mean_ce":"-250.0","reserved":false,"review":"none","root":false,"site":"Kipchakovo (Bashkortostan, Ilishevsky District, Kipchakovo Village)"}
 {"assay":"1240k","date":"400-100 BCE","id":"I27018.AG","kind":"person","mean_ce":"-250.0","reserved":false,"review":"none","root":false,"site":"Kipchakovo (Bashkortostan, Ilishevsky District, Kipchakovo Village)"}
 {"assay":"1240k","date":"400-100 BCE","id":"I27019.AG","kind":"person","mean_ce":"-250.0","reserved":false,"review":"none","root":false,"site":"Kipchakovo (Bashkortostan, Ilishevsky District, Kipchakovo Village)"}
@@ -141,12 +147,14 @@
 {"assay":"1240k","date":"700-900 CE","id":"I28397.AG","kind":"person","mean_ce":"800.0","reserved":false,"review":"none","root":false,"site":"Nuštar (Vukovar-Syrmia County, Općina Nuštar, Dvorac)"}
 {"assay":"1240k","date":"300-450 CE","id":"I28447.AG","kind":"person","mean_ce":"375.0","reserved":false,"review":"none","root":false,"site":"Sisak-Pogorelec (Sisak-Moslavina County, Grad Sisak)"}
 {"assay":"1240k","date":"300-450 CE","id":"I28448.AG","kind":"person","mean_ce":"375.0","reserved":false,"review":"none","root":false,"site":"Sisak-Pogorelec (Sisak-Moslavina County, Grad Sisak)"}
+{"assay":"1240k","date":"409-365 calBCE (2315±20 BP, PSUAMS-11033)","id":"I28504.AG","kind":"person","mean_ce":"-387.0","reserved":false,"review":"warning","root":false,"site":"Carthage (Tunis)"}
 {"assay":"1240k","date":"377-177 calBCE (2209±31 BP, UBA-30432)","id":"I3014.AG","kind":"person","mean_ce":"-275.0","reserved":false,"review":"warning","root":false,"site":"Carsington Pasture Cave (England, Derbyshire, Brassington)"}
 {"assay":"Twist1.4M","date":"450-150 BCE","id":"I31735.TW","kind":"person","mean_ce":"-300.0","reserved":false,"review":"none","root":false,"site":"Carthage (Tunis)"}
 {"assay":"Twist1.4M","date":"650-750 CE","id":"I32376.TW","kind":"person","mean_ce":"700.0","reserved":false,"review":"none","root":false,"site":"Brusyany (Samara Oblast, Stavropolsky District, Brusyany Village)"}
 {"assay":"Twist1.4M","date":"200-350 CE","id":"I32627.TW","kind":"person","mean_ce":"275.0","reserved":false,"review":"warning","root":false,"site":"Dubrovsky (Udmurtia, Kiyasovsky District, Dubrovsky Village)"}
 {"assay":"Twist1.4M","date":"200-350 CE","id":"I32629.TW","kind":"person","mean_ce":"275.0","reserved":false,"review":"none","root":false,"site":"Turaevo-1 (Tatarstan Republic of, Mendeleevsky District, Turaevo Village)"}
 {"assay":"1240k","date":"300-100 BCE","id":"I3320.AG","kind":"person","mean_ce":"-200.0","reserved":false,"review":"warning","root":false,"site":"Els Estrets de la Rata (Valencian Community, Castellón, Vilafamés)"}
+{"assay":"Twist1.4M","date":"300-500 CE","id":"I33809.TW","kind":"person","mean_ce":"400.0","reserved":false,"review":"none","root":false,"site":"Hvar-Radošević (Split-Dalmatia County, Grad Hvar)"}
 {"assay":"Twist1.4M","date":"300-400 CE","id":"I33810.TW","kind":"person","mean_ce":"350.0","reserved":false,"review":"none","root":false,"site":"Hvar-Radošević (Split-Dalmatia County, Grad Hvar)"}
 {"assay":"Twist1.4M","date":"300-500 CE","id":"I33812.TW","kind":"person","mean_ce":"400.0","reserved":false,"review":"none","root":false,"site":"Hvar-Radošević (Split-Dalmatia County, Grad Hvar)"}
 {"assay":"Twist1.4M","date":"300-500 CE","id":"I33886.TW","kind":"person","mean_ce":"400.0","reserved":false,"review":"none","root":false,"site":"Hvar-Radošević (Split-Dalmatia County, Grad Hvar)"}
@@ -225,6 +233,7 @@
 {"assay":"1240k","date":"650-800 CE","id":"MGS248.AG","kind":"person","mean_ce":"725.0","reserved":false,"review":"mt_unknown","root":false,"site":"Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)"}
 {"assay":"1240k","date":"650-800 CE","id":"MGS263.AG","kind":"person","mean_ce":"725.0","reserved":false,"review":"mt_unknown,X_unknown","root":false,"site":"Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)"}
 {"assay":"1240k","date":"650-800 CE","id":"MGS286.AG","kind":"person","mean_ce":"725.0","reserved":false,"review":"mt_unknown,X_unknown","root":false,"site":"Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)"}
+{"assay":"1240k","date":"650-800 CE","id":"MGS292.AG","kind":"person","mean_ce":"725.0","reserved":false,"review":"mt_unknown,X_unknown","root":false,"site":"Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)"}
 {"assay":"1240k","date":"650-800 CE","id":"MGS305.AG","kind":"person","mean_ce":"725.0","reserved":false,"review":"mt_unknown","root":false,"site":"Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)"}
 {"assay":"1240k","date":"650-800 CE","id":"MGS307.AG","kind":"person","mean_ce":"725.0","reserved":false,"review":"mt_unknown,X_unknown","root":false,"site":"Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)"}
 {"assay":"1240k","date":"650-800 CE","id":"MGS315.AG","kind":"person","mean_ce":"725.0","reserved":false,"review":"mt_unknown,X_unknown","root":false,"site":"Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)"}
@@ -259,6 +268,7 @@
 {"assay":"Shotgun","date":"400-600 CE","id":"R110.SG","kind":"person","mean_ce":"500.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Crypta Balbi (Lazio, Rome)"}
 {"assay":"Shotgun","date":"1-400 CE","id":"R11118.SG","kind":"person","mean_ce":"200.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Isola Sacra (Lazio, Rome)"}
 {"assay":"Shotgun","date":"405-380 calBCE (2315±15 BP, UCIAMS-237550)","id":"R11540.SG","kind":"person","mean_ce":"-391.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Beniamin (Shirak Province, Akhuryan Municipality)"}
+{"assay":"Shotgun","date":"257-404 calCE (1715±15 BP, UCIAMS-237601)","id":"R11550.SG","kind":"person","mean_ce":"341.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Pons Saravi-Marxberg (Grand Est Region, Moselle Department, Sarrebourg Arrondissement)"}
 {"assay":"Shotgun","date":"100-450 CE","id":"R11554.SG","kind":"person","mean_ce":"275.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Pons Saravi-Marxberg (Grand Est Region, Moselle Department, Sarrebourg Arrondissement)"}
 {"assay":"Shotgun","date":"261-413 calCE (1695±15 BP, UCIAMS-235957)","id":"R11557.SG","kind":"person","mean_ce":"363.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Pons Saravi-Marxberg (Grand Est Region, Moselle Department, Sarrebourg Arrondissement)"}
 {"assay":"Shotgun","date":"100-450 CE","id":"R11559.SG","kind":"person","mean_ce":"275.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Pons Saravi-Marxberg (Grand Est Region, Moselle Department, Sarrebourg Arrondissement)"}
@@ -267,6 +277,7 @@
 {"assay":"Shotgun","date":"215-338 calCE (1790±25 BP, UCIAMS-213630)","id":"R132.SG","kind":"person","mean_ce":"280.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Marcellino & Pietro (Lazio, Rome)"}
 {"assay":"Shotgun","date":"1-400 CE","id":"R1545.SG","kind":"person","mean_ce":"200.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Mazzano Romano (Lazio, Rome)"}
 {"assay":"Shotgun","date":"27 BCE - 300 CE","id":"R1548.SG","kind":"person","mean_ce":"136.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Monterotondo (Lazio, Rome)"}
+{"assay":"Shotgun","date":"27 BCE - 300 CE","id":"R1550.SG","kind":"person","mean_ce":"136.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Monterotondo (Lazio, Rome)"}
 {"assay":"Shotgun","date":"50 calBCE - 56 calCE (2020±15 BP, UCIAMS-235902)","id":"R2200.SG","kind":"person","mean_ce":"-10.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Bytča-Hrabové (Žilina Region, Bytca District)"}
 {"assay":"Shotgun","date":"100-200 CE","id":"R2204.SG","kind":"person","mean_ce":"150.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Zohor (Bratislava Region, Malacky District)"}
 {"assay":"Shotgun","date":"300-700 CE","id":"R32.SG","kind":"person","mean_ce":"500.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Mausoleo di Augusto (Lazio, Rome)"}
@@ -278,6 +289,7 @@
 {"assay":"Shotgun","date":"1-200 CE","id":"R436.SG","kind":"person","mean_ce":"100.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Palestrina Antina (Lazio, Rome)"}
 {"assay":"Shotgun","date":"400-200 BCE","id":"R437.SG","kind":"person","mean_ce":"-300.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Palestrina Selciata (Lazio, Rome)"}
 {"assay":"Shotgun","date":"211-320 calCE (1810±15 BP, UCIAMS-198888)","id":"R50.SG","kind":"person","mean_ce":"251.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Centocelle (Lazio, Rome)"}
+{"assay":"Shotgun","date":"1-400 CE","id":"R51.SG","kind":"person","mean_ce":"200.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Centocelle (Lazio, Rome)"}
 {"assay":"Shotgun","date":"236-331 calCE (1780±15 BP, UCIAMS-237801)","id":"R6701.SG","kind":"person","mean_ce":"289.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Sviloš-Kruševlje (West Bačka District, Sombor Municipality, Kruševlje)"}
 {"assay":"Shotgun","date":"100-300 CE","id":"R69.SG","kind":"person","mean_ce":"200.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"ANAS necropolis (Lazio, Rome, Acilia)"}
 {"assay":"Shotgun","date":"1-200 CE","id":"R81.SG","kind":"person","mean_ce":"100.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Viale Rossini (Necropoli Salaria) (Lazio, Metropolitan City of Rome)"}
@@ -301,12 +313,16 @@
 {"assay":"1240k","date":"550-850 CE","id":"RKO005.AG","kind":"person","mean_ce":"600.0","reserved":false,"review":"mt_unknown,X_unknown","root":false,"site":"Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)"}
 {"assay":"1240k","date":"550-850 CE","id":"RKO014.AG","kind":"person","mean_ce":"600.0","reserved":false,"review":"mt_unknown","root":false,"site":"Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)"}
 {"assay":"1240k","date":"550-850 CE","id":"RKO018.AG","kind":"person","mean_ce":"600.0","reserved":false,"review":"mt_unknown,X_unknown","root":false,"site":"Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)"}
+{"assay":"TW_WGS","date":"1348 CE (July pogrom mass grave)","id":"ROQ12","kind":"person","mean_ce":"1348.0","reserved":false,"review":"none","root":true,"site":"Tarrega_LesRoquetes_FS164"}
 {"assay":"TW_WGS","date":"1348 CE (July pogrom mass grave)","id":"ROQ13","kind":"person","mean_ce":"1348.0","reserved":false,"review":"none","root":true,"site":"Tarrega_LesRoquetes_FS54"}
 {"assay":"TW_WGS","date":"1348 CE (July pogrom mass grave)","id":"ROQ2","kind":"person","mean_ce":"1348.0","reserved":false,"review":"X_unknown","root":true,"site":"Tarrega_LesRoquetes_FS166"}
 {"assay":"TW_WGS","date":"1348 CE (July pogrom mass grave)","id":"ROQ3","kind":"person","mean_ce":"1348.0","reserved":false,"review":"none","root":true,"site":"Tarrega_LesRoquetes_FS164"}
 {"assay":"TW_WGS","date":"1348 CE (July pogrom mass grave)","id":"ROQ4","kind":"person","mean_ce":"1348.0","reserved":false,"review":"X_unknown","root":true,"site":"Tarrega_LesRoquetes_FS164"}
 {"assay":"TW_WGS","date":"1348 CE (July pogrom mass grave)","id":"ROQ5","kind":"person","mean_ce":"1348.0","reserved":false,"review":"none","root":true,"site":"Tarrega_LesRoquetes_FS164"}
 {"assay":"TW_WGS","date":"1348 CE (July pogrom mass grave)","id":"ROQ7","kind":"person","mean_ce":"1348.0","reserved":false,"review":"X_unknown","root":true,"site":"Tarrega_LesRoquetes_FS164"}
+{"assay":"Shotgun","date":"1150-1250 CE","id":"SB604.SG","kind":"person","mean_ce":"1200.0","reserved":false,"review":"mt_unknown,damage_unknown","root":true,"site":"Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)"}
+{"assay":"Shotgun","date":"1150-1250 CE","id":"SB605.SG","kind":"person","mean_ce":"1200.0","reserved":false,"review":"mt_unknown,damage_unknown","root":true,"site":"Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)"}
+{"assay":"Shotgun","date":"1150-1250 CE","id":"SB676.SG","kind":"person","mean_ce":"1200.0","reserved":false,"review":"mt_unknown,damage_unknown","root":true,"site":"Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)"}
 {"assay":"1240k","date":"600-200 BCE","id":"SBL001.AG","kind":"person","mean_ce":"-400.0","reserved":false,"review":"mt_unknown","root":false,"site":"Sapibulak (Aqtöbe Region, Alğa District)"}
 {"assay":"Shotgun","date":"170 calBCE - 17 calCE (2067±33 BP, UBA-40967)","id":"SFI-15.SG","kind":"person","mean_ce":"-77.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Beirut"}
 {"assay":"Shotgun","date":"550-300 BCE","id":"SFI-50.SG","kind":"person","mean_ce":"-425.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Beirut"}
@@ -343,6 +359,8 @@
 {"assay":"Shotgun","date":"392-206 calBCE (2253±29, UBA-48170)","id":"UKR152.SG","kind":"person","mean_ce":"-295.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Oleksandrivskyi necropolis (Left bank of Ingul, Mykolaiv)"}
 {"assay":"Shotgun","date":"359-104 calBCE (2169±29, UBA-48173)","id":"UKR174-I.SG","kind":"person","mean_ce":"-244.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Petrykiv (Ternopil)"}
 {"assay":"Twist1.4M","date":"150-50 BCE","id":"UN129.TW","kind":"person","mean_ce":"-100.0","reserved":false,"review":"mt_unknown","root":false,"site":"Urville-Nacqueville (Normandie Region, Manche Department, Cherbourg-en-Cotentin Arrondissement)"}
+{"assay":"1240k","date":"600-800 CE","id":"VEN013.AG","kind":"person","mean_ce":"700.0","reserved":false,"review":"mt_unknown,damage_unknown,warning","root":false,"site":"Venosa (Basilicata, Potenza)"}
+{"assay":"1240k","date":"600-800 CE","id":"VEN015.AG","kind":"person","mean_ce":"700.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Venosa (Basilicata, Potenza)"}
 {"assay":"Shotgun","date":"800-900 CE","id":"VK291.SG","kind":"person","mean_ce":"850.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Bodkergarden (Langeland Region)"}
 {"assay":"Shotgun","date":"700-800 CE","id":"VK482.SG","kind":"person","mean_ce":"750.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Salme (Saare County, Saaremaa Municipality, Tehumardi Village)"}
 {"assay":"Shotgun","date":"700-800 CE","id":"VK486.SG","kind":"person","mean_ce":"750.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Salme (Saare County, Saaremaa Municipality, Tehumardi Village)"}
@@ -364,7 +382,6 @@
 {"assay":"Shotgun","date":"500-1000 CE","id":"ldo060.SG","kind":"person","mean_ce":"750.0","reserved":false,"review":"mt_unknown,X_unknown,damage_unknown","root":false,"site":"Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)"}
 {"assay":"Shotgun","date":"500-1000 CE","id":"ldo254.SG","kind":"person","mean_ce":"750.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)"}
 {"assay":"Shotgun","date":"450-500 CE","id":"snb018.SG","kind":"person","mean_ce":"475.0","reserved":false,"review":"mt_unknown","root":false,"site":"Sandby Borg (Kalmar län, Mörbylånga)"}
-{"assay":"Shotgun","date":"1150-1250 CE","id":"SB604.SG","kind":"person","mean_ce":"1200.0","reserved":false,"review":"mt_unknown,damage_unknown","root":true,"site":"Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)"}
 {"a":"I13862.AG","b":"I13866.AG","kind":"link","ref":"06/4","span":[1,62637994,77890207,"91.3435","106.3095"]}
 {"a":"I13862.AG","b":"I13869.AG","kind":"link","ref":"06/603","span":[10,43567798,56943548,"62.7776","80.5097"]}
 {"a":"I13862.AG","b":"I14738.SG","kind":"link","ref":"06/601","span":[10,78712361,95144508,"101.2469","120.7278"]}
@@ -487,6 +504,81 @@
 {"a":"ROQ13","b":"ROQ2","kind":"link","ref":"06/399","span":[5,52847778,78269590,"62.6402","90.1677"]}
 {"a":"ROQ13","b":"ROQ2","kind":"link","ref":"06/597","span":[9,37623913,81016144,"61.6616","78.4541"]}
 {"a":"ROQ13","b":"ROQ2","kind":"link","ref":"06/740","span":[12,70994189,115466288,"86.3354","134.3927"]}
+{"a":"I13863.AG.TW","b":"SB604.SG","kind":"link","ref":"17/sb604/71","span":[14,42796970,58046193,"38.8205","53.9131"]}
+{"a":"I13867.AG","b":"SB604.SG","kind":"link","ref":"17/sb604/35","span":[5,156682353,167055936,"161.9324","174.1023"]}
+{"a":"I14736.AG","b":"SB604.SG","kind":"link","ref":"17/sb604/32","span":[5,134600902,151467672,"137.8867","157.8618"]}
+{"a":"I14851.AG","b":"SB604.SG","kind":"link","ref":"17/sb604/69","span":[14,34599346,52280724,"32.0718","46.3822"]}
+{"a":"I14852.AG.TW","b":"SB604.SG","kind":"link","ref":"17/sb604/86","span":[20,5816858,12688384,"18.8965","32.4443"]}
+{"a":"I14897.AG.TW","b":"SB604.SG","kind":"link","ref":"17/sb604/9","span":[2,127265656,139057484,"144.6568","157.8742"]}
+{"a":"I14897.AG.TW","b":"SB604.SG","kind":"link","ref":"17/sb604/16","span":[3,70606921,142960273,"93.9329","152.8923"]}
+{"a":"ROQ4","b":"SB604.SG","kind":"link","ref":"17/sb604/22","span":[4,75650094,89885086,"89.0742","103.7773"]}
+{"a":"ROQ7","b":"SB604.SG","kind":"link","ref":"17/sb604/44","span":[9,78800114,90410222,"75.0600","92.1129"]}
+{"a":"ROQ7","b":"SB604.SG","kind":"link","ref":"17/sb604/70","span":[14,40536474,59243338,"37.7930","55.2291"]}
+{"a":"SB604.SG","b":"SB605.SG","kind":"link","ref":"17/sb604/2","span":[1,223117960,234205662,"241.2530","253.9400"]}
+{"a":"SB604.SG","b":"SB605.SG","kind":"link","ref":"17/sb604/15","span":[3,63463754,127209361,"83.7482","138.3130"]}
+{"a":"SB604.SG","b":"SB605.SG","kind":"link","ref":"17/sb604/42","span":[8,99113687,121854269,"110.3257","128.2765"]}
+{"a":"SB604.SG","b":"SB605.SG","kind":"link","ref":"17/sb604/51","span":[10,10430275,114549196,"22.9917","137.9458"]}
+{"a":"SB604.SG","b":"SB605.SG","kind":"link","ref":"17/sb604/83","span":[19,35597215,50180266,"60.0863","80.7136"]}
+{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/1","span":[1,14629281,22629188,"30.5052","46.5288"]}
+{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/4","span":[2,23384933,38882875,"47.1796","65.1720"]}
+{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/6","span":[2,74342567,133777866,"101.7344","152.6705"]}
+{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/23","span":[4,134197468,177560766,"138.9388","183.7894"]}
+{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/25","span":[5,53319517,77910931,"62.9211","89.0117"]}
+{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/43","span":[9,18940950,38711068,"38.7789","64.1342"]}
+{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/47","span":[9,90769826,106566612,"92.5197","107.4365"]}
+{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/53","span":[10,86960078,100753727,"112.0687","126.7750"]}
+{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/54","span":[10,114942198,127181992,"139.0748","161.1475"]}
+{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/58","span":[11,6189084,45305682,"12.4536","64.5473"]}
+{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/61","span":[12,58750680,89714404,"73.0781","102.8692"]}
+{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/66","span":[13,47438574,69082007,"49.3476","63.4263"]}
+{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/67","span":[13,99858263,115103150,"94.0862","125.7046"]}
+{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/76","span":[15,96737869,102398060,"125.9930","141.3460"]}
+{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/77","span":[16,16633572,24853115,"35.0097","48.7082"]}
+{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/79","span":[17,49733,5975043,"0.1375","14.7192"]}
+{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/84","span":[20,5697947,40279109,"18.2686","58.4114"]}
+{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/87","span":[20,58011875,62579209,"94.6604","107.6110"]}
+{"a":"I33809.TW","b":"I33893.TW","kind":"link","ref":"10/4b/409","span":[6,106060602,165930153,"110.0299000740051300","181.6514968872070300"]}
+{"a":"I33809.TW","b":"I33893.TW","kind":"link","ref":"10/4b/410","span":[3,7065548,65272727,"18.3649003505706800","86.8112027645111100"]}
+{"a":"I33809.TW","b":"I33893.TW","kind":"link","ref":"10/4b/412","span":[15,67268203,102398060,"82.5703024864196800","141.3460016250610400"]}
+{"a":"I33809.TW","b":"I33893.TW","kind":"link","ref":"10/4b/413","span":[2,164962632,223326724,"177.6343941688537600","234.412288665771500"]}
+{"a":"I33809.TW","b":"I33893.TW","kind":"link","ref":"10/4b/415","span":[1,949654,34015158,"2.57270000874996200","58.6583971977233900"]}
+{"a":"I33809.TW","b":"I33893.TW","kind":"link","ref":"10/4b/417","span":[5,112363535,165002334,"116.1916017532348600","170.4885005950927700"]}
+{"a":"I33809.TW","b":"I33893.TW","kind":"link","ref":"10/4b/418","span":[5,52477932,102686157,"62.3889982700347900","107.726705074310300"]}
+{"a":"I33809.TW","b":"I33893.TW","kind":"link","ref":"10/4b/419","span":[18,44242450,71581506,"62.8361999988555900","102.5560021400451700"]}
+{"a":"I33809.TW","b":"I33893.TW","kind":"link","ref":"10/4b/420","span":[10,117885260,134547984,"142.7371025085449200","179.6802997589111300"]}
+{"a":"I33809.TW","b":"I33893.TW","kind":"link","ref":"10/4b/424","span":[2,225028919,242141719,"236.935400962829600","267.5472021102905300"]}
+{"a":"I33809.TW","b":"I33893.TW","kind":"link","ref":"10/4b/426","span":[13,73176451,100504459,"68.5064017772674600","94.6197986602783200"]}
+{"a":"I33809.TW","b":"I33893.TW","kind":"link","ref":"10/4b/428","span":[8,130706301,146296414,"144.078898429870600","168.0022001266479500"]}
+{"a":"I33809.TW","b":"I33893.TW","kind":"link","ref":"10/4b/430","span":[13,43463299,68449175,"42.77189970016479500","63.1398975849151600"]}
+{"a":"I33809.TW","b":"I33893.TW","kind":"link","ref":"10/4b/431","span":[9,118733552,133478827,"125.4387021064758300","145.4470038414001500"]}
+{"a":"I33809.TW","b":"I33893.TW","kind":"link","ref":"10/4b/433","span":[16,79661912,85883462,"103.1185984611511200","123.0847001075744600"]}
+{"a":"I33809.TW","b":"I33893.TW","kind":"link","ref":"10/4b/434","span":[11,8216624,20372789,"16.9777005910873400","35.5509012937545800"]}
+{"a":"I33809.TW","b":"I33893.TW","kind":"link","ref":"10/4b/435","span":[3,173572051,187019392,"182.120704650878900","200.6638050079345700"]}
+{"a":"I13863.AG.TW","b":"SB605.SG","kind":"link","ref":"14/norwich/12","span":[1,18631142,30742979,"39.2181","55.4338"]}
+{"a":"SB605.SG","b":"SB676.SG","kind":"link","ref":"14/norwich/4","span":[1,234232523,244199872,"254.0801","276.4820"]}
+{"a":"SB605.SG","b":"SB676.SG","kind":"link","ref":"14/norwich/44","span":[3,175512408,185920603,"185.2027","197.2955"]}
+{"a":"SB605.SG","b":"SB676.SG","kind":"link","ref":"14/norwich/55","span":[4,27272143,40263765,"48.4966","62.7235"]}
+{"a":"SB605.SG","b":"SB676.SG","kind":"link","ref":"14/norwich/57","span":[4,96128730,111732536,"108.5069","121.4143"]}
+{"a":"ROQ7","b":"SB676.SG","kind":"link","ref":"14/norwich/88","span":[5,10041023,26697461,"22.9974","41.7220"]}
+{"a":"I14852.AG.TW","b":"SB605.SG","kind":"link","ref":"14/norwich/77","span":[5,24509947,36430755,"39.5347","54.6266"]}
+{"a":"I14741.AG.TW","b":"SB605.SG","kind":"link","ref":"14/norwich/79","span":[5,38885353,64992220,"58.4263","72.5255"]}
+{"a":"I14903.AG","b":"SB676.SG","kind":"link","ref":"14/norwich/86","span":[5,41203344,66144813,"59.8216","73.7257"]}
+{"a":"SB605.SG","b":"SB676.SG","kind":"link","ref":"14/norwich/74","span":[5,159682777,168819145,"165.2965","177.8729"]}
+{"a":"I14903.AG","b":"SB676.SG","kind":"link","ref":"14/norwich/118","span":[7,8478412,16399679,"16.3337","29.4603"]}
+{"a":"I14853.AG","b":"SB676.SG","kind":"link","ref":"14/norwich/114","span":[7,50791112,78711173,"75.4265","95.1448"]}
+{"a":"ROQ3","b":"SB676.SG","kind":"link","ref":"14/norwich/130","span":[8,136770319,143744706,"153.0344","165.3071"]}
+{"a":"I13863.AG.TW","b":"SB676.SG","kind":"link","ref":"14/norwich/166","span":[11,95199314,109900455,"99.5969","113.5642"]}
+{"a":"ROQ7","b":"SB676.SG","kind":"link","ref":"14/norwich/183","span":[12,76804844,94194922,"92.5820","107.9898"]}
+{"a":"ROQ7","b":"SB676.SG","kind":"link","ref":"14/norwich/195","span":[13,68666557,79692676,"63.3053","76.4201"]}
+{"a":"I14897.AG.TW","b":"SB605.SG","kind":"link","ref":"14/norwich/198","span":[14,75722496,88183109,"69.7299","83.1413"]}
+{"a":"I13863.AG.TW","b":"SB605.SG","kind":"link","ref":"14/norwich/223","span":[16,1151323,9049110,"2.5141","21.8295"]}
+{"a":"I14736.AG","b":"SB605.SG","kind":"link","ref":"14/norwich/222","span":[16,85177378,88477521,"119.4599","131.8515"]}
+{"a":"I14736.AG","b":"SB605.SG","kind":"link","ref":"14/norwich/233","span":[17,13181747,29871342,"33.9756","48.7855"]}
+{"a":"I14852.AG.TW","b":"SB605.SG","kind":"link","ref":"14/norwich/238","span":[18,6455243,10604362,"19.0309","32.0264"]}
+{"a":"I14736.AG","b":"SB605.SG","kind":"link","ref":"14/norwich/243","span":[18,57421090,67078374,"79.3697","93.2246"]}
+{"a":"I14741.AG.TW","b":"SB676.SG","kind":"link","ref":"14/norwich/251","span":[18,69313386,76003627,"96.9513","114.2520"]}
+{"a":"I14852.AG.TW","b":"SB676.SG","kind":"link","ref":"14/norwich/262","span":[20,46543967,55391043,"69.5253","87.2305"]}
+{"a":"I13864.AG","b":"SB605.SG","kind":"link","ref":"14/norwich/265","span":[21,31220453,41247892,"30.4760","46.8410"]}
 {"id":"A0000","kind":"participant"}
 {"id":"A0001","kind":"participant"}
 {"id":"A0002","kind":"participant"}
@@ -2403,14 +2495,22 @@
 {"id":"B0464","kind":"participant"}
 {"id":"B0465","kind":"participant"}
 {"id":"B0466","kind":"participant"}
+{"a":"B0345","b":"B0466","kind":"entry","origin":"SB605.SG","seed":"S00153","span":[1,4642098,10925213,"11","23"]}
 {"a":"B0015","b":"B0147","kind":"entry","origin":"I14847.SG","seed":"S00180","span":[1,5892989,12775989,"15","27"]}
+{"a":"B0161","b":"B0432","kind":"entry","origin":"SB676.SG","seed":"S00203","span":[1,5892989,12775989,"15","27"]}
 {"a":"A0889","b":"A1364","kind":"entry","origin":"I14853.AG","seed":"S00228","span":[1,8370088,14876044,"19","31"]}
 {"a":"B0040","b":"B0417","kind":"entry","origin":"I13863.AG.TW","seed":"S00390","span":[1,14877802,20140036,"31","43"]}
 {"a":"B0040","b":"B0458","kind":"entry","origin":"I13863.AG.TW","seed":"S00391","span":[1,14877802,20140036,"31","43"]}
+{"a":"B0215","b":"B0410","kind":"entry","origin":"SB605.SG","seed":"S00462","span":[1,17002971,22863328,"35","47"]}
 {"a":"B0046","b":"B0196","kind":"entry","origin":"I14738.SG","seed":"S00495","span":[1,18575088,25868887,"39","51"]}
 {"a":"B0077","b":"B0410","kind":"entry","origin":"I13863.AG.TW","seed":"S00496","span":[1,18575088,25868887,"39","51"]}
+{"a":"B0077","b":"B0410","kind":"entry","origin":"SB605.SG","seed":"S00496","span":[1,18575088,25868887,"39","51"]}
+{"a":"B0078","b":"B0410","kind":"entry","origin":"SB605.SG","seed":"S00497","span":[1,18575088,25868887,"39","51"]}
 {"a":"B0163","b":"B0418","kind":"entry","origin":"I13868.AG","seed":"S00544","span":[1,20141920,30525393,"43","55"]}
+{"a":"B0190","b":"B0384","kind":"entry","origin":"SB605.SG","seed":"S00546","span":[1,20141920,30525393,"43","55"]}
+{"a":"B0016","b":"B0310","kind":"entry","origin":"SB605.SG","seed":"S00801","span":[1,39041667,54703631,"67","79"]}
 {"a":"A0779","b":"A0781","kind":"entry","origin":"I13864.AG","seed":"S00836","span":[1,42636899,57193963,"71","83"]}
+{"a":"B0050","b":"B0068","kind":"entry","origin":"SB605.SG","seed":"S00872","span":[1,42636899,57193963,"71","83"]}
 {"a":"B0168","b":"B0229","kind":"entry","origin":"I14851.AG","seed":"S00889","span":[1,42636899,57193963,"71","83"]}
 {"a":"B0201","b":"B0439","kind":"entry","origin":"ROQ4","seed":"S00896","span":[1,42636899,57193963,"71","83"]}
 {"a":"B0264","b":"B0406","kind":"entry","origin":"I14851.AG","seed":"S00939","span":[1,48172837,59694611,"75","87"]}
@@ -2422,6 +2522,7 @@
 {"a":"B0083","b":"B0406","kind":"entry","origin":"I14851.AG","seed":"S00980","span":[1,54714112,62365217,"79","91"]}
 {"a":"B0132","b":"B0290","kind":"entry","origin":"I13865.AG","seed":"S00984","span":[1,54714112,62365217,"79","91"]}
 {"a":"B0132","b":"B0290","kind":"entry","origin":"I14741.AG.TW","seed":"S00984","span":[1,54714112,62365217,"79","91"]}
+{"a":"B0159","b":"B0391","kind":"entry","origin":"SB604.SG","seed":"S00991","span":[1,54714112,62365217,"79","91"]}
 {"a":"B0216","b":"B0378","kind":"entry","origin":"I13867.AG","seed":"S01032","span":[1,57203220,65008206,"83","95"]}
 {"a":"B0240","b":"B0387","kind":"entry","origin":"I14851.AG","seed":"S01033","span":[1,57203220,65008206,"83","95"]}
 {"a":"B0447","b":"B0464","kind":"entry","origin":"I13865.AG","seed":"S01040","span":[1,57203220,65008206,"83","95"]}
@@ -2447,6 +2548,9 @@
 {"a":"B0150","b":"B0185","kind":"entry","origin":"I13867.AG","seed":"S01185","span":[1,65014651,79111904,"95","107"]}
 {"a":"B0166","b":"B0392","kind":"entry","origin":"I13863.AG.TW","seed":"S01188","span":[1,65014651,79111904,"95","107"]}
 {"a":"B0303","b":"B0308","kind":"entry","origin":"I14847.SG","seed":"S01194","span":[1,65014651,79111904,"95","107"]}
+{"a":"A0934","b":"A1021","kind":"entry","origin":"SB605.SG","seed":"S01209","span":[1,68480370,82883310,"99","111"]}
+{"a":"A0934","b":"A1074","kind":"entry","origin":"SB605.SG","seed":"S01210","span":[1,68480370,82883310,"99","111"]}
+{"a":"A1021","b":"A1074","kind":"entry","origin":"SB605.SG","seed":"S01212","span":[1,68480370,82883310,"99","111"]}
 {"a":"B0047","b":"B0284","kind":"entry","origin":"ROQ13","seed":"S01220","span":[1,68480370,82883310,"99","111"]}
 {"a":"A0883","b":"A0999","kind":"entry","origin":"I14847.SG","seed":"S01248","span":[1,74327078,86916948,"103","115"]}
 {"a":"B0110","b":"B0384","kind":"entry","origin":"I14740.SG","seed":"S01259","span":[1,74327078,86916948,"103","115"]}
@@ -2468,6 +2572,8 @@
 {"a":"B0156","b":"B0163","kind":"entry","origin":"I14903.AG","seed":"S01398","span":[1,86922161,98957595,"115","127"]}
 {"a":"B0156","b":"B0439","kind":"entry","origin":"I14903.AG","seed":"S01399","span":[1,86922161,98957595,"115","127"]}
 {"a":"B0163","b":"B0439","kind":"entry","origin":"I14903.AG","seed":"S01401","span":[1,86922161,98957595,"115","127"]}
+{"a":"B0202","b":"B0266","kind":"entry","origin":"SB676.SG","seed":"S01404","span":[1,86922161,98957595,"115","127"]}
+{"a":"A0895","b":"A0964","kind":"entry","origin":"SB604.SG","seed":"S01432","span":[1,90299193,103231028,"119","131"]}
 {"a":"B0010","b":"B0400","kind":"entry","origin":"I13864.AG","seed":"S01458","span":[1,90299193,103231028,"119","131"]}
 {"a":"B0010","b":"B0400","kind":"entry","origin":"I14736.AG","seed":"S01458","span":[1,90299193,103231028,"119","131"]}
 {"a":"B0025","b":"B0353","kind":"entry","origin":"I14903.AG","seed":"S01461","span":[1,90299193,103231028,"119","131"]}
@@ -2475,12 +2581,17 @@
 {"a":"B0011","b":"B0352","kind":"entry","origin":"I13867.AG","seed":"S01515","span":[1,94563723,107919409,"123","135"]}
 {"a":"B0121","b":"B0290","kind":"entry","origin":"I13862.AG","seed":"S01531","span":[1,94563723,107919409,"123","135"]}
 {"a":"B0291","b":"B0345","kind":"entry","origin":"ROQ5","seed":"S01604","span":[1,98964738,110750388,"127","139"]}
+{"a":"B0388","b":"B0463","kind":"entry","origin":"SB676.SG","seed":"S01612","span":[1,98964738,110750388,"127","139"]}
+{"a":"A0964","b":"A1051","kind":"entry","origin":"SB605.SG","seed":"S01621","span":[1,103233895,113331134,"131","143"]}
+{"a":"B0093","b":"B0463","kind":"entry","origin":"SB676.SG","seed":"S01639","span":[1,103233895,113331134,"131","143"]}
 {"a":"B0286","b":"B0373","kind":"entry","origin":"I14741.AG.TW","seed":"S01657","span":[1,103233895,113331134,"131","143"]}
 {"a":"B0373","b":"B0411","kind":"entry","origin":"I14741.AG.TW","seed":"S01661","span":[1,103233895,113331134,"131","143"]}
 {"a":"B0028","b":"B0059","kind":"entry","origin":"I13866.AG","seed":"S01695","span":[1,107924117,117029592,"135","147"]}
 {"a":"B0028","b":"B0296","kind":"entry","origin":"I13866.AG","seed":"S01696","span":[1,107924117,117029592,"135","147"]}
+{"a":"B0048","b":"B0105","kind":"entry","origin":"SB604.SG","seed":"S01697","span":[1,107924117,117029592,"135","147"]}
 {"a":"B0051","b":"B0438","kind":"entry","origin":"I13867.AG","seed":"S01698","span":[1,107924117,117029592,"135","147"]}
 {"a":"B0059","b":"B0296","kind":"entry","origin":"I13866.AG","seed":"S01699","span":[1,107924117,117029592,"135","147"]}
+{"a":"B0226","b":"B0399","kind":"entry","origin":"SB604.SG","seed":"S01711","span":[1,107924117,117029592,"135","147"]}
 {"a":"B0087","b":"B0318","kind":"entry","origin":"I13864.AG","seed":"S01776","span":[1,110760189,121317573,"139","151"]}
 {"a":"B0271","b":"B0321","kind":"entry","origin":"I13869.AG","seed":"S01803","span":[1,110760189,121317573,"139","151"]}
 {"a":"B0413","b":"B0419","kind":"entry","origin":"I13864.AG","seed":"S01809","span":[1,110760189,121317573,"139","151"]}
@@ -2489,23 +2600,34 @@
 {"a":"B0248","b":"B0375","kind":"entry","origin":"I14736.AG","seed":"S02047","span":[1,147743035,159752066,"159","171"]}
 {"a":"B0004","b":"B0168","kind":"entry","origin":"ROQ4","seed":"S02079","span":[1,152539374,162300050,"163","175"]}
 {"a":"B0037","b":"B0453","kind":"entry","origin":"I13863.AG.TW","seed":"S02082","span":[1,152539374,162300050,"163","175"]}
+{"a":"B0355","b":"B0392","kind":"entry","origin":"SB604.SG","seed":"S02102","span":[1,152539374,162300050,"163","175"]}
+{"a":"B0151","b":"B0413","kind":"entry","origin":"SB605.SG","seed":"S02133","span":[1,156740528,164649280,"167","179"]}
 {"a":"B0004","b":"B0127","kind":"entry","origin":"I13862.AG","seed":"S02158","span":[1,159753097,167464466,"171","183"]}
+{"a":"B0089","b":"B0176","kind":"entry","origin":"SB676.SG","seed":"S02171","span":[1,159753097,167464466,"171","183"]}
 {"a":"B0384","b":"B0458","kind":"entry","origin":"I13864.AG","seed":"S02191","span":[1,159753097,167464466,"171","183"]}
 {"a":"B0415","b":"B0455","kind":"entry","origin":"I14738.SG","seed":"S02193","span":[1,159753097,167464466,"171","183"]}
 {"a":"B0040","b":"B0289","kind":"entry","origin":"I14736.AG","seed":"S02211","span":[1,162303459,169578586,"175","187"]}
 {"a":"B0004","b":"B0063","kind":"entry","origin":"I13868.AG","seed":"S02236","span":[1,164651159,175388033,"179","191"]}
+{"a":"B0024","b":"B0088","kind":"entry","origin":"SB676.SG","seed":"S02265","span":[1,167466255,179730081,"183","195"]}
 {"a":"B0088","b":"B0243","kind":"entry","origin":"ROQ13","seed":"S02282","span":[1,167466255,179730081,"183","195"]}
+{"a":"B0088","b":"B0243","kind":"entry","origin":"SB676.SG","seed":"S02282","span":[1,167466255,179730081,"183","195"]}
 {"a":"B0088","b":"B0351","kind":"entry","origin":"ROQ13","seed":"S02283","span":[1,167466255,179730081,"183","195"]}
+{"a":"B0088","b":"B0351","kind":"entry","origin":"SB676.SG","seed":"S02283","span":[1,167466255,179730081,"183","195"]}
 {"a":"B0099","b":"B0351","kind":"entry","origin":"ROQ13","seed":"S02286","span":[1,167466255,179730081,"183","195"]}
 {"a":"B0119","b":"B0394","kind":"entry","origin":"I14851.AG","seed":"S02288","span":[1,167466255,179730081,"183","195"]}
+{"a":"B0274","b":"B0275","kind":"entry","origin":"SB676.SG","seed":"S02300","span":[1,167466255,179730081,"183","195"]}
+{"a":"B0257","b":"B0347","kind":"entry","origin":"SB676.SG","seed":"S02401","span":[1,175389466,187901961,"191","203"]}
+{"a":"B0347","b":"B0427","kind":"entry","origin":"SB676.SG","seed":"S02405","span":[1,175389466,187901961,"191","203"]}
 {"a":"B0225","b":"B0413","kind":"entry","origin":"I14741.AG.TW","seed":"S02446","span":[1,179732500,194106297,"195","207"]}
 {"a":"B0307","b":"B0433","kind":"entry","origin":"I14852.AG.TW","seed":"S02453","span":[1,179732500,194106297,"195","207"]}
 {"a":"B0055","b":"B0176","kind":"entry","origin":"I14741.AG.TW","seed":"S02532","span":[1,187902981,202998819,"203","215"]}
 {"a":"B0260","b":"B0456","kind":"entry","origin":"I14847.SG","seed":"S02646","span":[1,203006100,210582514,"215","227"]}
+{"a":"B0018","b":"B0137","kind":"entry","origin":"SB605.SG","seed":"S02679","span":[1,204962350,214002260,"219","231"]}
 {"a":"B0343","b":"B0434","kind":"entry","origin":"I14903.AG","seed":"S02695","span":[1,204962350,214002260,"219","231"]}
 {"a":"B0037","b":"B0139","kind":"entry","origin":"I14740.SG","seed":"S02723","span":[1,207915159,217106925,"223","235"]}
 {"a":"B0044","b":"B0138","kind":"entry","origin":"I13863.AG.TW","seed":"S02809","span":[1,214008627,225242922,"231","243"]}
 {"a":"B0079","b":"B0117","kind":"entry","origin":"I14741.AG.TW","seed":"S02903","span":[1,220595690,232641584,"239","251"]}
+{"a":"A0893","b":"A0959","kind":"entry","origin":"SB604.SG","seed":"S03067","span":[1,234564255,239962002,"255","267"]}
 {"a":"B0029","b":"B0254","kind":"entry","origin":"I13862.AG","seed":"S03231","span":[1,239965310,244953565,"267","279"]}
 {"a":"B0135","b":"B0248","kind":"entry","origin":"I14736.AG","seed":"S03238","span":[1,239965310,244953565,"267","279"]}
 {"a":"B0005","b":"B0462","kind":"entry","origin":"I13862.AG","seed":"S03364","span":[2,755053,5008624,"1","13"]}
@@ -2520,8 +2642,15 @@
 {"a":"B0131","b":"B0429","kind":"entry","origin":"I13868.AG","seed":"S03787","span":[2,9803662,16123173,"25","37"]}
 {"a":"B0339","b":"B0429","kind":"entry","origin":"I14738.SG","seed":"S03801","span":[2,9803662,16123173,"25","37"]}
 {"a":"B0174","b":"B0335","kind":"entry","origin":"ROQ2","seed":"S03893","span":[2,12785935,21527036,"33","45"]}
+{"a":"B0200","b":"B0220","kind":"entry","origin":"SB605.SG","seed":"S03897","span":[2,12785935,21527036,"33","45"]}
 {"a":"B0335","b":"B0363","kind":"entry","origin":"ROQ2","seed":"S03902","span":[2,12785935,21527036,"33","45"]}
+{"a":"B0013","b":"B0208","kind":"entry","origin":"SB605.SG","seed":"S03923","span":[2,16127607,25894543,"37","49"]}
+{"a":"B0051","b":"B0208","kind":"entry","origin":"SB605.SG","seed":"S03931","span":[2,16127607,25894543,"37","49"]}
+{"a":"B0051","b":"B0237","kind":"entry","origin":"SB605.SG","seed":"S03932","span":[2,16127607,25894543,"37","49"]}
 {"a":"B0054","b":"B0208","kind":"entry","origin":"I14741.AG.TW","seed":"S03933","span":[2,16127607,25894543,"37","49"]}
+{"a":"B0054","b":"B0208","kind":"entry","origin":"SB605.SG","seed":"S03933","span":[2,16127607,25894543,"37","49"]}
+{"a":"B0200","b":"B0222","kind":"entry","origin":"SB605.SG","seed":"S03950","span":[2,16127607,25894543,"37","49"]}
+{"a":"B0220","b":"B0222","kind":"entry","origin":"SB605.SG","seed":"S03953","span":[2,16127607,25894543,"37","49"]}
 {"a":"B0026","b":"B0117","kind":"entry","origin":"I13864.AG","seed":"S03982","span":[2,18702074,30152953,"41","53"]}
 {"a":"B0026","b":"B0363","kind":"entry","origin":"I13864.AG","seed":"S03983","span":[2,18702074,30152953,"41","53"]}
 {"a":"B0040","b":"B0446","kind":"entry","origin":"I14903.AG","seed":"S03984","span":[2,18702074,30152953,"41","53"]}
@@ -2530,8 +2659,10 @@
 {"a":"B0248","b":"B0343","kind":"entry","origin":"ROQ4","seed":"S04046","span":[2,21534516,33339626,"45","57"]}
 {"a":"B0312","b":"B0343","kind":"entry","origin":"ROQ4","seed":"S04049","span":[2,21534516,33339626,"45","57"]}
 {"a":"B0360","b":"B0363","kind":"entry","origin":"I13864.AG","seed":"S04053","span":[2,21534516,33339626,"45","57"]}
+{"a":"B0035","b":"B0386","kind":"entry","origin":"SB676.SG","seed":"S04083","span":[2,25899768,36246490,"49","61"]}
 {"a":"B0027","b":"B0225","kind":"entry","origin":"I13864.AG","seed":"S04120","span":[2,30157369,38732293,"53","65"]}
 {"a":"B0027","b":"B0225","kind":"entry","origin":"I14741.AG.TW","seed":"S04120","span":[2,30157369,38732293,"53","65"]}
+{"a":"B0035","b":"B0326","kind":"entry","origin":"SB676.SG","seed":"S04121","span":[2,30157369,38732293,"53","65"]}
 {"a":"B0040","b":"B0225","kind":"entry","origin":"I13864.AG","seed":"S04123","span":[2,30157369,38732293,"53","65"]}
 {"a":"B0040","b":"B0225","kind":"entry","origin":"I14741.AG.TW","seed":"S04123","span":[2,30157369,38732293,"53","65"]}
 {"a":"B0133","b":"B0324","kind":"entry","origin":"I13864.AG","seed":"S04136","span":[2,30157369,38732293,"53","65"]}
@@ -2542,6 +2673,7 @@
 {"a":"B0093","b":"B0286","kind":"entry","origin":"I14851.AG","seed":"S04186","span":[2,33342780,43169467,"57","69"]}
 {"a":"B0094","b":"B0368","kind":"entry","origin":"I13864.AG","seed":"S04187","span":[2,33342780,43169467,"57","69"]}
 {"a":"B0124","b":"B0175","kind":"entry","origin":"I14851.AG","seed":"S04190","span":[2,33342780,43169467,"57","69"]}
+{"a":"B0307","b":"B0376","kind":"entry","origin":"SB604.SG","seed":"S04203","span":[2,33342780,43169467,"57","69"]}
 {"a":"B0118","b":"B0340","kind":"entry","origin":"I13863.AG.TW","seed":"S04259","span":[2,36248316,45956102,"61","73"]}
 {"a":"B0172","b":"B0340","kind":"entry","origin":"I13863.AG.TW","seed":"S04264","span":[2,36248316,45956102,"61","73"]}
 {"a":"B0208","b":"B0326","kind":"entry","origin":"I13863.AG.TW","seed":"S04266","span":[2,36248316,45956102,"61","73"]}
@@ -2573,11 +2705,13 @@
 {"a":"B0150","b":"B0270","kind":"entry","origin":"I13864.AG","seed":"S04645","span":[2,70202613,80045133,"97","109"]}
 {"a":"B0287","b":"B0458","kind":"entry","origin":"I13863.AG.TW","seed":"S04719","span":[2,73529077,85516090,"101","113"]}
 {"a":"B0056","b":"B0128","kind":"entry","origin":"I14853.AG","seed":"S04744","span":[2,76916042,89130009,"105","117"]}
+{"a":"B0245","b":"B0398","kind":"entry","origin":"SB676.SG","seed":"S04857","span":[2,80052528,102301420,"109","121"]}
 {"a":"B0253","b":"B0438","kind":"entry","origin":"I13864.AG","seed":"S04858","span":[2,80052528,102301420,"109","121"]}
 {"a":"B0006","b":"B0160","kind":"entry","origin":"I13864.AG","seed":"S04888","span":[2,85517750,106245742,"113","125"]}
 {"a":"B0032","b":"B0342","kind":"entry","origin":"I14847.SG","seed":"S04896","span":[2,85517750,106245742,"113","125"]}
 {"a":"B0074","b":"B0163","kind":"entry","origin":"I13868.AG","seed":"S04902","span":[2,85517750,106245742,"113","125"]}
 {"a":"B0163","b":"B0275","kind":"entry","origin":"I13868.AG","seed":"S04913","span":[2,85517750,106245742,"113","125"]}
+{"a":"A0278","b":"A0318","kind":"entry","origin":"SB676.SG","seed":"S04936","span":[2,89149776,110448229,"117","129"]}
 {"a":"A1057","b":"A1104","kind":"entry","origin":"I14847.SG","seed":"S04951","span":[2,89149776,110448229,"117","129"]}
 {"a":"B0025","b":"B0227","kind":"entry","origin":"I13863.AG.TW","seed":"S04964","span":[2,89149776,110448229,"117","129"]}
 {"a":"B0032","b":"B0224","kind":"entry","origin":"I14847.SG","seed":"S04969","span":[2,89149776,110448229,"117","129"]}
@@ -2623,6 +2757,7 @@
 {"a":"B0378","b":"B0448","kind":"entry","origin":"I13867.AG","seed":"S05449","span":[2,130530945,142634120,"149","161"]}
 {"a":"B0329","b":"B0453","kind":"entry","origin":"ROQ3","seed":"S05489","span":[2,133987810,148176481,"153","165"]}
 {"a":"B0001","b":"B0392","kind":"entry","origin":"I14738.SG","seed":"S05512","span":[2,138077603,153224500,"157","169"]}
+{"a":"B0017","b":"B0463","kind":"entry","origin":"SB604.SG","seed":"S05514","span":[2,138077603,153224500,"157","169"]}
 {"a":"B0392","b":"B0396","kind":"entry","origin":"I14738.SG","seed":"S05530","span":[2,138077603,153224500,"157","169"]}
 {"a":"B0044","b":"B0150","kind":"entry","origin":"I14851.AG","seed":"S05556","span":[2,142636460,158296780,"161","173"]}
 {"a":"B0336","b":"B0415","kind":"entry","origin":"I14851.AG","seed":"S05577","span":[2,142636460,158296780,"161","173"]}
@@ -2655,6 +2790,8 @@
 {"a":"B0112","b":"B0426","kind":"entry","origin":"I13863.AG.TW","seed":"S06432","span":[2,217450414,225187263,"225","237"]}
 {"a":"B0044","b":"B0176","kind":"entry","origin":"I13863.AG.TW","seed":"S06491","span":[2,220033878,228524177,"229","241"]}
 {"a":"B0074","b":"B0430","kind":"entry","origin":"I14853.AG","seed":"S06496","span":[2,220033878,228524177,"229","241"]}
+{"a":"B0074","b":"B0430","kind":"entry","origin":"SB676.SG","seed":"S06496","span":[2,220033878,228524177,"229","241"]}
+{"a":"B0291","b":"B0430","kind":"entry","origin":"SB676.SG","seed":"S06524","span":[2,220033878,228524177,"229","241"]}
 {"a":"A1261","b":"A1272","kind":"entry","origin":"I13864.AG","seed":"S06547","span":[2,222325796,231116874,"233","245"]}
 {"a":"B0059","b":"B0070","kind":"entry","origin":"I13864.AG","seed":"S06635","span":[2,228524324,235652353,"241","253"]}
 {"a":"B0059","b":"B0429","kind":"entry","origin":"I13864.AG","seed":"S06637","span":[2,228524324,235652353,"241","253"]}
@@ -2663,7 +2800,10 @@
 {"a":"B0214","b":"B0429","kind":"entry","origin":"I13864.AG","seed":"S06655","span":[2,228524324,235652353,"241","253"]}
 {"a":"B0240","b":"B0461","kind":"entry","origin":"I14847.SG","seed":"S06680","span":[2,231136045,237045954,"245","257"]}
 {"a":"B0107","b":"B0112","kind":"entry","origin":"I13864.AG","seed":"S06711","span":[2,233969889,239062204,"249","261"]}
+{"a":"A1141","b":"A1206","kind":"entry","origin":"SB605.SG","seed":"S06819","span":[3,774284,5064834,"1","13"]}
+{"a":"B0013","b":"B0329","kind":"entry","origin":"SB604.SG","seed":"S06825","span":[3,774284,5064834,"1","13"]}
 {"a":"B0087","b":"B0318","kind":"entry","origin":"I14736.AG","seed":"S06894","span":[3,3558600,8497505,"9","21"]}
+{"a":"B0128","b":"B0221","kind":"entry","origin":"SB676.SG","seed":"S06896","span":[3,3558600,8497505,"9","21"]}
 {"a":"B0053","b":"B0163","kind":"entry","origin":"I13867.AG","seed":"S06923","span":[3,5078255,10241987,"13","25"]}
 {"a":"B0067","b":"B0318","kind":"entry","origin":"I14736.AG","seed":"S06926","span":[3,5078255,10241987,"13","25"]}
 {"a":"B0227","b":"B0433","kind":"entry","origin":"I14904.AG","seed":"S07054","span":[3,8500318,14628219,"21","33"]}
@@ -2679,6 +2819,7 @@
 {"a":"B0387","b":"B0400","kind":"entry","origin":"I14851.AG","seed":"S07194","span":[3,12478817,22102722,"29","41"]}
 {"a":"B0155","b":"B0287","kind":"entry","origin":"I14851.AG","seed":"S07232","span":[3,14630882,24794334,"33","45"]}
 {"a":"B0177","b":"B0212","kind":"entry","origin":"I14736.AG","seed":"S07239","span":[3,14630882,24794334,"33","45"]}
+{"a":"B0225","b":"B0359","kind":"entry","origin":"SB605.SG","seed":"S07245","span":[3,14630882,24794334,"33","45"]}
 {"a":"B0287","b":"B0387","kind":"entry","origin":"I14851.AG","seed":"S07253","span":[3,14630882,24794334,"33","45"]}
 {"a":"B0181","b":"B0371","kind":"entry","origin":"I14852.AG.TW","seed":"S07400","span":[3,22104064,30416550,"41","53"]}
 {"a":"B0181","b":"B0371","kind":"entry","origin":"ROQ4","seed":"S07400","span":[3,22104064,30416550,"41","53"]}
@@ -2735,6 +2876,7 @@
 {"a":"B0418","b":"B0426","kind":"entry","origin":"I13867.AG","seed":"S08192","span":[3,77701674,106332217,"105","117"]}
 {"a":"A1016","b":"A1383","kind":"entry","origin":"I14736.AG","seed":"S08202","span":[3,89574820,111429856,"109","121"]}
 {"a":"B0036","b":"B0358","kind":"entry","origin":"I14897.AG.TW","seed":"S08214","span":[3,89574820,111429856,"109","121"]}
+{"a":"B0036","b":"B0358","kind":"entry","origin":"SB604.SG","seed":"S08214","span":[3,89574820,111429856,"109","121"]}
 {"a":"B0161","b":"B0426","kind":"entry","origin":"I13867.AG","seed":"S08226","span":[3,89574820,111429856,"109","121"]}
 {"a":"B0161","b":"B0448","kind":"entry","origin":"I13867.AG","seed":"S08227","span":[3,89574820,111429856,"109","121"]}
 {"a":"B0426","b":"B0448","kind":"entry","origin":"I13867.AG","seed":"S08242","span":[3,89574820,111429856,"109","121"]}
@@ -2755,6 +2897,7 @@
 {"a":"B0215","b":"B0356","kind":"entry","origin":"I13865.AG","seed":"S08439","span":[3,111431900,122729859,"121","133"]}
 {"a":"B0277","b":"B0299","kind":"entry","origin":"I14740.SG","seed":"S08446","span":[3,111431900,122729859,"121","133"]}
 {"a":"B0283","b":"B0356","kind":"entry","origin":"I13865.AG","seed":"S08447","span":[3,111431900,122729859,"121","133"]}
+{"a":"B0316","b":"B0428","kind":"entry","origin":"SB604.SG","seed":"S08453","span":[3,111431900,122729859,"121","133"]}
 {"a":"B0370","b":"B0379","kind":"entry","origin":"I14738.SG","seed":"S08457","span":[3,111431900,122729859,"121","133"]}
 {"a":"B0022","b":"B0210","kind":"entry","origin":"ROQ3","seed":"S08484","span":[3,115318304,126101047,"125","137"]}
 {"a":"B0106","b":"B0283","kind":"entry","origin":"I13865.AG","seed":"S08507","span":[3,115318304,126101047,"125","137"]}
@@ -2764,6 +2907,8 @@
 {"a":"B0002","b":"B0411","kind":"entry","origin":"I13867.AG","seed":"S08589","span":[3,122730679,134097202,"133","145"]}
 {"a":"B0002","b":"B0425","kind":"entry","origin":"I13867.AG","seed":"S08590","span":[3,122730679,134097202,"133","145"]}
 {"a":"B0411","b":"B0425","kind":"entry","origin":"I13867.AG","seed":"S08614","span":[3,122730679,134097202,"133","145"]}
+{"a":"B0009","b":"B0216","kind":"entry","origin":"SB676.SG","seed":"S08694","span":[3,130506972,142985100,"141","153"]}
+{"a":"B0034","b":"B0155","kind":"entry","origin":"SB604.SG","seed":"S08699","span":[3,130506972,142985100,"141","153"]}
 {"a":"B0144","b":"B0210","kind":"entry","origin":"I13864.AG","seed":"S08765","span":[3,134105985,147093600,"145","157"]}
 {"a":"B0013","b":"B0428","kind":"entry","origin":"I14852.AG.TW","seed":"S08794","span":[3,139693440,149782159,"149","161"]}
 {"a":"B0013","b":"B0428","kind":"entry","origin":"ROQ7","seed":"S08794","span":[3,139693440,149782159,"149","161"]}
@@ -2771,9 +2916,11 @@
 {"a":"B0096","b":"B0266","kind":"entry","origin":"I14904.AG","seed":"S08838","span":[3,142985288,153399383,"153","165"]}
 {"a":"B0312","b":"B0428","kind":"entry","origin":"I14852.AG.TW","seed":"S08850","span":[3,142985288,153399383,"153","165"]}
 {"a":"B0312","b":"B0428","kind":"entry","origin":"ROQ7","seed":"S08850","span":[3,142985288,153399383,"153","165"]}
+{"a":"B0085","b":"B0206","kind":"entry","origin":"SB605.SG","seed":"S08873","span":[3,147094222,158819617,"157","169"]}
 {"a":"B0116","b":"B0259","kind":"entry","origin":"I14852.AG.TW","seed":"S08965","span":[3,153404708,171100675,"165","177"]}
 {"a":"B0107","b":"B0178","kind":"entry","origin":"I14903.AG","seed":"S09002","span":[3,158828643,173018316,"169","181"]}
 {"a":"B0107","b":"B0465","kind":"entry","origin":"I14736.AG","seed":"S09003","span":[3,158828643,173018316,"169","181"]}
+{"a":"B0213","b":"B0216","kind":"entry","origin":"SB605.SG","seed":"S09009","span":[3,158828643,173018316,"169","181"]}
 {"a":"B0361","b":"B0465","kind":"entry","origin":"I14736.AG","seed":"S09012","span":[3,158828643,173018316,"169","181"]}
 {"a":"B0121","b":"B0134","kind":"entry","origin":"I14903.AG","seed":"S09044","span":[3,167530216,175497466,"173","185"]}
 {"a":"B0121","b":"B0326","kind":"entry","origin":"I14903.AG","seed":"S09045","span":[3,167530216,175497466,"173","185"]}
@@ -2786,6 +2933,13 @@
 {"a":"B0031","b":"B0235","kind":"entry","origin":"I13867.AG","seed":"S09624","span":[4,3801291,7076420,"5","17"]}
 {"a":"B0108","b":"B0206","kind":"entry","origin":"I14852.AG.TW","seed":"S09656","span":[4,3801291,7076420,"5","17"]}
 {"a":"A0213","b":"A0479","kind":"entry","origin":"I13867.AG","seed":"S09827","span":[4,7084935,13125458,"17","29"]}
+{"a":"B0097","b":"B0305","kind":"entry","origin":"SB676.SG","seed":"S09863","span":[4,7084935,13125458,"17","29"]}
+{"a":"B0114","b":"B0186","kind":"entry","origin":"SB676.SG","seed":"S09868","span":[4,7084935,13125458,"17","29"]}
+{"a":"B0114","b":"B0305","kind":"entry","origin":"SB676.SG","seed":"S09869","span":[4,7084935,13125458,"17","29"]}
+{"a":"B0140","b":"B0186","kind":"entry","origin":"SB676.SG","seed":"S09873","span":[4,7084935,13125458,"17","29"]}
+{"a":"B0175","b":"B0305","kind":"entry","origin":"SB676.SG","seed":"S09878","span":[4,7084935,13125458,"17","29"]}
+{"a":"B0186","b":"B0305","kind":"entry","origin":"SB676.SG","seed":"S09881","span":[4,7084935,13125458,"17","29"]}
+{"a":"B0272","b":"B0364","kind":"entry","origin":"SB676.SG","seed":"S09895","span":[4,7084935,13125458,"17","29"]}
 {"a":"B0311","b":"B0424","kind":"entry","origin":"ROQ2","seed":"S09899","span":[4,7084935,13125458,"17","29"]}
 {"a":"B0025","b":"B0103","kind":"entry","origin":"ROQ7","seed":"S09929","span":[4,7997028,15974222,"21","33"]}
 {"a":"B0025","b":"B0148","kind":"entry","origin":"ROQ7","seed":"S09930","span":[4,7997028,15974222,"21","33"]}
@@ -2800,10 +2954,12 @@
 {"a":"B0049","b":"B0366","kind":"entry","origin":"I14738.SG","seed":"S09948","span":[4,7997028,15974222,"21","33"]}
 {"a":"B0049","b":"B0428","kind":"entry","origin":"I14738.SG","seed":"S09949","span":[4,7997028,15974222,"21","33"]}
 {"a":"B0067","b":"B0269","kind":"entry","origin":"ROQ2","seed":"S09951","span":[4,7997028,15974222,"21","33"]}
+{"a":"B0067","b":"B0269","kind":"entry","origin":"SB676.SG","seed":"S09951","span":[4,7997028,15974222,"21","33"]}
 {"a":"B0071","b":"B0167","kind":"entry","origin":"I14741.AG.TW","seed":"S09956","span":[4,7997028,15974222,"21","33"]}
 {"a":"B0071","b":"B0413","kind":"entry","origin":"I14741.AG.TW","seed":"S09957","span":[4,7997028,15974222,"21","33"]}
 {"a":"B0071","b":"B0466","kind":"entry","origin":"I14741.AG.TW","seed":"S09958","span":[4,7997028,15974222,"21","33"]}
 {"a":"B0071","b":"B0466","kind":"entry","origin":"ROQ7","seed":"S09958","span":[4,7997028,15974222,"21","33"]}
+{"a":"B0074","b":"B0117","kind":"entry","origin":"SB676.SG","seed":"S09959","span":[4,7997028,15974222,"21","33"]}
 {"a":"B0103","b":"B0167","kind":"entry","origin":"I14903.AG","seed":"S09968","span":[4,7997028,15974222,"21","33"]}
 {"a":"B0103","b":"B0247","kind":"entry","origin":"I14903.AG","seed":"S09969","span":[4,7997028,15974222,"21","33"]}
 {"a":"B0103","b":"B0247","kind":"entry","origin":"ROQ7","seed":"S09969","span":[4,7997028,15974222,"21","33"]}
@@ -2813,13 +2969,20 @@
 {"a":"B0116","b":"B0379","kind":"entry","origin":"I14741.AG.TW","seed":"S09979","span":[4,7997028,15974222,"21","33"]}
 {"a":"B0120","b":"B0133","kind":"entry","origin":"I13862.AG","seed":"S09981","span":[4,7997028,15974222,"21","33"]}
 {"a":"B0142","b":"B0179","kind":"entry","origin":"ROQ2","seed":"S09985","span":[4,7997028,15974222,"21","33"]}
+{"a":"B0142","b":"B0179","kind":"entry","origin":"SB676.SG","seed":"S09985","span":[4,7997028,15974222,"21","33"]}
 {"a":"B0142","b":"B0186","kind":"entry","origin":"ROQ2","seed":"S09986","span":[4,7997028,15974222,"21","33"]}
+{"a":"B0142","b":"B0186","kind":"entry","origin":"SB676.SG","seed":"S09986","span":[4,7997028,15974222,"21","33"]}
 {"a":"B0148","b":"B0413","kind":"entry","origin":"I14741.AG.TW","seed":"S09987","span":[4,7997028,15974222,"21","33"]}
 {"a":"B0167","b":"B0222","kind":"entry","origin":"I13869.AG","seed":"S09992","span":[4,7997028,15974222,"21","33"]}
+{"a":"B0169","b":"B0329","kind":"entry","origin":"SB676.SG","seed":"S09994","span":[4,7997028,15974222,"21","33"]}
 {"a":"B0179","b":"B0186","kind":"entry","origin":"ROQ2","seed":"S09996","span":[4,7997028,15974222,"21","33"]}
+{"a":"B0179","b":"B0186","kind":"entry","origin":"SB676.SG","seed":"S09996","span":[4,7997028,15974222,"21","33"]}
 {"a":"B0186","b":"B0265","kind":"entry","origin":"ROQ2","seed":"S09997","span":[4,7997028,15974222,"21","33"]}
+{"a":"B0186","b":"B0265","kind":"entry","origin":"SB676.SG","seed":"S09997","span":[4,7997028,15974222,"21","33"]}
 {"a":"B0186","b":"B0411","kind":"entry","origin":"ROQ2","seed":"S09998","span":[4,7997028,15974222,"21","33"]}
+{"a":"B0186","b":"B0411","kind":"entry","origin":"SB676.SG","seed":"S09998","span":[4,7997028,15974222,"21","33"]}
 {"a":"B0187","b":"B0322","kind":"entry","origin":"I13862.AG","seed":"S09999","span":[4,7997028,15974222,"21","33"]}
+{"a":"B0195","b":"B0408","kind":"entry","origin":"SB676.SG","seed":"S10003","span":[4,7997028,15974222,"21","33"]}
 {"a":"B0222","b":"B0379","kind":"entry","origin":"I13869.AG","seed":"S10020","span":[4,7997028,15974222,"21","33"]}
 {"a":"B0222","b":"B0379","kind":"entry","origin":"I14741.AG.TW","seed":"S10020","span":[4,7997028,15974222,"21","33"]}
 {"a":"B0222","b":"B0379","kind":"entry","origin":"I14903.AG","seed":"S10020","span":[4,7997028,15974222,"21","33"]}
@@ -2829,7 +2992,9 @@
 {"a":"B0247","b":"B0413","kind":"entry","origin":"I14741.AG.TW","seed":"S10024","span":[4,7997028,15974222,"21","33"]}
 {"a":"B0247","b":"B0413","kind":"entry","origin":"I14903.AG","seed":"S10024","span":[4,7997028,15974222,"21","33"]}
 {"a":"B0247","b":"B0413","kind":"entry","origin":"ROQ7","seed":"S10024","span":[4,7997028,15974222,"21","33"]}
+{"a":"B0257","b":"B0267","kind":"entry","origin":"SB604.SG","seed":"S10026","span":[4,7997028,15974222,"21","33"]}
 {"a":"B0272","b":"B0411","kind":"entry","origin":"ROQ2","seed":"S10028","span":[4,7997028,15974222,"21","33"]}
+{"a":"B0272","b":"B0411","kind":"entry","origin":"SB676.SG","seed":"S10028","span":[4,7997028,15974222,"21","33"]}
 {"a":"B0379","b":"B0413","kind":"entry","origin":"I14741.AG.TW","seed":"S10043","span":[4,7997028,15974222,"21","33"]}
 {"a":"B0379","b":"B0413","kind":"entry","origin":"I14903.AG","seed":"S10043","span":[4,7997028,15974222,"21","33"]}
 {"a":"B0379","b":"B0413","kind":"entry","origin":"ROQ7","seed":"S10043","span":[4,7997028,15974222,"21","33"]}
@@ -2837,35 +3002,63 @@
 {"a":"B0410","b":"B0413","kind":"entry","origin":"I14741.AG.TW","seed":"S10046","span":[4,7997028,15974222,"21","33"]}
 {"a":"B0413","b":"B0466","kind":"entry","origin":"I14741.AG.TW","seed":"S10047","span":[4,7997028,15974222,"21","33"]}
 {"a":"B0413","b":"B0466","kind":"entry","origin":"ROQ7","seed":"S10047","span":[4,7997028,15974222,"21","33"]}
+{"a":"B0038","b":"B0265","kind":"entry","origin":"SB676.SG","seed":"S10071","span":[4,9371069,19282042,"25","37"]}
 {"a":"B0038","b":"B0411","kind":"entry","origin":"ROQ2","seed":"S10072","span":[4,9371069,19282042,"25","37"]}
+{"a":"B0038","b":"B0411","kind":"entry","origin":"SB676.SG","seed":"S10072","span":[4,9371069,19282042,"25","37"]}
+{"a":"B0038","b":"B0423","kind":"entry","origin":"SB676.SG","seed":"S10073","span":[4,9371069,19282042,"25","37"]}
 {"a":"B0142","b":"B0265","kind":"entry","origin":"ROQ2","seed":"S10078","span":[4,9371069,19282042,"25","37"]}
+{"a":"B0142","b":"B0265","kind":"entry","origin":"SB676.SG","seed":"S10078","span":[4,9371069,19282042,"25","37"]}
 {"a":"B0142","b":"B0423","kind":"entry","origin":"ROQ2","seed":"S10079","span":[4,9371069,19282042,"25","37"]}
+{"a":"B0142","b":"B0423","kind":"entry","origin":"SB676.SG","seed":"S10079","span":[4,9371069,19282042,"25","37"]}
 {"a":"B0169","b":"B0411","kind":"entry","origin":"ROQ2","seed":"S10081","span":[4,9371069,19282042,"25","37"]}
+{"a":"B0169","b":"B0411","kind":"entry","origin":"SB676.SG","seed":"S10081","span":[4,9371069,19282042,"25","37"]}
 {"a":"B0265","b":"B0411","kind":"entry","origin":"ROQ2","seed":"S10087","span":[4,9371069,19282042,"25","37"]}
+{"a":"B0265","b":"B0411","kind":"entry","origin":"SB676.SG","seed":"S10087","span":[4,9371069,19282042,"25","37"]}
+{"a":"B0265","b":"B0423","kind":"entry","origin":"SB676.SG","seed":"S10088","span":[4,9371069,19282042,"25","37"]}
 {"a":"B0292","b":"B0369","kind":"entry","origin":"I13862.AG","seed":"S10092","span":[4,9371069,19282042,"25","37"]}
 {"a":"B0316","b":"B0390","kind":"entry","origin":"I14740.SG","seed":"S10093","span":[4,9371069,19282042,"25","37"]}
+{"a":"B0369","b":"B0423","kind":"entry","origin":"SB676.SG","seed":"S10096","span":[4,9371069,19282042,"25","37"]}
 {"a":"B0411","b":"B0423","kind":"entry","origin":"ROQ2","seed":"S10099","span":[4,9371069,19282042,"25","37"]}
+{"a":"B0411","b":"B0423","kind":"entry","origin":"SB676.SG","seed":"S10099","span":[4,9371069,19282042,"25","37"]}
 {"a":"B0038","b":"B0076","kind":"entry","origin":"I14903.AG","seed":"S10137","span":[4,13126885,23579250,"29","41"]}
 {"a":"B0038","b":"B0076","kind":"entry","origin":"ROQ2","seed":"S10137","span":[4,13126885,23579250,"29","41"]}
+{"a":"B0038","b":"B0076","kind":"entry","origin":"SB676.SG","seed":"S10137","span":[4,13126885,23579250,"29","41"]}
 {"a":"B0038","b":"B0093","kind":"entry","origin":"I14903.AG","seed":"S10138","span":[4,13126885,23579250,"29","41"]}
+{"a":"B0038","b":"B0093","kind":"entry","origin":"SB676.SG","seed":"S10138","span":[4,13126885,23579250,"29","41"]}
 {"a":"B0038","b":"B0142","kind":"entry","origin":"I14903.AG","seed":"S10139","span":[4,13126885,23579250,"29","41"]}
 {"a":"B0038","b":"B0142","kind":"entry","origin":"ROQ2","seed":"S10139","span":[4,13126885,23579250,"29","41"]}
+{"a":"B0038","b":"B0142","kind":"entry","origin":"SB676.SG","seed":"S10139","span":[4,13126885,23579250,"29","41"]}
 {"a":"B0038","b":"B0169","kind":"entry","origin":"ROQ2","seed":"S10140","span":[4,13126885,23579250,"29","41"]}
+{"a":"B0038","b":"B0169","kind":"entry","origin":"SB676.SG","seed":"S10140","span":[4,13126885,23579250,"29","41"]}
 {"a":"B0038","b":"B0369","kind":"entry","origin":"ROQ2","seed":"S10141","span":[4,13126885,23579250,"29","41"]}
+{"a":"B0038","b":"B0369","kind":"entry","origin":"SB676.SG","seed":"S10141","span":[4,13126885,23579250,"29","41"]}
 {"a":"B0067","b":"B0076","kind":"entry","origin":"I14903.AG","seed":"S10144","span":[4,13126885,23579250,"29","41"]}
+{"a":"B0067","b":"B0076","kind":"entry","origin":"SB676.SG","seed":"S10144","span":[4,13126885,23579250,"29","41"]}
 {"a":"B0067","b":"B0142","kind":"entry","origin":"I14903.AG","seed":"S10145","span":[4,13126885,23579250,"29","41"]}
 {"a":"B0067","b":"B0142","kind":"entry","origin":"ROQ2","seed":"S10145","span":[4,13126885,23579250,"29","41"]}
+{"a":"B0067","b":"B0142","kind":"entry","origin":"SB676.SG","seed":"S10145","span":[4,13126885,23579250,"29","41"]}
 {"a":"B0076","b":"B0093","kind":"entry","origin":"I14903.AG","seed":"S10147","span":[4,13126885,23579250,"29","41"]}
+{"a":"B0076","b":"B0093","kind":"entry","origin":"SB676.SG","seed":"S10147","span":[4,13126885,23579250,"29","41"]}
 {"a":"B0076","b":"B0142","kind":"entry","origin":"I14903.AG","seed":"S10148","span":[4,13126885,23579250,"29","41"]}
 {"a":"B0076","b":"B0142","kind":"entry","origin":"ROQ2","seed":"S10148","span":[4,13126885,23579250,"29","41"]}
+{"a":"B0076","b":"B0142","kind":"entry","origin":"SB676.SG","seed":"S10148","span":[4,13126885,23579250,"29","41"]}
+{"a":"B0076","b":"B0169","kind":"entry","origin":"SB676.SG","seed":"S10149","span":[4,13126885,23579250,"29","41"]}
 {"a":"B0076","b":"B0369","kind":"entry","origin":"ROQ2","seed":"S10150","span":[4,13126885,23579250,"29","41"]}
+{"a":"B0076","b":"B0369","kind":"entry","origin":"SB676.SG","seed":"S10150","span":[4,13126885,23579250,"29","41"]}
 {"a":"B0093","b":"B0142","kind":"entry","origin":"I14903.AG","seed":"S10151","span":[4,13126885,23579250,"29","41"]}
 {"a":"B0093","b":"B0142","kind":"entry","origin":"ROQ2","seed":"S10151","span":[4,13126885,23579250,"29","41"]}
+{"a":"B0093","b":"B0142","kind":"entry","origin":"SB676.SG","seed":"S10151","span":[4,13126885,23579250,"29","41"]}
 {"a":"B0093","b":"B0369","kind":"entry","origin":"I14903.AG","seed":"S10152","span":[4,13126885,23579250,"29","41"]}
 {"a":"B0093","b":"B0369","kind":"entry","origin":"ROQ2","seed":"S10152","span":[4,13126885,23579250,"29","41"]}
+{"a":"B0093","b":"B0369","kind":"entry","origin":"SB676.SG","seed":"S10152","span":[4,13126885,23579250,"29","41"]}
 {"a":"B0142","b":"B0369","kind":"entry","origin":"ROQ2","seed":"S10157","span":[4,13126885,23579250,"29","41"]}
+{"a":"B0142","b":"B0369","kind":"entry","origin":"SB676.SG","seed":"S10157","span":[4,13126885,23579250,"29","41"]}
+{"a":"B0169","b":"B0369","kind":"entry","origin":"SB676.SG","seed":"S10159","span":[4,13126885,23579250,"29","41"]}
+{"a":"B0268","b":"B0459","kind":"entry","origin":"SB676.SG","seed":"S10167","span":[4,13126885,23579250,"29","41"]}
 {"a":"B0369","b":"B0411","kind":"entry","origin":"ROQ2","seed":"S10168","span":[4,13126885,23579250,"29","41"]}
+{"a":"B0369","b":"B0411","kind":"entry","origin":"SB676.SG","seed":"S10168","span":[4,13126885,23579250,"29","41"]}
 {"a":"B0075","b":"B0214","kind":"entry","origin":"I14903.AG","seed":"S10197","span":[4,15977731,25595854,"33","45"]}
+{"a":"B0076","b":"B0226","kind":"entry","origin":"SB676.SG","seed":"S10198","span":[4,15977731,25595854,"33","45"]}
 {"a":"B0142","b":"B0226","kind":"entry","origin":"I14903.AG","seed":"S10201","span":[4,15977731,25595854,"33","45"]}
 {"a":"B0245","b":"B0247","kind":"entry","origin":"I14903.AG","seed":"S10203","span":[4,15977731,25595854,"33","45"]}
 {"a":"B0349","b":"B0355","kind":"entry","origin":"I14847.SG","seed":"S10206","span":[4,15977731,25595854,"33","45"]}
@@ -2903,9 +3096,14 @@
 {"a":"B0021","b":"B0193","kind":"entry","origin":"I14903.AG","seed":"S10355","span":[4,25606104,35760381,"45","57"]}
 {"a":"B0021","b":"B0214","kind":"entry","origin":"I14903.AG","seed":"S10356","span":[4,25606104,35760381,"45","57"]}
 {"a":"B0094","b":"B0438","kind":"entry","origin":"ROQ4","seed":"S10377","span":[4,25606104,35760381,"45","57"]}
+{"a":"B0119","b":"B0276","kind":"entry","origin":"SB605.SG","seed":"S10383","span":[4,25606104,35760381,"45","57"]}
+{"a":"B0119","b":"B0276","kind":"entry","origin":"SB676.SG","seed":"S10383","span":[4,25606104,35760381,"45","57"]}
 {"a":"B0011","b":"B0042","kind":"entry","origin":"I14903.AG","seed":"S10439","span":[4,27671803,38553286,"49","61"]}
 {"a":"B0254","b":"B0438","kind":"entry","origin":"ROQ4","seed":"S10480","span":[4,27671803,38553286,"49","61"]}
 {"a":"B0092","b":"B0321","kind":"entry","origin":"ROQ7","seed":"S10521","span":[4,31411873,41221697,"53","65"]}
+{"a":"B0160","b":"B0355","kind":"entry","origin":"SB676.SG","seed":"S10538","span":[4,31411873,41221697,"53","65"]}
+{"a":"B0184","b":"B0279","kind":"entry","origin":"SB605.SG","seed":"S10545","span":[4,31411873,41221697,"53","65"]}
+{"a":"B0184","b":"B0279","kind":"entry","origin":"SB676.SG","seed":"S10545","span":[4,31411873,41221697,"53","65"]}
 {"a":"B0202","b":"B0314","kind":"entry","origin":"I14903.AG","seed":"S10548","span":[4,31411873,41221697,"53","65"]}
 {"a":"B0254","b":"B0423","kind":"entry","origin":"ROQ4","seed":"S10560","span":[4,31411873,41221697,"53","65"]}
 {"a":"B0297","b":"B0301","kind":"entry","origin":"I14903.AG","seed":"S10567","span":[4,31411873,41221697,"53","65"]}
@@ -2920,10 +3118,12 @@
 {"a":"B0314","b":"B0428","kind":"entry","origin":"I14903.AG","seed":"S10629","span":[4,35766983,47207808,"57","69"]}
 {"a":"B0358","b":"B0391","kind":"entry","origin":"I13865.AG","seed":"S10630","span":[4,35766983,47207808,"57","69"]}
 {"a":"B0293","b":"B0295","kind":"entry","origin":"I14740.SG","seed":"S10669","span":[4,38562035,55982752,"61","73"]}
+{"a":"B0340","b":"B0383","kind":"entry","origin":"SB605.SG","seed":"S10671","span":[4,38562035,55982752,"61","73"]}
 {"a":"A0012","b":"A0028","kind":"entry","origin":"ROQ13","seed":"S10673","span":[4,41222268,58605353,"65","77"]}
 {"a":"B0077","b":"B0171","kind":"entry","origin":"I14741.AG.TW","seed":"S10760","span":[4,47215939,63722484,"69","81"]}
 {"a":"B0224","b":"B0400","kind":"entry","origin":"I14738.SG","seed":"S10775","span":[4,47215939,63722484,"69","81"]}
 {"a":"B0275","b":"B0462","kind":"entry","origin":"I14741.AG.TW","seed":"S10898","span":[4,58614509,75628961,"77","89"]}
+{"a":"B0288","b":"B0297","kind":"entry","origin":"SB605.SG","seed":"S10899","span":[4,58614509,75628961,"77","89"]}
 {"a":"B0009","b":"B0132","kind":"entry","origin":"I14741.AG.TW","seed":"S10972","span":[4,70298418,83427767,"85","97"]}
 {"a":"B0009","b":"B0216","kind":"entry","origin":"I14741.AG.TW","seed":"S10973","span":[4,70298418,83427767,"85","97"]}
 {"a":"B0009","b":"B0367","kind":"entry","origin":"I14741.AG.TW","seed":"S10974","span":[4,70298418,83427767,"85","97"]}
@@ -2934,6 +3134,7 @@
 {"a":"B0442","b":"B0461","kind":"entry","origin":"I14741.AG.TW","seed":"S11096","span":[4,79098129,90750326,"93","105"]}
 {"a":"B0055","b":"B0266","kind":"entry","origin":"ROQ2","seed":"S11149","span":[4,86443721,101704384,"101","113"]}
 {"a":"B0126","b":"B0269","kind":"entry","origin":"I14850.AG","seed":"S11155","span":[4,86443721,101704384,"101","113"]}
+{"a":"B0165","b":"B0452","kind":"entry","origin":"SB604.SG","seed":"S11159","span":[4,86443721,101704384,"101","113"]}
 {"a":"B0283","b":"B0400","kind":"entry","origin":"I14738.SG","seed":"S11172","span":[4,86443721,101704384,"101","113"]}
 {"a":"B0283","b":"B0422","kind":"entry","origin":"I14738.SG","seed":"S11173","span":[4,86443721,101704384,"101","113"]}
 {"a":"B0141","b":"B0266","kind":"entry","origin":"ROQ2","seed":"S11205","span":[4,90755730,107509127,"105","117"]}
@@ -2948,6 +3149,7 @@
 {"a":"B0127","b":"B0377","kind":"entry","origin":"I13864.AG","seed":"S11434","span":[4,114690429,131150616,"125","137"]}
 {"a":"B0163","b":"B0377","kind":"entry","origin":"I13864.AG","seed":"S11438","span":[4,114690429,131150616,"125","137"]}
 {"a":"B0226","b":"B0333","kind":"entry","origin":"I13864.AG","seed":"S11450","span":[4,114690429,131150616,"125","137"]}
+{"a":"B0214","b":"B0271","kind":"entry","origin":"SB605.SG","seed":"S11518","span":[4,121396721,137402211,"129","141"]}
 {"a":"B0320","b":"B0401","kind":"entry","origin":"I14847.SG","seed":"S11527","span":[4,121396721,137402211,"129","141"]}
 {"a":"A0836","b":"A0877","kind":"entry","origin":"I14738.SG","seed":"S11535","span":[4,126198201,140515879,"133","145"]}
 {"a":"A1021","b":"A1028","kind":"entry","origin":"I14851.AG","seed":"S11540","span":[4,126198201,140515879,"133","145"]}
@@ -2966,6 +3168,7 @@
 {"a":"B0258","b":"B0427","kind":"entry","origin":"I13865.AG","seed":"S11958","span":[4,161396600,172504661,"165","177"]}
 {"a":"B0170","b":"B0368","kind":"entry","origin":"I14897.AG.TW","seed":"S12086","span":[4,172505979,180718982,"177","189"]}
 {"a":"B0303","b":"B0368","kind":"entry","origin":"I14897.AG.TW","seed":"S12098","span":[4,172505979,180718982,"177","189"]}
+{"a":"B0303","b":"B0368","kind":"entry","origin":"SB604.SG","seed":"S12098","span":[4,172505979,180718982,"177","189"]}
 {"a":"B0368","b":"B0409","kind":"entry","origin":"I14897.AG.TW","seed":"S12099","span":[4,172505979,180718982,"177","189"]}
 {"a":"B0441","b":"B0462","kind":"entry","origin":"I13863.AG.TW","seed":"S12100","span":[4,172505979,180718982,"177","189"]}
 {"a":"B0052","b":"B0443","kind":"entry","origin":"I14740.SG","seed":"S12131","span":[4,175657051,182615625,"181","193"]}
@@ -3000,17 +3203,28 @@
 {"a":"B0029","b":"B0281","kind":"entry","origin":"I13867.AG","seed":"S12998","span":[5,30783801,38381400,"45","57"]}
 {"a":"B0088","b":"B0445","kind":"entry","origin":"I13865.AG","seed":"S13086","span":[5,34754305,55308652,"53","65"]}
 {"a":"B0247","b":"B0276","kind":"entry","origin":"I13866.AG","seed":"S13094","span":[5,34754305,55308652,"53","65"]}
+{"a":"B0177","b":"B0465","kind":"entry","origin":"SB605.SG","seed":"S13120","span":[5,38383391,58175865,"57","69"]}
 {"a":"B0152","b":"B0314","kind":"entry","origin":"I13867.AG","seed":"S13150","span":[5,50162499,65599053,"61","73"]}
+{"a":"B0152","b":"B0314","kind":"entry","origin":"SB605.SG","seed":"S13150","span":[5,50162499,65599053,"61","73"]}
 {"a":"A0857","b":"A0990","kind":"entry","origin":"I14847.SG","seed":"S13166","span":[5,55323217,68104680,"65","77"]}
+{"a":"B0016","b":"B0317","kind":"entry","origin":"SB605.SG","seed":"S13180","span":[5,55323217,68104680,"65","77"]}
+{"a":"B0073","b":"B0165","kind":"entry","origin":"SB605.SG","seed":"S13187","span":[5,55323217,68104680,"65","77"]}
+{"a":"B0107","b":"B0314","kind":"entry","origin":"SB605.SG","seed":"S13198","span":[5,55323217,68104680,"65","77"]}
 {"a":"B0127","b":"B0159","kind":"entry","origin":"I13867.AG","seed":"S13202","span":[5,55323217,68104680,"65","77"]}
 {"a":"B0127","b":"B0159","kind":"entry","origin":"I14903.AG","seed":"S13202","span":[5,55323217,68104680,"65","77"]}
+{"a":"B0127","b":"B0159","kind":"entry","origin":"SB604.SG","seed":"S13202","span":[5,55323217,68104680,"65","77"]}
+{"a":"B0127","b":"B0159","kind":"entry","origin":"SB676.SG","seed":"S13202","span":[5,55323217,68104680,"65","77"]}
 {"a":"B0159","b":"B0314","kind":"entry","origin":"I13867.AG","seed":"S13203","span":[5,55323217,68104680,"65","77"]}
 {"a":"B0159","b":"B0314","kind":"entry","origin":"I14736.AG","seed":"S13203","span":[5,55323217,68104680,"65","77"]}
 {"a":"B0159","b":"B0314","kind":"entry","origin":"I14903.AG","seed":"S13203","span":[5,55323217,68104680,"65","77"]}
+{"a":"B0159","b":"B0314","kind":"entry","origin":"SB604.SG","seed":"S13203","span":[5,55323217,68104680,"65","77"]}
+{"a":"B0159","b":"B0314","kind":"entry","origin":"SB676.SG","seed":"S13203","span":[5,55323217,68104680,"65","77"]}
 {"a":"B0183","b":"B0240","kind":"entry","origin":"I13865.AG","seed":"S13204","span":[5,55323217,68104680,"65","77"]}
 {"a":"B0248","b":"B0400","kind":"entry","origin":"I14740.SG","seed":"S13224","span":[5,55323217,68104680,"65","77"]}
 {"a":"B0314","b":"B0337","kind":"entry","origin":"I13867.AG","seed":"S13234","span":[5,55323217,68104680,"65","77"]}
 {"a":"B0314","b":"B0337","kind":"entry","origin":"I14903.AG","seed":"S13234","span":[5,55323217,68104680,"65","77"]}
+{"a":"B0314","b":"B0337","kind":"entry","origin":"SB604.SG","seed":"S13234","span":[5,55323217,68104680,"65","77"]}
+{"a":"B0353","b":"B0465","kind":"entry","origin":"SB676.SG","seed":"S13244","span":[5,55323217,68104680,"65","77"]}
 {"a":"A0624","b":"A0972","kind":"entry","origin":"ROQ3","seed":"S13256","span":[5,58178353,72597906,"69","81"]}
 {"a":"B0022","b":"B0037","kind":"entry","origin":"I13867.AG","seed":"S13270","span":[5,58178353,72597906,"69","81"]}
 {"a":"B0022","b":"B0127","kind":"entry","origin":"I13867.AG","seed":"S13271","span":[5,58178353,72597906,"69","81"]}
@@ -3022,6 +3236,7 @@
 {"a":"B0076","b":"B0465","kind":"entry","origin":"I13867.AG","seed":"S13282","span":[5,58178353,72597906,"69","81"]}
 {"a":"B0127","b":"B0407","kind":"entry","origin":"I13867.AG","seed":"S13290","span":[5,58178353,72597906,"69","81"]}
 {"a":"B0159","b":"B0407","kind":"entry","origin":"I13867.AG","seed":"S13292","span":[5,58178353,72597906,"69","81"]}
+{"a":"B0026","b":"B0265","kind":"entry","origin":"SB605.SG","seed":"S13357","span":[5,68110395,77829440,"77","89"]}
 {"a":"B0037","b":"B0076","kind":"entry","origin":"I13867.AG","seed":"S13358","span":[5,68110395,77829440,"77","89"]}
 {"a":"B0081","b":"B0336","kind":"entry","origin":"I13869.AG","seed":"S13402","span":[5,72601498,80483574,"81","93"]}
 {"a":"B0109","b":"B0215","kind":"entry","origin":"I14897.AG.TW","seed":"S13437","span":[5,75492712,83963249,"85","97"]}
@@ -3034,37 +3249,50 @@
 {"a":"B0400","b":"B0461","kind":"entry","origin":"I13863.AG.TW","seed":"S13520","span":[5,77835386,90794973,"89","101"]}
 {"a":"B0069","b":"B0453","kind":"entry","origin":"I14741.AG.TW","seed":"S13619","span":[5,90795803,108634778,"101","113"]}
 {"a":"B0316","b":"B0350","kind":"entry","origin":"I14741.AG.TW","seed":"S13632","span":[5,90795803,108634778,"101","113"]}
+{"a":"B0107","b":"B0316","kind":"entry","origin":"SB676.SG","seed":"S13656","span":[5,96484104,113303464,"105","117"]}
 {"a":"B0202","b":"B0369","kind":"entry","origin":"I13864.AG","seed":"S13667","span":[5,96484104,113303464,"105","117"]}
 {"a":"B0316","b":"B0432","kind":"entry","origin":"I14741.AG.TW","seed":"S13680","span":[5,96484104,113303464,"105","117"]}
 {"a":"B0350","b":"B0432","kind":"entry","origin":"ROQ4","seed":"S13682","span":[5,96484104,113303464,"105","117"]}
+{"a":"B0432","b":"B0436","kind":"entry","origin":"SB676.SG","seed":"S13687","span":[5,96484104,113303464,"105","117"]}
 {"a":"B0432","b":"B0455","kind":"entry","origin":"I14741.AG.TW","seed":"S13688","span":[5,96484104,113303464,"105","117"]}
 {"a":"B0432","b":"B0455","kind":"entry","origin":"ROQ4","seed":"S13688","span":[5,96484104,113303464,"105","117"]}
+{"a":"B0087","b":"B0394","kind":"entry","origin":"SB676.SG","seed":"S13712","span":[5,103673480,116430209,"109","121"]}
 {"a":"B0115","b":"B0183","kind":"entry","origin":"I14852.AG.TW","seed":"S13714","span":[5,103673480,116430209,"109","121"]}
+{"a":"B0142","b":"B0394","kind":"entry","origin":"SB676.SG","seed":"S13721","span":[5,103673480,116430209,"109","121"]}
 {"a":"B0198","b":"B0341","kind":"entry","origin":"I14738.SG","seed":"S13725","span":[5,103673480,116430209,"109","121"]}
 {"a":"B0198","b":"B0357","kind":"entry","origin":"I14738.SG","seed":"S13726","span":[5,103673480,116430209,"109","121"]}
 {"a":"B0198","b":"B0451","kind":"entry","origin":"I14738.SG","seed":"S13728","span":[5,103673480,116430209,"109","121"]}
 {"a":"B0213","b":"B0384","kind":"entry","origin":"I14740.SG","seed":"S13729","span":[5,103673480,116430209,"109","121"]}
+{"a":"B0242","b":"B0432","kind":"entry","origin":"SB676.SG","seed":"S13731","span":[5,103673480,116430209,"109","121"]}
 {"a":"B0242","b":"B0455","kind":"entry","origin":"I14741.AG.TW","seed":"S13732","span":[5,103673480,116430209,"109","121"]}
 {"a":"B0357","b":"B0451","kind":"entry","origin":"I14738.SG","seed":"S13737","span":[5,103673480,116430209,"109","121"]}
 {"a":"B0100","b":"B0343","kind":"entry","origin":"I13864.AG","seed":"S13772","span":[5,108638954,120978913,"113","125"]}
 {"a":"B0206","b":"B0395","kind":"entry","origin":"ROQ4","seed":"S13789","span":[5,108638954,120978913,"113","125"]}
+{"a":"B0007","b":"B0396","kind":"entry","origin":"SB605.SG","seed":"S13836","span":[5,113308965,124295307,"117","129"]}
 {"a":"B0121","b":"B0145","kind":"entry","origin":"I14853.AG","seed":"S13847","span":[5,113308965,124295307,"117","129"]}
+{"a":"B0190","b":"B0396","kind":"entry","origin":"SB605.SG","seed":"S13856","span":[5,113308965,124295307,"117","129"]}
 {"a":"B0205","b":"B0317","kind":"entry","origin":"I14740.SG","seed":"S13858","span":[5,113308965,124295307,"117","129"]}
+{"a":"B0221","b":"B0396","kind":"entry","origin":"SB605.SG","seed":"S13859","span":[5,113308965,124295307,"117","129"]}
+{"a":"B0042","b":"B0197","kind":"entry","origin":"SB605.SG","seed":"S13928","span":[5,120988738,133826527,"125","137"]}
 {"a":"B0185","b":"B0252","kind":"entry","origin":"I14903.AG","seed":"S13933","span":[5,120988738,133826527,"125","137"]}
 {"a":"B0185","b":"B0261","kind":"entry","origin":"I14903.AG","seed":"S13934","span":[5,120988738,133826527,"125","137"]}
 {"a":"A1112","b":"A1139","kind":"entry","origin":"I13869.AG","seed":"S13953","span":[5,124302354,139222591,"129","141"]}
+{"a":"B0032","b":"B0387","kind":"entry","origin":"SB604.SG","seed":"S13960","span":[5,124302354,139222591,"129","141"]}
 {"a":"A1000","b":"A1120","kind":"entry","origin":"I13864.AG","seed":"S13993","span":[5,128062922,142248702,"133","145"]}
+{"a":"B0175","b":"B0270","kind":"entry","origin":"SB676.SG","seed":"S14022","span":[5,128062922,142248702,"133","145"]}
 {"a":"B0186","b":"B0189","kind":"entry","origin":"I14740.SG","seed":"S14023","span":[5,128062922,142248702,"133","145"]}
 {"a":"B0186","b":"B0189","kind":"entry","origin":"I14850.AG","seed":"S14023","span":[5,128062922,142248702,"133","145"]}
 {"a":"B0186","b":"B0189","kind":"entry","origin":"I14853.AG","seed":"S14023","span":[5,128062922,142248702,"133","145"]}
 {"a":"B0000","b":"B0001","kind":"entry","origin":"I14852.AG.TW","seed":"S14097","span":[5,139224735,148805038,"141","153"]}
 {"a":"B0000","b":"B0172","kind":"entry","origin":"I14852.AG.TW","seed":"S14098","span":[5,139224735,148805038,"141","153"]}
 {"a":"B0000","b":"B0333","kind":"entry","origin":"I14852.AG.TW","seed":"S14099","span":[5,139224735,148805038,"141","153"]}
+{"a":"B0104","b":"B0206","kind":"entry","origin":"SB676.SG","seed":"S14117","span":[5,139224735,148805038,"141","153"]}
 {"a":"B0153","b":"B0304","kind":"entry","origin":"I14736.AG","seed":"S14123","span":[5,139224735,148805038,"141","153"]}
 {"a":"B0172","b":"B0303","kind":"entry","origin":"I14852.AG.TW","seed":"S14125","span":[5,139224735,148805038,"141","153"]}
 {"a":"B0172","b":"B0333","kind":"entry","origin":"I14852.AG.TW","seed":"S14126","span":[5,139224735,148805038,"141","153"]}
 {"a":"B0186","b":"B0250","kind":"entry","origin":"I14738.SG","seed":"S14128","span":[5,139224735,148805038,"141","153"]}
 {"a":"B0186","b":"B0250","kind":"entry","origin":"I14740.SG","seed":"S14128","span":[5,139224735,148805038,"141","153"]}
+{"a":"B0276","b":"B0288","kind":"entry","origin":"SB605.SG","seed":"S14184","span":[5,142250776,150912647,"145","157"]}
 {"a":"B0041","b":"B0115","kind":"entry","origin":"I14904.AG","seed":"S14325","span":[5,155448795,166471534,"161","173"]}
 {"a":"B0057","b":"B0245","kind":"entry","origin":"I13865.AG","seed":"S14328","span":[5,155448795,166471534,"161","173"]}
 {"a":"B0028","b":"B0087","kind":"entry","origin":"I13867.AG","seed":"S14399","span":[5,163526403,170107615,"169","181"]}
@@ -3075,6 +3303,7 @@
 {"a":"B0126","b":"B0299","kind":"entry","origin":"I14852.AG.TW","seed":"S14410","span":[5,163526403,170107615,"169","181"]}
 {"a":"B0176","b":"B0278","kind":"entry","origin":"I13867.AG","seed":"S14415","span":[5,163526403,170107615,"169","181"]}
 {"a":"B0176","b":"B0384","kind":"entry","origin":"I13867.AG","seed":"S14416","span":[5,163526403,170107615,"169","181"]}
+{"a":"A0915","b":"A1075","kind":"entry","origin":"SB604.SG","seed":"S14434","span":[5,166479086,172282221,"173","185"]}
 {"a":"B0017","b":"B0136","kind":"entry","origin":"I13867.AG","seed":"S14482","span":[5,168404326,173762111,"177","189"]}
 {"a":"B0017","b":"B0136","kind":"entry","origin":"ROQ3","seed":"S14482","span":[5,168404326,173762111,"177","189"]}
 {"a":"B0017","b":"B0310","kind":"entry","origin":"I13867.AG","seed":"S14483","span":[5,168404326,173762111,"177","189"]}
@@ -3086,14 +3315,17 @@
 {"a":"B0145","b":"B0379","kind":"entry","origin":"I13863.AG.TW","seed":"S14794","span":[6,6756899,13441424,"17","29"]}
 {"a":"A0071","b":"A0164","kind":"entry","origin":"ROQ4","seed":"S14801","span":[6,9020427,16367373,"21","33"]}
 {"a":"B0107","b":"B0345","kind":"entry","origin":"I13863.AG.TW","seed":"S14845","span":[6,11305230,19562023,"25","37"]}
+{"a":"B0265","b":"B0429","kind":"entry","origin":"SB676.SG","seed":"S14853","span":[6,11305230,19562023,"25","37"]}
 {"a":"B0014","b":"B0019","kind":"entry","origin":"I14741.AG.TW","seed":"S14879","span":[6,13451188,21971326,"29","41"]}
 {"a":"B0019","b":"B0210","kind":"entry","origin":"I14741.AG.TW","seed":"S14880","span":[6,13451188,21971326,"29","41"]}
 {"a":"B0019","b":"B0210","kind":"entry","origin":"I14853.AG","seed":"S14880","span":[6,13451188,21971326,"29","41"]}
 {"a":"B0103","b":"B0154","kind":"entry","origin":"I13863.AG.TW","seed":"S14888","span":[6,13451188,21971326,"29","41"]}
 {"a":"B0107","b":"B0154","kind":"entry","origin":"I13863.AG.TW","seed":"S14889","span":[6,13451188,21971326,"29","41"]}
 {"a":"B0025","b":"B0240","kind":"entry","origin":"ROQ3","seed":"S14928","span":[6,16369767,23934445,"33","45"]}
+{"a":"B0086","b":"B0420","kind":"entry","origin":"SB676.SG","seed":"S14943","span":[6,16369767,23934445,"33","45"]}
 {"a":"B0041","b":"B0070","kind":"entry","origin":"I13865.AG","seed":"S14990","span":[6,38682332,45711373,"57","69"]}
 {"a":"B0041","b":"B0091","kind":"entry","origin":"I13865.AG","seed":"S14991","span":[6,38682332,45711373,"57","69"]}
+{"a":"B0069","b":"B0078","kind":"entry","origin":"SB604.SG","seed":"S14997","span":[6,38682332,45711373,"57","69"]}
 {"a":"B0070","b":"B0091","kind":"entry","origin":"I13865.AG","seed":"S14998","span":[6,38682332,45711373,"57","69"]}
 {"a":"B0070","b":"B0292","kind":"entry","origin":"I13865.AG","seed":"S14999","span":[6,38682332,45711373,"57","69"]}
 {"a":"B0091","b":"B0292","kind":"entry","origin":"I13865.AG","seed":"S15005","span":[6,38682332,45711373,"57","69"]}
@@ -3102,6 +3334,7 @@
 {"a":"B0107","b":"B0197","kind":"entry","origin":"I14903.AG","seed":"S15008","span":[6,38682332,45711373,"57","69"]}
 {"a":"B0107","b":"B0410","kind":"entry","origin":"I14741.AG.TW","seed":"S15009","span":[6,38682332,45711373,"57","69"]}
 {"a":"B0107","b":"B0410","kind":"entry","origin":"I14903.AG","seed":"S15009","span":[6,38682332,45711373,"57","69"]}
+{"a":"B0190","b":"B0321","kind":"entry","origin":"SB676.SG","seed":"S15016","span":[6,38682332,45711373,"57","69"]}
 {"a":"B0197","b":"B0410","kind":"entry","origin":"I14741.AG.TW","seed":"S15017","span":[6,38682332,45711373,"57","69"]}
 {"a":"B0197","b":"B0410","kind":"entry","origin":"I14903.AG","seed":"S15017","span":[6,38682332,45711373,"57","69"]}
 {"a":"B0118","b":"B0278","kind":"entry","origin":"I13864.AG","seed":"S15049","span":[6,41387475,51581912,"61","73"]}
@@ -3120,12 +3353,16 @@
 {"a":"B0253","b":"B0376","kind":"entry","origin":"I13865.AG","seed":"S15266","span":[6,55319670,80175016,"77","89"]}
 {"a":"A0211","b":"A0229","kind":"entry","origin":"I13864.AG","seed":"S15327","span":[6,73572196,91093832,"85","97"]}
 {"a":"A0211","b":"A0229","kind":"entry","origin":"I14736.AG","seed":"S15327","span":[6,73572196,91093832,"85","97"]}
+{"a":"B0030","b":"B0127","kind":"entry","origin":"SB604.SG","seed":"S15484","span":[6,91095653,105539214,"97","109"]}
 {"a":"B0258","b":"B0458","kind":"entry","origin":"ROQ4","seed":"S15501","span":[6,91095653,105539214,"97","109"]}
+{"a":"B0050","b":"B0340","kind":"entry","origin":"SB604.SG","seed":"S15549","span":[6,95094319,107456847,"101","113"]}
+{"a":"B0109","b":"B0232","kind":"entry","origin":"SB605.SG","seed":"S15563","span":[6,95094319,107456847,"101","113"]}
 {"a":"B0214","b":"B0298","kind":"entry","origin":"I14847.SG","seed":"S15584","span":[6,95094319,107456847,"101","113"]}
 {"a":"A0879","b":"A0937","kind":"entry","origin":"ROQ4","seed":"S15606","span":[6,100448757,111392672,"105","117"]}
 {"a":"A1021","b":"A1125","kind":"entry","origin":"I14740.SG","seed":"S15610","span":[6,100448757,111392672,"105","117"]}
 {"a":"B0047","b":"B0168","kind":"entry","origin":"I13865.AG","seed":"S15621","span":[6,100448757,111392672,"105","117"]}
 {"a":"B0051","b":"B0386","kind":"entry","origin":"I14736.AG","seed":"S15623","span":[6,100448757,111392672,"105","117"]}
+{"a":"B0333","b":"B0458","kind":"entry","origin":"SB676.SG","seed":"S15647","span":[6,100448757,111392672,"105","117"]}
 {"a":"B0046","b":"B0393","kind":"entry","origin":"I13868.AG","seed":"S15728","span":[6,107458282,123958493,"113","125"]}
 {"a":"B0046","b":"B0393","kind":"entry","origin":"I14903.AG","seed":"S15728","span":[6,107458282,123958493,"113","125"]}
 {"a":"B0203","b":"B0252","kind":"entry","origin":"I13867.AG","seed":"S15739","span":[6,107458282,123958493,"113","125"]}
@@ -3162,7 +3399,10 @@
 {"a":"B0042","b":"B0410","kind":"entry","origin":"I14897.AG.TW","seed":"S16608","span":[7,2983505,8721760,"5","17"]}
 {"a":"B0090","b":"B0267","kind":"entry","origin":"I14897.AG.TW","seed":"S16617","span":[7,2983505,8721760,"5","17"]}
 {"a":"B0315","b":"B0417","kind":"entry","origin":"I14738.SG","seed":"S16645","span":[7,2983505,8721760,"5","17"]}
+{"a":"B0027","b":"B0329","kind":"entry","origin":"SB676.SG","seed":"S16679","span":[7,5083741,11284529,"9","21"]}
 {"a":"B0375","b":"B0438","kind":"entry","origin":"ROQ3","seed":"S16710","span":[7,5083741,11284529,"9","21"]}
+{"a":"B0228","b":"B0464","kind":"entry","origin":"SB605.SG","seed":"S16750","span":[7,7256067,13795506,"13","25"]}
+{"a":"B0041","b":"B0198","kind":"entry","origin":"SB604.SG","seed":"S16819","span":[7,11286850,18839183,"21","33"]}
 {"a":"B0134","b":"B0195","kind":"entry","origin":"ROQ7","seed":"S16826","span":[7,11286850,18839183,"21","33"]}
 {"a":"B0017","b":"B0134","kind":"entry","origin":"ROQ7","seed":"S16871","span":[7,13801303,20784169,"25","37"]}
 {"a":"B0017","b":"B0195","kind":"entry","origin":"ROQ7","seed":"S16872","span":[7,13801303,20784169,"25","37"]}
@@ -3172,6 +3412,7 @@
 {"a":"B0203","b":"B0437","kind":"entry","origin":"I14740.SG","seed":"S16923","span":[7,13801303,20784169,"25","37"]}
 {"a":"B0232","b":"B0296","kind":"entry","origin":"I14740.SG","seed":"S16926","span":[7,13801303,20784169,"25","37"]}
 {"a":"B0021","b":"B0023","kind":"entry","origin":"I14847.SG","seed":"S16966","span":[7,15807092,23469560,"29","41"]}
+{"a":"B0224","b":"B0339","kind":"entry","origin":"SB604.SG","seed":"S17025","span":[7,18843808,26567494,"33","45"]}
 {"a":"B0252","b":"B0421","kind":"entry","origin":"I13868.AG","seed":"S17031","span":[7,18843808,26567494,"33","45"]}
 {"a":"A0524","b":"A0532","kind":"entry","origin":"ROQ4","seed":"S17037","span":[7,20789195,29293095,"37","49"]}
 {"a":"B0113","b":"B0385","kind":"entry","origin":"ROQ2","seed":"S17062","span":[7,20789195,29293095,"37","49"]}
@@ -3183,9 +3424,11 @@
 {"a":"B0121","b":"B0194","kind":"entry","origin":"ROQ3","seed":"S17181","span":[7,31795856,41416234,"53","65"]}
 {"a":"B0007","b":"B0151","kind":"entry","origin":"ROQ7","seed":"S17322","span":[7,45089018,62838405,"69","81"]}
 {"a":"B0153","b":"B0293","kind":"entry","origin":"I14852.AG.TW","seed":"S17336","span":[7,45089018,62838405,"69","81"]}
+{"a":"B0153","b":"B0293","kind":"entry","origin":"SB604.SG","seed":"S17336","span":[7,45089018,62838405,"69","81"]}
 {"a":"B0170","b":"B0293","kind":"entry","origin":"I14852.AG.TW","seed":"S17340","span":[7,45089018,62838405,"69","81"]}
 {"a":"A0961","b":"A1386","kind":"entry","origin":"I13864.AG","seed":"S17359","span":[7,47929070,70251173,"73","85"]}
 {"a":"B0060","b":"B0162","kind":"entry","origin":"I14740.SG","seed":"S17372","span":[7,47929070,70251173,"73","85"]}
+{"a":"B0266","b":"B0281","kind":"entry","origin":"SB604.SG","seed":"S17393","span":[7,47929070,70251173,"73","85"]}
 {"a":"B0341","b":"B0394","kind":"entry","origin":"I13864.AG","seed":"S17400","span":[7,47929070,70251173,"73","85"]}
 {"a":"B0371","b":"B0394","kind":"entry","origin":"I13864.AG","seed":"S17401","span":[7,47929070,70251173,"73","85"]}
 {"a":"B0013","b":"B0164","kind":"entry","origin":"ROQ4","seed":"S17428","span":[7,52281755,74002323,"77","89"]}
@@ -3207,25 +3450,36 @@
 {"a":"B0002","b":"B0439","kind":"entry","origin":"ROQ4","seed":"S17739","span":[7,80474503,94038934,"97","109"]}
 {"a":"B0043","b":"B0084","kind":"entry","origin":"I13869.AG","seed":"S17748","span":[7,80474503,94038934,"97","109"]}
 {"a":"B0043","b":"B0084","kind":"entry","origin":"I14852.AG.TW","seed":"S17748","span":[7,80474503,94038934,"97","109"]}
+{"a":"B0085","b":"B0393","kind":"entry","origin":"SB605.SG","seed":"S17754","span":[7,80474503,94038934,"97","109"]}
 {"a":"B0127","b":"B0348","kind":"entry","origin":"ROQ5","seed":"S17762","span":[7,80474503,94038934,"97","109"]}
 {"a":"B0280","b":"B0357","kind":"entry","origin":"ROQ4","seed":"S17792","span":[7,80474503,94038934,"97","109"]}
 {"a":"B0280","b":"B0431","kind":"entry","origin":"ROQ4","seed":"S17794","span":[7,80474503,94038934,"97","109"]}
 {"a":"B0002","b":"B0189","kind":"entry","origin":"I13863.AG.TW","seed":"S17827","span":[7,83424108,98162256,"101","113"]}
 {"a":"B0002","b":"B0357","kind":"entry","origin":"I13863.AG.TW","seed":"S17828","span":[7,83424108,98162256,"101","113"]}
+{"a":"B0002","b":"B0357","kind":"entry","origin":"SB604.SG","seed":"S17828","span":[7,83424108,98162256,"101","113"]}
 {"a":"B0002","b":"B0393","kind":"entry","origin":"I13863.AG.TW","seed":"S17829","span":[7,83424108,98162256,"101","113"]}
+{"a":"B0064","b":"B0407","kind":"entry","origin":"SB605.SG","seed":"S17839","span":[7,83424108,98162256,"101","113"]}
 {"a":"B0127","b":"B0387","kind":"entry","origin":"I13867.AG","seed":"S17848","span":[7,83424108,98162256,"101","113"]}
 {"a":"B0220","b":"B0357","kind":"entry","origin":"I13863.AG.TW","seed":"S17857","span":[7,83424108,98162256,"101","113"]}
 {"a":"B0220","b":"B0431","kind":"entry","origin":"I13863.AG.TW","seed":"S17858","span":[7,83424108,98162256,"101","113"]}
+{"a":"B0271","b":"B0415","kind":"entry","origin":"SB605.SG","seed":"S17860","span":[7,83424108,98162256,"101","113"]}
+{"a":"B0271","b":"B0434","kind":"entry","origin":"SB605.SG","seed":"S17861","span":[7,83424108,98162256,"101","113"]}
 {"a":"B0357","b":"B0431","kind":"entry","origin":"I13863.AG.TW","seed":"S17869","span":[7,83424108,98162256,"101","113"]}
 {"a":"B0399","b":"B0434","kind":"entry","origin":"I14853.AG","seed":"S17872","span":[7,83424108,98162256,"101","113"]}
+{"a":"B0415","b":"B0434","kind":"entry","origin":"SB605.SG","seed":"S17873","span":[7,83424108,98162256,"101","113"]}
+{"a":"B0415","b":"B0455","kind":"entry","origin":"SB605.SG","seed":"S17874","span":[7,83424108,98162256,"101","113"]}
 {"a":"B0431","b":"B0439","kind":"entry","origin":"I13863.AG.TW","seed":"S17875","span":[7,83424108,98162256,"101","113"]}
+{"a":"B0434","b":"B0455","kind":"entry","origin":"SB605.SG","seed":"S17876","span":[7,83424108,98162256,"101","113"]}
 {"a":"B0018","b":"B0305","kind":"entry","origin":"ROQ4","seed":"S17901","span":[7,90660684,103571888,"105","117"]}
 {"a":"B0018","b":"B0440","kind":"entry","origin":"ROQ4","seed":"S17902","span":[7,90660684,103571888,"105","117"]}
 {"a":"B0275","b":"B0422","kind":"entry","origin":"I14740.SG","seed":"S17924","span":[7,90660684,103571888,"105","117"]}
 {"a":"B0404","b":"B0422","kind":"entry","origin":"I14740.SG","seed":"S17928","span":[7,90660684,103571888,"105","117"]}
 {"a":"B0090","b":"B0268","kind":"entry","origin":"I14850.AG","seed":"S17959","span":[7,94040999,106447416,"109","121"]}
 {"a":"B0072","b":"B0312","kind":"entry","origin":"I13863.AG.TW","seed":"S18029","span":[7,103573146,115809732,"117","129"]}
+{"a":"B0096","b":"B0277","kind":"entry","origin":"SB604.SG","seed":"S18033","span":[7,103573146,115809732,"117","129"]}
+{"a":"A0839","b":"A1021","kind":"entry","origin":"SB605.SG","seed":"S18092","span":[7,110340974,129926640,"125","137"]}
 {"a":"B0140","b":"B0262","kind":"entry","origin":"ROQ3","seed":"S18118","span":[7,110340974,129926640,"125","137"]}
+{"a":"B0088","b":"B0315","kind":"entry","origin":"SB676.SG","seed":"S18185","span":[7,123757851,136565113,"133","145"]}
 {"a":"B0207","b":"B0309","kind":"entry","origin":"I14740.SG","seed":"S18190","span":[7,123757851,136565113,"133","145"]}
 {"a":"B0284","b":"B0351","kind":"entry","origin":"I14736.AG","seed":"S18252","span":[7,129931258,138742981,"137","149"]}
 {"a":"A0915","b":"A1075","kind":"entry","origin":"I14852.AG.TW","seed":"S18267","span":[7,132048601,141406538,"141","153"]}
@@ -3234,25 +3488,39 @@
 {"a":"A1090","b":"A1221","kind":"entry","origin":"I14897.AG.TW","seed":"S18308","span":[7,136571707,145141943,"145","157"]}
 {"a":"B0121","b":"B0140","kind":"entry","origin":"I14904.AG","seed":"S18326","span":[7,136571707,145141943,"145","157"]}
 {"a":"B0097","b":"B0114","kind":"entry","origin":"I13864.AG","seed":"S18374","span":[7,138746752,148180307,"149","161"]}
+{"a":"B0335","b":"B0357","kind":"entry","origin":"SB676.SG","seed":"S18392","span":[7,138746752,148180307,"149","161"]}
+{"a":"B0290","b":"B0391","kind":"entry","origin":"SB676.SG","seed":"S18450","span":[7,141409112,150496668,"153","165"]}
 {"a":"B0033","b":"B0205","kind":"entry","origin":"I14851.AG","seed":"S18476","span":[7,145145283,152192121,"157","169"]}
 {"a":"B0080","b":"B0363","kind":"entry","origin":"I14897.AG.TW","seed":"S18481","span":[7,145145283,152192121,"157","169"]}
 {"a":"B0080","b":"B0394","kind":"entry","origin":"I14897.AG.TW","seed":"S18482","span":[7,145145283,152192121,"157","169"]}
+{"a":"B0083","b":"B0349","kind":"entry","origin":"SB605.SG","seed":"S18483","span":[7,145145283,152192121,"157","169"]}
 {"a":"B0113","b":"B0363","kind":"entry","origin":"I14897.AG.TW","seed":"S18486","span":[7,145145283,152192121,"157","169"]}
 {"a":"B0113","b":"B0394","kind":"entry","origin":"I14897.AG.TW","seed":"S18487","span":[7,145145283,152192121,"157","169"]}
 {"a":"B0175","b":"B0385","kind":"entry","origin":"I13864.AG","seed":"S18493","span":[7,145145283,152192121,"157","169"]}
+{"a":"B0051","b":"B0348","kind":"entry","origin":"SB676.SG","seed":"S18621","span":[7,152198961,155760638,"169","181"]}
+{"a":"B0230","b":"B0348","kind":"entry","origin":"SB676.SG","seed":"S18641","span":[7,152198961,155760638,"169","181"]}
 {"a":"B0159","b":"B0441","kind":"entry","origin":"I14847.SG","seed":"S18687","span":[7,153536545,157656750,"173","185"]}
 {"a":"B0288","b":"B0451","kind":"entry","origin":"I13864.AG","seed":"S18753","span":[8,1048188,5002484,"1","13"]}
 {"a":"B0078","b":"B0228","kind":"entry","origin":"ROQ13","seed":"S18809","span":[8,2413064,6535669,"5","17"]}
+{"a":"A0006","b":"A0454","kind":"entry","origin":"SB605.SG","seed":"S18872","span":[8,15644927,21488273,"33","45"]}
+{"a":"B0142","b":"B0184","kind":"entry","origin":"SB604.SG","seed":"S18922","span":[8,15644927,21488273,"33","45"]}
+{"a":"B0142","b":"B0184","kind":"entry","origin":"SB676.SG","seed":"S18922","span":[8,15644927,21488273,"33","45"]}
+{"a":"B0030","b":"B0400","kind":"entry","origin":"SB604.SG","seed":"S18952","span":[8,17435663,23485112,"37","49"]}
+{"a":"B0035","b":"B0400","kind":"entry","origin":"SB604.SG","seed":"S18953","span":[8,17435663,23485112,"37","49"]}
 {"a":"B0093","b":"B0194","kind":"entry","origin":"I13863.AG.TW","seed":"S18960","span":[8,17435663,23485112,"37","49"]}
 {"a":"B0412","b":"B0461","kind":"entry","origin":"I14852.AG.TW","seed":"S18974","span":[8,17435663,23485112,"37","49"]}
 {"a":"B0072","b":"B0361","kind":"entry","origin":"I13863.AG.TW","seed":"S18997","span":[8,19221997,26288526,"41","53"]}
 {"a":"B0049","b":"B0185","kind":"entry","origin":"I14897.AG.TW","seed":"S19052","span":[8,21497149,29281341,"45","57"]}
+{"a":"B0096","b":"B0274","kind":"entry","origin":"SB605.SG","seed":"S19065","span":[8,21497149,29281341,"45","57"]}
 {"a":"B0039","b":"B0062","kind":"entry","origin":"I14903.AG","seed":"S19116","span":[8,23486673,32177531,"49","61"]}
+{"a":"B0114","b":"B0427","kind":"entry","origin":"SB605.SG","seed":"S19125","span":[8,23486673,32177531,"49","61"]}
 {"a":"B0099","b":"B0292","kind":"entry","origin":"I13867.AG","seed":"S19187","span":[8,26290760,38368752,"53","65"]}
 {"a":"B0226","b":"B0465","kind":"entry","origin":"I13863.AG.TW","seed":"S19201","span":[8,26290760,38368752,"53","65"]}
 {"a":"A0823","b":"A0967","kind":"entry","origin":"I13863.AG.TW","seed":"S19216","span":[8,29284161,41932726,"57","69"]}
 {"a":"B0052","b":"B0386","kind":"entry","origin":"I13864.AG","seed":"S19234","span":[8,29284161,41932726,"57","69"]}
+{"a":"B0055","b":"B0448","kind":"entry","origin":"SB676.SG","seed":"S19236","span":[8,29284161,41932726,"57","69"]}
 {"a":"B0294","b":"B0412","kind":"entry","origin":"I13867.AG","seed":"S19248","span":[8,29284161,41932726,"57","69"]}
+{"a":"B0056","b":"B0235","kind":"entry","origin":"SB604.SG","seed":"S19299","span":[8,38373924,59071974,"65","77"]}
 {"a":"B0198","b":"B0321","kind":"entry","origin":"ROQ4","seed":"S19315","span":[8,38373924,59071974,"65","77"]}
 {"a":"A0914","b":"A0949","kind":"entry","origin":"ROQ4","seed":"S19339","span":[8,41947720,63880370,"69","81"]}
 {"a":"B0021","b":"B0306","kind":"entry","origin":"I13868.AG","seed":"S19352","span":[8,41947720,63880370,"69","81"]}
@@ -3270,14 +3538,17 @@
 {"a":"B0161","b":"B0447","kind":"entry","origin":"I14741.AG.TW","seed":"S19622","span":[8,75008259,95068815,"93","105"]}
 {"a":"B0016","b":"B0161","kind":"entry","origin":"I14847.SG","seed":"S19639","span":[8,81451995,98241329,"97","109"]}
 {"a":"B0016","b":"B0217","kind":"entry","origin":"I14847.SG","seed":"S19640","span":[8,81451995,98241329,"97","109"]}
+{"a":"B0036","b":"B0427","kind":"entry","origin":"SB604.SG","seed":"S19643","span":[8,81451995,98241329,"97","109"]}
 {"a":"B0161","b":"B0217","kind":"entry","origin":"I14847.SG","seed":"S19651","span":[8,81451995,98241329,"97","109"]}
 {"a":"B0176","b":"B0459","kind":"entry","origin":"I14740.SG","seed":"S19653","span":[8,81451995,98241329,"97","109"]}
 {"a":"A0107","b":"A0284","kind":"entry","origin":"I14736.AG","seed":"S19669","span":[8,89036579,102003418,"101","113"]}
 {"a":"B0295","b":"B0316","kind":"entry","origin":"I13867.AG","seed":"S19708","span":[8,89036579,102003418,"101","113"]}
+{"a":"B0011","b":"B0015","kind":"entry","origin":"SB605.SG","seed":"S19769","span":[8,98242924,110762913,"109","121"]}
 {"a":"B0022","b":"B0357","kind":"entry","origin":"I13865.AG","seed":"S19772","span":[8,98242924,110762913,"109","121"]}
 {"a":"B0027","b":"B0056","kind":"entry","origin":"I13863.AG.TW","seed":"S19813","span":[8,102004703,118240824,"113","125"]}
 {"a":"B0036","b":"B0282","kind":"entry","origin":"ROQ7","seed":"S19816","span":[8,102004703,118240824,"113","125"]}
 {"a":"B0038","b":"B0171","kind":"entry","origin":"I13867.AG","seed":"S19817","span":[8,102004703,118240824,"113","125"]}
+{"a":"B0046","b":"B0069","kind":"entry","origin":"SB605.SG","seed":"S19819","span":[8,102004703,118240824,"113","125"]}
 {"a":"B0190","b":"B0253","kind":"entry","origin":"I13864.AG","seed":"S19833","span":[8,102004703,118240824,"113","125"]}
 {"a":"B0190","b":"B0355","kind":"entry","origin":"I13864.AG","seed":"S19834","span":[8,102004703,118240824,"113","125"]}
 {"a":"A0004","b":"A0007","kind":"entry","origin":"I13865.AG","seed":"S19844","span":[8,104128484,122472297,"117","129"]}
@@ -3359,16 +3630,22 @@
 {"a":"B0001","b":"B0150","kind":"entry","origin":"I14903.AG","seed":"S21224","span":[9,78065538,85744042,"73","85"]}
 {"a":"A0399","b":"A0433","kind":"entry","origin":"I14847.SG","seed":"S21245","span":[9,79571924,88693628,"77","89"]}
 {"a":"B0083","b":"B0387","kind":"entry","origin":"I14741.AG.TW","seed":"S21285","span":[9,79571924,88693628,"77","89"]}
+{"a":"B0083","b":"B0387","kind":"entry","origin":"SB676.SG","seed":"S21285","span":[9,79571924,88693628,"77","89"]}
 {"a":"B0282","b":"B0438","kind":"entry","origin":"ROQ7","seed":"S21307","span":[9,79571924,88693628,"77","89"]}
+{"a":"B0282","b":"B0438","kind":"entry","origin":"SB605.SG","seed":"S21307","span":[9,79571924,88693628,"77","89"]}
 {"a":"B0377","b":"B0387","kind":"entry","origin":"I14741.AG.TW","seed":"S21314","span":[9,79571924,88693628,"77","89"]}
+{"a":"B0377","b":"B0387","kind":"entry","origin":"SB676.SG","seed":"S21314","span":[9,79571924,88693628,"77","89"]}
 {"a":"B0377","b":"B0419","kind":"entry","origin":"I14741.AG.TW","seed":"S21315","span":[9,79571924,88693628,"77","89"]}
+{"a":"B0377","b":"B0419","kind":"entry","origin":"SB676.SG","seed":"S21315","span":[9,79571924,88693628,"77","89"]}
 {"a":"B0387","b":"B0419","kind":"entry","origin":"I14741.AG.TW","seed":"S21316","span":[9,79571924,88693628,"77","89"]}
+{"a":"B0387","b":"B0419","kind":"entry","origin":"SB676.SG","seed":"S21316","span":[9,79571924,88693628,"77","89"]}
 {"a":"A0877","b":"A0990","kind":"entry","origin":"I13866.AG","seed":"S21324","span":[9,82422841,91200398,"81","93"]}
 {"a":"A0877","b":"A0990","kind":"entry","origin":"I14740.SG","seed":"S21324","span":[9,82422841,91200398,"81","93"]}
 {"a":"B0008","b":"B0272","kind":"entry","origin":"I13865.AG","seed":"S21334","span":[9,82422841,91200398,"81","93"]}
 {"a":"B0226","b":"B0272","kind":"entry","origin":"I13865.AG","seed":"S21349","span":[9,82422841,91200398,"81","93"]}
 {"a":"B0226","b":"B0437","kind":"entry","origin":"I13865.AG","seed":"S21350","span":[9,82422841,91200398,"81","93"]}
 {"a":"B0272","b":"B0437","kind":"entry","origin":"I13865.AG","seed":"S21354","span":[9,82422841,91200398,"81","93"]}
+{"a":"B0441","b":"B0445","kind":"entry","origin":"SB605.SG","seed":"S21359","span":[9,82422841,91200398,"81","93"]}
 {"a":"B0020","b":"B0029","kind":"entry","origin":"I14852.AG.TW","seed":"S21379","span":[9,85756424,93893941,"85","97"]}
 {"a":"B0325","b":"B0435","kind":"entry","origin":"I13864.AG","seed":"S21389","span":[9,85756424,93893941,"85","97"]}
 {"a":"B0325","b":"B0435","kind":"entry","origin":"I14738.SG","seed":"S21389","span":[9,85756424,93893941,"85","97"]}
@@ -3376,7 +3653,9 @@
 {"a":"B0011","b":"B0127","kind":"entry","origin":"I13865.AG","seed":"S21525","span":[9,98971952,110469026,"101","113"]}
 {"a":"B0011","b":"B0238","kind":"entry","origin":"I13865.AG","seed":"S21526","span":[9,98971952,110469026,"101","113"]}
 {"a":"B0088","b":"B0308","kind":"entry","origin":"ROQ7","seed":"S21532","span":[9,98971952,110469026,"101","113"]}
+{"a":"B0181","b":"B0450","kind":"entry","origin":"SB605.SG","seed":"S21543","span":[9,98971952,110469026,"101","113"]}
 {"a":"B0238","b":"B0317","kind":"entry","origin":"I13865.AG","seed":"S21545","span":[9,98971952,110469026,"101","113"]}
+{"a":"B0282","b":"B0450","kind":"entry","origin":"SB605.SG","seed":"S21548","span":[9,98971952,110469026,"101","113"]}
 {"a":"B0328","b":"B0336","kind":"entry","origin":"I14741.AG.TW","seed":"S21602","span":[9,104094147,112935746,"105","117"]}
 {"a":"B0328","b":"B0356","kind":"entry","origin":"I14741.AG.TW","seed":"S21603","span":[9,104094147,112935746,"105","117"]}
 {"a":"B0328","b":"B0356","kind":"entry","origin":"ROQ3","seed":"S21603","span":[9,104094147,112935746,"105","117"]}
@@ -3398,6 +3677,7 @@
 {"a":"B0061","b":"B0228","kind":"entry","origin":"ROQ7","seed":"S21716","span":[9,112941012,121325521,"117","129"]}
 {"a":"B0097","b":"B0183","kind":"entry","origin":"I14741.AG.TW","seed":"S21721","span":[9,112941012,121325521,"117","129"]}
 {"a":"B0169","b":"B0228","kind":"entry","origin":"ROQ7","seed":"S21725","span":[9,112941012,121325521,"117","129"]}
+{"a":"A0247","b":"A0388","kind":"entry","origin":"SB676.SG","seed":"S21731","span":[9,116131453,124543158,"121","133"]}
 {"a":"B0114","b":"B0414","kind":"entry","origin":"ROQ5","seed":"S21760","span":[9,116131453,124543158,"121","133"]}
 {"a":"B0346","b":"B0396","kind":"entry","origin":"I14847.SG","seed":"S21773","span":[9,116131453,124543158,"121","133"]}
 {"a":"B0045","b":"B0346","kind":"entry","origin":"I14847.SG","seed":"S21793","span":[9,118148649,127569977,"125","137"]}
@@ -3411,6 +3691,9 @@
 {"a":"B0231","b":"B0455","kind":"entry","origin":"I13863.AG.TW","seed":"S21863","span":[9,121326224,131998690,"129","141"]}
 {"a":"B0420","b":"B0464","kind":"entry","origin":"ROQ4","seed":"S21875","span":[9,121326224,131998690,"129","141"]}
 {"a":"B0052","b":"B0115","kind":"entry","origin":"I13867.AG","seed":"S22007","span":[9,127570966,135298887,"137","149"]}
+{"a":"B0052","b":"B0115","kind":"entry","origin":"SB605.SG","seed":"S22007","span":[9,127570966,135298887,"137","149"]}
+{"a":"B0273","b":"B0438","kind":"entry","origin":"SB676.SG","seed":"S22090","span":[9,131999740,136835343,"141","153"]}
+{"a":"A0836","b":"A0877","kind":"entry","origin":"SB604.SG","seed":"S22137","span":[9,135300917,138514463,"149","161"]}
 {"a":"B0321","b":"B0345","kind":"entry","origin":"I14738.SG","seed":"S22289","span":[10,3067312,7439731,"5","17"]}
 {"a":"B0095","b":"B0233","kind":"entry","origin":"ROQ2","seed":"S22402","span":[10,7444816,13038218,"17","29"]}
 {"a":"B0074","b":"B0161","kind":"entry","origin":"I13864.AG","seed":"S22450","span":[10,9041116,14625946,"21","33"]}
@@ -3439,6 +3722,9 @@
 {"a":"B0128","b":"B0242","kind":"entry","origin":"I13868.AG","seed":"S22781","span":[10,19429415,29394150,"41","53"]}
 {"a":"B0128","b":"B0285","kind":"entry","origin":"I13868.AG","seed":"S22782","span":[10,19429415,29394150,"41","53"]}
 {"a":"B0242","b":"B0285","kind":"entry","origin":"I13868.AG","seed":"S22794","span":[10,19429415,29394150,"41","53"]}
+{"a":"B0166","b":"B0342","kind":"entry","origin":"SB676.SG","seed":"S22830","span":[10,23369835,31424353,"45","57"]}
+{"a":"B0037","b":"B0243","kind":"entry","origin":"SB676.SG","seed":"S22871","span":[10,26173679,36051536,"49","61"]}
+{"a":"B0072","b":"B0358","kind":"entry","origin":"SB605.SG","seed":"S22947","span":[10,29402252,46216415,"53","65"]}
 {"a":"B0320","b":"B0334","kind":"entry","origin":"I14903.AG","seed":"S22964","span":[10,29402252,46216415,"53","65"]}
 {"a":"B0320","b":"B0346","kind":"entry","origin":"I14903.AG","seed":"S22965","span":[10,29402252,46216415,"53","65"]}
 {"a":"B0390","b":"B0428","kind":"entry","origin":"ROQ2","seed":"S22968","span":[10,29402252,46216415,"53","65"]}
@@ -3448,17 +3734,22 @@
 {"a":"B0302","b":"B0347","kind":"entry","origin":"I13863.AG.TW","seed":"S23049","span":[10,31425336,48663340,"57","69"]}
 {"a":"B0331","b":"B0347","kind":"entry","origin":"I13863.AG.TW","seed":"S23050","span":[10,31425336,48663340,"57","69"]}
 {"a":"B0390","b":"B0394","kind":"entry","origin":"ROQ2","seed":"S23055","span":[10,31425336,48663340,"57","69"]}
+{"a":"A0813","b":"A0950","kind":"entry","origin":"SB604.SG","seed":"S23078","span":[10,36057038,51116562,"61","73"]}
+{"a":"B0015","b":"B0307","kind":"entry","origin":"SB676.SG","seed":"S23117","span":[10,36057038,51116562,"61","73"]}
 {"a":"B0058","b":"B0166","kind":"entry","origin":"I14736.AG","seed":"S23143","span":[10,36057038,51116562,"61","73"]}
 {"a":"B0064","b":"B0094","kind":"entry","origin":"I13864.AG","seed":"S23147","span":[10,36057038,51116562,"61","73"]}
 {"a":"B0094","b":"B0312","kind":"entry","origin":"I13864.AG","seed":"S23163","span":[10,36057038,51116562,"61","73"]}
+{"a":"B0135","b":"B0371","kind":"entry","origin":"SB605.SG","seed":"S23210","span":[10,36057038,51116562,"61","73"]}
 {"a":"B0166","b":"B0416","kind":"entry","origin":"I14736.AG","seed":"S23235","span":[10,36057038,51116562,"61","73"]}
 {"a":"B0170","b":"B0314","kind":"entry","origin":"I13863.AG.TW","seed":"S23238","span":[10,36057038,51116562,"61","73"]}
+{"a":"B0205","b":"B0233","kind":"entry","origin":"SB604.SG","seed":"S23255","span":[10,36057038,51116562,"61","73"]}
 {"a":"B0293","b":"B0353","kind":"entry","origin":"I14741.AG.TW","seed":"S23296","span":[10,36057038,51116562,"61","73"]}
 {"a":"B0314","b":"B0331","kind":"entry","origin":"I13863.AG.TW","seed":"S23311","span":[10,36057038,51116562,"61","73"]}
 {"a":"B0314","b":"B0347","kind":"entry","origin":"I13863.AG.TW","seed":"S23312","span":[10,36057038,51116562,"61","73"]}
 {"a":"B0314","b":"B0459","kind":"entry","origin":"I13863.AG.TW","seed":"S23313","span":[10,36057038,51116562,"61","73"]}
 {"a":"B0331","b":"B0459","kind":"entry","origin":"I13863.AG.TW","seed":"S23318","span":[10,36057038,51116562,"61","73"]}
 {"a":"B0347","b":"B0459","kind":"entry","origin":"I13863.AG.TW","seed":"S23331","span":[10,36057038,51116562,"61","73"]}
+{"a":"B0370","b":"B0424","kind":"entry","origin":"SB605.SG","seed":"S23335","span":[10,36057038,51116562,"61","73"]}
 {"a":"B0001","b":"B0091","kind":"entry","origin":"I13862.AG","seed":"S23380","span":[10,47588060,54410645,"65","77"]}
 {"a":"B0001","b":"B0141","kind":"entry","origin":"I13862.AG","seed":"S23381","span":[10,47588060,54410645,"65","77"]}
 {"a":"B0008","b":"B0356","kind":"entry","origin":"I13863.AG.TW","seed":"S23385","span":[10,47588060,54410645,"65","77"]}
@@ -3537,6 +3828,7 @@
 {"a":"B0293","b":"B0424","kind":"entry","origin":"I14736.AG","seed":"S23956","span":[10,57545246,71411206,"81","93"]}
 {"a":"B0308","b":"B0333","kind":"entry","origin":"I14741.AG.TW","seed":"S23960","span":[10,57545246,71411206,"81","93"]}
 {"a":"B0308","b":"B0333","kind":"entry","origin":"I14903.AG","seed":"S23960","span":[10,57545246,71411206,"81","93"]}
+{"a":"A1111","b":"A1139","kind":"entry","origin":"SB605.SG","seed":"S23976","span":[10,62276317,73163900,"85","97"]}
 {"a":"A0000","b":"A0003","kind":"entry","origin":"ROQ3","seed":"S24043","span":[10,67550708,78664629,"89","101"]}
 {"a":"B0080","b":"B0263","kind":"entry","origin":"I14851.AG","seed":"S24125","span":[10,71415238,80882611,"93","105"]}
 {"a":"B0146","b":"B0318","kind":"entry","origin":"I14741.AG.TW","seed":"S24153","span":[10,71415238,80882611,"93","105"]}
@@ -3554,10 +3846,15 @@
 {"a":"B0078","b":"B0334","kind":"entry","origin":"I14851.AG","seed":"S24424","span":[10,87848346,99366814,"113","125"]}
 {"a":"B0125","b":"B0135","kind":"entry","origin":"I13865.AG","seed":"S24428","span":[10,87848346,99366814,"113","125"]}
 {"a":"B0135","b":"B0424","kind":"entry","origin":"I13865.AG","seed":"S24429","span":[10,87848346,99366814,"113","125"]}
+{"a":"B0159","b":"B0180","kind":"entry","origin":"SB604.SG","seed":"S24430","span":[10,87848346,99366814,"113","125"]}
+{"a":"B0159","b":"B0180","kind":"entry","origin":"SB605.SG","seed":"S24430","span":[10,87848346,99366814,"113","125"]}
+{"a":"B0180","b":"B0454","kind":"entry","origin":"SB604.SG","seed":"S24433","span":[10,87848346,99366814,"113","125"]}
+{"a":"B0180","b":"B0454","kind":"entry","origin":"SB605.SG","seed":"S24433","span":[10,87848346,99366814,"113","125"]}
 {"a":"B0429","b":"B0444","kind":"entry","origin":"I14850.AG","seed":"S24442","span":[10,87848346,99366814,"113","125"]}
 {"a":"A0873","b":"A0928","kind":"entry","origin":"I13864.AG","seed":"S24446","span":[10,91280569,102949255,"117","129"]}
 {"a":"B0176","b":"B0438","kind":"entry","origin":"I14904.AG","seed":"S24470","span":[10,91280569,102949255,"117","129"]}
 {"a":"B0232","b":"B0408","kind":"entry","origin":"ROQ5","seed":"S24472","span":[10,91280569,102949255,"117","129"]}
+{"a":"A1139","b":"A1188","kind":"entry","origin":"SB604.SG","seed":"S24509","span":[10,95286954,109194322,"121","133"]}
 {"a":"B0116","b":"B0320","kind":"entry","origin":"I14740.SG","seed":"S24527","span":[10,95286954,109194322,"121","133"]}
 {"a":"A0635","b":"A0637","kind":"entry","origin":"I14903.AG","seed":"S24544","span":[10,99379206,113952031,"125","137"]}
 {"a":"A0901","b":"A0983","kind":"entry","origin":"I14897.AG.TW","seed":"S24550","span":[10,99379206,113952031,"125","137"]}
@@ -3573,29 +3870,41 @@
 {"a":"B0008","b":"B0056","kind":"entry","origin":"I13865.AG","seed":"S24777","span":[10,119257472,125538852,"145","157"]}
 {"a":"B0098","b":"B0257","kind":"entry","origin":"I13868.AG","seed":"S24992","span":[10,127063106,131660608,"161","173"]}
 {"a":"B0098","b":"B0257","kind":"entry","origin":"I14847.SG","seed":"S24992","span":[10,127063106,131660608,"161","173"]}
+{"a":"B0059","b":"B0106","kind":"entry","origin":"SB676.SG","seed":"S25026","span":[10,128799999,133144770,"165","177"]}
+{"a":"B0106","b":"B0187","kind":"entry","origin":"SB676.SG","seed":"S25028","span":[10,128799999,133144770,"165","177"]}
 {"a":"B0243","b":"B0424","kind":"entry","origin":"I14847.SG","seed":"S25036","span":[10,128799999,133144770,"165","177"]}
 {"a":"B0277","b":"B0382","kind":"entry","origin":"I14736.AG","seed":"S25109","span":[11,2598517,8228961,"5","17"]}
 {"a":"B0200","b":"B0367","kind":"entry","origin":"I14852.AG.TW","seed":"S25159","span":[11,4437311,11348858,"9","21"]}
 {"a":"B0209","b":"B0277","kind":"entry","origin":"I14736.AG","seed":"S25160","span":[11,4437311,11348858,"9","21"]}
 {"a":"B0358","b":"B0369","kind":"entry","origin":"ROQ2","seed":"S25211","span":[11,6324061,12716675,"13","25"]}
+{"a":"B0054","b":"B0072","kind":"entry","origin":"SB605.SG","seed":"S25276","span":[11,11349599,19758599,"21","33"]}
 {"a":"B0191","b":"B0198","kind":"entry","origin":"I14903.AG","seed":"S25286","span":[11,11349599,19758599,"21","33"]}
 {"a":"B0301","b":"B0386","kind":"entry","origin":"ROQ4","seed":"S25311","span":[11,12718870,21077143,"25","37"]}
 {"a":"A0879","b":"A0981","kind":"entry","origin":"I13868.AG","seed":"S25361","span":[11,19764478,27020684,"33","45"]}
+{"a":"B0025","b":"B0142","kind":"entry","origin":"SB676.SG","seed":"S25414","span":[11,21077974,33383218,"37","49"]}
+{"a":"B0025","b":"B0396","kind":"entry","origin":"SB676.SG","seed":"S25415","span":[11,21077974,33383218,"37","49"]}
 {"a":"B0013","b":"B0197","kind":"entry","origin":"I14903.AG","seed":"S25466","span":[11,23677246,35442582,"41","53"]}
 {"a":"B0013","b":"B0372","kind":"entry","origin":"I14903.AG","seed":"S25467","span":[11,23677246,35442582,"41","53"]}
+{"a":"B0025","b":"B0301","kind":"entry","origin":"SB676.SG","seed":"S25472","span":[11,23677246,35442582,"41","53"]}
+{"a":"B0142","b":"B0320","kind":"entry","origin":"SB676.SG","seed":"S25479","span":[11,23677246,35442582,"41","53"]}
 {"a":"B0170","b":"B0382","kind":"entry","origin":"I14847.SG","seed":"S25482","span":[11,23677246,35442582,"41","53"]}
 {"a":"B0197","b":"B0363","kind":"entry","origin":"I14904.AG","seed":"S25488","span":[11,23677246,35442582,"41","53"]}
 {"a":"B0272","b":"B0348","kind":"entry","origin":"I13868.AG","seed":"S25492","span":[11,23677246,35442582,"41","53"]}
 {"a":"B0272","b":"B0348","kind":"entry","origin":"I13869.AG","seed":"S25492","span":[11,23677246,35442582,"41","53"]}
+{"a":"B0301","b":"B0396","kind":"entry","origin":"SB676.SG","seed":"S25494","span":[11,23677246,35442582,"41","53"]}
 {"a":"B0069","b":"B0394","kind":"entry","origin":"I14847.SG","seed":"S25525","span":[11,27025520,37950410,"45","57"]}
 {"a":"B0372","b":"B0430","kind":"entry","origin":"I14903.AG","seed":"S25537","span":[11,27025520,37950410,"45","57"]}
 {"a":"B0039","b":"B0077","kind":"entry","origin":"ROQ4","seed":"S25556","span":[11,33387545,43876829,"49","61"]}
 {"a":"B0037","b":"B0414","kind":"entry","origin":"I14740.SG","seed":"S25586","span":[11,35443444,45932837,"53","65"]}
 {"a":"A1043","b":"A1139","kind":"entry","origin":"I14853.AG","seed":"S25628","span":[11,37953147,61434532,"57","69"]}
+{"a":"A1089","b":"A1220","kind":"entry","origin":"SB676.SG","seed":"S25629","span":[11,37953147,61434532,"57","69"]}
 {"a":"B0268","b":"B0407","kind":"entry","origin":"I13865.AG","seed":"S25664","span":[11,37953147,61434532,"57","69"]}
+{"a":"B0268","b":"B0407","kind":"entry","origin":"SB676.SG","seed":"S25664","span":[11,37953147,61434532,"57","69"]}
 {"a":"B0096","b":"B0298","kind":"entry","origin":"I14847.SG","seed":"S25707","span":[11,43884515,67408791,"61","73"]}
 {"a":"A0360","b":"A0362","kind":"entry","origin":"I14740.SG","seed":"S25781","span":[11,61436802,74883577,"69","81"]}
 {"a":"B0072","b":"B0248","kind":"entry","origin":"I13868.AG","seed":"S25870","span":[11,67414455,78765108,"73","85"]}
+{"a":"B0370","b":"B0395","kind":"entry","origin":"SB605.SG","seed":"S25926","span":[11,70295356,81207862,"77","89"]}
+{"a":"A1315","b":"A1349","kind":"entry","origin":"SB605.SG","seed":"S25994","span":[11,78771596,92665020,"85","97"]}
 {"a":"B0121","b":"B0138","kind":"entry","origin":"I13863.AG.TW","seed":"S26012","span":[11,78771596,92665020,"85","97"]}
 {"a":"A0042","b":"A0362","kind":"entry","origin":"ROQ3","seed":"S26032","span":[11,81209554,95797111,"89","101"]}
 {"a":"B0162","b":"B0282","kind":"entry","origin":"I13867.AG","seed":"S26105","span":[11,87176995,99747276,"93","105"]}
@@ -3605,9 +3914,13 @@
 {"a":"B0119","b":"B0457","kind":"entry","origin":"I13864.AG","seed":"S26145","span":[11,92668807,103918740,"97","109"]}
 {"a":"B0082","b":"B0420","kind":"entry","origin":"I14740.SG","seed":"S26199","span":[11,95807512,109173027,"101","113"]}
 {"a":"B0279","b":"B0396","kind":"entry","origin":"I13866.AG","seed":"S26261","span":[11,99751258,113247232,"105","117"]}
+{"a":"B0283","b":"B0332","kind":"entry","origin":"SB676.SG","seed":"S26296","span":[11,103920105,115968698,"109","121"]}
+{"a":"B0044","b":"B0069","kind":"entry","origin":"SB604.SG","seed":"S26325","span":[11,109179094,117743219,"113","125"]}
+{"a":"B0044","b":"B0332","kind":"entry","origin":"SB604.SG","seed":"S26326","span":[11,109179094,117743219,"113","125"]}
 {"a":"B0214","b":"B0454","kind":"entry","origin":"I13867.AG","seed":"S26346","span":[11,109179094,117743219,"113","125"]}
 {"a":"B0075","b":"B0254","kind":"entry","origin":"I14847.SG","seed":"S26399","span":[11,113262571,120532387,"117","129"]}
 {"a":"B0171","b":"B0254","kind":"entry","origin":"I14847.SG","seed":"S26411","span":[11,113262571,120532387,"117","129"]}
+{"a":"B0092","b":"B0326","kind":"entry","origin":"SB604.SG","seed":"S26448","span":[11,115970433,122678911,"121","133"]}
 {"a":"B0098","b":"B0144","kind":"entry","origin":"I14740.SG","seed":"S26450","span":[11,115970433,122678911,"121","133"]}
 {"a":"B0144","b":"B0199","kind":"entry","origin":"I14740.SG","seed":"S26458","span":[11,115970433,122678911,"121","133"]}
 {"a":"B0144","b":"B0254","kind":"entry","origin":"I14740.SG","seed":"S26460","span":[11,115970433,122678911,"121","133"]}
@@ -3615,6 +3928,7 @@
 {"a":"B0199","b":"B0254","kind":"entry","origin":"I14740.SG","seed":"S26468","span":[11,115970433,122678911,"121","133"]}
 {"a":"B0199","b":"B0365","kind":"entry","origin":"I14740.SG","seed":"S26470","span":[11,115970433,122678911,"121","133"]}
 {"a":"B0254","b":"B0365","kind":"entry","origin":"I14740.SG","seed":"S26472","span":[11,115970433,122678911,"121","133"]}
+{"a":"B0388","b":"B0427","kind":"entry","origin":"SB604.SG","seed":"S26556","span":[11,120533593,127198544,"129","141"]}
 {"a":"B0121","b":"B0389","kind":"entry","origin":"I13862.AG","seed":"S26597","span":[11,122684314,129398416,"133","145"]}
 {"a":"B0121","b":"B0441","kind":"entry","origin":"I13862.AG","seed":"S26598","span":[11,122684314,129398416,"133","145"]}
 {"a":"B0292","b":"B0315","kind":"entry","origin":"I14852.AG.TW","seed":"S26613","span":[11,122684314,129398416,"133","145"]}
@@ -3622,6 +3936,8 @@
 {"a":"B0313","b":"B0441","kind":"entry","origin":"I13862.AG","seed":"S26617","span":[11,122684314,129398416,"133","145"]}
 {"a":"B0389","b":"B0450","kind":"entry","origin":"I13862.AG","seed":"S26621","span":[11,122684314,129398416,"133","145"]}
 {"a":"B0441","b":"B0450","kind":"entry","origin":"I13862.AG","seed":"S26622","span":[11,122684314,129398416,"133","145"]}
+{"a":"A0824","b":"A1000","kind":"entry","origin":"SB604.SG","seed":"S26625","span":[11,124712116,131115172,"137","149"]}
+{"a":"A0866","b":"A1000","kind":"entry","origin":"SB604.SG","seed":"S26628","span":[11,124712116,131115172,"137","149"]}
 {"a":"B0121","b":"B0313","kind":"entry","origin":"I13862.AG","seed":"S26647","span":[11,124712116,131115172,"137","149"]}
 {"a":"B0121","b":"B0450","kind":"entry","origin":"I13862.AG","seed":"S26648","span":[11,124712116,131115172,"137","149"]}
 {"a":"B0315","b":"B0449","kind":"entry","origin":"I14852.AG.TW","seed":"S26660","span":[11,124712116,131115172,"137","149"]}
@@ -3630,9 +3946,13 @@
 {"a":"B0141","b":"B0153","kind":"entry","origin":"I13867.AG","seed":"S26723","span":[11,129400606,134347974,"145","157"]}
 {"a":"B0141","b":"B0153","kind":"entry","origin":"I13868.AG","seed":"S26723","span":[11,129400606,134347974,"145","157"]}
 {"a":"B0079","b":"B0419","kind":"entry","origin":"I14736.AG","seed":"S26801","span":[12,2285750,6559330,"5","17"]}
+{"a":"B0102","b":"B0253","kind":"entry","origin":"SB604.SG","seed":"S26858","span":[12,3768142,8683721,"9","21"]}
+{"a":"B0005","b":"B0315","kind":"entry","origin":"SB604.SG","seed":"S27104","span":[12,16080649,25063004,"33","45"]}
 {"a":"B0251","b":"B0272","kind":"entry","origin":"I13863.AG.TW","seed":"S27165","span":[12,19990847,28025648,"37","49"]}
 {"a":"B0282","b":"B0290","kind":"entry","origin":"ROQ7","seed":"S27169","span":[12,19990847,28025648,"37","49"]}
 {"a":"B0322","b":"B0436","kind":"entry","origin":"I13863.AG.TW","seed":"S27277","span":[12,25064418,42119127,"45","57"]}
+{"a":"A1006","b":"A1031","kind":"entry","origin":"SB605.SG","seed":"S27290","span":[12,28038987,47627404,"49","61"]}
+{"a":"A1031","b":"A1227","kind":"entry","origin":"SB605.SG","seed":"S27294","span":[12,28038987,47627404,"49","61"]}
 {"a":"B0034","b":"B0069","kind":"entry","origin":"I14851.AG","seed":"S27309","span":[12,28038987,47627404,"49","61"]}
 {"a":"B0034","b":"B0229","kind":"entry","origin":"I14851.AG","seed":"S27310","span":[12,28038987,47627404,"49","61"]}
 {"a":"B0069","b":"B0229","kind":"entry","origin":"I14851.AG","seed":"S27320","span":[12,28038987,47627404,"49","61"]}
@@ -3641,6 +3961,7 @@
 {"a":"B0223","b":"B0245","kind":"entry","origin":"I14847.SG","seed":"S27347","span":[12,28038987,47627404,"49","61"]}
 {"a":"B0198","b":"B0329","kind":"entry","origin":"I13868.AG","seed":"S27425","span":[12,31497235,51926164,"53","65"]}
 {"a":"B0098","b":"B0435","kind":"entry","origin":"ROQ4","seed":"S27499","span":[12,47633081,58746885,"61","73"]}
+{"a":"B0128","b":"B0292","kind":"entry","origin":"SB604.SG","seed":"S27508","span":[12,47633081,58746885,"61","73"]}
 {"a":"B0406","b":"B0435","kind":"entry","origin":"ROQ4","seed":"S27532","span":[12,47633081,58746885,"61","73"]}
 {"a":"B0019","b":"B0279","kind":"entry","origin":"ROQ2","seed":"S27554","span":[12,51928253,64139771,"65","77"]}
 {"a":"B0069","b":"B0436","kind":"entry","origin":"I14847.SG","seed":"S27606","span":[12,54525073,67230081,"69","81"]}
@@ -3648,6 +3969,7 @@
 {"a":"B0048","b":"B0363","kind":"entry","origin":"I14903.AG","seed":"S27651","span":[12,58753578,69610539,"73","85"]}
 {"a":"A0258","b":"A0327","kind":"entry","origin":"I14847.SG","seed":"S27801","span":[12,73901348,86447268,"89","101"]}
 {"a":"B0012","b":"B0176","kind":"entry","origin":"I14738.SG","seed":"S27818","span":[12,73901348,86447268,"89","101"]}
+{"a":"B0036","b":"B0459","kind":"entry","origin":"SB676.SG","seed":"S27825","span":[12,73901348,86447268,"89","101"]}
 {"a":"B0059","b":"B0427","kind":"entry","origin":"ROQ2","seed":"S27829","span":[12,73901348,86447268,"89","101"]}
 {"a":"B0170","b":"B0398","kind":"entry","origin":"I14740.SG","seed":"S27847","span":[12,73901348,86447268,"89","101"]}
 {"a":"B0170","b":"B0449","kind":"entry","origin":"I14740.SG","seed":"S27848","span":[12,73901348,86447268,"89","101"]}
@@ -3657,12 +3979,15 @@
 {"a":"A0911","b":"A1003","kind":"entry","origin":"I14904.AG","seed":"S27873","span":[12,77304814,92414938,"93","105"]}
 {"a":"A0964","b":"A1051","kind":"entry","origin":"I14738.SG","seed":"S27879","span":[12,77304814,92414938,"93","105"]}
 {"a":"B0248","b":"B0449","kind":"entry","origin":"I14740.SG","seed":"S27918","span":[12,77304814,92414938,"93","105"]}
+{"a":"B0379","b":"B0425","kind":"entry","origin":"SB604.SG","seed":"S27920","span":[12,77304814,92414938,"93","105"]}
+{"a":"B0379","b":"B0425","kind":"entry","origin":"SB676.SG","seed":"S27920","span":[12,77304814,92414938,"93","105"]}
 {"a":"B0015","b":"B0188","kind":"entry","origin":"I13862.AG","seed":"S27945","span":[12,80672064,94512702,"97","109"]}
 {"a":"B0082","b":"B0179","kind":"entry","origin":"I14740.SG","seed":"S27967","span":[12,80672064,94512702,"97","109"]}
 {"a":"B0057","b":"B0297","kind":"entry","origin":"I14851.AG","seed":"S28034","span":[12,86451265,96539497,"101","113"]}
 {"a":"B0257","b":"B0379","kind":"entry","origin":"I14740.SG","seed":"S28053","span":[12,86451265,96539497,"101","113"]}
 {"a":"B0385","b":"B0419","kind":"entry","origin":"I14738.SG","seed":"S28058","span":[12,86451265,96539497,"101","113"]}
 {"a":"B0189","b":"B0341","kind":"entry","origin":"I14851.AG","seed":"S28155","span":[12,94515837,103798734,"109","121"]}
+{"a":"B0018","b":"B0055","kind":"entry","origin":"SB676.SG","seed":"S28221","span":[12,99994315,111235721,"117","129"]}
 {"a":"B0122","b":"B0251","kind":"entry","origin":"I14738.SG","seed":"S28228","span":[12,99994315,111235721,"117","129"]}
 {"a":"B0039","b":"B0349","kind":"entry","origin":"I13867.AG","seed":"S28273","span":[12,103800981,115034750,"121","133"]}
 {"a":"B0227","b":"B0402","kind":"entry","origin":"I14852.AG.TW","seed":"S28289","span":[12,103800981,115034750,"121","133"]}
@@ -3671,6 +3996,7 @@
 {"a":"B0296","b":"B0308","kind":"entry","origin":"I14903.AG","seed":"S28292","span":[12,103800981,115034750,"121","133"]}
 {"a":"B0349","b":"B0351","kind":"entry","origin":"I13867.AG","seed":"S28294","span":[12,103800981,115034750,"121","133"]}
 {"a":"B0349","b":"B0351","kind":"entry","origin":"I13868.AG","seed":"S28294","span":[12,103800981,115034750,"121","133"]}
+{"a":"B0349","b":"B0351","kind":"entry","origin":"SB676.SG","seed":"S28294","span":[12,103800981,115034750,"121","133"]}
 {"a":"A0244","b":"A0315","kind":"entry","origin":"ROQ13","seed":"S28300","span":[12,106529625,116872744,"125","137"]}
 {"a":"B0029","b":"B0217","kind":"entry","origin":"I14903.AG","seed":"S28316","span":[12,106529625,116872744,"125","137"]}
 {"a":"B0045","b":"B0124","kind":"entry","origin":"I13863.AG.TW","seed":"S28318","span":[12,106529625,116872744,"125","137"]}
@@ -3705,6 +4031,8 @@
 {"a":"B0313","b":"B0341","kind":"entry","origin":"I14903.AG","seed":"S28616","span":[12,118519441,126690616,"141","153"]}
 {"a":"B0313","b":"B0414","kind":"entry","origin":"I14903.AG","seed":"S28617","span":[12,118519441,126690616,"141","153"]}
 {"a":"B0341","b":"B0412","kind":"entry","origin":"I14903.AG","seed":"S28621","span":[12,118519441,126690616,"141","153"]}
+{"a":"B0308","b":"B0363","kind":"entry","origin":"SB604.SG","seed":"S28866","span":[12,128075482,130917475,"157","169"]}
+{"a":"B0398","b":"B0409","kind":"entry","origin":"SB604.SG","seed":"S28867","span":[12,128075482,130917475,"157","169"]}
 {"a":"B0177","b":"B0221","kind":"entry","origin":"I13863.AG.TW","seed":"S28917","span":[12,129032739,132551274,"161","173"]}
 {"a":"B0177","b":"B0456","kind":"entry","origin":"I13863.AG.TW","seed":"S28918","span":[12,129032739,132551274,"161","173"]}
 {"a":"B0020","b":"B0292","kind":"entry","origin":"I14738.SG","seed":"S29004","span":[13,22421652,27285482,"5","17"]}
@@ -3712,6 +4040,7 @@
 {"a":"B0198","b":"B0352","kind":"entry","origin":"ROQ4","seed":"S29020","span":[13,22421652,27285482,"5","17"]}
 {"a":"B0198","b":"B0356","kind":"entry","origin":"ROQ4","seed":"S29021","span":[13,22421652,27285482,"5","17"]}
 {"a":"B0270","b":"B0347","kind":"entry","origin":"I14741.AG.TW","seed":"S29026","span":[13,22421652,27285482,"5","17"]}
+{"a":"B0198","b":"B0335","kind":"entry","origin":"SB604.SG","seed":"S29138","span":[13,27287283,32986246,"17","29"]}
 {"a":"B0296","b":"B0389","kind":"entry","origin":"I13863.AG.TW","seed":"S29218","span":[13,29034805,36273871,"21","33"]}
 {"a":"B0154","b":"B0343","kind":"entry","origin":"I14903.AG","seed":"S29339","span":[13,36278916,44862084,"33","45"]}
 {"a":"B0327","b":"B0463","kind":"entry","origin":"ROQ4","seed":"S29409","span":[13,38970825,47336622,"37","49"]}
@@ -3728,21 +4057,30 @@
 {"a":"B0360","b":"B0452","kind":"entry","origin":"I13866.AG","seed":"S29551","span":[13,47342746,65178560,"49","61"]}
 {"a":"B0431","b":"B0452","kind":"entry","origin":"I13866.AG","seed":"S29556","span":[13,47342746,65178560,"49","61"]}
 {"a":"A0212","b":"A0222","kind":"entry","origin":"ROQ3","seed":"S29558","span":[13,51761552,71244289,"53","65"]}
+{"a":"A1111","b":"A1112","kind":"entry","origin":"SB676.SG","seed":"S29567","span":[13,51761552,71244289,"53","65"]}
+{"a":"A1111","b":"A1204","kind":"entry","origin":"SB676.SG","seed":"S29569","span":[13,51761552,71244289,"53","65"]}
+{"a":"B0298","b":"B0380","kind":"entry","origin":"SB605.SG","seed":"S29613","span":[13,51761552,71244289,"53","65"]}
 {"a":"B0229","b":"B0420","kind":"entry","origin":"I14852.AG.TW","seed":"S29692","span":[13,65195410,76235091,"61","73"]}
 {"a":"B0002","b":"B0349","kind":"entry","origin":"I14847.SG","seed":"S29709","span":[13,71255053,80584908,"65","77"]}
 {"a":"B0162","b":"B0213","kind":"entry","origin":"I14903.AG","seed":"S29749","span":[13,73848013,86946971,"69","81"]}
 {"a":"B0162","b":"B0213","kind":"entry","origin":"ROQ3","seed":"S29749","span":[13,73848013,86946971,"69","81"]}
 {"a":"A0651","b":"A0652","kind":"entry","origin":"I13864.AG","seed":"S29767","span":[13,76244028,92912352,"73","85"]}
+{"a":"B0098","b":"B0320","kind":"entry","origin":"SB604.SG","seed":"S29810","span":[13,76244028,92912352,"73","85"]}
 {"a":"A0850","b":"A1018","kind":"entry","origin":"I14851.AG","seed":"S29832","span":[13,80587385,95820852,"77","89"]}
 {"a":"B0100","b":"B0264","kind":"entry","origin":"I14738.SG","seed":"S29851","span":[13,80587385,95820852,"77","89"]}
 {"a":"B0100","b":"B0360","kind":"entry","origin":"I14738.SG","seed":"S29852","span":[13,80587385,95820852,"77","89"]}
 {"a":"B0230","b":"B0442","kind":"entry","origin":"ROQ3","seed":"S29858","span":[13,80587385,95820852,"77","89"]}
 {"a":"B0211","b":"B0303","kind":"entry","origin":"I13867.AG","seed":"S29960","span":[13,95822761,104381959,"89","101"]}
 {"a":"B0165","b":"B0268","kind":"entry","origin":"I14738.SG","seed":"S30306","span":[14,21304919,26330661,"6","18"]}
+{"a":"A1157","b":"A1188","kind":"entry","origin":"SB605.SG","seed":"S30385","span":[14,24059280,32904928,"14","26"]}
 {"a":"B0207","b":"B0347","kind":"entry","origin":"I13863.AG.TW","seed":"S30466","span":[14,26339866,34116242,"18","30"]}
 {"a":"B0237","b":"B0317","kind":"entry","origin":"ROQ4","seed":"S30467","span":[14,26339866,34116242,"18","30"]}
+{"a":"B0007","b":"B0231","kind":"entry","origin":"SB604.SG","seed":"S30565","span":[14,34122551,47613681,"30","42"]}
+{"a":"B0022","b":"B0240","kind":"entry","origin":"SB676.SG","seed":"S30609","span":[14,36387728,52075629,"34","46"]}
 {"a":"B0162","b":"B0356","kind":"entry","origin":"I14740.SG","seed":"S30618","span":[14,36387728,52075629,"34","46"]}
 {"a":"A0484","b":"A0493","kind":"entry","origin":"I14738.SG","seed":"S30629","span":[14,41273744,55187444,"38","50"]}
+{"a":"B0339","b":"B0372","kind":"entry","origin":"SB604.SG","seed":"S30674","span":[14,41273744,55187444,"38","50"]}
+{"a":"B0113","b":"B0279","kind":"entry","origin":"SB604.SG","seed":"S30700","span":[14,47617247,58075713,"42","54"]}
 {"a":"B0347","b":"B0361","kind":"entry","origin":"I14852.AG.TW","seed":"S30767","span":[14,52078810,62654698,"46","58"]}
 {"a":"B0001","b":"B0247","kind":"entry","origin":"I14741.AG.TW","seed":"S30783","span":[14,55189037,68238124,"50","62"]}
 {"a":"B0000","b":"B0102","kind":"entry","origin":"I13862.AG","seed":"S30836","span":[14,58081312,71349089,"54","66"]}
@@ -3754,40 +4092,78 @@
 {"a":"B0169","b":"B0391","kind":"entry","origin":"I14847.SG","seed":"S30913","span":[14,62662891,75784544,"58","70"]}
 {"a":"B0142","b":"B0218","kind":"entry","origin":"I13864.AG","seed":"S30948","span":[14,68238670,78122656,"62","74"]}
 {"a":"B0029","b":"B0413","kind":"entry","origin":"I13867.AG","seed":"S30984","span":[14,71352456,82470076,"66","78"]}
+{"a":"B0005","b":"B0036","kind":"entry","origin":"SB676.SG","seed":"S31135","span":[14,86651078,94871631,"82","94"]}
+{"a":"B0036","b":"B0156","kind":"entry","origin":"SB676.SG","seed":"S31136","span":[14,86651078,94871631,"82","94"]}
 {"a":"B0321","b":"B0444","kind":"entry","origin":"I14847.SG","seed":"S31147","span":[14,86651078,94871631,"82","94"]}
+{"a":"B0027","b":"B0239","kind":"entry","origin":"SB676.SG","seed":"S31170","span":[14,89967096,95966767,"86","98"]}
+{"a":"B0027","b":"B0359","kind":"entry","origin":"SB676.SG","seed":"S31171","span":[14,89967096,95966767,"86","98"]}
+{"a":"B0027","b":"B0457","kind":"entry","origin":"SB676.SG","seed":"S31172","span":[14,89967096,95966767,"86","98"]}
+{"a":"B0239","b":"B0359","kind":"entry","origin":"SB676.SG","seed":"S31201","span":[14,89967096,95966767,"86","98"]}
+{"a":"B0239","b":"B0457","kind":"entry","origin":"SB676.SG","seed":"S31202","span":[14,89967096,95966767,"86","98"]}
 {"a":"B0085","b":"B0374","kind":"entry","origin":"I14904.AG","seed":"S31241","span":[14,92399244,97844110,"90","102"]}
 {"a":"A0838","b":"A1004","kind":"entry","origin":"ROQ3","seed":"S31349","span":[14,97845699,104636584,"102","114"]}
+{"a":"B0202","b":"B0207","kind":"entry","origin":"SB604.SG","seed":"S31566","span":[15,23648792,27281293,"17","29"]}
+{"a":"B0443","b":"B0460","kind":"entry","origin":"SB605.SG","seed":"S31587","span":[15,23648792,27281293,"17","29"]}
 {"a":"A1275","b":"A1304","kind":"entry","origin":"I14740.SG","seed":"S31610","span":[15,24043151,29328143,"21","33"]}
 {"a":"A1300","b":"A1303","kind":"entry","origin":"I14736.AG","seed":"S31611","span":[15,24043151,29328143,"21","33"]}
 {"a":"B0066","b":"B0096","kind":"entry","origin":"I14738.SG","seed":"S31632","span":[15,24043151,29328143,"21","33"]}
+{"a":"B0076","b":"B0093","kind":"entry","origin":"SB604.SG","seed":"S31636","span":[15,24043151,29328143,"21","33"]}
 {"a":"B0130","b":"B0374","kind":"entry","origin":"I14852.AG.TW","seed":"S31773","span":[15,27288730,33291172,"29","41"]}
 {"a":"B0297","b":"B0343","kind":"entry","origin":"ROQ2","seed":"S31787","span":[15,27288730,33291172,"29","41"]}
+{"a":"B0089","b":"B0222","kind":"entry","origin":"SB676.SG","seed":"S31928","span":[15,32185211,37118775,"37","49"]}
+{"a":"B0098","b":"B0222","kind":"entry","origin":"SB676.SG","seed":"S31930","span":[15,32185211,37118775,"37","49"]}
+{"a":"B0098","b":"B0426","kind":"entry","origin":"SB676.SG","seed":"S31931","span":[15,32185211,37118775,"37","49"]}
+{"a":"B0098","b":"B0435","kind":"entry","origin":"SB676.SG","seed":"S31932","span":[15,32185211,37118775,"37","49"]}
+{"a":"B0222","b":"B0435","kind":"entry","origin":"SB676.SG","seed":"S31953","span":[15,32185211,37118775,"37","49"]}
+{"a":"B0089","b":"B0426","kind":"entry","origin":"SB676.SG","seed":"S31991","span":[15,33291781,39183430,"41","53"]}
+{"a":"B0089","b":"B0435","kind":"entry","origin":"SB676.SG","seed":"S31992","span":[15,33291781,39183430,"41","53"]}
+{"a":"B0426","b":"B0435","kind":"entry","origin":"SB676.SG","seed":"S32013","span":[15,33291781,39183430,"41","53"]}
 {"a":"B0233","b":"B0251","kind":"entry","origin":"I14847.SG","seed":"S32042","span":[15,34939586,44967676,"45","57"]}
 {"a":"B0001","b":"B0265","kind":"entry","origin":"ROQ4","seed":"S32056","span":[15,37119522,48526280,"49","61"]}
 {"a":"B0055","b":"B0323","kind":"entry","origin":"I14904.AG","seed":"S32062","span":[15,37119522,48526280,"49","61"]}
 {"a":"B0049","b":"B0365","kind":"entry","origin":"ROQ2","seed":"S32114","span":[15,39185744,53846968,"53","65"]}
 {"a":"B0093","b":"B0380","kind":"entry","origin":"ROQ4","seed":"S32121","span":[15,39185744,53846968,"53","65"]}
+{"a":"B0197","b":"B0338","kind":"entry","origin":"SB604.SG","seed":"S32132","span":[15,39185744,53846968,"53","65"]}
 {"a":"B0365","b":"B0380","kind":"entry","origin":"ROQ4","seed":"S32140","span":[15,39185744,53846968,"53","65"]}
+{"a":"B0001","b":"B0182","kind":"entry","origin":"SB605.SG","seed":"S32163","span":[15,45005381,57982599,"57","69"]}
+{"a":"B0078","b":"B0371","kind":"entry","origin":"SB604.SG","seed":"S32176","span":[15,45005381,57982599,"57","69"]}
 {"a":"B0082","b":"B0206","kind":"entry","origin":"ROQ4","seed":"S32178","span":[15,45005381,57982599,"57","69"]}
+{"a":"B0082","b":"B0408","kind":"entry","origin":"SB605.SG","seed":"S32179","span":[15,45005381,57982599,"57","69"]}
 {"a":"B0125","b":"B0232","kind":"entry","origin":"I14741.AG.TW","seed":"S32186","span":[15,45005381,57982599,"57","69"]}
 {"a":"B0151","b":"B0292","kind":"entry","origin":"I13865.AG","seed":"S32188","span":[15,45005381,57982599,"57","69"]}
 {"a":"B0227","b":"B0260","kind":"entry","origin":"I14852.AG.TW","seed":"S32262","span":[15,48536530,60201274,"61","73"]}
 {"a":"B0247","b":"B0304","kind":"entry","origin":"I13867.AG","seed":"S32264","span":[15,48536530,60201274,"61","73"]}
+{"a":"B0414","b":"B0452","kind":"entry","origin":"SB604.SG","seed":"S32271","span":[15,48536530,60201274,"61","73"]}
 {"a":"B0353","b":"B0373","kind":"entry","origin":"I13866.AG","seed":"S32316","span":[15,53852443,62184912,"65","77"]}
+{"a":"B0130","b":"B0241","kind":"entry","origin":"SB604.SG","seed":"S32415","span":[15,60221244,69059851,"73","85"]}
+{"a":"B0130","b":"B0332","kind":"entry","origin":"SB604.SG","seed":"S32416","span":[15,60221244,69059851,"73","85"]}
+{"a":"B0147","b":"B0261","kind":"entry","origin":"SB676.SG","seed":"S32419","span":[15,60221244,69059851,"73","85"]}
+{"a":"B0183","b":"B0391","kind":"entry","origin":"SB605.SG","seed":"S32422","span":[15,60221244,69059851,"73","85"]}
 {"a":"B0239","b":"B0329","kind":"entry","origin":"ROQ7","seed":"S32428","span":[15,60221244,69059851,"73","85"]}
 {"a":"B0334","b":"B0361","kind":"entry","origin":"ROQ2","seed":"S32440","span":[15,60221244,69059851,"73","85"]}
 {"a":"B0069","b":"B0414","kind":"entry","origin":"ROQ3","seed":"S32468","span":[15,62212770,71650853,"77","89"]}
+{"a":"A1157","b":"A1221","kind":"entry","origin":"SB604.SG","seed":"S32486","span":[15,66448456,78432849,"81","93"]}
+{"a":"B0179","b":"B0284","kind":"entry","origin":"SB605.SG","seed":"S32541","span":[15,69062563,80877096,"85","97"]}
+{"a":"B0258","b":"B0294","kind":"entry","origin":"SB604.SG","seed":"S32548","span":[15,69062563,80877096,"85","97"]}
+{"a":"B0258","b":"B0362","kind":"entry","origin":"SB604.SG","seed":"S32549","span":[15,69062563,80877096,"85","97"]}
 {"a":"B0294","b":"B0362","kind":"entry","origin":"I14738.SG","seed":"S32552","span":[15,69062563,80877096,"85","97"]}
+{"a":"B0294","b":"B0362","kind":"entry","origin":"SB604.SG","seed":"S32552","span":[15,69062563,80877096,"85","97"]}
+{"a":"B0362","b":"B0460","kind":"entry","origin":"SB604.SG","seed":"S32555","span":[15,69062563,80877096,"85","97"]}
 {"a":"A0857","b":"A0971","kind":"entry","origin":"ROQ2","seed":"S32572","span":[15,71655735,86292022,"89","101"]}
 {"a":"A0857","b":"A1052","kind":"entry","origin":"ROQ2","seed":"S32573","span":[15,71655735,86292022,"89","101"]}
 {"a":"A0971","b":"A1052","kind":"entry","origin":"ROQ2","seed":"S32580","span":[15,71655735,86292022,"89","101"]}
 {"a":"A1097","b":"A1126","kind":"entry","origin":"ROQ3","seed":"S32587","span":[15,71655735,86292022,"89","101"]}
 {"a":"A1111","b":"A1112","kind":"entry","origin":"I14904.AG","seed":"S32588","span":[15,71655735,86292022,"89","101"]}
+{"a":"B0294","b":"B0460","kind":"entry","origin":"SB604.SG","seed":"S32613","span":[15,71655735,86292022,"89","101"]}
+{"a":"B0046","b":"B0390","kind":"entry","origin":"SB676.SG","seed":"S32640","span":[15,78434923,88877343,"93","105"]}
+{"a":"B0390","b":"B0460","kind":"entry","origin":"SB604.SG","seed":"S32662","span":[15,78434923,88877343,"93","105"]}
 {"a":"B0026","b":"B0051","kind":"entry","origin":"I13865.AG","seed":"S32690","span":[15,80878769,90706202,"97","109"]}
+{"a":"B0176","b":"B0460","kind":"entry","origin":"SB604.SG","seed":"S32714","span":[15,80878769,90706202,"97","109"]}
 {"a":"B0241","b":"B0370","kind":"entry","origin":"ROQ13","seed":"S32720","span":[15,80878769,90706202,"97","109"]}
 {"a":"B0296","b":"B0306","kind":"entry","origin":"I13865.AG","seed":"S32725","span":[15,80878769,90706202,"97","109"]}
 {"a":"B0135","b":"B0224","kind":"entry","origin":"ROQ4","seed":"S32829","span":[15,88887567,93806477,"105","117"]}
 {"a":"B0090","b":"B0116","kind":"entry","origin":"ROQ7","seed":"S32916","span":[15,92623133,96486312,"113","125"]}
+{"a":"B0283","b":"B0355","kind":"entry","origin":"SB676.SG","seed":"S32923","span":[15,92623133,96486312,"113","125"]}
 {"a":"A0516","b":"A0524","kind":"entry","origin":"I14738.SG","seed":"S33046","span":[15,97797561,102102632,"129","141"]}
 {"a":"A1141","b":"A1206","kind":"entry","origin":"I13862.AG","seed":"S33074","span":[15,97797561,102102632,"129","141"]}
 {"a":"B0211","b":"B0416","kind":"entry","origin":"I13863.AG.TW","seed":"S33199","span":[16,2411302,7463353,"5","17"]}
@@ -3798,8 +4174,14 @@
 {"a":"A0839","b":"A1021","kind":"entry","origin":"I13863.AG.TW","seed":"S33279","span":[16,6075047,10651416,"13","25"]}
 {"a":"B0052","b":"B0271","kind":"entry","origin":"I14741.AG.TW","seed":"S33313","span":[16,6075047,10651416,"13","25"]}
 {"a":"B0314","b":"B0385","kind":"entry","origin":"I14852.AG.TW","seed":"S33339","span":[16,6075047,10651416,"13","25"]}
+{"a":"B0081","b":"B0227","kind":"entry","origin":"SB604.SG","seed":"S33359","span":[16,7466553,12649047,"17","29"]}
+{"a":"B0081","b":"B0441","kind":"entry","origin":"SB604.SG","seed":"S33361","span":[16,7466553,12649047,"17","29"]}
 {"a":"B0093","b":"B0234","kind":"entry","origin":"I14847.SG","seed":"S33362","span":[16,7466553,12649047,"17","29"]}
+{"a":"B0093","b":"B0234","kind":"entry","origin":"SB604.SG","seed":"S33362","span":[16,7466553,12649047,"17","29"]}
+{"a":"B0338","b":"B0441","kind":"entry","origin":"SB604.SG","seed":"S33381","span":[16,7466553,12649047,"17","29"]}
+{"a":"B0338","b":"B0443","kind":"entry","origin":"SB604.SG","seed":"S33382","span":[16,7466553,12649047,"17","29"]}
 {"a":"B0106","b":"B0252","kind":"entry","origin":"I14852.AG.TW","seed":"S33417","span":[16,8750075,15168760,"21","33"]}
+{"a":"B0241","b":"B0370","kind":"entry","origin":"SB676.SG","seed":"S33427","span":[16,8750075,15168760,"21","33"]}
 {"a":"B0308","b":"B0446","kind":"entry","origin":"I14736.AG","seed":"S33430","span":[16,8750075,15168760,"21","33"]}
 {"a":"B0308","b":"B0446","kind":"entry","origin":"ROQ2","seed":"S33430","span":[16,8750075,15168760,"21","33"]}
 {"a":"A1028","b":"A1051","kind":"entry","origin":"I13866.AG","seed":"S33446","span":[16,10655503,17564311,"25","37"]}
@@ -3823,29 +4205,49 @@
 {"a":"B0026","b":"B0238","kind":"entry","origin":"I13864.AG","seed":"S33767","span":[16,22943454,29199058,"45","57"]}
 {"a":"B0217","b":"B0362","kind":"entry","origin":"ROQ3","seed":"S33790","span":[16,22943454,29199058,"45","57"]}
 {"a":"B0195","b":"B0371","kind":"entry","origin":"I13863.AG.TW","seed":"S33839","span":[16,25073030,50189118,"49","61"]}
+{"a":"B0349","b":"B0428","kind":"entry","origin":"SB605.SG","seed":"S33846","span":[16,25073030,50189118,"49","61"]}
 {"a":"A0568","b":"A0598","kind":"entry","origin":"I13864.AG","seed":"S33859","span":[16,26854125,52654228,"53","65"]}
 {"a":"B0169","b":"B0380","kind":"entry","origin":"ROQ5","seed":"S33901","span":[16,26854125,52654228,"53","65"]}
 {"a":"A0813","b":"A0980","kind":"entry","origin":"I14853.AG","seed":"S33922","span":[16,29246098,54401454,"57","69"]}
 {"a":"B0211","b":"B0462","kind":"entry","origin":"I14740.SG","seed":"S33965","span":[16,29246098,54401454,"57","69"]}
 {"a":"B0226","b":"B0419","kind":"entry","origin":"I13863.AG.TW","seed":"S34020","span":[16,50204429,56006958,"61","73"]}
 {"a":"B0094","b":"B0250","kind":"entry","origin":"I13866.AG","seed":"S34144","span":[16,56008437,65896846,"73","85"]}
+{"a":"B0132","b":"B0393","kind":"entry","origin":"SB676.SG","seed":"S34270","span":[16,62001201,75008267,"81","93"]}
 {"a":"B0217","b":"B0430","kind":"entry","origin":"I13863.AG.TW","seed":"S34280","span":[16,62001201,75008267,"81","93"]}
 {"a":"A0023","b":"B0453","kind":"entry","origin":"I13865.AG","seed":"S34299","span":[16,65897016,77968108,"85","97"]}
 {"a":"A0119","b":"A0214","kind":"entry","origin":"I14903.AG","seed":"S34300","span":[16,65897016,77968108,"85","97"]}
+{"a":"B0033","b":"B0338","kind":"entry","origin":"SB676.SG","seed":"S34329","span":[16,65897016,77968108,"85","97"]}
+{"a":"B0033","b":"B0365","kind":"entry","origin":"SB676.SG","seed":"S34331","span":[16,65897016,77968108,"85","97"]}
 {"a":"B0113","b":"B0149","kind":"entry","origin":"I13865.AG","seed":"S34340","span":[16,65897016,77968108,"85","97"]}
 {"a":"B0113","b":"B0453","kind":"entry","origin":"I13865.AG","seed":"S34344","span":[16,65897016,77968108,"85","97"]}
 {"a":"B0149","b":"B0326","kind":"entry","origin":"I13865.AG","seed":"S34347","span":[16,65897016,77968108,"85","97"]}
 {"a":"B0149","b":"B0439","kind":"entry","origin":"I13865.AG","seed":"S34348","span":[16,65897016,77968108,"85","97"]}
+{"a":"B0338","b":"B0400","kind":"entry","origin":"SB676.SG","seed":"S34378","span":[16,65897016,77968108,"85","97"]}
 {"a":"B0108","b":"B0268","kind":"entry","origin":"I13865.AG","seed":"S34420","span":[16,72921734,79107487,"89","101"]}
+{"a":"B0108","b":"B0268","kind":"entry","origin":"SB605.SG","seed":"S34420","span":[16,72921734,79107487,"89","101"]}
+{"a":"B0112","b":"B0178","kind":"entry","origin":"SB605.SG","seed":"S34421","span":[16,72921734,79107487,"89","101"]}
+{"a":"B0112","b":"B0326","kind":"entry","origin":"SB605.SG","seed":"S34423","span":[16,72921734,79107487,"89","101"]}
+{"a":"B0112","b":"B0400","kind":"entry","origin":"SB605.SG","seed":"S34424","span":[16,72921734,79107487,"89","101"]}
 {"a":"B0112","b":"B0453","kind":"entry","origin":"I13865.AG","seed":"S34425","span":[16,72921734,79107487,"89","101"]}
+{"a":"B0112","b":"B0453","kind":"entry","origin":"SB605.SG","seed":"S34425","span":[16,72921734,79107487,"89","101"]}
 {"a":"B0149","b":"B0150","kind":"entry","origin":"I13865.AG","seed":"S34427","span":[16,72921734,79107487,"89","101"]}
+{"a":"B0149","b":"B0453","kind":"entry","origin":"SB605.SG","seed":"S34428","span":[16,72921734,79107487,"89","101"]}
+{"a":"B0150","b":"B0312","kind":"entry","origin":"SB604.SG","seed":"S34429","span":[16,72921734,79107487,"89","101"]}
+{"a":"B0400","b":"B0453","kind":"entry","origin":"SB605.SG","seed":"S34441","span":[16,72921734,79107487,"89","101"]}
 {"a":"B0405","b":"B0442","kind":"entry","origin":"ROQ3","seed":"S34442","span":[16,72921734,79107487,"89","101"]}
 {"a":"B0143","b":"B0431","kind":"entry","origin":"I13865.AG","seed":"S34475","span":[16,75012411,80666663,"93","105"]}
+{"a":"B0143","b":"B0431","kind":"entry","origin":"SB605.SG","seed":"S34475","span":[16,75012411,80666663,"93","105"]}
+{"a":"B0150","b":"B0288","kind":"entry","origin":"SB604.SG","seed":"S34476","span":[16,75012411,80666663,"93","105"]}
+{"a":"B0150","b":"B0310","kind":"entry","origin":"SB604.SG","seed":"S34477","span":[16,75012411,80666663,"93","105"]}
 {"a":"B0350","b":"B0442","kind":"entry","origin":"I14741.AG.TW","seed":"S34487","span":[16,75012411,80666663,"93","105"]}
 {"a":"B0055","b":"B0434","kind":"entry","origin":"ROQ3","seed":"S34502","span":[16,77970008,82110754,"97","109"]}
 {"a":"B0114","b":"B0216","kind":"entry","origin":"I14741.AG.TW","seed":"S34512","span":[16,77970008,82110754,"97","109"]}
+{"a":"B0120","b":"B0208","kind":"entry","origin":"SB605.SG","seed":"S34515","span":[16,77970008,82110754,"97","109"]}
+{"a":"B0208","b":"B0327","kind":"entry","origin":"SB605.SG","seed":"S34518","span":[16,77970008,82110754,"97","109"]}
+{"a":"B0208","b":"B0431","kind":"entry","origin":"SB605.SG","seed":"S34519","span":[16,77970008,82110754,"97","109"]}
 {"a":"B0211","b":"B0387","kind":"entry","origin":"I13863.AG.TW","seed":"S34520","span":[16,77970008,82110754,"97","109"]}
 {"a":"B0216","b":"B0387","kind":"entry","origin":"I13863.AG.TW","seed":"S34521","span":[16,77970008,82110754,"97","109"]}
+{"a":"B0288","b":"B0310","kind":"entry","origin":"SB604.SG","seed":"S34524","span":[16,77970008,82110754,"97","109"]}
 {"a":"B0360","b":"B0465","kind":"entry","origin":"I13865.AG","seed":"S34526","span":[16,77970008,82110754,"97","109"]}
 {"a":"B0049","b":"B0120","kind":"entry","origin":"I13865.AG","seed":"S34554","span":[16,79111758,83479062,"101","113"]}
 {"a":"B0250","b":"B0381","kind":"entry","origin":"I14847.SG","seed":"S34570","span":[16,79111758,83479062,"101","113"]}
@@ -3876,72 +4278,109 @@
 {"a":"B0072","b":"B0236","kind":"entry","origin":"ROQ3","seed":"S34987","span":[17,1136022,6364881,"4","16"]}
 {"a":"B0126","b":"B0236","kind":"entry","origin":"ROQ3","seed":"S35035","span":[17,2850441,8298993,"8","20"]}
 {"a":"B0046","b":"B0088","kind":"entry","origin":"ROQ3","seed":"S35071","span":[17,4621773,9714486,"12","24"]}
+{"a":"B0129","b":"B0275","kind":"entry","origin":"SB676.SG","seed":"S35081","span":[17,4621773,9714486,"12","24"]}
 {"a":"A0309","b":"A0465","kind":"entry","origin":"I14740.SG","seed":"S35168","span":[17,9718068,13773670,"24","36"]}
 {"a":"B0031","b":"B0253","kind":"entry","origin":"I14738.SG","seed":"S35191","span":[17,9718068,13773670,"24","36"]}
+{"a":"B0085","b":"B0204","kind":"entry","origin":"SB605.SG","seed":"S35337","span":[17,13775311,27884605,"36","48"]}
+{"a":"A0107","b":"A0110","kind":"entry","origin":"SB676.SG","seed":"S35357","span":[17,15020925,31986257,"40","52"]}
 {"a":"B0039","b":"B0205","kind":"entry","origin":"I14741.AG.TW","seed":"S35387","span":[17,15020925,31986257,"40","52"]}
+{"a":"B0063","b":"B0354","kind":"entry","origin":"SB604.SG","seed":"S35390","span":[17,15020925,31986257,"40","52"]}
 {"a":"B0357","b":"B0399","kind":"entry","origin":"I14736.AG","seed":"S35456","span":[17,18602476,33690619,"44","56"]}
 {"a":"B0120","b":"B0166","kind":"entry","origin":"ROQ2","seed":"S35507","span":[17,27889643,36043734,"48","60"]}
+{"a":"B0213","b":"B0240","kind":"entry","origin":"SB605.SG","seed":"S35528","span":[17,27889643,36043734,"48","60"]}
 {"a":"B0263","b":"B0396","kind":"entry","origin":"I14853.AG","seed":"S35539","span":[17,27889643,36043734,"48","60"]}
 {"a":"B0277","b":"B0284","kind":"entry","origin":"ROQ7","seed":"S35541","span":[17,27889643,36043734,"48","60"]}
+{"a":"A0930","b":"A0962","kind":"entry","origin":"SB676.SG","seed":"S35622","span":[17,33696851,45302514,"56","68"]}
+{"a":"B0152","b":"B0319","kind":"entry","origin":"SB605.SG","seed":"S35720","span":[17,36045521,48645611,"60","72"]}
 {"a":"B0034","b":"B0447","kind":"entry","origin":"I14738.SG","seed":"S35783","span":[17,39667860,53276874,"64","76"]}
 {"a":"B0290","b":"B0322","kind":"entry","origin":"I13865.AG","seed":"S35795","span":[17,39667860,53276874,"64","76"]}
 {"a":"B0071","b":"B0320","kind":"entry","origin":"I13866.AG","seed":"S35861","span":[17,48651576,59359889,"72","84"]}
 {"a":"B0096","b":"B0145","kind":"entry","origin":"I14847.SG","seed":"S35866","span":[17,48651576,59359889,"72","84"]}
 {"a":"B0300","b":"B0445","kind":"entry","origin":"I13867.AG","seed":"S35929","span":[17,53279083,63068976,"76","88"]}
 {"a":"B0091","b":"B0156","kind":"entry","origin":"I13867.AG","seed":"S35963","span":[17,55274203,65465448,"80","92"]}
+{"a":"B0141","b":"B0223","kind":"entry","origin":"SB676.SG","seed":"S35969","span":[17,55274203,65465448,"80","92"]}
 {"a":"B0156","b":"B0177","kind":"entry","origin":"I13867.AG","seed":"S35971","span":[17,55274203,65465448,"80","92"]}
 {"a":"B0156","b":"B0379","kind":"entry","origin":"I13867.AG","seed":"S35972","span":[17,55274203,65465448,"80","92"]}
 {"a":"B0271","b":"B0343","kind":"entry","origin":"I13863.AG.TW","seed":"S35980","span":[17,55274203,65465448,"80","92"]}
+{"a":"B0387","b":"B0390","kind":"entry","origin":"SB676.SG","seed":"S35984","span":[17,55274203,65465448,"80","92"]}
 {"a":"B0046","b":"B0300","kind":"entry","origin":"I13863.AG.TW","seed":"S36082","span":[17,63070652,70393080,"88","100"]}
 {"a":"B0115","b":"B0140","kind":"entry","origin":"I14738.SG","seed":"S36088","span":[17,63070652,70393080,"88","100"]}
+{"a":"B0012","b":"B0441","kind":"entry","origin":"SB605.SG","seed":"S36137","span":[17,65470001,71487403,"92","104"]}
+{"a":"B0024","b":"B0099","kind":"entry","origin":"SB605.SG","seed":"S36140","span":[17,65470001,71487403,"92","104"]}
 {"a":"B0269","b":"B0315","kind":"entry","origin":"I14741.AG.TW","seed":"S36185","span":[17,65470001,71487403,"92","104"]}
+{"a":"A1139","b":"A1157","kind":"entry","origin":"SB676.SG","seed":"S36431","span":[18,492315,4345096,"1","13"]}
 {"a":"B0271","b":"B0351","kind":"entry","origin":"I13867.AG","seed":"S36465","span":[18,492315,4345096,"1","13"]}
 {"a":"B0180","b":"B0425","kind":"entry","origin":"I13867.AG","seed":"S36512","span":[18,2036219,5795998,"5","17"]}
+{"a":"B0055","b":"B0265","kind":"entry","origin":"SB676.SG","seed":"S36741","span":[18,9814156,19993914,"29","41"]}
+{"a":"B0156","b":"B0326","kind":"entry","origin":"SB604.SG","seed":"S36753","span":[18,9814156,19993914,"29","41"]}
 {"a":"B0277","b":"B0382","kind":"entry","origin":"I13862.AG","seed":"S36757","span":[18,9814156,19993914,"29","41"]}
 {"a":"A1051","b":"A1097","kind":"entry","origin":"I14897.AG.TW","seed":"S36780","span":[18,11030505,23453098,"33","45"]}
+{"a":"B0032","b":"B0336","kind":"entry","origin":"SB676.SG","seed":"S36797","span":[18,11030505,23453098,"33","45"]}
 {"a":"B0086","b":"B0431","kind":"entry","origin":"I13862.AG","seed":"S36803","span":[18,11030505,23453098,"33","45"]}
 {"a":"B0086","b":"B0462","kind":"entry","origin":"I13862.AG","seed":"S36804","span":[18,11030505,23453098,"33","45"]}
 {"a":"B0416","b":"B0421","kind":"entry","origin":"I14852.AG.TW","seed":"S36834","span":[18,11030505,23453098,"33","45"]}
 {"a":"B0431","b":"B0462","kind":"entry","origin":"I13862.AG","seed":"S36835","span":[18,11030505,23453098,"33","45"]}
+{"a":"B0055","b":"B0138","kind":"entry","origin":"SB676.SG","seed":"S36859","span":[18,12924312,27419530,"37","49"]}
 {"a":"B0113","b":"B0462","kind":"entry","origin":"I13862.AG","seed":"S36866","span":[18,12924312,27419530,"37","49"]}
 {"a":"B0177","b":"B0289","kind":"entry","origin":"I14736.AG","seed":"S36868","span":[18,12924312,27419530,"37","49"]}
+{"a":"B0285","b":"B0452","kind":"entry","origin":"SB676.SG","seed":"S36879","span":[18,12924312,27419530,"37","49"]}
+{"a":"B0000","b":"B0063","kind":"entry","origin":"SB676.SG","seed":"S36905","span":[18,19995689,32083739,"41","53"]}
 {"a":"B0221","b":"B0406","kind":"entry","origin":"I13869.AG","seed":"S36919","span":[18,19995689,32083739,"41","53"]}
+{"a":"B0063","b":"B0349","kind":"entry","origin":"SB676.SG","seed":"S36948","span":[18,23453973,37682827,"45","57"]}
 {"a":"B0356","b":"B0413","kind":"entry","origin":"I14851.AG","seed":"S36961","span":[18,23453973,37682827,"45","57"]}
+{"a":"B0146","b":"B0411","kind":"entry","origin":"SB604.SG","seed":"S36987","span":[18,27423375,42970625,"49","61"]}
+{"a":"B0216","b":"B0373","kind":"entry","origin":"SB604.SG","seed":"S36989","span":[18,27423375,42970625,"49","61"]}
+{"a":"B0230","b":"B0373","kind":"entry","origin":"SB604.SG","seed":"S36991","span":[18,27423375,42970625,"49","61"]}
 {"a":"B0176","b":"B0419","kind":"entry","origin":"I14904.AG","seed":"S37032","span":[18,32085722,45815417,"53","65"]}
 {"a":"B0087","b":"B0261","kind":"entry","origin":"ROQ7","seed":"S37124","span":[18,42972289,53828259,"61","73"]}
 {"a":"B0125","b":"B0129","kind":"entry","origin":"ROQ3","seed":"S37153","span":[18,45818979,56276700,"65","77"]}
+{"a":"B0359","b":"B0458","kind":"entry","origin":"SB605.SG","seed":"S37203","span":[18,48331972,58817565,"69","81"]}
 {"a":"A0107","b":"A0283","kind":"entry","origin":"I13867.AG","seed":"S37205","span":[18,53831859,61126724,"73","85"]}
+{"a":"B0023","b":"B0091","kind":"entry","origin":"SB604.SG","seed":"S37301","span":[18,58821149,66881412,"81","93"]}
 {"a":"B0065","b":"B0308","kind":"entry","origin":"I14741.AG.TW","seed":"S37311","span":[18,58821149,66881412,"81","93"]}
+{"a":"B0165","b":"B0372","kind":"entry","origin":"SB604.SG","seed":"S37323","span":[18,58821149,66881412,"81","93"]}
 {"a":"B0002","b":"B0079","kind":"entry","origin":"ROQ4","seed":"S37360","span":[18,61129617,69334079,"85","97"]}
 {"a":"B0002","b":"B0436","kind":"entry","origin":"ROQ4","seed":"S37362","span":[18,61129617,69334079,"85","97"]}
 {"a":"B0162","b":"B0263","kind":"entry","origin":"I14903.AG","seed":"S37387","span":[18,61129617,69334079,"85","97"]}
 {"a":"B0162","b":"B0273","kind":"entry","origin":"I14903.AG","seed":"S37388","span":[18,61129617,69334079,"85","97"]}
 {"a":"B0162","b":"B0416","kind":"entry","origin":"I14903.AG","seed":"S37389","span":[18,61129617,69334079,"85","97"]}
 {"a":"A0635","b":"A0637","kind":"entry","origin":"I14904.AG","seed":"S37640","span":[18,72786527,77326920,"105","117"]}
+{"a":"A1043","b":"A1189","kind":"entry","origin":"SB605.SG","seed":"S37650","span":[18,72786527,77326920,"105","117"]}
 {"a":"B0054","b":"B0092","kind":"entry","origin":"I13865.AG","seed":"S37664","span":[18,72786527,77326920,"105","117"]}
 {"a":"B0090","b":"B0210","kind":"entry","origin":"I13867.AG","seed":"S37671","span":[18,72786527,77326920,"105","117"]}
 {"a":"B0090","b":"B0389","kind":"entry","origin":"I13867.AG","seed":"S37672","span":[18,72786527,77326920,"105","117"]}
 {"a":"B0012","b":"B0353","kind":"entry","origin":"ROQ4","seed":"S37820","span":[19,6748875,12625462,"21","33"]}
 {"a":"B0003","b":"B0218","kind":"entry","origin":"I14847.SG","seed":"S37864","span":[19,7792758,14570703,"25","37"]}
+{"a":"B0009","b":"B0456","kind":"entry","origin":"SB604.SG","seed":"S38013","span":[19,12633918,18408222,"33","45"]}
 {"a":"B0058","b":"B0102","kind":"entry","origin":"ROQ2","seed":"S38023","span":[19,12633918,18408222,"33","45"]}
+{"a":"A0913","b":"A1386","kind":"entry","origin":"SB604.SG","seed":"S38232","span":[19,23467746,35890205,"49","61"]}
 {"a":"A1112","b":"A1221","kind":"entry","origin":"I14850.AG","seed":"S38503","span":[19,40354067,48354551,"65","77"]}
 {"a":"B0215","b":"B0253","kind":"entry","origin":"ROQ2","seed":"S38550","span":[19,40354067,48354551,"65","77"]}
+{"a":"B0073","b":"B0134","kind":"entry","origin":"SB605.SG","seed":"S38584","span":[19,44142336,50248535,"69","81"]}
+{"a":"B0134","b":"B0400","kind":"entry","origin":"SB605.SG","seed":"S38595","span":[19,44142336,50248535,"69","81"]}
 {"a":"B0009","b":"B0290","kind":"entry","origin":"ROQ4","seed":"S38628","span":[19,46327670,51527364,"73","85"]}
 {"a":"B0094","b":"B0386","kind":"entry","origin":"I14738.SG","seed":"S38677","span":[19,48357152,52922545,"77","89"]}
 {"a":"A1141","b":"A1156","kind":"entry","origin":"I14738.SG","seed":"S38704","span":[19,50265572,54101014,"81","93"]}
 {"a":"B0075","b":"B0319","kind":"entry","origin":"I14852.AG.TW","seed":"S38827","span":[20,350457,4462377,"1","13"]}
 {"a":"B0258","b":"B0350","kind":"entry","origin":"I13862.AG","seed":"S38941","span":[20,1155854,5377156,"5","17"]}
+{"a":"B0043","b":"B0313","kind":"entry","origin":"SB676.SG","seed":"S38968","span":[20,2630274,6792195,"9","21"]}
+{"a":"B0103","b":"B0414","kind":"entry","origin":"SB676.SG","seed":"S39050","span":[20,5377427,10711916,"17","29"]}
 {"a":"B0090","b":"B0462","kind":"entry","origin":"I13867.AG","seed":"S39330","span":[20,19879738,38868576,"45","57"]}
 {"a":"B0006","b":"B0079","kind":"entry","origin":"I14850.AG","seed":"S39387","span":[20,23430519,41587922,"49","61"]}
+{"a":"B0019","b":"B0126","kind":"entry","origin":"SB605.SG","seed":"S39390","span":[20,23430519,41587922,"49","61"]}
 {"a":"B0264","b":"B0330","kind":"entry","origin":"ROQ3","seed":"S39417","span":[20,23430519,41587922,"49","61"]}
 {"a":"B0009","b":"B0141","kind":"entry","origin":"I14738.SG","seed":"S39448","span":[20,34359587,43946797,"53","65"]}
 {"a":"B0009","b":"B0311","kind":"entry","origin":"I14738.SG","seed":"S39450","span":[20,34359587,43946797,"53","65"]}
 {"a":"B0126","b":"B0406","kind":"entry","origin":"I13863.AG.TW","seed":"S39467","span":[20,34359587,43946797,"53","65"]}
+{"a":"B0126","b":"B0406","kind":"entry","origin":"SB605.SG","seed":"S39467","span":[20,34359587,43946797,"53","65"]}
 {"a":"B0141","b":"B0370","kind":"entry","origin":"I14738.SG","seed":"S39469","span":[20,34359587,43946797,"53","65"]}
 {"a":"B0153","b":"B0417","kind":"entry","origin":"ROQ7","seed":"S39472","span":[20,34359587,43946797,"53","65"]}
 {"a":"A1090","b":"A1172","kind":"entry","origin":"I14736.AG","seed":"S39539","span":[20,41594175,48811589,"61","73"]}
 {"a":"B0107","b":"B0135","kind":"entry","origin":"I14740.SG","seed":"S39559","span":[20,41594175,48811589,"61","73"]}
 {"a":"B0147","b":"B0449","kind":"entry","origin":"I14847.SG","seed":"S39617","span":[20,43948193,50644475,"65","77"]}
+{"a":"B0208","b":"B0438","kind":"entry","origin":"SB604.SG","seed":"S39669","span":[20,46373841,52564499,"69","81"]}
+{"a":"B0334","b":"B0344","kind":"entry","origin":"SB604.SG","seed":"S39753","span":[20,50648423,56154084,"77","89"]}
+{"a":"B0220","b":"B0317","kind":"entry","origin":"SB605.SG","seed":"S39797","span":[20,52566271,57196084,"81","93"]}
 {"a":"B0208","b":"B0444","kind":"entry","origin":"I13868.AG","seed":"S39831","span":[20,54547203,58719178,"85","97"]}
 {"a":"B0039","b":"B0300","kind":"entry","origin":"ROQ4","seed":"S39860","span":[20,56157341,60101954,"89","101"]}
 {"a":"B0032","b":"B0411","kind":"entry","origin":"I14850.AG","seed":"S40120","span":[21,21906930,29417778,"17","29"]}
@@ -3950,10 +4389,12 @@
 {"a":"B0034","b":"B0383","kind":"entry","origin":"I13867.AG","seed":"S40260","span":[21,33221021,40288577,"33","45"]}
 {"a":"B0034","b":"B0397","kind":"entry","origin":"I13867.AG","seed":"S40261","span":[21,33221021,40288577,"33","45"]}
 {"a":"B0082","b":"B0383","kind":"entry","origin":"I13867.AG","seed":"S40266","span":[21,33221021,40288577,"33","45"]}
+{"a":"B0101","b":"B0432","kind":"entry","origin":"SB676.SG","seed":"S40268","span":[21,33221021,40288577,"33","45"]}
 {"a":"B0185","b":"B0271","kind":"entry","origin":"I14847.SG","seed":"S40273","span":[21,33221021,40288577,"33","45"]}
 {"a":"B0190","b":"B0454","kind":"entry","origin":"I13863.AG.TW","seed":"S40275","span":[21,33221021,40288577,"33","45"]}
 {"a":"B0186","b":"B0444","kind":"entry","origin":"I14738.SG","seed":"S40415","span":[21,40289167,44481940,"45","57"]}
 {"a":"B0169","b":"B0254","kind":"entry","origin":"ROQ3","seed":"S40568","span":[22,18245533,22781983,"6","18"]}
+{"a":"A1139","b":"A1205","kind":"entry","origin":"SB604.SG","seed":"S40769","span":[22,26422287,33726472,"26","38"]}
 {"a":"B0059","b":"B0373","kind":"entry","origin":"I13862.AG","seed":"S40779","span":[22,26422287,33726472,"26","38"]}
 {"a":"B0085","b":"B0143","kind":"entry","origin":"I14736.AG","seed":"S40780","span":[22,26422287,33726472,"26","38"]}
 {"a":"B0085","b":"B0427","kind":"entry","origin":"I14736.AG","seed":"S40781","span":[22,26422287,33726472,"26","38"]}
@@ -3968,40 +4409,10 @@
 {"a":"B0145","b":"B0454","kind":"entry","origin":"I14903.AG","seed":"S40928","span":[22,29695929,37714023,"34","46"]}
 {"a":"B0301","b":"B0454","kind":"entry","origin":"I14903.AG","seed":"S40940","span":[22,29695929,37714023,"34","46"]}
 {"a":"B0126","b":"B0215","kind":"entry","origin":"I14738.SG","seed":"S41031","span":[22,36140683,44651571,"42","54"]}
+{"a":"B0048","b":"B0168","kind":"entry","origin":"SB676.SG","seed":"S41073","span":[22,37715105,45657529,"46","58"]}
+{"a":"B0048","b":"B0390","kind":"entry","origin":"SB676.SG","seed":"S41074","span":[22,37715105,45657529,"46","58"]}
+{"a":"B0152","b":"B0233","kind":"entry","origin":"SB605.SG","seed":"S41085","span":[22,37715105,45657529,"46","58"]}
 {"a":"B0203","b":"B0372","kind":"entry","origin":"I13863.AG.TW","seed":"S41217","span":[22,45662848,49553568,"58","70"]}
-{"a":"I13863.AG.TW","b":"SB604.SG","kind":"link","ref":"17/sb604/71","span":[14,42796970,58046193,"38.8205","53.9131"]}
-{"a":"I13867.AG","b":"SB604.SG","kind":"link","ref":"17/sb604/35","span":[5,156682353,167055936,"161.9324","174.1023"]}
-{"a":"I14736.AG","b":"SB604.SG","kind":"link","ref":"17/sb604/32","span":[5,134600902,151467672,"137.8867","157.8618"]}
-{"a":"I14851.AG","b":"SB604.SG","kind":"link","ref":"17/sb604/69","span":[14,34599346,52280724,"32.0718","46.3822"]}
-{"a":"I14852.AG.TW","b":"SB604.SG","kind":"link","ref":"17/sb604/86","span":[20,5816858,12688384,"18.8965","32.4443"]}
-{"a":"I14897.AG.TW","b":"SB604.SG","kind":"link","ref":"17/sb604/9","span":[2,127265656,139057484,"144.6568","157.8742"]}
-{"a":"I14897.AG.TW","b":"SB604.SG","kind":"link","ref":"17/sb604/16","span":[3,70606921,142960273,"93.9329","152.8923"]}
-{"a":"ROQ4","b":"SB604.SG","kind":"link","ref":"17/sb604/22","span":[4,75650094,89885086,"89.0742","103.7773"]}
-{"a":"ROQ7","b":"SB604.SG","kind":"link","ref":"17/sb604/44","span":[9,78800114,90410222,"75.0600","92.1129"]}
-{"a":"ROQ7","b":"SB604.SG","kind":"link","ref":"17/sb604/70","span":[14,40536474,59243338,"37.7930","55.2291"]}
-{"a":"SB604.SG","b":"SB605.SG","kind":"link","ref":"17/sb604/2","span":[1,223117960,234205662,"241.2530","253.9400"]}
-{"a":"SB604.SG","b":"SB605.SG","kind":"link","ref":"17/sb604/15","span":[3,63463754,127209361,"83.7482","138.3130"]}
-{"a":"SB604.SG","b":"SB605.SG","kind":"link","ref":"17/sb604/42","span":[8,99113687,121854269,"110.3257","128.2765"]}
-{"a":"SB604.SG","b":"SB605.SG","kind":"link","ref":"17/sb604/51","span":[10,10430275,114549196,"22.9917","137.9458"]}
-{"a":"SB604.SG","b":"SB605.SG","kind":"link","ref":"17/sb604/83","span":[19,35597215,50180266,"60.0863","80.7136"]}
-{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/1","span":[1,14629281,22629188,"30.5052","46.5288"]}
-{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/4","span":[2,23384933,38882875,"47.1796","65.1720"]}
-{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/6","span":[2,74342567,133777866,"101.7344","152.6705"]}
-{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/23","span":[4,134197468,177560766,"138.9388","183.7894"]}
-{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/25","span":[5,53319517,77910931,"62.9211","89.0117"]}
-{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/43","span":[9,18940950,38711068,"38.7789","64.1342"]}
-{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/47","span":[9,90769826,106566612,"92.5197","107.4365"]}
-{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/53","span":[10,86960078,100753727,"112.0687","126.7750"]}
-{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/54","span":[10,114942198,127181992,"139.0748","161.1475"]}
-{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/58","span":[11,6189084,45305682,"12.4536","64.5473"]}
-{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/61","span":[12,58750680,89714404,"73.0781","102.8692"]}
-{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/66","span":[13,47438574,69082007,"49.3476","63.4263"]}
-{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/67","span":[13,99858263,115103150,"94.0862","125.7046"]}
-{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/76","span":[15,96737869,102398060,"125.9930","141.3460"]}
-{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/77","span":[16,16633572,24853115,"35.0097","48.7082"]}
-{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/79","span":[17,49733,5975043,"0.1375","14.7192"]}
-{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/84","span":[20,5697947,40279109,"18.2686","58.4114"]}
-{"a":"SB604.SG","b":"SB676.SG","kind":"link","ref":"17/sb604/87","span":[20,58011875,62579209,"94.6604","107.6110"]}
 {"kind":"proposal","origin":"I14898.AG","peers":null,"seeds":[],"source":"07_incremental","span":[2,142636460,153219118,"161","169"],"target":"I14852.AG.TW"}
 {"kind":"proposal","origin":"I14898.AG","peers":null,"seeds":[],"source":"07_incremental","span":[1,18575088,22842041,"39","47"],"target":"I13867.AG"}
 {"kind":"proposal","origin":"I14898.AG","peers":null,"seeds":[],"source":"07_incremental","span":[3,55736867,62048629,"73","81"],"target":"I13863.AG.TW"}
@@ -4914,61 +5325,3 @@
 {"kind":"proposal","origin":"SZRV-67.SG","peers":133,"seeds":["M01541"],"source":"04_backward","span":[5,26125579,34750468,"41","53"],"target":"ASZK-1.SG"}
 {"kind":"proposal","origin":"VK529.SG","peers":9,"seeds":["M00783"],"source":"04_backward","span":[2,213559262,222317103,"221","233"],"target":"DA136.SG"}
 {"kind":"proposal","origin":"gun011.SG","peers":1,"seeds":["M04067"],"source":"04_backward","span":[15,71655735,86292022,"89","101"],"target":"I14824.AG"}
-{"assay":"1240k","date":"1444-1618 calCE (400±20 BP, PSUAMS-8836)","id":"I20571.AG","kind":"person","mean_ce":"1486.0","reserved":false,"review":"none","root":false,"site":"Çapalıbağ (Aegean, Muğla, Yatağan )"}
-{"assay":"1240k","date":"361-177 calBCE (2200±20 BP, PSUAMS-8838)","id":"I22119.AG","kind":"person","mean_ce":"-275.0","reserved":false,"review":"none","root":false,"site":"Tharros (Sardinia, Oristano, Cabras)"}
-{"assay":"1240k","date":"1-200 CE","id":"I26707.AG","kind":"person","mean_ce":"100.0","reserved":false,"review":"none","root":false,"site":"Trogir-Dragulin (Split-Dalmatia County, Grad Trogir)"}
-{"assay":"1240k","date":"300-600 CE","id":"I26709.AG","kind":"person","mean_ce":"450.0","reserved":false,"review":"none","root":false,"site":"Trogir-Dobrić (Split-Dalmatia County, Općina Marina)"}
-{"assay":"1240k","date":"200-300 CE","id":"I26753.AG","kind":"person","mean_ce":"250.0","reserved":false,"review":"none","root":false,"site":"Osijek (Osijek-Baranja County, Grad Osijek, Trg B Josipa Jelačića)"}
-{"assay":"1240k","date":"383-201 calBCE (2225±25 BP, PSUAMS-9814)","id":"I26932.AG","kind":"person","mean_ce":"-280.0","reserved":false,"review":"none","root":false,"site":"Calle Mármoles (Andalusia, Málaga)"}
-{"assay":"1240k","date":"409-365 calBCE (2315±20 BP, PSUAMS-11033)","id":"I28504.AG","kind":"person","mean_ce":"-387.0","reserved":false,"review":"warning","root":false,"site":"Carthage (Tunis)"}
-{"assay":"Twist1.4M","date":"300-500 CE","id":"I33809.TW","kind":"person","mean_ce":"400.0","reserved":false,"review":"none","root":false,"site":"Hvar-Radošević (Split-Dalmatia County, Grad Hvar)"}
-{"assay":"1240k","date":"650-800 CE","id":"MGS292.AG","kind":"person","mean_ce":"725.0","reserved":false,"review":"mt_unknown,X_unknown","root":false,"site":"Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)"}
-{"assay":"Shotgun","date":"257-404 calCE (1715±15 BP, UCIAMS-237601)","id":"R11550.SG","kind":"person","mean_ce":"341.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Pons Saravi-Marxberg (Grand Est Region, Moselle Department, Sarrebourg Arrondissement)"}
-{"assay":"Shotgun","date":"27 BCE - 300 CE","id":"R1550.SG","kind":"person","mean_ce":"136.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Monterotondo (Lazio, Rome)"}
-{"assay":"Shotgun","date":"1-400 CE","id":"R51.SG","kind":"person","mean_ce":"200.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Centocelle (Lazio, Rome)"}
-{"assay":"1240k","date":"600-800 CE","id":"VEN013.AG","kind":"person","mean_ce":"700.0","reserved":false,"review":"mt_unknown,damage_unknown,warning","root":false,"site":"Venosa (Basilicata, Potenza)"}
-{"assay":"1240k","date":"600-800 CE","id":"VEN015.AG","kind":"person","mean_ce":"700.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Venosa (Basilicata, Potenza)"}
-{"a":"I33809.TW","b":"I33893.TW","kind":"link","ref":"10/4b/409","span":[6,106060602,165930153,"110.0299000740051300","181.6514968872070300"]}
-{"a":"I33809.TW","b":"I33893.TW","kind":"link","ref":"10/4b/410","span":[3,7065548,65272727,"18.3649003505706800","86.8112027645111100"]}
-{"a":"I33809.TW","b":"I33893.TW","kind":"link","ref":"10/4b/412","span":[15,67268203,102398060,"82.5703024864196800","141.3460016250610400"]}
-{"a":"I33809.TW","b":"I33893.TW","kind":"link","ref":"10/4b/413","span":[2,164962632,223326724,"177.6343941688537600","234.412288665771500"]}
-{"a":"I33809.TW","b":"I33893.TW","kind":"link","ref":"10/4b/415","span":[1,949654,34015158,"2.57270000874996200","58.6583971977233900"]}
-{"a":"I33809.TW","b":"I33893.TW","kind":"link","ref":"10/4b/417","span":[5,112363535,165002334,"116.1916017532348600","170.4885005950927700"]}
-{"a":"I33809.TW","b":"I33893.TW","kind":"link","ref":"10/4b/418","span":[5,52477932,102686157,"62.3889982700347900","107.726705074310300"]}
-{"a":"I33809.TW","b":"I33893.TW","kind":"link","ref":"10/4b/419","span":[18,44242450,71581506,"62.8361999988555900","102.5560021400451700"]}
-{"a":"I33809.TW","b":"I33893.TW","kind":"link","ref":"10/4b/420","span":[10,117885260,134547984,"142.7371025085449200","179.6802997589111300"]}
-{"a":"I33809.TW","b":"I33893.TW","kind":"link","ref":"10/4b/424","span":[2,225028919,242141719,"236.935400962829600","267.5472021102905300"]}
-{"a":"I33809.TW","b":"I33893.TW","kind":"link","ref":"10/4b/426","span":[13,73176451,100504459,"68.5064017772674600","94.6197986602783200"]}
-{"a":"I33809.TW","b":"I33893.TW","kind":"link","ref":"10/4b/428","span":[8,130706301,146296414,"144.078898429870600","168.0022001266479500"]}
-{"a":"I33809.TW","b":"I33893.TW","kind":"link","ref":"10/4b/430","span":[13,43463299,68449175,"42.77189970016479500","63.1398975849151600"]}
-{"a":"I33809.TW","b":"I33893.TW","kind":"link","ref":"10/4b/431","span":[9,118733552,133478827,"125.4387021064758300","145.4470038414001500"]}
-{"a":"I33809.TW","b":"I33893.TW","kind":"link","ref":"10/4b/433","span":[16,79661912,85883462,"103.1185984611511200","123.0847001075744600"]}
-{"a":"I33809.TW","b":"I33893.TW","kind":"link","ref":"10/4b/434","span":[11,8216624,20372789,"16.9777005910873400","35.5509012937545800"]}
-{"a":"I33809.TW","b":"I33893.TW","kind":"link","ref":"10/4b/435","span":[3,173572051,187019392,"182.120704650878900","200.6638050079345700"]}
-{"assay":"Shotgun","date":"1150-1250 CE","id":"SB605.SG","kind":"person","mean_ce":"1200.0","reserved":false,"review":"mt_unknown,damage_unknown","root":true,"site":"Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)"}
-{"assay":"Shotgun","date":"1150-1250 CE","id":"SB676.SG","kind":"person","mean_ce":"1200.0","reserved":false,"review":"mt_unknown,damage_unknown","root":true,"site":"Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)"}
-{"a":"I13863.AG.TW","b":"SB605.SG","kind":"link","ref":"14/norwich/12","span":[1,18631142,30742979,"39.2181","55.4338"]}
-{"a":"SB605.SG","b":"SB676.SG","kind":"link","ref":"14/norwich/4","span":[1,234232523,244199872,"254.0801","276.4820"]}
-{"a":"SB605.SG","b":"SB676.SG","kind":"link","ref":"14/norwich/44","span":[3,175512408,185920603,"185.2027","197.2955"]}
-{"a":"SB605.SG","b":"SB676.SG","kind":"link","ref":"14/norwich/55","span":[4,27272143,40263765,"48.4966","62.7235"]}
-{"a":"SB605.SG","b":"SB676.SG","kind":"link","ref":"14/norwich/57","span":[4,96128730,111732536,"108.5069","121.4143"]}
-{"a":"ROQ7","b":"SB676.SG","kind":"link","ref":"14/norwich/88","span":[5,10041023,26697461,"22.9974","41.7220"]}
-{"a":"I14852.AG.TW","b":"SB605.SG","kind":"link","ref":"14/norwich/77","span":[5,24509947,36430755,"39.5347","54.6266"]}
-{"a":"I14741.AG.TW","b":"SB605.SG","kind":"link","ref":"14/norwich/79","span":[5,38885353,64992220,"58.4263","72.5255"]}
-{"a":"I14903.AG","b":"SB676.SG","kind":"link","ref":"14/norwich/86","span":[5,41203344,66144813,"59.8216","73.7257"]}
-{"a":"SB605.SG","b":"SB676.SG","kind":"link","ref":"14/norwich/74","span":[5,159682777,168819145,"165.2965","177.8729"]}
-{"a":"I14903.AG","b":"SB676.SG","kind":"link","ref":"14/norwich/118","span":[7,8478412,16399679,"16.3337","29.4603"]}
-{"a":"I14853.AG","b":"SB676.SG","kind":"link","ref":"14/norwich/114","span":[7,50791112,78711173,"75.4265","95.1448"]}
-{"a":"ROQ3","b":"SB676.SG","kind":"link","ref":"14/norwich/130","span":[8,136770319,143744706,"153.0344","165.3071"]}
-{"a":"I13863.AG.TW","b":"SB676.SG","kind":"link","ref":"14/norwich/166","span":[11,95199314,109900455,"99.5969","113.5642"]}
-{"a":"ROQ7","b":"SB676.SG","kind":"link","ref":"14/norwich/183","span":[12,76804844,94194922,"92.5820","107.9898"]}
-{"a":"ROQ7","b":"SB676.SG","kind":"link","ref":"14/norwich/195","span":[13,68666557,79692676,"63.3053","76.4201"]}
-{"a":"I14897.AG.TW","b":"SB605.SG","kind":"link","ref":"14/norwich/198","span":[14,75722496,88183109,"69.7299","83.1413"]}
-{"a":"I13863.AG.TW","b":"SB605.SG","kind":"link","ref":"14/norwich/223","span":[16,1151323,9049110,"2.5141","21.8295"]}
-{"a":"I14736.AG","b":"SB605.SG","kind":"link","ref":"14/norwich/222","span":[16,85177378,88477521,"119.4599","131.8515"]}
-{"a":"I14736.AG","b":"SB605.SG","kind":"link","ref":"14/norwich/233","span":[17,13181747,29871342,"33.9756","48.7855"]}
-{"a":"I14852.AG.TW","b":"SB605.SG","kind":"link","ref":"14/norwich/238","span":[18,6455243,10604362,"19.0309","32.0264"]}
-{"a":"I14736.AG","b":"SB605.SG","kind":"link","ref":"14/norwich/243","span":[18,57421090,67078374,"79.3697","93.2246"]}
-{"a":"I14741.AG.TW","b":"SB676.SG","kind":"link","ref":"14/norwich/251","span":[18,69313386,76003627,"96.9513","114.2520"]}
-{"a":"I14852.AG.TW","b":"SB676.SG","kind":"link","ref":"14/norwich/262","span":[20,46543967,55391043,"69.5253","87.2305"]}
-{"a":"I13864.AG","b":"SB605.SG","kind":"link","ref":"14/norwich/265","span":[21,31220453,41247892,"30.4760","46.8410"]}
