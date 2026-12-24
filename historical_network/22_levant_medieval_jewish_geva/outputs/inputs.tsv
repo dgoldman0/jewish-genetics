@@ -1,0 +1,16 @@
+key	source	filename	size_bytes	sha256
+aadr_2m_snp	AADR v66.p1 2M compatibility SNP map (doi:10.7910/DVN/FFIDCW)	v66.p1_2M_compatibility.aadr.patch.PUB.snp	78342453	8ded7425997160914c2f9b6e31350a6c1d9a6b9467daaca06fb66043f9a406d0
+norwich_clean_2m	PRJEB55223 Norwich 3-burial damage-masked clean2m extract	norwich_3_clean_2m.npz	461780	45b6506cd70625f3e8f154b3e928bc52638892b5fa87af1a30d6b8f69a2fefaf
+mj_packed_2m	Public medieval Jewish (Erfurt/Tarrega/Norwich) autosomal 2M extract	medieval_jewish_and_hist_2m.npz	1721341052	a3393fc8ef4401357229a8bc6534551c49044d03a14821f63b10a257acaa0a8b
+mj35_h5_ch22	Phased 35-genome medieval Jewish ancIBD HDF5 archive (chr22 anchor)	ch22.h5	1825849	18407cb5a18bdea75b277a665a3a90442157677f0b05af68492ac94f197c717f
+s52_h5_ch22	Post-0 CE Levant/Arabia/Nubia + 159 modern .DG ancIBD HDF5 archive (chr22 anchor)	ch22.h5	4290659	b3009a1b9cf561524ee88a18884781cca066d47a99142eea994aedf764204b49
+s52_raw_anc10	Imputation-free raw BAM pseudo-haploid calls for 10 post-0 CE burials	raw_ancient_10.npz	7459750	4b1dd02f84b443fcb89dc48774cf7a706c5f1df43f155352c28669b4ca99c8fa
+s52_modern_roster	Public HGDP/SGDP 161-sample Levant/Mediterranean/CEU .DG metadata roster	modern_161_roster.tsv	3916	df4f9c73bdf3b9410400cd44fa81517078ea358a94fccc05e924c0095896ff2f
+1000g_panel	1000 Genomes Phase 3 sample population panel	integrated_call_samples_v3.20130502.ALL.panel	55156	b4023dc6ee2d62ee89c8d4d347db4d348e65518d66d346574cdae7a4bbd76858
+1000g_chr9_bcf	1000 Genomes Phase 3 GRCh37 biallelic SNP BCF (chr9 anchor)	ALL.chr9.biallelic_snps.bcf	395873887	aabdd6903bec7a4cb6f82599d2e9e5b59f43e62dc0e9eb9ffaecaf6db377a89c
+1000g_chr9_gmap	HapMap/1000G GRCh37 genetic map (chr9 anchor)	chr9.b37.gmap.gz	1098821	207c69e39d16e3f499c6c582ccd9a71689810ed50204c8f5d10cad8022c7cc85
+hgdp_wgs_meta	Sanger HGDP 30x WGS sample population and region metadata (Bergstrom et al. 2020)	hgdp_metadata.txt	109538	da83551d80ae3ac189db620534a61a0534c052dfceedaba5b84613bb1b083e78
+ucsc_hg19_hg38_chain	UCSC GRCh37-to-GRCh38 liftover chain	hg19ToHg38.over.chain.gz	227698	5c0598e500ceb5a78c73086929e8ef993aec309bcafb595139b53d440b125a1d
+geva_v1beta_bin	Seed-propagated GEVA v1beta binary (pkalbers/geva edeafb75 + C++17 Random.h)	geva_v1beta	414400	44b3e98d234aa11b89eb590527f30e017a578033be8b2723b9ff967d2b23a930
+geva_hmm_init	GEVA HMM initial probability table	hmm_initial_probs.txt	176298	891877202908d6a34f3acc93bb39cd5b245721418be33d70819d4224651b0f82
+geva_hmm_emit	GEVA HMM emission probability table	hmm_emission_probs.txt	36124	448f98185c83c362a5f15d5409887fa7d236868145ece88e346d569bdd11fca5
