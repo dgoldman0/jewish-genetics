@@ -1,0 +1,32 @@
+root_id	site	mean_ce	sex	y_branches	y_proj	y_flags	mt_branches	mt_proj	mt_flags	y_nonroot_compat	y_nonroot_exact	mt_nonroot_compat	mt_nonroot_exact
+I13862.AG	Erfurt (Thuringia, Erfurt, Ackerhof)	1325.0	M	T-Y105938	-	damage.ds.half=0.029	K1a1b1a	-	damage.ds.half=0.029	0	0	0	0
+I13863.AG.TW	Erfurt (Thuringia, Erfurt, Ackerhof)	1325.0	F	-	-	-	K1a9	-	damage.ds.half=0.025	0	0	0	0
+I13864.AG	Erfurt (Thuringia, Erfurt, Ackerhof)	1325.0	M	J-Y15223	J-Y15223	-	H3p	H3p	-	40	0	121	0
+I13865.AG	Erfurt (Thuringia, Erfurt, Ackerhof)	1325.0	M	R-Y19847	-	damage.ds.half=0.027	L2a1l2a	-	damage.ds.half=0.027	0	0	0	0
+I13866.AG	Erfurt (Thuringia, Erfurt, Ackerhof)	1325.0	M	J-ZS2622	J-ZS2622	-	K1a1b1a	K1a1b1a	-	54	0	30	0
+I13867.AG	Erfurt (Thuringia, Erfurt, Ackerhof)	1325.0	F	-	-	-	K1a1b1a	K1a1b1a	-	0	0	30	0
+I13868.AG	Erfurt (Thuringia, Erfurt, Ackerhof)	1325.0	M	R-L4	R-L4	-	H1as2	H1as2	-	195	0	152	0
+I13869.AG	Erfurt (Thuringia, Erfurt, Ackerhof)	1291.0	F	-	-	-	H11b1	H11b1	-	0	0	103	3
+I14736.AG	Erfurt (Thuringia, Erfurt, Ackerhof)	1325.0	F	-	-	-	K1a1b1a	-	damage.ss.USER=0.045	0	0	0	0
+I14738.SG	Erfurt (Thuringia, Erfurt, Ackerhof)	1325.0	F	-	-	-	-	-	-	0	0	0	0
+I14740.SG	Erfurt (Thuringia, Erfurt, Ackerhof)	1347.0	F	-	-	-	-	-	-	0	0	0	0
+I14741.AG.TW	Erfurt (Thuringia, Erfurt, Ackerhof)	1341.0	F	-	-	-	K1a1b1a	K1a1b1a	-	0	0	30	0
+I14847.SG	Erfurt (Thuringia, Erfurt, Ackerhof)	1325.0	M	E-Y6923	E-Y6923	-	-	-	-	14	0	0	0
+I14850.AG	Erfurt (Thuringia, Erfurt, Ackerhof)	1346.0	F	-	-	-	U1b1	-	damage.ss.USER=0.032	0	0	0	0
+I14851.AG	Erfurt (Thuringia, Erfurt, Ackerhof)	1346.0	F	-	-	-	K1a1b1a	-	damage.ss.USER=0.032	0	0	0	0
+I14852.AG.TW	Erfurt (Thuringia, Erfurt, Ackerhof)	1325.0	F	-	-	-	H6a1a1a	-	mtcontam=[0.954,0.978]	0	0	0	0
+I14853.AG	Erfurt (Thuringia, Erfurt, Ackerhof)	1344.0	M	R-FGC14608	-	damage.ss.USER=0.05	U1b1	-	damage.ss.USER=0.05	0	0	0	0
+I14897.AG.TW	Erfurt (Thuringia, Erfurt, Ackerhof)	1347.0	F	-	-	-	J1c1	J1c1	-	0	0	40	10
+I14898.AG	Erfurt (Thuringia, Erfurt, Ackerhof)	1335.0	F	-	-	-	U1b1	U1b1	-	0	0	4	1
+I14901.AG	Erfurt (Thuringia, Erfurt, Ackerhof)	1325.0	F	-	-	-	HV1b2	HV1b2	-	0	0	19	0
+I14903.AG	Erfurt (Thuringia, Erfurt, Ackerhof)	1325.0	F	-	-	-	K1a1b1a	K1a1b1a	-	0	0	30	0
+I14904.AG	Erfurt (Thuringia, Erfurt, Ackerhof)	1344.0	M	R-Y35893	R-Y35893	-	T1a1b	T1a1b	-	129	0	88	5
+ROQ13	Tarrega_LesRoquetes_FS54	1348.0	F	-	-	-	H1bo	H1bo	-	0	0	153	1
+ROQ2	Tarrega_LesRoquetes_FS166	1348.0	M	E-CTS9507	-	-	U4a2	U4a2	-	0	0	39	13
+ROQ3	Tarrega_LesRoquetes_FS164	1348.0	F	-	-	-	J1c1f	J1c1f	-	0	0	27	0
+ROQ4	Tarrega_LesRoquetes_FS164	1348.0	M	G-PH1944*(xG-Y286694,G-Y107250)	-	-	M1a1b1c	M1a1b1c	-	0	0	5	0
+ROQ5	Tarrega_LesRoquetes_FS164	1348.0	F	-	-	-	L2a1c+16129	-	-	0	0	0	0
+ROQ7	Tarrega_LesRoquetes_FS164	1348.0	M	E-Y231455	-	-	R0a4	R0a4	-	0	0	9	0
+SB604.SG	Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)	1200.0	M	J-ZS4306	J-ZS4306	-	J1c5c1	J1c5c1	-	55	0	21	0
+SB605.SG	Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)	1200.0	F	-	-	-	H5c2	H5c2	-	0	0	136	0
+SB676.SG	Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)	1200.0	M	-	-	Review manual Y annotation SB676_S1_L004	H3w	H3w	-	0	0	122	1

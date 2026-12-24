@@ -1,0 +1,5 @@
+source_calls	regime	total_ancibd	eligible_segs	eligible_hard0	pass_both_hard0	pass_pairs_hard0	eligible_clean_strict	pass_both_clean_strict	pass_pairs_clean_strict
+clean2m	ge12	45	44	43	33	10	29	23	10
+clean2m	8_to_12	43	36	36	20	9	27	16	8
+aadr_raw	ge12	45	44	43	34	10	29	25	10
+aadr_raw	8_to_12	43	36	36	14	9	27	12	9

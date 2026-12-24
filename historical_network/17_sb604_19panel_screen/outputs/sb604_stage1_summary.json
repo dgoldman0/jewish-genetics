@@ -1,0 +1,32 @@
+{
+  "yfull_terminal": "J-ZS4306",
+  "yfull_path": [
+    "J",
+    "J1",
+    "J-Z2215",
+    "J-Z2217",
+    "J-L620",
+    "J-PF4816",
+    "J-L136",
+    "J-P58",
+    "J-CTS9721",
+    "J-Z643",
+    "J-Z1865",
+    "J-Z1853",
+    "J-Z2331",
+    "J-Y15152",
+    "J-ZS4336",
+    "J-ZS4312",
+    "J-Y6384",
+    "J-ZS4306"
+  ],
+  "yfull_snps_tested": 6372,
+  "sb604_check_audit_tv_conc_vs_aadr": 0.879652,
+  "gate1_s14_reproduced_segments": 128,
+  "admitted_main": 33,
+  "admitted_exp8_only": 16,
+  "main_total_links": 197,
+  "exp8_total_links": 367,
+  "n_3way_checks": 26,
+  "n_3way_zero_conflict": 7
+}
