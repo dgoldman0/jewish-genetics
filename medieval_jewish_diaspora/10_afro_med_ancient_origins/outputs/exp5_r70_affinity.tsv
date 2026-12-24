@@ -1,0 +1,11 @@
+reference	n_inds	r70_carried_snps	clade_called	clade_match_frac	poly_46_48_mis_ratio
+HGDP00672.DG_Sardinian	1	16	16	1.0	0.9453
+I22852.AG_Tunisia_3914BCE	1	16	10	0.8	0.7969
+KPN015.AG_Denmark_1050CE	1	16	6	0.0	1.0511
+HGDP00635.DG_BedouinA	1	16	16	0.4375	0.6839
+HGDP00568.DG_Druze	1	16	16	0.3438	0.762
+SSA_West	476	16	7584	0.3217	0.7848
+SSA_East_Horn_Sudan	339	16	2828	0.1734	0.8599
+SSA_Central_South	95	16	1011	0.2047	0.8543
+North_Africa_Modern	31	16	496	0.0655	0.8018
+Europe_Modern	674	16	10540	0.0043	0.8028

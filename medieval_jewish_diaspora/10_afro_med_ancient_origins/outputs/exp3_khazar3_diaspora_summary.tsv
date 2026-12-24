@@ -1,0 +1,15 @@
+diaspora_group	n_inds	pooled_afr_calls	pooled_afr_rate	pooled_strict_der_calls	pooled_strict_der_rate	exact_med_hap_pockets_hit
+Jew_Ashkenazi	21	1491	0.01274	777	0.00901	0
+Jew_Italian	10	707	0.0099	368	0.00815	0
+Jew_Sephardi_West	25	1775	0.01465	925	0.01676	1
+Jew_NorthAfrican	32	2271	0.01982	1183	0.01479	0
+Jew_Mizrahi_Mesopotamian	45	3193	0.01159	1663	0.00722	0
+Jew_Yemenite	15	1065	0.02066	555	0.02523	0
+Jew_Ethiopian	12	852	0.13732	444	0.13626	0
+Samaritan	3	213	0.00939	111	0.0045	0
+NonJew_Sardinian	28	1988	0.00402	1036	0.00434	0
+NonJew_Italian_Sicilian	43	3051	0.00639	1591	0.00754	0
+NonJew_Europe	138	9790	0.00235	5103	0.00186	0
+NonJew_NorthAfrican	49	3478	0.07059	1812	0.06512	1
+NonJew_Levant_Arabia	205	14549	0.03279	7581	0.03067	1
+NonJew_SubSaharan_Africa	118	8377	0.26042	4365	0.22085	0

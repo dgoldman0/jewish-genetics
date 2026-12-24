@@ -1,0 +1,5 @@
+pocket	chrom	mb_start	mb_end	med_anchor	kh_iid	fine_pop	diaspora_group	kh_snps	kh_oh_count	kh_oh_pct	kh_afr_hits
+P02	2	160	164	I14739.AG:Erfurt(h1)	Egypt6	Egyptans	NonJew_NorthAfrican	79	1	1.266	1
+P02	2	160	164	I14739.AG:Erfurt(h1)	Lebanon7	Lebanese	NonJew_Levant_Arabia	79	0	0.0	0
+P02	2	160	164	I14739.AG:Erfurt(h1)	HGDP00729	Palestinian	NonJew_Levant_Arabia	79	0	0.0	0
+P08	3	96	100	ROQ2:Tarrega(h0)	sephardic6tur	Sephardic_Jews	Jew_Sephardi_West	137	0	0.0	1

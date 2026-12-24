@@ -1,0 +1,6 @@
+pocket	chrom	core_mb	med_anchor	carried_afr_snps	carried_strict_der	af_ssa_west	af_ssa_east	af_ssa_cs	af_nafr_mod	af_nafr_anc	af_levant_anc	af_eur_mod	der_ssa_west	der_ssa_east	der_ssa_cs	der_nafr_mod
+P02	2	160-164Mb	I14739.AG:Erfurt(h1)	13	12	0.2126	0.1401	0.1865	0.0448	0.0029	0.0015	0.00243	0.2033	0.1357	0.185	0.0391
+P04	8	32-36Mb	I13863.AG.TW:Erfurt(h1)	22	6	0.2617	0.3063	0.3008	0.1557	0.0589	0.0369	0.0074	0.1928	0.2378	0.1781	0.1505
+P07	3	30-32Mb	I14852.AG.TW:Erfurt(h0)	17	9	0.2463	0.2041	0.3086	0.0313	0.0077	0.0098	0.0046	0.2278	0.1854	0.2392	0.0341
+P08	3	96-100Mb	ROQ2:Tarrega(h0)	27	14	0.338	0.3109	0.387	0.0878	0.0411	0.0105	0.00492	0.2811	0.2702	0.3001	0.0924
+P14	8	14-16Mb	I13865.AG:Erfurt(h0)	23	20	0.2374	0.1758	0.162	0.1152	0.0277	0.0088	0.00245	0.2339	0.1753	0.148	0.1185

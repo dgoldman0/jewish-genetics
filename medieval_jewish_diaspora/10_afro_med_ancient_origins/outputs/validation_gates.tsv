@@ -1,0 +1,4 @@
+gate	status	detail
+Gate1_Study09_5019_SNPs	PASS	n_afr=5019, n_tv=968
+Gate2a_khazar3_GH272_polarity	PASS	r_AF=0.97924 across 5589 shared SNPs
+Gate2b_h5_35_polarity	PASS	min I14903 homozygote agreement=0.9966 across 10 chroms

@@ -1,0 +1,73 @@
+pocket	core_mb	med_anchor	era	genetic_id	corridor	country	group_id	mean_ce	carried_afr_hits	carried_afr_frac	core_poly_snps	core_mis_ratio
+P02	160-164Mb	I14739.AG:Erfurt(h1)	ancient	I15331.AG	Historic_Colonial_African_Diaspora	USA	USA_Maryland_Historic_AfricanAmerican	1812.0	7/10	0.7	173	0.5985
+P02	160-164Mb	I14739.AG:Erfurt(h1)	ancient	KIN002.AG	SSA_Central_South	Democratic Republic of the Congo	DemocraticRepublicoftheCongo_Protohistoric	1749.0	5/9	0.5556	89	0.6306
+P02	160-164Mb	I14739.AG:Erfurt(h1)	ancient	I15330.AG	Historic_Colonial_African_Diaspora	USA	USA_Maryland_Historic_AfricanAmerican	1812.0	4/6	0.6667	114	0.6704
+P02	160-164Mb	I14739.AG:Erfurt(h1)	ancient	STM1.SG	Historic_Colonial_African_Diaspora	Sint Maarten	SaintMartin_Colonial_African	1650.0	3/6	0.5	63	0.7558
+P02	160-164Mb	I14739.AG:Erfurt(h1)	ancient	I37212	LateAntique_Medieval_Iberia_Italy	Spain	Roman_Visigoth	450.0	6/11	0.5455	204	0.849
+P02	160-164Mb	I14739.AG:Erfurt(h1)	ancient	I15337.AG	Historic_Colonial_African_Diaspora	USA	USA_Maryland_Historic_AfricanAmerican	1812.0	4/8	0.5	101	0.8882
+P02	160-164Mb	I14739.AG:Erfurt(h1)	modern	HG02861.DG	SSA_West	Gambia	GWD	1950.0	13/13	1.0	211	0.0778
+P02	160-164Mb	I14739.AG:Erfurt(h1)	modern	HG03567.DG	SSA_West	Sierra Leone	MSL	1950.0	13/13	1.0	223	0.1061
+P02	160-164Mb	I14739.AG:Erfurt(h1)	modern	HG01945.DG	Other_World	Peru	PEL	1950.0	10/13	0.7692	216	0.1228
+P02	160-164Mb	I14739.AG:Erfurt(h1)	modern	HG03027.DG	SSA_West	Gambia	GWD	1950.0	11/13	0.8462	230	0.144
+P02	160-164Mb	I14739.AG:Erfurt(h1)	modern	NA18507.DG	SSA_West	Nigeria	YRI	1950.0	12/13	0.9231	227	0.1445
+P02	160-164Mb	I14739.AG:Erfurt(h1)	modern	NA19247.DG	SSA_West	Nigeria	YRI	1950.0	9/13	0.6923	251	0.1582
+P02	160-164Mb	I14739.AG:Erfurt(h1)	modern	HG02760.DG	SSA_West	Gambia	GWD	1950.0	9/13	0.6923	233	0.1591
+P02	160-164Mb	I14739.AG:Erfurt(h1)	modern	HG02051.DG	Historic_Colonial_African_Diaspora	Barbados	ACB	1950.0	13/13	1.0	240	0.1603
+P04	32-36Mb	I13863.AG.TW:Erfurt(h1)	ancient	ST2334.SG	Central_North_East_Europe	Belgium	Belgium_HighMedieval	1150.0	10/18	0.5556	242	0.6891
+P04	32-36Mb	I13863.AG.TW:Erfurt(h1)	ancient	I7233.AG	Balkans_Carpathian	North Macedonia	NorthMacedonia_IA	-850.0	9/17	0.5294	306	0.7214
+P04	32-36Mb	I13863.AG.TW:Erfurt(h1)	ancient	SFI-15.SG	Levant_Arabia_Mesopotamia	Lebanon	Lebanon_ImperialRoman	-77.0	9/17	0.5294	345	0.7214
+P04	32-36Mb	I13863.AG.TW:Erfurt(h1)	ancient	I24194.AG	NorthAfrica_Punic_Roman_Med	Tunisia	Tunisia_Punic	-550.0	9/15	0.6	280	0.743
+P04	32-36Mb	I13863.AG.TW:Erfurt(h1)	ancient	R10340.SG	Prehistoric_IA_Iberia_Italy	Italy	Italy_Lazio_IA_Etruscan	-378.0	9/16	0.5625	298	0.7472
+P04	32-36Mb	I13863.AG.TW:Erfurt(h1)	ancient	SZ32.AG	Balkans_Carpathian	Hungary	Hungary_Lombards-1	525.0	7/14	0.5	285	0.7486
+P04	32-36Mb	I13863.AG.TW:Erfurt(h1)	ancient	I18839.AG	Balkans_Carpathian	Hungary	Hungary_IA_LaTene	-250.0	11/12	0.9167	212	0.7718
+P04	32-36Mb	I13863.AG.TW:Erfurt(h1)	ancient	I3948.AG	Balkans_Carpathian	Croatia	Croatia_N_Cardial	-5913.0	9/15	0.6	258	0.7809
+P04	32-36Mb	I13863.AG.TW:Erfurt(h1)	modern	HG01188.DG	Other_World	Puerto Rico	PUR	1950.0	19/21	0.9048	288	0.3827
+P04	32-36Mb	I13863.AG.TW:Erfurt(h1)	modern	HG02982.DG	SSA_West	Gambia	GWD	1950.0	14/21	0.6667	286	0.4144
+P04	32-36Mb	I13863.AG.TW:Erfurt(h1)	modern	HG01390.DG	Other_World	Colombia	CLM	1950.0	19/21	0.9048	315	0.4798
+P04	32-36Mb	I13863.AG.TW:Erfurt(h1)	modern	HG03867.DG	Other_World	India	ITU	1950.0	19/21	0.9048	264	0.509
+P04	32-36Mb	I13863.AG.TW:Erfurt(h1)	modern	NA19789.DG	Other_World	USA	MXL	1950.0	19/21	0.9048	214	0.512
+P04	32-36Mb	I13863.AG.TW:Erfurt(h1)	modern	NA18504.DG	SSA_West	Nigeria	YRI	1950.0	11/21	0.5238	316	0.516
+P04	32-36Mb	I13863.AG.TW:Erfurt(h1)	modern	NA20851.DG	Other_World	USA	GIH	1950.0	19/21	0.9048	314	0.5236
+P04	32-36Mb	I13863.AG.TW:Erfurt(h1)	modern	NA19095.DG	SSA_West	Nigeria	YRI	1950.0	21/21	1.0	303	0.5259
+P07	30-32Mb	I14852.AG.TW:Erfurt(h0)	ancient	mota.DG	SSA_East_Horn_Sudan	Ethiopia	Ethiopia_MotaCave_4500BP	-2520.0	13/17	0.7647	223	0.4659
+P07	30-32Mb	I14852.AG.TW:Erfurt(h0)	ancient	I18522.AG	SSA_East_Horn_Sudan	Sudan	Sudan_KulubnartiS_Christian	850.0	4/8	0.5	80	0.6572
+P07	30-32Mb	I14852.AG.TW:Erfurt(h0)	ancient	OAK007.AG	SSA_Central_South	South Africa	SouthAfrica_LateHolocene	571.0	9/17	0.5294	269	0.8111
+P07	30-32Mb	I14852.AG.TW:Erfurt(h0)	ancient	I10874.AG	SSA_West	Cameroon	Cameroon_ShumLaka_SMA	-1185.0	9/17	0.5294	314	0.8298
+P07	30-32Mb	I14852.AG.TW:Erfurt(h0)	ancient	Zana.SG	Historic_Colonial_African_Diaspora	Georgia	Georgia_Tkhina_19thCentury-oAfrican	1890.0	8/16	0.5	315	0.8544
+P07	30-32Mb	I14852.AG.TW:Erfurt(h0)	ancient	ZKU002.SG	Central_North_East_Europe	Czechia	Czechia_Zlatykun_IUP	-43925.0	8/16	0.5	326	1.0361
+P07	30-32Mb	I14852.AG.TW:Erfurt(h0)	modern	HG02455.DG	Historic_Colonial_African_Diaspora	Barbados	ACB	1950.0	13/17	0.7647	234	0.3362
+P07	30-32Mb	I14852.AG.TW:Erfurt(h0)	modern	HG03057.DG	SSA_West	Sierra Leone	Mende	1950.0	16/17	0.9412	230	0.3753
+P07	30-32Mb	I14852.AG.TW:Erfurt(h0)	modern	NA19318.DG	SSA_East_Horn_Sudan	Kenya	LWK	1950.0	13/17	0.7647	231	0.3932
+P07	30-32Mb	I14852.AG.TW:Erfurt(h0)	modern	HG02343.DG	Historic_Colonial_African_Diaspora	Barbados	ACB	1950.0	16/17	0.9412	231	0.3946
+P07	30-32Mb	I14852.AG.TW:Erfurt(h0)	modern	NA19030.DG	SSA_East_Horn_Sudan	Kenya	LWK	1950.0	13/17	0.7647	210	0.4013
+P07	30-32Mb	I14852.AG.TW:Erfurt(h0)	modern	HG03539.DG	SSA_West	Gambia	GWD	1950.0	15/17	0.8824	209	0.4099
+P07	30-32Mb	I14852.AG.TW:Erfurt(h0)	modern	NA19399.DG	SSA_East_Horn_Sudan	Kenya	LWK	1950.0	17/17	1.0	246	0.416
+P07	30-32Mb	I14852.AG.TW:Erfurt(h0)	modern	NA18870.DG	SSA_West	Nigeria	YRI	1950.0	14/17	0.8235	229	0.4173
+P08	96-100Mb	ROQ2:Tarrega(h0)	ancient	I8802.AG	SSA_East_Horn_Sudan	Kenya	Kenya_IA_Pastoral-o	939.0	11/19	0.5789	297	0.6253
+P08	96-100Mb	ROQ2:Tarrega(h0)	ancient	I10871.DG	SSA_West	Cameroon	Cameroon_ShumLaka_SMA	-5963.0	16/26	0.6154	306	0.6622
+P08	96-100Mb	ROQ2:Tarrega(h0)	ancient	I10874.AG	SSA_West	Cameroon	Cameroon_ShumLaka_SMA	-1185.0	14/27	0.5185	417	0.6909
+P08	96-100Mb	ROQ2:Tarrega(h0)	ancient	I8920.AG	SSA_East_Horn_Sudan	Kenya	Kenya_PastoralN	-286.0	9/16	0.5625	247	0.7012
+P08	96-100Mb	ROQ2:Tarrega(h0)	ancient	I10873.AG	SSA_West	Cameroon	Cameroon_ShumLaka_SMA	-1147.0	14/27	0.5185	431	0.7477
+P08	96-100Mb	ROQ2:Tarrega(h0)	ancient	I10873.SG	SSA_West	Cameroon	Cameroon_ShumLaka_SMA	-1147.0	15/25	0.6	432	0.8288
+P08	96-100Mb	ROQ2:Tarrega(h0)	ancient	OAK012.AG	SSA_Central_South	South Africa	SouthAfrica_LateHolocene	-3731.0	9/14	0.6429	212	0.9121
+P08	96-100Mb	ROQ2:Tarrega(h0)	ancient	OAK013.AG	SSA_Central_South	South Africa	SouthAfrica_LateHolocene	-3802.0	9/15	0.6	269	0.9932
+P08	96-100Mb	ROQ2:Tarrega(h0)	modern	HG01271.DG	Other_World	Colombia	CLM	1950.0	27/27	1.0	278	0.0
+P08	96-100Mb	ROQ2:Tarrega(h0)	modern	HG02236.DG	LateAntique_Medieval_Iberia_Italy	Spain	IBS	1950.0	27/27	1.0	249	0.0
+P08	96-100Mb	ROQ2:Tarrega(h0)	modern	HG01979.DG	Other_World	Peru	PEL	1950.0	27/27	1.0	288	0.0
+P08	96-100Mb	ROQ2:Tarrega(h0)	modern	NA19138.DG	SSA_West	Nigeria	YRI	1950.0	25/27	0.9259	302	0.2773
+P08	96-100Mb	ROQ2:Tarrega(h0)	modern	HG02819.DG	SSA_West	Gambia	GWD	1950.0	26/27	0.963	283	0.2807
+P08	96-100Mb	ROQ2:Tarrega(h0)	modern	NA18881.DG	SSA_West	Nigeria	YRI	1950.0	21/27	0.7778	290	0.3121
+P08	96-100Mb	ROQ2:Tarrega(h0)	modern	HG02805.DG	SSA_West	Gambia	GWD	1950.0	24/27	0.8889	299	0.3243
+P08	96-100Mb	ROQ2:Tarrega(h0)	modern	HG02051.DG	Historic_Colonial_African_Diaspora	Barbados	ACB	1950.0	16/27	0.5926	314	0.3245
+P14	14-16Mb	I13865.AG:Erfurt(h0)	ancient	I10860.AG	Historic_Colonial_African_Diaspora	Mexico	Mexico_Colonial_African	1600.0	6/12	0.5	225	0.6608
+P14	14-16Mb	I13865.AG:Erfurt(h0)	ancient	MOL001.AG	SSA_East_Horn_Sudan	Kenya	Kenya_PastoralN	586.0	8/16	0.5	351	0.7508
+P14	14-16Mb	I13865.AG:Erfurt(h0)	ancient	MUN001.AG	SSA_East_Horn_Sudan	Uganda	Uganda_LIA	1500.0	7/13	0.5385	133	0.8778
+P14	14-16Mb	I13865.AG:Erfurt(h0)	ancient	I15331.AG	Historic_Colonial_African_Diaspora	USA	USA_Maryland_Historic_AfricanAmerican	1812.0	7/14	0.5	267	0.9198
+P14	14-16Mb	I13865.AG:Erfurt(h0)	modern	NA19466.DG	SSA_East_Horn_Sudan	Kenya	LWK	1950.0	12/23	0.5217	377	0.2395
+P14	14-16Mb	I13865.AG:Erfurt(h0)	modern	NA18861.DG	SSA_West	Nigeria	YRI	1950.0	18/23	0.7826	379	0.2475
+P14	14-16Mb	I13865.AG:Erfurt(h0)	modern	HG03169.DG	SSA_West	Nigeria	ESN	1950.0	16/23	0.6957	336	0.2945
+P14	14-16Mb	I13865.AG:Erfurt(h0)	modern	HG03061.DG	SSA_West	Sierra Leone	MSL	1950.0	16/23	0.6957	376	0.2989
+P14	14-16Mb	I13865.AG:Erfurt(h0)	modern	HG02052.DG	Historic_Colonial_African_Diaspora	Barbados	ACB	1950.0	15/23	0.6522	343	0.3001
+P14	14-16Mb	I13865.AG:Erfurt(h0)	modern	HG02613.DG	SSA_West	Gambia	GWD	1950.0	13/23	0.5652	398	0.3061
+P14	14-16Mb	I13865.AG:Erfurt(h0)	modern	HG03136.DG	SSA_West	Nigeria	ESN	1950.0	16/23	0.6957	362	0.331
+P14	14-16Mb	I13865.AG:Erfurt(h0)	modern	HG02595.DG	SSA_West	Gambia	GWD	1950.0	15/23	0.6522	394	0.3469
