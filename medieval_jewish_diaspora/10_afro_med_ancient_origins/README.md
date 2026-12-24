@@ -114,6 +114,7 @@ Screening all ancient non-Sub-Saharan, non-colonial, non-archaic burials across 
 - **Analysis script:** [run_afro_med_origins.py](run_afro_med_origins.py)
 - **Figure builder:** [make_figure.py](make_figure.py)
 - **Standalone offline verifier:** [verify.py](verify.py) (`python3 -B verify.py`)
+- **Ancient Mediterranean follow-up note (`adna-cross-site-kinship` handoff):** [ADNA_FOLLOWUP.md](ADNA_FOLLOWUP.md)
 - **Public input provenance:** [outputs/inputs.tsv](outputs/inputs.tsv) (`25` public datasets, SHA-256 verified)
 - **Result tables (`outputs/`):**
   - [validation_gates.tsv](outputs/validation_gates.tsv)
