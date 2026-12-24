@@ -1,0 +1,13 @@
+broad_group	registered_participants	sb604_participants	sb604_pct	sb605_participants	sb605_pct	sb676_participants	sb676_pct	norwich3_any_participants	norwich3_any_pct	norwich3_endpoint_hits	erfurt_tarrega_participants	erfurt_tarrega_pct
+Bray_Ashkenazi	467	125	26.77	130	27.84	160	34.26	305	65.31	640	464	99.36
+Central_South_Asia_HornAfrica	437	5	1.14	11	2.52	13	2.97	23	5.26	32	46	10.53
+Levant_NonJewish	111	10	9.01	6	5.41	2	1.8	17	15.32	22	47	42.34
+OutOfRegion_Strict_Negative_Control	184	5	2.72	0	0.0	0	0.0	5	2.72	6	18	9.78
+Mediterranean_West_Europe	85	0	0.0	2	2.35	0	0.0	2	2.35	2	2	2.35
+Unlabeled_Tartu_GRC_Batch	43	0	0.0	1	2.33	0	0.0	1	2.33	1	8	18.6
+Other_Jewish_Diaspora	20	0	0.0	1	5.0	0	0.0	1	5.0	1	2	10.0
+Anatolia_Caucasus_Iran	250	0	0.0	0	0.0	0	0.0	0	0.0	0	17	6.8
+East_Central_North_Europe	248	0	0.0	0	0.0	0	0.0	0	0.0	0	6	2.42
+Arabia_NorthAfrica_NonJewish	67	0	0.0	0	0.0	0	0.0	0	0.0	0	6	8.96
+Samaritan	3	0	0.0	0	0.0	0	0.0	0	0.0	0	3	100.0
+Other_Unlabeled	1	0	0.0	0	0.0	0	0.0	0	0.0	0	0	0.0

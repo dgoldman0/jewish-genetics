@@ -1,0 +1,4 @@
+check	expected	observed	status
+study15_main_12cm_direct_monotone	141	141	PASS
+study15_exploratory_8cm_direct_monotone	231	231	PASS
+study15_exploratory_8cm_direct_norwich_quartets	46	46	PASS

@@ -1,0 +1,5 @@
+panel	registered	with_entry	with_extension	extension_intervals	intervals_from_norwich	participants_from_norwich	intervals_to_norwich	participants_to_norwich	intervals_from_sb604	participants_from_sb604	intervals_to_sb604	participants_to_sb604	cal10_obs_4cm	cal10_exp_4cm	cal10_p_4cm	cal11_obs_4cm	cal11_exp_4cm	cal11_p_4cm	loci_pairs	loci_triples
+norwich3_main_12cm	1916	619	143	136	0	0	26	27	0	0	12	15	143	124.0381	0.1295	143	124.0932	0.1348	197	2
+norwich3_main_12cm_direct	1916	648	190	188	52	64	78	85	16	22	41	56	190	171.1558	0.1009	190	174.8646	0.1720	197	2
+norwich3_exploratory_8cm	1916	619	228	426	0	0	197	90	0	0	49	30	228	185.5114	0.0080	228	185.5590	0.0063	367	11
+norwich3_exploratory_8cm_direct	1916	648	267	487	61	74	258	143	16	22	83	74	267	230.3417	0.0091	267	235.3531	0.0324	367	11

@@ -1,0 +1,26 @@
+audit_group	rank_or_seed	total_tested	target_id	panel	mean_ce	site	n_all	n_tv	ratio_all	z_all	ratio_tv	z_tv	note
+chr8_122_132_consensus_rank	1	4735	I14762.SG	aegean_anatolia_ba	-1633.0	Oylum Höyük (Southeast Turkey, Kilis)	783	128	0.5911	6.543	0.454	3.599	unrelated_background_peer
+chr8_122_132_consensus_rank	2	4735	I4097.AG	middle_east	-1354.0	Hasanlu (West Azerbaijan Province, Naqadeh County)	813	136	0.6124	6.295	0.463	3.624	unrelated_background_peer
+chr8_122_132_consensus_rank	3	4735	CGG_2_107489.SG	iron_age_nw_europe	186.0	Mosede Fort (Zealand)	933	153	0.6426	6.209	0.5135	3.403	unrelated_background_peer
+chr8_122_132_consensus_rank	4	4735	SZA-7.SG	carpathian_migration	950.0	Szegvár-Szőlőkalja (Csongrád-Csanád County, Szentes)	908	151	0.6523	5.976	0.5743	2.986	unrelated_background_peer
+chr8_122_132_consensus_rank	5	4735	I30932.TW	roman_iberia	600.0	Zaragoza, Épila, Las Lomas del Molino	588	98	0.5944	5.621	0.5183	2.887	I30932.TW_top_Stage3B_lead
+chr8_122_132_consensus_rank	6	4735	I8208.AG.TW	punic_greek_med	-276.0	Necrópolis Granada (Catalonia, Girona, Empúries)	937	155	0.6778	5.588	0.6239	2.657	unrelated_background_peer
+chr8_122_132_consensus_rank	7	4735	I15048.AG	iron_age_nw_europe	-425.0	Radovesice-2 (Ústecký Region, Litoměřice District)	569	98	0.5908	5.557	0.5857	2.415	unrelated_background_peer
+chr8_122_132_consensus_rank	8	4735	R11120.SG	roman_italy	200.0	Isola Sacra (Lazio, Rome)	656	112	0.6357	5.433	0.6906	1.878	unrelated_background_peer
+chr8_122_132_consensus_rank	9	4735	PCA0103.SG	iron_age_nw_europe	194.0	Masłomęcz (Lublin Province, Hrubieszów County, Hrubieszów)	737	124	0.6588	5.403	0.6224	2.407	unrelated_background_peer
+chr8_122_132_consensus_rank	10	4735	CGG_2_022460.SG	medieval_nw_europe	539.0	Bucy_le_Long (Aisne_Haut_de_France)	971	162	0.6988	5.34	0.7599	1.748	unrelated_background_peer
+chr8_122_132_consensus_rank	11	4735	I11712.AG	iron_age_nw_europe	-61.0	Bratislava-Castle (Bratislava Region, Bratislava I District)	605	100	0.6207	5.242	0.496	2.919	unrelated_background_peer
+chr8_122_132_consensus_rank	12	4735	KOS017.SG	medieval_nw_europe	700.0	Koksijde (Abbey of Saint Idesbald)	984	164	0.7104	5.156	0.6721	2.391	unrelated_background_peer
+chr8_122_132_consensus_rank	13	4735	hvr009.SG	iron_age_nw_europe	137.0	Horvnes (Nordland, Alstahaug)	985	164	0.7187	5.013	0.56	3.207	unrelated_background_peer
+chr8_122_132_consensus_rank	14	4735	I25510.AG	iron_age_nw_europe	-200.0	Kútvölgyi-dűlő-Zamárdi-56-89 (Somogy County, Siófok)	614	102	0.6375	4.987	0.6969	1.703	unrelated_background_peer
+chr8_122_132_consensus_rank	15	4735	GDF1349-A.SG	iron_age_nw_europe	-400.0	Barbuise les Grèves de Frécul (Grand Est Region, Aube Department, Nogent-sur-Seine Arrondissement)	690	130	0.6684	4.948	0.5522	2.952	unrelated_background_peer
+chr4_21_33_szk180_vs_bray_seeds	S09929:B0025xB0103	10	SZK-180.SG	carpathian_migration	675.0	Szeged-Kundomb	240	48	0.6475	0.4929	0.6111	0.0	ROQ7_mis_ratio=0.493_vs_SZK180_mis_ratio=0.648_tv=0.611
+chr4_21_33_szk180_vs_bray_seeds	S09930:B0025xB0148	10	SZK-180.SG	carpathian_migration	675.0	Szeged-Kundomb	234	48	0.7236	0.5664	0.7599	0.0	ROQ7_mis_ratio=0.566_vs_SZK180_mis_ratio=0.724_tv=0.760
+chr4_21_33_szk180_vs_bray_seeds	S09933:B0025xB0247	10	SZK-180.SG	carpathian_migration	675.0	Szeged-Kundomb	261	56	0.731	0.4765	0.8072	0.0	ROQ7_mis_ratio=0.477_vs_SZK180_mis_ratio=0.731_tv=0.807
+chr4_21_33_szk180_vs_bray_seeds	S09958:B0071xB0466	10	SZK-180.SG	carpathian_migration	675.0	Szeged-Kundomb	266	54	0.7454	0.4983	0.828	0.0	ROQ7_mis_ratio=0.498_vs_SZK180_mis_ratio=0.745_tv=0.828
+chr4_21_33_szk180_vs_bray_seeds	S09969:B0103xB0247	10	SZK-180.SG	carpathian_migration	675.0	Szeged-Kundomb	268	56	0.7112	0.4504	0.8274	0.0	ROQ7_mis_ratio=0.450_vs_SZK180_mis_ratio=0.711_tv=0.827
+chr4_21_33_szk180_vs_bray_seeds	S09971:B0103xB0466	10	SZK-180.SG	carpathian_migration	675.0	Szeged-Kundomb	254	51	0.7172	0.461	0.8741	0.0	ROQ7_mis_ratio=0.461_vs_SZK180_mis_ratio=0.717_tv=0.874
+chr4_21_33_szk180_vs_bray_seeds	S10023:B0246xB0247	10	SZK-180.SG	carpathian_migration	675.0	Szeged-Kundomb	266	55	0.6974	0.4965	0.81	0.0	ROQ7_mis_ratio=0.497_vs_SZK180_mis_ratio=0.697_tv=0.810
+chr4_21_33_szk180_vs_bray_seeds	S10024:B0247xB0413	10	SZK-180.SG	carpathian_migration	675.0	Szeged-Kundomb	273	58	0.6702	0.4644	0.7777	0.0	ROQ7_mis_ratio=0.464_vs_SZK180_mis_ratio=0.670_tv=0.778
+chr4_21_33_szk180_vs_bray_seeds	S10043:B0379xB0413	10	SZK-180.SG	carpathian_migration	675.0	Szeged-Kundomb	273	62	0.6916	0.4537	0.7021	0.0	ROQ7_mis_ratio=0.454_vs_SZK180_mis_ratio=0.692_tv=0.702
+chr4_21_33_szk180_vs_bray_seeds	S10047:B0413xB0466	10	SZK-180.SG	carpathian_migration	675.0	Szeged-Kundomb	268	57	0.6767	0.4846	0.802	0.0	ROQ7_mis_ratio=0.485_vs_SZK180_mis_ratio=0.677_tv=0.802
