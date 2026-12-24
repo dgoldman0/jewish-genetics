@@ -1,0 +1,11 @@
+panel	community_split	loci	trios	locus_bins
+main	Erfurt	8	15	chr2:130,chr4:20,chr5:130,chr6:60,chr6:110,chr8:120,chr10:130,chr22:30
+main	Erfurt+Norwich	3	6	chr1:30,chr3:100,chr5:60
+main	Erfurt+Tarrega	1	1	chr1:90
+main	Norwich	4	5	chr4:40,chr4:50,chr10:110,chr12:90
+exploratory	Erfurt	9	23	chr1:80,chr2:130,chr5:130,chr5:140,chr6:60,chr6:110,chr8:120,chr10:130,chr22:30
+exploratory	Erfurt+Norwich	5	16	chr1:30,chr3:100,chr5:60,chr12:120,chr16:90
+exploratory	Erfurt+Norwich+Tarrega	1	44	chr4:20
+exploratory	Erfurt+Tarrega	1	1	chr1:90
+exploratory	Norwich	4	5	chr4:40,chr4:50,chr10:110,chr12:90
+exploratory	Norwich+Tarrega	1	1	chr9:80

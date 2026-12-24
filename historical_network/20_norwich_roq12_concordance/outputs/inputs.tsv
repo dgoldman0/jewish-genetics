@@ -1,0 +1,8 @@
+input_id	public_source_accession	size_bytes	sha256
+norwich_release_panel.jsonl	jewish-genetics network_registry/norwich_release main 12 cM panel (genetic-networks jewish.jsonl)	546186	e49bdbea5ed890fc93db2104997cd3030f18b75353a771db61e7c20b0c2df9fd
+norwich_release_exploratory.jsonl	jewish-genetics network_registry/norwich_release exploratory 8 cM panel (genetic-networks jewish-exploratory.jsonl)	566454	af09644828474b47e965cc25437bb1838cd40536d05944301463b2af52aad893
+study18_stage2_dual_carrier_calibration.tsv	jewish-genetics Study 18 standalone dual-carrier parity baseline	4168	6be9c29a882060b3963f1946c7021e078881903517b301f0fea868d3fd26c519
+study18_norwich3_direct_diploid_4way.tsv	jewish-genetics Study 18 GP>=0.99 4-way diploid evaluation (PRJEB55223 + Bray BB)	28379	a6b539857c0dfaa955c4c72cc0319ea627a0282f46411188f3658bffc0948edb
+genetic_network_concordance.py	genetic-network-discovery 0.8.2 genetic_network/concordance.py	20257	de0f947ac522ad0e56810f1f94c2222ea82006aeb1666f98698eaf9a216cbcbf
+blocks_11_perm_norwich3.tsv	Study 11 10-block Erfurt/Tarrega + 1 permutable 3-Norwich block	396	bfd2543729289597ead95a74e0f6d2c37b575915fb3b580c01af07f2b9f036ea
+blocks_10_fixed_norwich3.tsv	Study 11 10-block Erfurt/Tarrega + 3 fixed Norwich singleton blocks	396	49343b39e013c37189332a36f25471f3a51f4907301c24e72fa696b0e2130105
