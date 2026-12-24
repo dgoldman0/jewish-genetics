@@ -1,0 +1,3 @@
+target_id	root_id	chrom	start_cm	end_cm	len_cm	n_all_in	ratio_all_vs_chr_bg	n_tv_in	ratio_tv_vs_chr_bg	reg_z	reg_z_tv	verdict
+MDM002.SG	I14736.AG	18	15.92	27.54	11.62	987	0.8744	243	0.9718	1.4521	1.6967	REJECTED_ARTIFACT
+GRO005.TW	I14740.SG	17	47.02	65.43	18.41	4329	0.9537	1004	0.9627	0.3001	0.7047	REJECTED_ARTIFACT

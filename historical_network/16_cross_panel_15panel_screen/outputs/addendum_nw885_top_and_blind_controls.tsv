@@ -1,0 +1,63 @@
+partition	mode	root_id	target_id	is_blind_jewish	country	locality	aadr_group	mean_ce	overlap	tv	reg_ratio	reg_ratio_tv	reg_z	reg_z_tv	triggered	rare_lin	hmm_coinc_ge8_cm
+nw_continent	all_and_tv	I14901.AG	KOS001.SG	0	Belgium	Koksijde (Abbey of Saint Idesbald)	Belgium_EarlyMedieval	700.0	13305	2570	0.948117	0.913151	3.3109	2.6043	0	0	0
+nw_continent	all_and_tv	I14901.AG	ST2500.SG	0	Belgium	Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)	Belgium_HighMedieval	1150.0	7716	1500	0.949317	0.935615	2.5632	1.4948	0	0	0
+nw_continent	all_and_tv	I14853.AG	ST2654.SG	0	Belgium	Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)	Belgium_Medieval	1000.0	72363	14127	0.981492	0.982372	2.1524	1.1684	0	0	0
+nw_continent	all_and_tv	I14901.AG	ST0036.SG	0	Belgium	Trudoplein (Sint-Truiden)	Belgium_HighMedieval	1150.0	26781	5217	0.975084	1.008207	2.1202	-0.3491	0	0	0
+nw_continent	all_and_tv	I13863.AG.TW	I13870.AG	1	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	Germany_Medieval_Jewish-lowEastEU	1325.0	112758	21288	0.983754	0.988994	2.0914	0.8659	0	0	0
+nw_continent	all_and_tv	I14898.AG	OLV021.SG	0	Belgium	Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)	Belgium_Medieval	1000.0	30485	5653	0.976858	0.984583	2.0417	0.6779	0	0	0
+nw_continent	all_and_tv	I14898.AG	ST0162.SG	0	Belgium	Trudoplein (Sint-Truiden)	Belgium_EarlyMedieval	873.0	30485	5653	0.976858	0.984583	2.0417	0.6779	0	0	0
+nw_continent	all_and_tv	I14901.AG	ST0063.SG	0	Belgium	Trudoplein (Sint-Truiden)	Belgium_Medieval	1000.0	16158	3395	0.970883	0.992089	2.018	0.2731	0	0	0
+nw_continent	all_and_tv	I14901.AG	ST2329.SG	0	Belgium	Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)	Belgium_HighMedieval	1150.0	20914	4113	0.974053	0.958649	2.0004	1.5661	0	0	0
+nw_continent	all_and_tv	I13864.AG	ST2421.SG	0	Belgium	Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)	Belgium_HighMedieval	1150.0	196020	39654	0.986149	0.986131	1.9554	1.3593	0	0	0
+nw_continent	tv_only_dsminus	ROQ7	GRO014.AG	0	Netherlands	Martinikerkhof (Groningen)	Netherlands_Medieval_Saxon	875.0	193543	33155	0.997171	0.979151	0.4011	1.9645	0	0	0
+nw_continent	tv_only_dsminus	I14901.AG	STR164.AG	0	Belgium	St Rombout's (Vlaams Gewest, Antwerpen, Malines, Mechelen)	Belgium_HighMedieval_LateMedieval	1250.0	26050	5702	0.975913	0.957445	2.0288	1.8881	0	0	0
+nw_continent	tv_only_dsminus	I14898.AG	STR222.AG	0	Belgium	St Rombout's (Vlaams Gewest, Antwerpen, Malines, Mechelen)	Belgium_HighMedieval_LateMedieval	1250.0	57530	10629	0.987263	0.969393	1.3914	1.801	0	0	0
+nw_continent	tv_only_dsminus	I14853.AG	STR171.AG	0	Belgium	St Rombout's (Vlaams Gewest, Antwerpen, Malines, Mechelen)	Belgium_HighMedieval_LateMedieval	1250.0	156304	34387	0.988728	0.981525	1.5408	1.724	0	0	0
+nw_continent	tv_only_dsminus	I14741.AG.TW	STR182.AG	0	Belgium	St Rombout's (Vlaams Gewest, Antwerpen, Malines, Mechelen)	Belgium_HighMedieval	1218.0	270913	53029	0.998512	0.98509	0.2194	1.6032	0	0	0
+nw_continent	tv_only_dsminus	I14850.AG	STR162.AG	0	Belgium	St Rombout's (Vlaams Gewest, Antwerpen, Malines, Mechelen)	Belgium_HighMedieval_LateMedieval	1250.0	248557	48532	0.995738	0.985151	0.6214	1.5435	0	0	0
+nw_continent	tv_only_dsminus	I14853.AG	STR170.AG	0	Belgium	St Rombout's (Vlaams Gewest, Antwerpen, Malines, Mechelen)	Belgium_HighMedieval_LateMedieval	1338.0	180702	40200	0.998682	0.984755	0.1839	1.4947	0	0	0
+nw_continent	tv_only_dsminus	ROQ4	STR225.AG	0	Belgium	St Rombout's (Vlaams Gewest, Antwerpen, Malines, Mechelen)	Belgium_HighMedieval	1239.0	373414	73530	0.995747	0.988257	0.6464	1.394	0	0	0
+nw_continent	tv_only_dsminus	I13867.AG	STR170.AG	0	Belgium	St Rombout's (Vlaams Gewest, Antwerpen, Malines, Mechelen)	Belgium_HighMedieval_LateMedieval	1338.0	270241	61199	0.994079	0.987533	0.8702	1.3888	0	0	0
+nw_continent	tv_only_dsminus	ROQ7	STR176.AG	0	Belgium	St Rombout's (Vlaams Gewest, Antwerpen, Malines, Mechelen)	Belgium_HighMedieval	1197.0	144207	29019	0.99873	0.984536	0.1717	1.3869	0	0	0
+nw_continent	all_and_tv	I14903.AG	I13861.AG	1	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	Germany_Medieval_Jewish-lowEastEU	1325.0	120078	22241	0.996826	0.999832	0.4124	0.0134	0	1	17.29
+britain_ireland	all_and_tv	SB676.SG	SB604.SG	1	United Kingdom	Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)	England_Medieval	1200.0	625338	108010	0.975766	0.965354	3.7845	4.4897	0	0	198.04
+britain_ireland	all_and_tv	ROQ13	cambridgeshire510.SG	0	United Kingdom	Cambridgeshire (England)	England_Cambridgeshire_Medieval	1250.0	135697	26227	0.977771	0.977439	2.9924	1.9672	0	0	0
+britain_ireland	all_and_tv	I14898.AG	OAI002.SG	0	United Kingdom	Oakington (England, South Cambridgeshire)	England_Saxon	750.0	15937	2708	0.971066	0.950205	2.0904	1.6402	0	0	0
+britain_ireland	all_and_tv	I14898.AG	SB604.SG	1	United Kingdom	Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)	England_Medieval	1200.0	58605	10940	0.981649	0.998261	1.9816	0.104	0	0	0
+britain_ireland	all_and_tv	I14901.AG	cambridgeshire409.SG	0	United Kingdom	Cambridgeshire (England)	England_Cambridgeshire_EarlyModern	1250.0	11777	2264	0.967939	0.956895	1.9501	1.2376	0	0	0
+britain_ireland	all_and_tv	ROQ2	cambridgeshire130.SG	0	United Kingdom	Cambridgeshire (England)	England_Cambridgeshire_Medieval	1250.0	135198	23926	0.985672	0.973107	1.9119	2.2599	0	0	0
+britain_ireland	all_and_tv	I14853.AG	I20654.AG	0	United Kingdom	West Heslerton (England, North Yorkshire, Vale of Pickering)	England_EarlyMedieval_Saxon	500.0	249441	46663	0.987461	0.98947	1.8269	1.0859	0	0	0
+britain_ireland	all_and_tv	I14898.AG	I14541.AG	0	United Kingdom	Rookery Hill (England, Sussex, Bishopstone)	England_EarlyMedieval	600.0	53261	9459	0.983034	1.006815	1.8036	-0.3823	0	0	0
+britain_ireland	all_and_tv	I14898.AG	cambridgeshire414.SG	0	United Kingdom	Cambridgeshire (England)	England_Cambridgeshire_EarlyModern	1250.0	15808	3026	0.973799	0.996729	1.8008	0.1089	0	0	0
+britain_ireland	all_and_tv	I14898.AG	I11579.AG	0	United Kingdom	Worth Matravers (England, Dorset)	England_EarlyMedieval	514.0	21763	3796	0.977053	0.984128	1.79	0.587	0	0	0
+britain_ireland	tv_only_dsminus	I13866.AG	VK205.SG	0	United Kingdom	Newark Deerness (Scotland, Orkney)	Scotland_Viking-o	925.0	251517	47723	1.002113	0.978716	-0.3088	2.2242	0	0	0
+britain_ireland	tv_only_dsminus	I14901.AG	VK145.SG	0	United Kingdom	St John's College Oxford (England, Oxford)	England_Viking	925.0	23515	4602	0.996489	0.946295	0.2846	2.1629	0	0	0
+britain_ireland	tv_only_dsminus	I13867.AG	VK165.SG	0	United Kingdom	St John's College Oxford (England, Oxford)	England_Viking	925.0	281176	55946	0.992401	0.98222	1.124	1.9481	0	0	0
+britain_ireland	tv_only_dsminus	I13865.AG	LAK011.AG	0	United Kingdom	Lakenheath (England, Suffolk)	England_Saxon	750.0	262365	53316	0.996181	0.982469	0.559	1.8811	0	0	0
+britain_ireland	tv_only_dsminus	ROQ7	KIL027.AG	0	Ireland	Kilteasheen (Roscommon County)	Ireland_EarlyMedieval	1000.0	181294	31276	0.99455	0.979915	0.7652	1.8543	0	0	0
+britain_ireland	tv_only_dsminus	I14898.AG	LAK007.AG	0	United Kingdom	Lakenheath (England, Suffolk)	England_Saxon	750.0	55438	10714	0.991642	0.968866	0.8984	1.8461	0	0	0
+britain_ireland	tv_only_dsminus	I14852.AG.TW	KIL013.AG	0	Ireland	Kilteasheen (Roscommon County)	Ireland_EarlyMedieval	1000.0	338015	64620	0.993059	0.984202	1.0453	1.7993	0	0	28.98
+britain_ireland	tv_only_dsminus	I14903.AG	VK173.SG	0	United Kingdom	St John's College Oxford (England, Oxford)	England_Viking	925.0	233204	45510	0.995264	0.982799	0.6856	1.7627	0	0	0
+britain_ireland	tv_only_dsminus	I14897.AG.TW	VK173.SG	0	United Kingdom	St John's College Oxford (England, Oxford)	England_Viking	925.0	213379	41868	0.989576	0.982662	1.4935	1.7405	0	0	0
+britain_ireland	tv_only_dsminus	I14851.AG	VK147.SG	0	United Kingdom	St John's College Oxford (England, Oxford)	England_Viking	925.0	134875	26271	0.997183	0.979936	0.3767	1.718	0	0	0
+britain_ireland	all_and_tv	SB605.SG	SB604.SG	1	United Kingdom	Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)	England_Medieval	1200.0	622620	107461	0.988741	0.978881	1.7678	2.7337	0	0	171.01
+nordic	all_and_tv	I13866.AG	rtp003.SG	0	Sweden	Romback (Västernorrlands län, Ånge)	Sweden_Viking	475.0	372342	68661	0.988233	0.998081	1.7781	0.2212	0	0	0
+nordic	all_and_tv	I13866.AG	ven001_viking.SG	0	Sweden	Vendel (Uppsala)	Sweden_PreViking	600.0	102412	19315	0.986498	1.006242	1.6743	-0.4662	0	0	0
+nordic	all_and_tv	I13868.AG	frc007.SG	0	Sweden	Frösön (Jämtlands län, Östersund)	Sweden_LN_Viking	1050.0	355256	65517	0.989734	0.989915	1.5446	1.1498	0	0	0
+nordic	all_and_tv	I14901.AG	wes007.SG	0	Sweden	Vasterhus (Jämtlands län, Östersund)	Sweden_Medieval	1212.0	36365	6494	0.984092	0.999887	1.4862	0.0054	0	0	0
+nordic	all_and_tv	I13863.AG.TW	wes003.SG	0	Sweden	Vasterhus (Jämtlands län, Östersund)	Sweden_Medieval	1150.0	240041	46420	0.990441	0.993853	1.3823	0.6402	0	0	0
+nordic	all_and_tv	I14901.AG	wes056.SG	0	Sweden	Vasterhus (Jämtlands län, Östersund)	Sweden_LN_Viking	1085.0	33479	6013	0.984923	0.97206	1.3665	1.2728	0	0	0
+nordic	all_and_tv	I14904.AG	wes005.SG	0	Sweden	Vasterhus (Jämtlands län, Östersund)	Sweden_Medieval	1150.0	391296	73246	0.99116	1.005305	1.343	-0.6249	0	0	0
+nordic	all_and_tv	I14901.AG	als010.SG	0	Sweden	Alsike (Uppsala län, Knivsta)	Sweden_LN_Viking	975.0	7927	1438	0.973109	0.996482	1.3313	0.0797	0	0	0
+nordic	all_and_tv	I14741.AG.TW	vls696.SG	0	Sweden	Norrsunda (Stockholms län, Sigtuna)	Sweden_LN_Viking	1094.0	121220	24035	0.989892	0.98797	1.3116	0.9999	0	0	0
+nordic	all_and_tv	I14853.AG	als010.SG	0	Sweden	Alsike (Uppsala län, Knivsta)	Sweden_LN_Viking	975.0	62748	11815	0.988228	0.961516	1.2981	2.3661	0	0	0
+nordic	tv_only_dsminus	I14898.AG	VK430.SG	0	Sweden	Frojel (Gotlands län, Gotland)	Sweden_Viking	975.0	12292	2164	0.969135	0.891011	1.9135	3.1123	0	0	0
+nordic	tv_only_dsminus	ROQ7	VK350.SG	0	Sweden	Oland	Sweden_Viking	816.0	198283	34200	0.991442	0.969158	1.2158	2.9462	0	0	0
+nordic	tv_only_dsminus	I14901.AG	VK127.SG	0	Iceland	Hringsdalur (Westfjords, Vesturbyggð)	Iceland_Viking	950.0	17265	4294	0.994041	0.936205	0.4263	2.4908	0	0	0
+nordic	tv_only_dsminus	I14898.AG	VK297.SG	0	Denmark	Hundstrup Mose (Zealand Region)	Denmark_EarlyViking	750.0	30815	5637	0.993849	0.945257	0.5484	2.4609	0	0	0
+nordic	tv_only_dsminus	I14898.AG	CGG100492.SG	0	Denmark	Vor Frue Kirkegård (Aalborg)	Denmark_Medieval	1100.0	12729	2194	0.992088	0.914313	0.4879	2.4165	0	0	0
+nordic	tv_only_dsminus	ROQ7	VK225.SG	0	Iceland	Hofstadir (Northeastern Region, Skútustaðahreppur)	Iceland_Viking	1100.0	114208	20478	0.985739	0.969996	1.852	2.3847	0	0	0
+nordic	tv_only_dsminus	I14853.AG	VK471.SG	0	Sweden	Kopparsvik (Gotlands län, Gotland)	Sweden_Viking	975.0	59402	11420	0.986648	0.962182	1.4723	2.3244	0	0	0
+nordic	tv_only_dsminus	I13868.AG	CGG100442.SG	0	Denmark	Vor Frue Kirkegård (Aalborg)	Denmark_Medieval	1350.0	63140	11524	0.991869	0.961857	0.8996	2.3184	0	0	0
+nordic	tv_only_dsminus	I14738.SG	VK313.SG	0	Denmark	Rantzausminde (Funen Region)	Denmark_Viking	875.0	184780	36319	0.991472	0.976107	1.1991	2.3122	0	0	0
+nordic	tv_only_dsminus	I14901.AG	CGG101813.SG	0	Denmark	Ahlgade 15-17 (Holbæk)	Denmark_Medieval	1325.0	8278	1500	0.993863	0.90357	0.316	2.2835	0	0	0

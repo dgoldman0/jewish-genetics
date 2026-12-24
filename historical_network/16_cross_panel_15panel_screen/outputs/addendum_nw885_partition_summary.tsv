@@ -1,0 +1,4 @@
+partition	n_targets_total	n_blind_jewish	n_nonjew_targets	udg_pairs_scored	dsminus_pairs_scored	close_ctrls_trig	nonjew_udg_triggers	nonjew_udg_max_z	nonjew_dsminus_tv_triggers	nonjew_dsminus_max_z_tv	validated_nonjew_links	elapsed_sec
+nw_continent	326	4	322	9000	780	2/2	0	3.3109	0	1.9645	0	23.63
+britain_ireland	266	1	265	5820	2160	2/2	0	2.9924	0	2.2242	0	18.98
+nordic	293	0	293	630	8070	2/2	0	1.7781	0	3.1123	0	21.03

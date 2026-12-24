@@ -1,0 +1,48 @@
+root_id	root_mean_ce	target_id	partition	target_country	target_locality	target_aadr_group	target_mean_ce	system	finding	state	root_branch	target_branch	shared_node	n17_nonroot_carriers
+I13866.AG	1325.0	I13861.AG	nw_continent	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	Germany_Medieval_Jewish-lowEastEU	1325.0	mt	compatible	same_branch	K1a1b1a	K1a1b1a	K1a1b1a	0
+I13867.AG	1325.0	I13861.AG	nw_continent	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	Germany_Medieval_Jewish-lowEastEU	1325.0	mt	compatible	same_branch	K1a1b1a	K1a1b1a	K1a1b1a	0
+I14741.AG.TW	1341.0	I13861.AG	nw_continent	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	Germany_Medieval_Jewish-lowEastEU	1325.0	mt	compatible	same_branch	K1a1b1a	K1a1b1a	K1a1b1a	0
+I14903.AG	1325.0	I13861.AG	nw_continent	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	Germany_Medieval_Jewish-lowEastEU	1325.0	mt	compatible	same_branch	K1a1b1a	K1a1b1a	K1a1b1a	0
+I13866.AG	1325.0	I13870.AG	nw_continent	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	Germany_Medieval_Jewish-lowEastEU	1325.0	mt	compatible	same_branch	K1a1b1a	K1a1b1a	K1a1b1a	0
+I13867.AG	1325.0	I13870.AG	nw_continent	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	Germany_Medieval_Jewish-lowEastEU	1325.0	mt	compatible	same_branch	K1a1b1a	K1a1b1a	K1a1b1a	0
+I14741.AG.TW	1341.0	I13870.AG	nw_continent	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	Germany_Medieval_Jewish-lowEastEU	1325.0	mt	compatible	same_branch	K1a1b1a	K1a1b1a	K1a1b1a	0
+I14903.AG	1325.0	I13870.AG	nw_continent	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	Germany_Medieval_Jewish-lowEastEU	1325.0	mt	compatible	same_branch	K1a1b1a	K1a1b1a	K1a1b1a	0
+SB605.SG	1200.0	I14739.AG	nw_continent	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	Germany_Medieval_Jewish-lowEastEU	1325.0	mt	compatible	same_branch	H5c2	H5c2	H5c2	0
+I14904.AG	1344.0	GRO013.TW	nw_continent	Netherlands	Martinikerkhof (Groningen)	Netherlands_EarlyMedieval_Saxon	825.0	mt	compatible	same_branch	T1a1b	T1a1b	T1a1b	4
+I14904.AG	1344.0	VK315.SG	nordic	Denmark	Bakkendrup (Zealand Region)	Denmark_Viking	875.0	mt	compatible	same_branch	T1a1b	T1a1b	T1a1b	4
+I14904.AG	1344.0	VK430.SG	nordic	Sweden	Frojel (Gotlands län, Gotland)	Sweden_Viking	975.0	mt	compatible	same_branch	T1a1b	T1a1b	T1a1b	4
+ROQ2	1348.0	FSS-A1.SG	nordic	Iceland	Fremri-Svartardalur (Northwestern Region, Sveitarfélagið Skagafjörðu)	Iceland_Christian	925.0	mt	compatible	same_branch	U4a2	U4a2	U4a2	11
+ROQ2	1348.0	VK404.SG	nordic	Sweden	Varnhem (Västra Götalands län, Skara)	Sweden_Viking	1050.0	mt	compatible	same_branch	U4a2	U4a2	U4a2	11
+I13868.AG	1325.0	VK141.SG	nordic	Denmark	Galgedil (Funen Region)	Denmark_Viking	950.0	mt	compatible	descendant	H1as2	H1as	H1as	0
+I13868.AG	1325.0	VK530.SG	nordic	Norway	Rønvik nedre (32/100, Rønvik) (Nordland, Bodø)	Norway_Viking	950.0	mt	compatible	descendant	H1as2	H1as	H1as	0
+I14847.SG	1325.0	VK474.SG	nordic	Sweden	Kopparsvik (Gotlands län, Gotland)	Sweden_Viking	975.0	Y	compatible	descendant	E-Y6923	E-L791	E-L791	1
+SB605.SG	1200.0	I11581.AG	britain_ireland	United Kingdom	Worth Matravers (England, Dorset)	England_EarlyMedieval	600.0	mt	compatible	descendant	H5c2	H5c	H5c	1
+I14897.AG.TW	1347.0	KIL042.AG	britain_ireland	Ireland	Kilteasheen (Roscommon County)	Ireland_EarlyMedieval	1000.0	mt	compatible	descendant	J1c1	J1	J1	1
+ROQ3	1348.0	KIL042.AG	britain_ireland	Ireland	Kilteasheen (Roscommon County)	Ireland_EarlyMedieval	1000.0	mt	compatible	descendant	J1c1f	J1	J1	1
+I13868.AG	1325.0	KIL004.AG	britain_ireland	Ireland	Kilteasheen (Roscommon County)	Ireland_EarlyMedieval	1000.0	Y	compatible	descendant	R-L4	R-P312	R-P312	6
+I13868.AG	1325.0	KIL035.AG	britain_ireland	Ireland	Kilteasheen (Roscommon County)	Ireland_EarlyMedieval	1000.0	Y	compatible	descendant	R-L4	R-P312	R-P312	6
+I13868.AG	1325.0	POH006.SG	britain_ireland	United Kingdom	Polhill (England, Kent)	England_Saxon	750.0	Y	compatible	descendant	R-L4	R-P297	R-P297	7
+I14904.AG	1344.0	POH006.SG	britain_ireland	United Kingdom	Polhill (England, Kent)	England_Saxon	750.0	Y	compatible	descendant	R-Y35893	R-P297	R-P297	7
+I13864.AG	1325.0	KPN014.AG	nordic	Denmark	Kopenhagen (Zealand Region)	Denmark_Medieval	1050.0	mt	compatible	descendant	H3p	HV+16311	HV	7
+I13868.AG	1325.0	KPN014.AG	nordic	Denmark	Kopenhagen (Zealand Region)	Denmark_Medieval	1050.0	mt	compatible	descendant	H1as2	HV+16311	HV	7
+I13869.AG	1291.0	KPN014.AG	nordic	Denmark	Kopenhagen (Zealand Region)	Denmark_Medieval	1050.0	mt	compatible	descendant	H11b1	HV+16311	HV	7
+I14901.AG	1325.0	KPN014.AG	nordic	Denmark	Kopenhagen (Zealand Region)	Denmark_Medieval	1050.0	mt	compatible	descendant	HV1b2	HV+16311	HV	7
+ROQ13	1348.0	KPN014.AG	nordic	Denmark	Kopenhagen (Zealand Region)	Denmark_Medieval	1050.0	mt	compatible	descendant	H1bo	HV+16311	HV	7
+SB605.SG	1200.0	KPN014.AG	nordic	Denmark	Kopenhagen (Zealand Region)	Denmark_Medieval	1050.0	mt	compatible	descendant	H5c2	HV+16311	HV	7
+SB676.SG	1200.0	KPN014.AG	nordic	Denmark	Kopenhagen (Zealand Region)	Denmark_Medieval	1050.0	mt	compatible	descendant	H3w	HV+16311	HV	7
+I13864.AG	1325.0	VK34.SG	nordic	Sweden	Varnhem (Västra Götalands län, Skara)	Sweden_Viking	1050.0	mt	compatible	descendant	H3p	HV+16311	HV	7
+I13868.AG	1325.0	VK34.SG	nordic	Sweden	Varnhem (Västra Götalands län, Skara)	Sweden_Viking	1050.0	mt	compatible	descendant	H1as2	HV+16311	HV	7
+I13869.AG	1291.0	VK34.SG	nordic	Sweden	Varnhem (Västra Götalands län, Skara)	Sweden_Viking	1050.0	mt	compatible	descendant	H11b1	HV+16311	HV	7
+I14901.AG	1325.0	VK34.SG	nordic	Sweden	Varnhem (Västra Götalands län, Skara)	Sweden_Viking	1050.0	mt	compatible	descendant	HV1b2	HV+16311	HV	7
+ROQ13	1348.0	VK34.SG	nordic	Sweden	Varnhem (Västra Götalands län, Skara)	Sweden_Viking	1050.0	mt	compatible	descendant	H1bo	HV+16311	HV	7
+SB605.SG	1200.0	VK34.SG	nordic	Sweden	Varnhem (Västra Götalands län, Skara)	Sweden_Viking	1050.0	mt	compatible	descendant	H5c2	HV+16311	HV	7
+SB676.SG	1200.0	VK34.SG	nordic	Sweden	Varnhem (Västra Götalands län, Skara)	Sweden_Viking	1050.0	mt	compatible	descendant	H3w	HV+16311	HV	7
+I13868.AG	1325.0	SED019.AG	britain_ireland	United Kingdom	Sedgeford (England, Norfolk)	England_Saxon	750.0	Y	compatible	descendant	R-L4	R-L52	R-L52	8
+I13868.AG	1325.0	STR226.AG	nw_continent	Belgium	St Rombout's (Vlaams Gewest, Antwerpen, Malines, Mechelen)	Belgium_HighMedieval_LateMedieval	1250.0	Y	compatible	descendant	R-L4	R-L51	R-L51	8
+I13868.AG	1325.0	VK175.SG	britain_ireland	United Kingdom	St John's College Oxford (England, Oxford)	England_Viking	925.0	Y	compatible	descendant	R-L4	R-L52	R-L52	8
+I13868.AG	1325.0	cambridgeshire957.SG	britain_ireland	United Kingdom	Cambridgeshire (England)	England_Cambridgeshire_Medieval	1250.0	Y	compatible	descendant	R-L4	R-L52	R-L52	8
+I14904.AG	1344.0	STR192.AG	nw_continent	Belgium	St Rombout's (Vlaams Gewest, Antwerpen, Malines, Mechelen)	Belgium_HighMedieval_LateMedieval	1250.0	mt	compatible	descendant	T1a1b	T1a	T1a	8
+I14897.AG.TW	1347.0	I20637.AG	britain_ireland	United Kingdom	Worth Matravers (England, Dorset)	England_EarlyMedieval	600.0	mt	compatible	ancestor	J1c1	J1c1b1a	J1c1	10
+I14897.AG.TW	1347.0	STR176.AG	nw_continent	Belgium	St Rombout's (Vlaams Gewest, Antwerpen, Malines, Mechelen)	Belgium_HighMedieval	1197.0	mt	compatible	ancestor	J1c1	J1c1b	J1c1	10
+I14897.AG.TW	1347.0	YGS-B2.SG	nordic	Iceland	Ytra-Gardshorn (Northeastern Region, Dalvíkurbyggð Municipality)	Iceland_Christian	925.0	mt	compatible	ancestor	J1c1	J1c1a	J1c1	10
+I14897.AG.TW	1347.0	vls696.SG	nordic	Sweden	Norrsunda (Stockholms län, Sigtuna)	Sweden_LN_Viking	1094.0	mt	compatible	ancestor	J1c1	J1c1b1a	J1c1	10

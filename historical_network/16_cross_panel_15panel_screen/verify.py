@@ -139,6 +139,31 @@ def main() -> None:
     require(add_prov["adaptive_kinship_version"] == "0.2.0" and int(add_prov["udg_pairs_scored"]) == 690 and int(add_prov["dsminus_tv_pairs_scored"]) == 240, "Addendum provenance mismatch")
     require(len(add_stab) >= 70, f"Unexpected addendum stability row count: {len(add_stab)}")
 
+    # 6c. NW Europe, Nordic, and isolated eastern-Mediterranean outlier addendum (Stage 5)
+    nw_ps = read_tsv("addendum_nw885_partition_summary.tsv")
+    nw_lin = read_tsv("addendum_nw885_lineages_rare.tsv")
+    nw_top = read_tsv("addendum_nw885_top_and_blind_controls.tsv")
+    nw_aud = read_tsv("addendum_nw885_hmm_raw_and_diploid_audit.tsv")
+    out_sum = read_tsv("addendum_outliers10_summary.tsv")
+    out_aud = read_tsv("addendum_outliers10_hmm_raw_audit.tsv")
+    s5_prov = {r["key"]: r["value"] for r in read_tsv("addendum_nw_outliers_provenance.tsv")}
+    require(len(nw_ps) == 3, f"Expected 3 NW/Nordic partitions, got {len(nw_ps)}")
+    require(sum(int(r["n_targets_total"]) for r in nw_ps) == 885, "Expected 885 NW/Nordic targets")
+    require(sum(int(r["n_nonjew_targets"]) for r in nw_ps) == 880, "Expected 880 non-Jewish NW/Nordic targets")
+    require(all(r["close_ctrls_trig"] == "2/2" for r in nw_ps), "Stage 5 close controls failed")
+    require(sum(int(r["nonjew_udg_triggers"]) for r in nw_ps) == 0, "Unexpected non-Jewish UDG trigger in Stage 5")
+    require(sum(int(r["nonjew_dsminus_tv_triggers"]) for r in nw_ps) == 0, "Unexpected non-Jewish ds.minus trigger in Stage 5")
+    require(sum(int(r["validated_nonjew_links"]) for r in nw_ps) == 0, "Unexpected validated non-Jewish link in Stage 5")
+    blind_nor = [r for r in nw_top if r["target_id"] == "SB604.SG" and float(r["hmm_coinc_ge8_cm"]) >= 150.0]
+    require(len(blind_nor) == 2, f"Expected blind recovery of SB604.SG against both Norwich roots, got {len(blind_nor)}")
+    nonjew_aud = [r for r in nw_aud if r["is_blind_jewish"] == "0"]
+    require(len(nonjew_aud) == 2 and all(r["verdict"] == "REJECTED_ARTIFACT" for r in nonjew_aud), f"Stage 5 non-Jewish HMM audit mismatch: {nonjew_aud}")
+    require(len(nw_lin) == 47 and int(s5_prov["nw885_nonjew_exact_mt_matches"]) == 5, "Stage 5 lineage counts mismatch")
+    out_targs = [r for r in out_sum if r["row_type"] == "OUTLIER_TARGET"]
+    require(len(out_targs) == 10 and sum(int(r["triggers"]) for r in out_targs) == 0, "Stage 5 outlier summary mismatch")
+    require(len(out_aud) == 2 and all(r["verdict"] == "REJECTED_ARTIFACT" for r in out_aud), "Stage 5 outlier raw audit mismatch")
+    require(s5_prov["outliers10_pairs_scored"] == "300" and s5_prov["outliers10_close_ctrls_trig"] == "2/2", "Stage 5 provenance mismatch")
+
     # 7. Check prose epistemic restraint & public hygiene across docs and scripts
     for doc_name in ("DESIGN.md", "README.md"):
         txt = (HERE / doc_name).read_text(encoding="utf-8")
@@ -156,8 +181,9 @@ def main() -> None:
     print(
         f"VERIFIED Study 16: 3,723 profiles, 18 partitions, {tot_scored:,}/{tot_possible:,} cross-panel pairs scored, "
         f"998 lineage matches (330 Tier-C), 6/6 Gate-1 checks, 392/412 regional controls, 18/18 close Jewish controls, "
-        f"2/2 Stage-3 windows rejected; post-1000 CE Mediterranean addendum verified (31 targets, 930 pairs, 19 ancestral lineages, "
-        f"1/1 raw-marker rejection) -> 0 validated cross-panel >=12 cM links."
+        f"2/2 Stage-3 windows rejected; Stage-4 post-1000 CE Mediterranean addendum (31 targets, 930 pairs) and "
+        f"Stage-5 NW/Nordic + outlier addendum (880 non-Jewish NW/Nordic + 5 blind Jewish controls + 10 outliers) "
+        f"verified -> 0 validated external autosomal cross-panel links."
     )
 
 

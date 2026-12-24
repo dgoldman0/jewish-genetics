@@ -1,0 +1,13 @@
+row_type	target_id	country	mean_ce	aadr_group	locality	scoring_mode	best_root	best_reg_z	best_reg_z_tv	norwich_best_root	norwich_reg_z	norwich_reg_z_tv	triggers	max_hmm_coinc_ge8_cm	Z_cline_Lev_to_Euro	Z_vs_Euro_All	Z_ImpRome_All	Z_ImpRome_SG	Z_Norwich
+LOO_CONTROL	LOO_SB605.SG	MedievalJewish	1250	LOO_Control	LOO_SB605.SG	control	NA	NA	NA	NA	NA	NA	0	0.0	2.489	-1.188	0.763	NA	NA
+LOO_CONTROL	LOO_ROQ7	MedievalJewish	1250	LOO_Control	LOO_ROQ7	control	NA	NA	NA	NA	NA	NA	0	0.0	1.799	-3.223	-1.43	NA	NA
+OUTLIER_TARGET	IND009.AG	Germany	600.0	Germany_AltInden_EarlyMedieval-oLevant	Alt-Inden (Nordrhein-Westfalen, Köln, Düren)	tv_only_ssminus	I14898.AG	1.2573	1.254	SB676.SG	-1.0984	-0.1327	0	0	1.132	-0.236	1.724	0.681	0.286
+OUTLIER_TARGET	MDM006.SG	Netherlands	467.0	Netherlands_Friesland_Medieval_Saxon-oEastMediterranean	Midlum (Friesland)	all_and_tv	I13868.AG	1.2998	2.1156	SB676.SG	0.3394	1.0313	0	0	4.249	2.189	3.681	4.352	3.631
+OUTLIER_TARGET	MDM002.SG	Netherlands	492.0	Netherlands_Friesland_Medieval_Saxon-oEastMediterranean	Midlum (Friesland)	all_and_tv	I14736.AG	1.4521	1.6967	SB676.SG	0.3812	-0.9119	0	11.62	5.092	1.037	2.864	2.119	0.341
+OUTLIER_TARGET	PF28.SG	Italy	600.0	Italy_Pesaro_LateAntiquity-oLevant	Pesaro (Marche, Pesaro e Urbino)	all_and_tv	I14901.AG	1.0172	1.2462	SB676.SG	0.499	0.9955	0	0	0.412	-0.676	0.197	0.542	0.038
+OUTLIER_TARGET	R60.SG	Italy	900.0	Italy_Lazio_Medieval-oAegean	Villa Magna (Lazio, Rome)	all_and_tv	I13869.AG	0.8475	0.4487	SB676.SG	0.4904	0.5232	0	0	2.41	-3.106	-1.12	-0.489	-0.163
+OUTLIER_TARGET	SED016.SG	United Kingdom	750.0	England_Saxon-oIran	Sedgeford (England, Norfolk)	all_and_tv	ROQ4	0.9007	0.0174	SB676.SG	0.6541	1.3471	0	0	2.966	0.611	2.175	3.374	2.438
+OUTLIER_TARGET	EAS003.SG	United Kingdom	750.0	England_Saxon-oAfrica	Eastry (England, Kent)	all_and_tv	I14898.AG	1.3367	0.1328	SB676.SG	0.5055	-0.3527	0	0	2.282	-25.047	-24.362	-21.753	-18.464
+OUTLIER_TARGET	GRO006.TW	Netherlands	1000.0	Netherlands_Medieval_Saxon-oAfrica1	Martinikerkhof (Groningen)	all_and_tv	ROQ13	0.8154	0.2969	SB676.SG	0.2785	-0.6837	0	0	4.362	-0.172	1.819	1.951	0.807
+OUTLIER_TARGET	GRO001.TW	Netherlands	1050.0	Netherlands_Medieval_Saxon-oAfrica2	Martinikerkhof (Groningen)	all_and_tv	I14851.AG	1.1219	1.3501	SB605.SG	0.4273	0.317	0	0	5.738	1.596	4.008	4.795	3.233
+OUTLIER_TARGET	GRO005.TW	Netherlands	1050.0	Netherlands_Medieval_Saxon-oAfrica1	Martinikerkhof (Groningen)	all_and_tv	I14898.AG	0.5557	0.6613	SB605.SG	-0.7548	-1.135	0	18.41	6.213	-0.486	1.585	2.023	0.732

@@ -1,0 +1,14 @@
+key	value
+adaptive_kinship_version	0.2.0
+aadr_anno_sha256	4a8e15d0b8d5a8bd6c929ccab7ff83a17091dc91b5e0d8015d9896dd9a5f7f7a
+net_merged_sha256	b8c3250f134ab70da6475f911a559cb75a19ae574e05adc07b68ef6c4e09e343
+nw885_total_targets	885
+nw885_nonjew_targets	880
+nw885_total_lineage_matches	164
+nw885_exact_or_rare_lineage_matches	47
+nw885_nonjew_exact_mt_matches	5
+outliers10_pairs_scored	300
+outliers10_close_ctrls_trig	2/2
+gate1_sb605_tv_conc	0.929223
+gate1_sb676_tv_conc	0.918432
+gate1_roq7_i14852_tv_mm	0.149771
