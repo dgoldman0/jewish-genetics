@@ -1,0 +1,6 @@
+gate_id	status	observed	criterion
+G1a_negative_controls	FAIL	C3_erf_mat_opp_10:fh_c=0.368,map=combined; C4_erf_g45_opp:fh_c=0.222,map=background_subgroup; C6_norwich_chr10_opp:fh_c=0.003,map=background_subgroup	All 3 opposite-copy controls have fhmm mean(bin_common) < 0.25 and background_subgroup MAP
+G1b_positive_controls	FAIL	C1_erf_mat_same_10:fh_c=0.863,bd=0.45; C1b_erf_mat_same_5:fh_c=0.594,bd=0.33; C5_norwich_chr2_same:fh_c=0.918,bd=0.69; C5b_norwich_chr2_same_5:fh_c=0.722,bd=0.23	All positive controls have fhmm mean(bin_common) >= 0.80 and exp_boundaries < 0.5
+G1c_erfurt_maternal_xover	FAIL	ev=unresolved,side=unresolved,p_left=0.598,b_map=95.99	C2_erf_mat_xover locates left-shared boundary inside 88-102 cM
+G2_holdout_c1_maternal_acc	FAIL	pds_fh=0/0(NA), pds_joint=0/0(NA)	C1 PDS held-out bucket-2 het readout >= 10 evaluable sites with >= 80% FHMM Mendelian maternal concordance
+G3_library_and_ref_sensitivity	PASS	roq_lib_rows=16, ref_ALL_rows=51/51	All cases scored under EUR & ALL refs, and Tarrega loci replicated across WGS and CAP libraries

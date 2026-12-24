@@ -1,0 +1,37 @@
+stage	locus	chrom	n_sites	n_tv	bb_ov	polarity_ok	beagle_flips	note
+beagle_bray	chr4_B0411	4	1208	-1	803	1.0	0	obs=1206 miss_masked=2 seed=13091 excl=B0265
+beagle_bray	chr4_B0265	4	1208	-1	803	1.0	0	obs=1207 miss_masked=1 seed=29269 excl=B0411
+beagle_bray	chr5_B0127	5	1843	-1	1180	1.0	0	obs=1832 miss_masked=11 seed=13091 excl=B0159
+beagle_bray	chr5_B0159	5	1843	-1	1180	1.0	0	obs=1832 miss_masked=11 seed=29269 excl=B0127
+beagle_bray	chr6_B0210	6	2255	-1	899	1.0	0	obs=2254 miss_masked=1 seed=13091 excl=B0019,B0014,B0136
+beagle_bray	chr6_B0019	6	2255	-1	899	1.0	0	obs=2230 miss_masked=25 seed=29269 excl=B0210,B0014,B0136
+beagle_bray	chr12_B0379	12	1525	-1	960	1.0	0	obs=1519 miss_masked=6 seed=13091 excl=B0425
+beagle_bray	chr12_B0425	12	1525	-1	960	1.0	0	obs=1518 miss_masked=7 seed=29269 excl=B0379
+ancient_pss	C1_erf_mat_same	2	190	39	-1	0.99947	0	I14850.AG|I14853.AG|I14898.AG win=[70.00,80.00) total_win=4200
+ancient_pss	C2_erf_mat_xover	2	361	70	-1	0.99966	0	I14850.AG|I14853.AG|I14898.AG win=[86.00,106.00) total_win=7864
+ancient_pss	C3_erf_mat_opp	2	165	36	-1	1.0	0	I14850.AG|I14853.AG|I14898.AG win=[105.00,115.00) total_win=4010
+ancient_pss	C4_erf_g45_opp	5	536	90	-1	1.0	0	I13867.AG|I14853.AG|I13865.AG win=[88.83,98.18) total_win=2816
+ancient_pss	C5_norwich_chr2_same	2	4468	886	-1	0.9963	0	SB604.SG|SB605.SG|SB676.SG win=[101.99,113.16) total_win=4509
+ancient_pss	C6_norwich_chr10_opp	10	5578	1024	-1	0.99646	0	SB604.SG|SB605.SG|SB676.SG win=[112.07,126.78) total_win=5624
+ancient_pss	L1a_chr4_3site_anc	4	1758	354	-1	0.99762	0	SB676.SG|ROQ2|I14903.AG win=[23.39,34.88) total_win=4123
+ancient_pss	L1c_chr4_opp_I14741	4	1150	222	-1	0.99931	0	I14903.AG|I14741.AG.TW|SB676.SG win=[27.04,33.00) total_win=2373
+ancient_pss	L2a_chr14_3site_full	14	972	180	-1	0.99737	0	SB604.SG|ROQ7|I13863.AG.TW win=[38.82,53.91) total_win=5865
+ancient_pss	L2b_chr14_3site_drop	14	663	115	-1	0.99777	0	SB604.SG|ROQ7|I14851.AG win=[37.79,52.00) total_win=6058
+ancient_pss	L3a_chr5_norwich_g45	5	2649	450	-1	0.997	0	SB604.SG|SB676.SG|I13867.AG win=[65.13,75.17) total_win=4540
+ancient_pss	L3b_chr5_I14903_anc	5	2242	395	-1	0.9967	0	SB676.SG|SB604.SG|I14903.AG win=[62.92,73.73) total_win=5015
+ancient_pss	L5_chr10_roq4	10	5372	1020	-1	0.99929	0	I13862.AG|I14738.SG|ROQ4 win=[102.03,118.43) total_win=6116
+modern_bray	L1b_chr4_mod_roq2_pps	4	520	104	803	1.0	0	PPS B0411|B0265|ROQ2 win=[25.00,34.88)
+modern_bray	L1b_chr4_mod_sb676_pps	4	569	115	803	1.0	0	PPS B0411|B0265|SB676.SG win=[25.00,34.88)
+modern_bray	L1b_chr4_mod_i14903_pps	4	266	57	803	1.0	0	PPS B0411|B0265|I14903.AG win=[25.00,34.88)
+modern_bray	L3c_chr5_mod_i14903_pps	5	272	44	1180	1.0	0	PPS B0127|B0159|I14903.AG win=[65.00,73.73)
+modern_bray	L3c_chr5_mod_sb676_pps	5	608	116	1180	1.0	0	PPS B0127|B0159|SB676.SG win=[65.00,73.73)
+modern_bray	L4a_chr12_S27920_sb604_pps	12	513	103	960	1.0	0	PPS B0379|B0425|SB604.SG win=[93.00,102.87)
+modern_bray	L4b_chr12_S27920_sb676_pps	12	511	103	960	1.0	0	PPS B0379|B0425|SB676.SG win=[93.00,102.87)
+modern_bray	L4c_chr12_S27920_4way_pdds	12	511	103	960	1.0	0	PDDS SB604.SG|B0379|B0425|SB676.SG win=[93.00,102.87)
+modern_bray	L6a_chr6_B0210_I14853_pps	6	175	27	899	1.0	0	PPS B0210|B0019|I14853.AG win=[33.00,41.00)
+modern_bray	L6b_chr6_B0210_I14741_pps	6	211	35	899	1.0	0	PPS B0210|B0019|I14741.AG.TW win=[33.00,41.00)
+modern_bray	L6c_chr6_B0210_I14741_pdds	6	211	35	899	1.0	0	PDDS B0210|B0019|B0014|I14741.AG.TW win=[33.00,41.00)
+modern_bray	L6d_chr6_B0019_I14741_pps	6	211	35	899	1.0	0	PPS B0019|B0210|I14741.AG.TW win=[33.00,41.00)
+study06_jfp	L7_jfp_chr5	5	225	37	-1	1.0	0	ItalyJew3|ashkenazy7e|I13864.AG span=[149.06,158.20) seeds=3x3 flips=0
+study06_jfp	L8_jfp_chr15	15	275	44	-1	1.0	0	ItalyJew10|ashkenazy9w|I13865.AG span=[92.95,104.14) seeds=3x3 flips=0
+afro_p08	L9_afro_P08	3	3507	685	445	1.0	0	94-106Mb cm=[109.185,116.568) ROQ2=3507 I14737=964 seph_core_opp=0/56

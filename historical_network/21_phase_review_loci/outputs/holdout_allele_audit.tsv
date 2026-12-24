@@ -1,0 +1,11 @@
+case_id	holdout_mode	layout	p0_person	window	ho_event_label	ho_flags	n_het_holdout	n_joint_selected	n_joint_eval	n_joint_match	joint_acc	n_joint_eval_tv	n_joint_match_tv	n_fh_eval	n_fh_match	fh_acc
+C1_erf_mat_same_10	C1_maternal	PSS	I14850.AG	2:70.00-80.00	unresolved	coincident_opposite_copy;coincident_ordering_unidentifiable;germline_recombination_ambiguous	123	0	0	0	NA	0	0	0	0	NA
+C1_erf_mat_same_pds	C1_maternal	PDS	I14850.AG	2:70.00-80.00	unresolved	coincident_opposite_copy;coincident_ordering_unidentifiable;germline_recombination_ambiguous;phased_dropout_unidentifiable	123	0	0	0	NA	0	0	0	0	NA
+C1b_erf_mat_same_5	C1_maternal	PSS	I14850.AG	2:75.00-80.00	unresolved	coincident_opposite_copy;coincident_ordering_unidentifiable;germline_recombination_ambiguous;model_class_disagreement	59	0	0	0	NA	0	0	0	0	NA
+L6a_chr6_B0210_I14853_pps	L6_paternal	PPS	B0210	6:33.00-41.00	phase_error	germline_recombination_ambiguous	17	15	5	5	1.0000	0	0	5	5	1.0000
+L6b_chr6_B0210_I14741_pps	L6_paternal	PPS	B0210	6:33.00-41.00	phase_error	germline_recombination_ambiguous	17	17	5	5	1.0000	0	0	5	5	1.0000
+L6c_chr6_B0210_I14741_pdds	L6_paternal	PDDS	B0210	6:33.00-41.00	phase_error	germline_recombination_ambiguous	17	17	5	5	1.0000	0	0	5	5	1.0000
+L6d_chr6_B0019_I14741_pps	L6_paternal	PPS	B0019	6:33.00-41.00	phase_error	germline_recombination_ambiguous	25	25	9	9	1.0000	0	0	9	9	1.0000
+L9a_p08_wide_roq2_pps	L9_pel_hom	PPS	HG02236	3:109.19-116.57	combined	coincident_ordering_unidentifiable;germline_recombination_ambiguous;multi_boundary_possible;phased_dropout_unidentifiable	135	75	32	32	1.0000	10	10	32	32	1.0000
+L9b_p08_tight_roq2_pps	L9_pel_hom	PPS	HG02236	3:109.19-113.06	combined	germline_recombination_ambiguous;multi_boundary_possible;phased_dropout_unidentifiable	95	75	32	32	1.0000	10	10	32	32	1.0000
+L9e_p08_wide_i14737_pps	L9_pel_hom	PPS	HG02236	3:109.19-116.57	combined	germline_recombination_ambiguous;model_class_disagreement;multi_boundary_possible;phased_dropout_unidentifiable	135	50	20	20	1.0000	9	9	20	20	1.0000
