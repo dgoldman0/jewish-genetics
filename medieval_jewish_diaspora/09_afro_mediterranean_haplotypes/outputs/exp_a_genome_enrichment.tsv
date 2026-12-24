@@ -1,0 +1,8 @@
+metric	gh_272	eur_1kg_all	eur_1kg_ceu	eur_1kg_tsi	mwu_p
+n_afr_enriched_eur_rare_snps	5019	5019	-	-	-
+n_afr_enriched_eur_rare_tv	968	968	-	-	-
+mean_afr_allele_rate_all	0.010322	0.002963	0.002072	0.003663	2.486e-49
+mean_afr_allele_rate_tv	0.010316	0.002909	0.002113	0.003534	2.684e-49
+gh272_vs_tsi_all_p	0.010322	-	-	0.003663	6.522e-32
+distinct_4mb_pockets_ge4	207	36	-	-	-
+chr3_44_53mb_subset_n10_rate_maxhits	0.009198 (max=3)	0.005000 (max=3)	-	-	-

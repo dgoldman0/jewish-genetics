@@ -1,0 +1,5 @@
+sample	group_id	sard_core_carries	sard_core_draw_frac	clade_core_carries	clade_core_draw_frac	left_carries	right_carries	z_all	status
+HGDP00672.DG	Sardinian	68/68	1.0000	68/105	0.6476	7/39	16/24	89.15	PASS
+HGDP00635.DG	BedouinA	48/68	0.3529	65/105	0.3095	15/39	0/24	57.24	PASS
+HGDP00568.DG	Druze	48/68	0.3529	52/105	0.2476	3/39	7/24	30.46	PASS
+HGDP00561.DG	Druze	48/67	0.3582	52/104	0.2500	6/39	7/23	44.26	PASS

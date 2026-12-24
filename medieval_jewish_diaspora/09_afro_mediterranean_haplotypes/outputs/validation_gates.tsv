@@ -1,0 +1,5 @@
+gate	status	detail
+Gate1a_khazar3_AADR_polarity	PASS	n_aligned=243, corr_kh_GH272=0.98121, max_abs_diff=0.1597, corr_kh_AADR_WE=0.97981
+Gate1b_HGDP_public_anchors	PASS	recovered=4/4 public HGDP Mediterranean/Levantine carriers (HGDP00672.DG hom sard_core)
+Gate1c_khazar3_HGDP00672_IBS0_selfctrl	PASS	HGDP00672 self-recovered in Behar/khazar3 at 0 opposing homozygotes across 46-52 Mb
+Gate2_ExpA_GH272_vs_1000G_enrichment	PASS	MWU p_all=2.49e-49, p_tv=2.68e-49, p_vs_TSI=6.52e-32
