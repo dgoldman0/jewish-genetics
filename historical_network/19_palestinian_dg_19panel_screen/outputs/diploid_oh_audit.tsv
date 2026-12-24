@@ -1,0 +1,4 @@
+partition	palestinian_id	target_id	target_panel	target_site	target_mean_ce	window	trigger_reason	reg_z	reg_z_tv	in_hom_n	in_oh_n	in_oh_pct	out_hom_n	out_oh_pct	in_tv_hom_n	in_tv_oh_n	in_tv_oh_pct	out_tv_hom_n	out_tv_oh_pct	win_mis_ratio	verdict
+arm3b_med31_plus_behar171	HGDP00685.DG	KH_Jordan485	modern_behar_Jordanians	Behar_Jordanians	1950.0	chr2:114.80-139.65cM	hmm_coinc_12cm	1.92	0.96	734	5	0.681	5050	11.01	140	0	0.0	871	11.137	0.651	CANDIDATE_LOW_OH
+med_nw_eur_400_1149	HGDP00690.DG	VK144.SG	medieval_nw_europe	St John's College Oxford (England, Oxford)	925.0	chr15:52.85-86.07cM	hmm_all_12cm	1.68	1.12	1369	89	6.501	2486	10.217	344	23	6.686	637	7.221	0.7422	REJECTED_HIGH_OH
+medieval_mediterranean	HGDP00735.DG	I7423.AG	medieval_mediterranean	Nécropolis de Torna Alta (Andalusia, Granada, Lecrín, Mondújar)	1550.0	chr17:87.43-128.56cM	hmm_all_12cm	1.83	0.48	698	64	9.169	1616	9.653	142	18	12.676	323	6.502	0.7075	REJECTED_HIGH_OH

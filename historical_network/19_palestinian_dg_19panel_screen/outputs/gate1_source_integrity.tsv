@@ -1,0 +1,10 @@
+check	value	threshold	status
+hgdp_46_palestinians_call_het	cr=0.9464..0.9558; het=0.1405..0.1747	cr>=0.85; het in [0.12,0.35]	PASS
+sgdp_replicate_S_Palestinian-1.DG_vs_HGDP00722.DG	tv_conc=0.99977, tv_oh=0.00018 (n=278577)	tv_conc>=0.990, tv_oh<=0.002	PASS
+sgdp_replicate_S_Palestinian-2.DG_vs_HGDP00725.DG	tv_conc=0.99981, tv_oh=0.00016 (n=278417)	tv_conc>=0.990, tv_oh<=0.002	PASS
+sgdp_replicate_S_Palestinian-3.DG_vs_HGDP00737.DG	tv_conc=0.99980, tv_oh=0.00018 (n=278167)	tv_conc>=0.990, tv_oh<=0.002	PASS
+norwich_clean2m_vs_raw_SB604.SG	0.9268 (n_tv=199254)	>=0.91	PASS
+norwich_clean2m_vs_raw_SB605.SG	0.9292 (n_tv=185724)	>=0.91	PASS
+norwich_clean2m_vs_raw_SB676.SG	0.9184 (n_tv=165899)	>=0.91	PASS
+carrion_2026_alignment	711580 SNPs, 0 flips	>=700k SNPs, 0 flips	PASS
+behar_khazar3_46_palestinians_vs_2m	n=46, snps=155282, mean_conc=0.99992, min_conc=0.99984	n=46, min_conc>=0.990	PASS

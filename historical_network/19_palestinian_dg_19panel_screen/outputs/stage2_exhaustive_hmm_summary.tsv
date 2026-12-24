@@ -1,0 +1,10 @@
+arm	n_targets	markers	transversions	pairs_hmm_scored	coinc_12cm_pairs	stable_12cm_pairs	low_oh_12cm_wins	coinc_8_12cm_pairs	low_oh_8_12cm_wins	max_reg_z_pair	elapsed_sec
+arm2_medieval_jewish_31	31	739592	162605	1426	0	0	0	0	0	HGDP00729.DGxI14901.AG(z=1.55,ztv=0.78)	7.8
+arm3a_med31_plus_gh272	303	223149	39169	13938	0	0	0	0	0	HGDP00737.DGxI14851.AG(z=1.48,ztv=0.79)	28.4
+arm3b_med31_plus_behar_jew171	202	152432	26734	9292	0	0	0	0	0	HGDP00692.DGxKH_eth_jew1(z=1.59,ztv=1.37)	15.62
+arm3c_behar_levant_nafr208	208	152339	26731	9568	1	0	1	0	0	HGDP00685.DGxKH_Jordan485(z=1.83,ztv=0.90)	16.77
+arm1_exh_jewish_panel_105	105	772377	170099	4784	1	0	0	0	0	HGDP00725.DGxLEO104.AG(z=1.55,ztv=1.76)	21.46
+arm1_exh_middle_east	137	773875	164977	6302	0	0	0	0	0	HGDP00678.DGxI21113.AG(z=1.56,ztv=0.85)	18.76
+arm1_exh_mediterranean	85	758535	164087	3910	0	0	0	0	0	HGDP00740.DGxI10270.AG(z=1.42,ztv=0.03)	11.74
+arm1_exh_medieval_mediterranean	170	774417	167917	7820	1	0	0	0	0	HGDP00692.DGxLP115_5.TW(z=2.08,ztv=1.63)	23.87
+arm1_exh_pacific	120	716242	155187	5520	0	0	0	0	0	HGDP00746.DGxI25188.AG(z=1.37,ztv=0.64)	16.93
