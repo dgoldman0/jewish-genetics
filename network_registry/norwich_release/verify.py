@@ -170,8 +170,8 @@ def replay_discovery(tool: Path, files: dict[str, bytes]) -> None:
 
     l_main = Layer(p_main, ped_main)
     l_exp = Layer(p_exp, ped_exp)
-    require(len(l_main.births) == 32 and len(l_main.evidence) == 58, "Main Layer counts")
-    require(len(l_exp.births) == 32 and len(l_exp.evidence) == 58, "Exploratory Layer counts")
+    require(len(l_main.births) == 88 and len(l_main.evidence) == 58, "Main Layer counts")
+    require(len(l_exp.births) == 88 and len(l_exp.evidence) == 58, "Exploratory Layer counts")
     require(("ROQ12", "ROQ2") in l_main.evidence and l_main.evidence[("ROQ12", "ROQ2")]["evidence"] == "screen_segment",
             "ROQ12 x ROQ2 family arm in Discovery Layer")
 
@@ -227,7 +227,7 @@ def replay_discovery(tool: Path, files: dict[str, bytes]) -> None:
 
     print(
         "[PASS] Replayed main and exploratory panels (1,918 entries), family layers "
-        "(32 births, 58 arms incl. ROQ12 x ROQ2), archive lineage companions (584 calls, "
+        "(88 births, 58 arms incl. ROQ12 x ROQ2), archive lineage companions (584 calls, "
         "SB604.SG & SB676.SG blank_archive ready), and both supplemental Norwich Y marker records in Discovery."
     )
 

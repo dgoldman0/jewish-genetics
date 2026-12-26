@@ -262,6 +262,67 @@ ADDED_BIRTHS = [
     ),
 ]
 
+# Unshared jewish-owned comparison profiles lacking birth records in the earlier 32-root family baseline.
+# Bounds are calendar_bounds(date) - 100..late from family/people.tsv (sex verified against people.tsv).
+UNSHARED_COMPARISON_BIRTH_BOUNDS: list[tuple[str, int, int]] = [
+    ("ASZK-1.SG", 306, 534),
+    ("BOL002_antiquity.AG", 30, 235),
+    ("BOL007.AG", 161, 420),
+    ("BOL008.AG", 135, 335),
+    ("CSK025.AG", 500, 800),
+    ("DA134.SG", -900, 100),
+    ("DA136.SG", -900, 100),
+    ("DA143.SG", -900, 100),
+    ("DA27_d.SG", 165, 539),
+    ("HUN001.SG", 161, 428),
+    ("I1639.AG", -133, 201),
+    ("I19327.AG", -470, -197),
+    ("I19500.AG", -400, -200),
+    ("I33809.TW", 200, 500),
+    ("I33893.TW", 200, 500),
+    ("I5696.SG", -501, -208),
+    ("KFJ033.AG", 450, 850),
+    ("KFJ036.AG", 550, 850),
+    ("KFJ043.AG", 550, 750),
+    ("KUP026.AG", 450, 700),
+    ("LEO020.AG", 550, 800),
+    ("LEO039.AG", 550, 800),
+    ("LEO067.AG", 550, 800),
+    ("LEO087.AG", 550, 800),
+    ("LEO098.AG", 550, 800),
+    ("LEO104.AG", 550, 800),
+    ("LEO139.AG", 550, 800),
+    ("LEO153.AG", 550, 800),
+    ("MGS039.AG", 550, 800),
+    ("MGS110.AG", 550, 800),
+    ("MGS115.AG", 550, 800),
+    ("MGS248.AG", 550, 800),
+    ("MGS292.AG", 550, 800),
+    ("MGS307.AG", 550, 800),
+    ("MGS315.AG", 550, 800),
+    ("MGS316.AG", 550, 800),
+    ("OBT-3.SG", 600, 800),
+    ("OBT-56.SG", 600, 800),
+    ("PTL013.AG", 350, 500),
+    ("R10838.SG", 300, 550),
+    ("R11540.SG", -505, -380),
+    ("R11653.SG", -550, 550),
+    ("TGB023.AG", 300, 600),
+    ("TGH015.AG", 300, 600),
+    ("TGH016.AG", 300, 600),
+    ("TGH058.AG", 300, 600),
+    ("VK291.SG", 700, 900),
+    ("VK482.SG", 600, 800),
+    ("VK486.SG", 600, 800),
+    ("VK492.SG", 600, 800),
+    ("VK523.SG", -99, 1000),
+    ("VK529.SG", 600, 900),
+    ("WBK105.SG", -267, 8),
+    ("WBK40.SG", -300, 50),
+    ("lau001.SG", 400, 1050),
+    ("snb018.SG", 350, 500),
+]
+
 ROQ12_ROQ2_ARM = dict(
     kind="arm",
     a="ROQ12",
@@ -669,14 +730,26 @@ def build(
         require(r["root"] == str(int(p["root"])) and all(r[k] == p[k] for k in ("site", "assay", "mean_ce", "date", "review")),
                 f"Profile mismatch for {pid}")
 
-    # 3. Family pedigrees (32 births + 58 arms = 90 records, bound to each panel)
+    # 3. Family pedigrees (32 root + 56 unshared comparison = 88 births + 58 arms = 146 records, bound to each panel)
     prior_peds = load_jsonl((PRIOR_FAMILY / "pedigrees.jsonl").read_bytes())
     prior_births = [{k: v for k, v in r.items() if k != "release"} for r in prior_peds if r["kind"] == "birth"]
     prior_arms = [{k: v for k, v in r.items() if k != "release"} for r in prior_peds if r["kind"] == "arm"]
     require(len(prior_births) == 28 and len(prior_arms) == 57, "Expected 28 prior births and 57 prior arms")
-    all_births = sorted(prior_births + ADDED_BIRTHS, key=lambda r: r["person"])
+    unshared_births = [
+        dict(
+            kind="birth",
+            person=pid,
+            early=early,
+            late=late,
+            sex=people_by_id[pid]["sex"],
+            source=f"AADR v66.p1 burial range ({people_by_id[pid]['date']}), possible age 0 to 100",
+        )
+        for pid, early, late in UNSHARED_COMPARISON_BIRTH_BOUNDS
+    ]
+    all_births = sorted(prior_births + ADDED_BIRTHS + unshared_births, key=lambda r: r["person"])
     all_arms = sorted(prior_arms + [ROQ12_ROQ2_ARM], key=lambda r: (r["a"], r["b"]))
-    require({r["person"] for r in all_births} == roots, "Birth records must cover all 32 roots")
+    require(roots <= {r["person"] for r in all_births} and len(all_births) == 88,
+            "Birth records must cover all 32 roots plus 56 unshared comparison profiles")
     ped_main_bytes = encode_jsonl([dict(r, release=main_digest) for r in all_births + all_arms])
     ped_exp_bytes = encode_jsonl([dict(r, release=exp_digest) for r in all_births + all_arms])
 
