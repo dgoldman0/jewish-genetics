@@ -96,3 +96,52 @@ ethnic identity or new portable network link follows from a nomination.
 Freeze the panel composition, calendar ordering and control details for B
 before its production search. Keep all intermediate genotypes in local
 working storage. Return compact public tables and verification code.
+
+## Track B production specification
+
+Use the 42 distinct historical people in the dated register. Primary groups
+are the 27 higher-coverage medieval Jewish individuals and six Levantine
+individuals, including Tell el-Hesi I11095. Keep the lower-coverage sister,
+four additional medieval Jewish individuals, Sidon SI-45, two people from
+Soqotra and one from Nubia as separate comparisons. Use the damage-masked
+Norwich calls in place of the composition-biased release calls. Keep one
+shotgun record when the imputed panel uses an alternate identifier.
+Use raw historical calls throughout the profile search.
+
+Use the existing historical background frequencies, unfiltered array union
+and 813 window definitions from the Norwich network study. Compare modern
+pairs within each of three grids. Include all 487 Behar participants (the
+previous 305 in their original order), 467 Bray participants and the dense
+159-person panel restricted to its intersection with the filtered Behar
+grid. Use the corresponding pre-existing Behar or Bray frequencies.
+Use toolkit partner nomination, including relatedness exclusions,
+whole-window conflict limit and both half tests. Count an unordered pair
+once at each selected window. Check the 8,158 prior starts among the 305
+and the prior Bray starts. For feasibility, reproduce both Norwich entries
+for the Bray pair B0127 and B0159 on chromosome 5 at 65–77 cM, and check
+marker overlap in both primary historical groups on both array types.
+Require at least one window with enough raw observations for each primary
+historical person and adequate modern half coverage in both main strata.
+
+Use strict calendar ordering for the backward test. A target's latest
+published date must precede the intermediate's earliest. Retain the toolkit
+defaults for every other threshold. Match on site (cemetery, grouping
+Tàrrega graves), country, assay, raw call fraction (below 40% or at least
+40%) and period (before 1000, 1000–1399 or 1400 onwards by midpoint).
+Evaluate the full exchange test across all eligible comparisons. Show
+the contribution of each group, including the effect of repeated starts
+and any closely related historical people. A small block cannot support
+an exchange inference. Count only targets below the original strong
+screen as new. For each such extension inspect the historical pair, the
+relation to known links and the support on each half and transversions.
+
+Trace the main Jewish panel, its exploratory alternative and the alternative
+Levant panel separately. Require agreement of build and membership for each
+projection. Test cross-group coincidences by the exact same pair and window
+before interpreting any broader overlap. For same-start coincidences and
+new cross-group extensions use the toolkit off-array statistics and inspect
+any earlier historical segment in the frozen clean survey. Separate those
+observations from evidence of continuous sharing. Across both tracks the
+unit of evidence is the interval and the people involved. Windows, related
+burials, repeated modern partners and alternative panels are dependent.
+
