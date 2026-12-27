@@ -69,6 +69,20 @@ def load_availability(cache, bundle, selection, inputs):
             panel, ids, packed)
 
 
+MIN_CALLS = 50_000
+
+
+def count_autosomal_calls(packed, pos, ix):
+    """Count non-missing calls across the 1,145,078 autosomal grid without reading alleles."""
+    cols = ix >> 2
+    shift = (6 - 2 * (ix & 3)).astype("u1")
+    counts = np.empty(len(pos), dtype=np.int32)
+    for start in range(0, len(pos), 256):
+        block = packed[pos[start:start + 256]]
+        counts[start:start + len(block)] = (((block[:, cols] >> shift) & 3) != 3).sum(axis=1)
+    return counts
+
+
 def common_mask(available, rows, indices):
     # No single site may supply an entire regional estimate.
     sites = defaultdict(list)
@@ -92,11 +106,14 @@ def audit(args):
     rows = read(args.tables / "roster.tsv")
     require(len(rows) == len({r["master_id"] for r in rows}), "Duplicate target")
     pos = [ids[r["genetic_id"]] for r in rows]
+    called = count_autosomal_calls(packed, pos, ix)
     for i, k in enumerate(pos):
         r, p = rows[i], panel[k]
         require(r["master_id"] == p["master_id"] and p["role"] == "PRIMARY", "Panel identity mismatch")
         require(p["tv_only_guard"] in {"0", "1"}, "Missing marker guard")
         r["guard"] = p["tv_only_guard"]
+        r["called_autosomal"] = int(called[i])
+        r["low_cov"] = str(int(called[i] < MIN_CALLS))
     frames = list(comparisons(rows))
     n_tests = len(frames)
     frames += list(date_checks(rows, frames))
@@ -133,15 +150,18 @@ def audit(args):
     for r in pairs:
         r["chromosomes"] = len(r["chromosomes"])
         r["ranks"] = ",".join(r["ranks"]) or "none"
-        r["status"] = ("sufficient_coverage" if r["windows"] >= 10 and r["chromosomes"] >= 6
+        r["status"] = ("sufficient_coverage" if r["windows"] >= 10 and r["chromosomes"] >= 8
                        else "insufficient_coverage")
     write(args.out / "availability.tsv", output)
     write(args.out / "contrasts.tsv", pairs[:n_tests])
     write(args.out / "date_checks.tsv", pairs[n_tests:])
     write(args.out / "guarded.tsv", [dict(genetic_id=r["genetic_id"]) for r in rows if r["guard"] == "1"])
+    write(args.out / "low_coverage.tsv",
+          [dict(genetic_id=r["genetic_id"], called_autosomal=r["called_autosomal"])
+           for r in rows if r["low_cov"] == "1"])
     write(args.out / "inputs.tsv", read(args.tables / "sources.tsv") + inputs)
-    print(f"Aligned {len(rows)} historical rows. Checked {n_tests} contrasts and "
-          f"{len(pairs) - n_tests} date strata for coverage.")
+    print(f"Aligned {len(rows)} historical rows ({sum(r['low_cov'] == '1' for r in rows)} < {MIN_CALLS:,} calls). "
+          f"Checked {n_tests} contrasts and {len(pairs) - n_tests} date strata for coverage.")
 
 
 if __name__ == "__main__":

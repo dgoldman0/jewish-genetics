@@ -3,7 +3,12 @@ from itertools import combinations
 
 from prepare import CORE, ERAS
 
-# Secondary comparisons retain neighbouring regions or earlier European controls.
+# Secondary comparisons retain neighbouring regions, east-west Mongolia checks, or European controls.
+SENSITIVITY = (
+    ("Mongolia_East", "Northern_China"),
+    ("Mongolia_East", "Baikal"),
+    ("Mongolia_East", "Mongolia_West"),
+)
 CONTEXT = (
     ("Baikal", "Altai_Sayan"), ("Mongolia", "Altai_Sayan"),
     ("Altai_Sayan", "Xinjiang"), ("Xinjiang", "Central_Asia"),
@@ -26,19 +31,27 @@ def population_counts(rows, x, y):
 
 
 def overlap(rows, x, y):
-    """Restrict a pair once to the intersection of their date ranges."""
+    """Restrict a pair once to the intersection of their date ranges and report retained spans."""
     if x and y:
         dates = [[float(rows[i]["mean_ce"]) for i in group] for group in (x, y)]
         lo = max(min(d) for d in dates)
         hi = min(max(d) for d in dates)
         if lo <= hi:
-            return lo, hi, [[i for i in group if lo <= float(rows[i]["mean_ce"]) <= hi]
-                            for group in (x, y)]
-    return "", "", ([], [])
+            x, y = [[i for i in group if lo <= float(rows[i]["mean_ce"]) <= hi]
+                    for group in (x, y)]
+            if x and y:
+                dx = [float(rows[i]["mean_ce"]) for i in x]
+                dy = [float(rows[i]["mean_ce"]) for i in y]
+                ea, la, eb, lb = min(dx), max(dx), min(dy), max(dy)
+                olo, ohi = max(ea, eb), min(la, lb)
+                if olo <= ohi:
+                    return olo, ohi, ea, la, eb, lb, (x, y)
+    return "", "", "", "", "", "", ([], [])
 
 
 def comparisons(rows):
     tests = [("primary", a, b) for a, b in combinations(CORE, 2)]
+    tests += [("sensitivity", a, b) for a, b in SENSITIVITY]
     tests += [("context", a, b) for a, b in CONTEXT]
     tests += [("check", a, b) for a, b in CHECKS]
     for assay in ("capture", "shotgun"):
@@ -47,19 +60,25 @@ def comparisons(rows):
                 groups = {}
                 for i, r in enumerate(rows):
                     if (r["era"] == era and r["assessment"] == "Pass" and r["assay"] == assay
-                            and r["linked"] == "0" and (markers == "transversions" or r["guard"] == "0")):
+                            and r["linked"] == "0" and r["aadr_dup"] == "0" and r["aadr_kin"] == "0"
+                            and r["low_cov"] == "0"
+                            and (markers == "transversions" or r["guard"] == "0")):
                         groups.setdefault(r["region"], []).append(i)
+                        if r["subregion"] != "none":
+                            groups.setdefault(r["subregion"], []).append(i)
                 for kind, a, b in tests:
                     if assay == "shotgun" and kind == "primary":
                         kind = "replication"
-                    lo, hi, (x, y) = overlap(rows, groups.get(a, []), groups.get(b, []))
+                    lo, hi, ea, la, eb, lb, (x, y) = overlap(rows, groups.get(a, []), groups.get(b, []))
                     design = dict(kind=kind, assay=assay, markers=markers, era=era,
-                                  a=a, b=b, earliest=lo, latest=hi, **population_counts(rows, x, y))
+                                  a=a, b=b, earliest=lo, latest=hi,
+                                  earliest_a=ea, latest_a=la, earliest_b=eb, latest_b=lb,
+                                  **population_counts(rows, x, y))
                     yield design, x, y
 
 
 def date_checks(rows, frames):
-    """Inventory every shared 500-year bin in the main capture comparisons."""
+    """Inventory shared 500-year bins using only burials with reported range width <= 500 years."""
     def bin_start(i):
         return int(float(rows[i]["mean_ce"]) // 500) * 500
 
@@ -67,14 +86,16 @@ def date_checks(rows, frames):
         return {rows[i]["publication"] for i in indices}
 
     for design, x, y in frames:
-        if (design["kind"] != "primary" or design["markers"] != "transversions"
-                or not metadata_ok(design)):
+        if (design["kind"] not in {"primary", "sensitivity"} or design["assay"] != "capture"
+                or design["markers"] != "transversions" or not metadata_ok(design)):
             continue
-        for start in sorted(set(map(bin_start, x)) & set(map(bin_start, y))):
-            a, b = [[i for i in group if bin_start(i) == start] for group in (x, y)]
-            cell = dict(kind="date_check", assay="capture", markers="transversions",
-                        era=design["era"], a=design["a"], b=design["b"], bin_start_ce=start,
-                        **population_counts(rows, a, b),
+        nx = [i for i in x if int(rows[i]["date_span"]) <= 500]
+        ny = [i for i in y if int(rows[i]["date_span"]) <= 500]
+        for start in sorted(set(map(bin_start, nx)) & set(map(bin_start, ny))):
+            a, b = [[i for i in group if bin_start(i) == start] for group in (nx, ny)]
+            cell = dict(kind="date_check", parent_kind=design["kind"], assay="capture",
+                        markers="transversions", era=design["era"], a=design["a"], b=design["b"],
+                        bin_start_ce=start, **population_counts(rows, a, b),
                         direct_a=sum(rows[i]["direct_c14"] == "yes" for i in a),
                         direct_b=sum(rows[i]["direct_c14"] == "yes" for i in b),
                         publications_a=len(studies(x)), publications_b=len(studies(y)),

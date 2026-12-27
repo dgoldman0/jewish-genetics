@@ -11,7 +11,8 @@ from prepare import prepare
 from review_dates import review
 
 METADATA = ("roster", "flow", "groups", "sources")
-TABLES = {*METADATA, "windows", "inputs", "guarded", "availability", "contrasts", "date_checks", "date_review"}
+TABLES = {*METADATA, "windows", "inputs", "guarded", "low_coverage",
+          "availability", "contrasts", "date_checks", "date_review"}
 
 
 def verify_sources(tables):
@@ -77,26 +78,41 @@ def verify_roster(tables):
     require(sum(int(r["people"]) for r in read(tables / "flow.tsv")) == 13955, "Eligibility flow")
     require(Counter(r["role"] for r in rows) == {"primary": 514, "comparison": 1241, "context": 3193},
             "Group roles")
+    require(sum(int(r["aadr_dup"]) for r in rows) == 17, "AADR/C14 duplicate flags")
+    require(sum(int(r["aadr_kin"]) for r in rows) == 80, "AADR <=2.5d kin pruning")
+    require(all(int(r["date_span"]) >= 0 for r in rows), "Parsed date spans")
+    require(all((r["subregion"] in {"Mongolia_East", "Mongolia_West"}) == (r["region"] == "Mongolia")
+                for r in rows), "Mongolia geographic split")
     groups = read(tables / "groups.tsv")
     require(len(groups) == 18 and Counter(r["region"] for r in rows) ==
             {r["region"]: int(r["people"]) for r in groups}, "Regional inventory")
     guards = read(tables / "guarded.tsv")
     restricted = {r["genetic_id"] for r in guards}
     require(len(restricted) == len(guards) == 970 and restricted <= ids, "Transversion guards")
+    sparse_rows = read(tables / "low_coverage.tsv")
+    sparse = {r["genetic_id"] for r in sparse_rows}
+    require(len(sparse) == len(sparse_rows) == 253 and sparse <= ids
+            and all(0 <= int(r["called_autosomal"]) < 50_000 for r in sparse_rows), "Autosomal call floor")
     for r in rows:
         r["guard"] = str(int(r["genetic_id"] in restricted))
+        r["low_cov"] = str(int(r["genetic_id"] in sparse))
     return rows
 
 
 def verify_comparisons(tables, rows, eligible):
     contrasts = read(tables / "contrasts.tsv")
-    counts = Counter()
-    require(len(contrasts) == 336, "Comparison count")
+    counts, sens_counts, bin_counts = Counter(), Counter(), Counter()
+    require(len(contrasts) == 384, "Comparison count")
     frames = list(comparisons(rows))
     dates = read(tables / "date_checks.tsv")
-    require(len(dates) == 10, "Shared 500-year periods")
-    for r, (design, _, _) in zip(contrasts + dates, frames + list(date_checks(rows, frames)), strict=True):
+    require(len(dates) == 16, "Shared 500-year periods")
+    for r, (design, x, y) in zip(contrasts + dates, frames + list(date_checks(rows, frames)), strict=True):
         require(all(r[k] == str(v) for k, v in design.items()), f"Comparison membership {design}")
+        if r["kind"] != "date_check" and r["earliest"]:
+            require(int(r["people_a"]) > 0 and int(r["people_b"]) > 0, "Empty side with non-empty overlap")
+            require(float(r["earliest"]) <= float(r["latest"]), "Reversed retained overlap")
+        if r["kind"] == "date_check":
+            require(all(int(rows[i]["date_span"]) <= 500 for i in x + y), "Date span > 500 yr in narrow bin")
         ranks = [] if r["ranks"] == "none" else r["ranks"].split(",")
         require(ranks == sorted(set(ranks), key=int) and set(ranks) <= eligible.keys(), "Ranks")
         require(not ranks or metadata_ok(design), "Insufficient people or sites")
@@ -104,12 +120,18 @@ def verify_comparisons(tables, rows, eligible):
             require(all(int(eligible[k]["common_modern"]) >= 50 for k in ranks), "All markers")
         n_chr = len({eligible[k]["chrom"] for k in ranks})
         require(int(r["windows"]) == len(ranks) and int(r["chromosomes"]) == n_chr, "Coverage")
-        passed = len(ranks) >= 10 and n_chr >= 6
+        passed = len(ranks) >= 10 and n_chr >= 8
         require(r["status"] == ("sufficient_coverage" if passed else "insufficient_coverage"),
                 "Status")
         if passed and r["kind"] in {"primary", "replication"}:
             counts[r["assay"], r["markers"]] += 1
-    require(counts == {("capture", "transversions"): 5, ("capture", "all"): 1}, "Feasibility")
+        elif passed and r["kind"] == "sensitivity":
+            sens_counts[r["assay"], r["markers"]] += 1
+        elif passed and r["kind"] == "date_check":
+            bin_counts[r["parent_kind"]] += 1
+    require(counts == {("capture", "transversions"): 4, ("capture", "all"): 1}, "Primary feasibility")
+    require(sens_counts == {("capture", "transversions"): 4, ("capture", "all"): 3}, "Sensitivity feasibility")
+    require(bin_counts == {"primary": 2, "sensitivity": 5}, "Narrow bin feasibility")
 
 
 def main():
@@ -121,11 +143,14 @@ def main():
     eligible = verify_windows(args.tables)
     verify_comparisons(args.tables, verify_roster(args.tables), eligible)
     dates = read(args.tables / "date_review.tsv")
-    require(len(dates) == len({r["genetic_id"] for r in dates}) == 196
-            and len({r["doi"] for r in dates}) == 12, "Date review sources")
-    require(sum(int(r["warning"]) for r in dates) == 42, "Date warnings")
+    require(len(dates) == len({r["genetic_id"] for r in dates}) == 199
+            and len({r["doi"] for r in dates}) == 9, "Date review sources")
+    require(sum(int(r["warning"]) for r in dates) == 49, "Date warnings")
+    require(all(r["genetic_id"] not in {"IAG001.AG", "KUM001.AG", "FJ4779.AG", "XC1715.AG", "XJS4345.AG"}
+                for r in dates), "Excluded duplicates or kin entered date review")
     target = [r for r in dates if "Baikal/Mongolia/-3000" in r["shared_bins"]]
-    require(len(target) == 15 and all(r["direct_c14"] == "yes" for r in target)
+    require(len(target) == 13 and all(r["direct_c14"] == "yes" and int(r["date_span"]) <= 500 for r in target)
+            and Counter(r["region"] for r in target) == {"Baikal": 8, "Mongolia": 5}
             and Counter(r["region"] for r in target if r["warning"] == "1") == {"Baikal": 6},
             "Baikal and Mongolia dates")
     if args.release:
@@ -136,8 +161,8 @@ def main():
             for name in (*METADATA, "date_review"):
                 path = out / (name + ".tsv")
                 require(digest(path) == digest(args.tables / path.name), path.name)
-    print("Verified 11 tables, 78 windows, 4,948 people, 336 comparisons and 10 date checks.")
-    print("Five of 24 primary comparisons meet the coverage criteria. No affinity scores tested.")
+    print("Verified 12 tables, 78 windows, 4,948 people, 384 comparisons and 16 narrow date checks.")
+    print("Four of 24 primary and 4 Mongolia_East sensitivity comparisons meet coverage. No affinity scores tested.")
 
 
 if __name__ == "__main__":
