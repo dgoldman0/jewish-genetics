@@ -1,5 +1,5 @@
-a	b	via	chrom	overlap_cm	strict_cm	start_bp	end_bp	start_cm	end_cm	copy_review	references
-I13869.AG	SB604.SG	I14897.AG.TW	3	6.4020	0	70606921	73769858	93.9329	100.3349	None	jewish/06/214 / jewish/17/sb604/16
-I14851.AG	ROQ7	SB604.SG	14	8.5892	8.5892	40536474	52280724	37.7930	46.3822	L2b_chr14_3site_drop	jewish/17/sb604/69 / jewish/17/sb604/70
-I14897.AG.TW	SB676.SG	SB604.SG	2	8.0137	0	127265656	133777866	144.6568	152.6705	None	jewish/17/sb604/9 / jewish/17/sb604/6
-I14903.AG	SB604.SG	SB676.SG	5	10.8046	0	53319517	66144813	62.9211	73.7257	L3b_chr5_I14903_anc	jewish/14/norwich/86 / jewish/17/sb604/25
+a	b	via	chrom	overlap_cm	strict_cm	joint_sites	conflicts	transversions	tv_conflicts	study17_line	start_bp	end_bp	start_cm	end_cm	copy_review	references
+I13869.AG	SB604.SG	I14897.AG.TW	3	6.4020	0	955	11	199	1	5	70606921	73769858	93.9329	100.3349	None	jewish/06/214 / jewish/17/sb604/16
+I14851.AG	ROQ7	SB604.SG	14	8.5892	8.5892	2129	0	470	0	3	40536474	52280724	37.7930	46.3822	L2b_chr14_3site_drop	jewish/17/sb604/69 / jewish/17/sb604/70
+I14897.AG.TW	SB676.SG	SB604.SG	2	8.0137	0	1739	80	323	8	8	127265656	133777866	144.6568	152.6705	None	jewish/17/sb604/9 / jewish/17/sb604/6
+I14903.AG	SB604.SG	SB676.SG	5	10.8046	0	4310	44	805	10	6	53319517	66144813	62.9211	73.7257	L3b_chr5_I14903_anc	jewish/14/norwich/86 / jewish/17/sb604/25

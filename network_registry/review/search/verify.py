@@ -3,6 +3,7 @@ import argparse
 from collections import Counter, defaultdict
 from copy import copy
 import csv
+from decimal import Decimal
 from hashlib import sha256
 import io
 import json
@@ -23,6 +24,7 @@ from genetic_network.pedigrees.validation import TIERS
 BEFORE = "a3e4119d8f9a3b45fa038078666fffda24a2fa8be057bdf8be8577c805382657"
 AFTER = "cdf547bc42e35c12c6c73db7c172854750ee4291c9e349a49b2ebdcac312e4c3"
 FILES = ("merged.jsonl", "jewish.jsonl", "context/merged/pedigrees.jsonl", "context/merged/validation.jsonl")
+NORWICH = HERE.parents[2]/"historical_network/17_sb604_19panel_screen"
 
 
 def rows(path):
@@ -67,6 +69,8 @@ def inspect_paths(folder, layer, paths, index, overlaps):
     sensitivity = copy(layer)
     sensitivity.links = {k:[link for link in links if link.ref in strict] for k,links in layer.links.items()}
     cases = study_rows("phase_review_primary")
+    with (NORWICH/"outputs/sb604_3way_diploid_loci.tsv").open() as f:
+        trios = list(enumerate(csv.DictReader(f,delimiter="\t"),2))
     backward = Counter(tuple(sorted((r["origin"],r["target"]))) for r in study_rows("backward"))
     routes = defaultdict(list)
     for path in paths:
@@ -85,9 +89,18 @@ def inspect_paths(folder, layer, paths, index, overlaps):
             cases_here=[r["case_id"] for r in cases if set(r["people"].split(","))==set(path)
                         and int(r["chrom"])==span.chrom and float(r["win_start_cm"])<float(span.end_cm)
                         and float(span.start_cm)<float(r["win_end_cm"])]
+            # A three-person test belongs to the entire ordered path, including the intermediary.
+            (line,trio),=[(i,r) for i,r in trios if r["tier"]=="main_12cm" and
+                          (r["person_a"],r["bridge_b"],r["person_c"]) in (path,path[::-1]) and
+                          int(r["chrom"])==span.chrom and Decimal(r["start_cm"])==span.start_cm and
+                          Decimal(r["end_cm"])==span.end_cm]
+            expected=("jewish/"+trio["ref_ab"],"jewish/"+trio["ref_bc"])
+            require(refs==(expected if trio["person_a"]==a else expected[::-1]), "Study 17 intervals")
             shared.append(span.length)
             overlaps.append(dict(a=a,b=b,via=" / ".join(path[1:-1]),chrom=span.chrom,
                 overlap_cm=str(span.length),strict_cm=str(tight.length if tight else 0),
+                joint_sites=trio["n99"],conflicts=trio["c3_all"],transversions=trio["tv_n99"],
+                tv_conflicts=trio["c3_tv"],study17_line=line,
                 start_bp=span.start_bp,end_bp=span.end_bp,start_cm=span.start_cm,end_cm=span.end_cm,
                 copy_review=" / ".join(cases_here) or "None",references=" / ".join(refs)))
         index.append(dict(a=a,b=b,history=label,prior_records=len(prior),shortest_paths=len(options),
@@ -99,6 +112,8 @@ def inspect_paths(folder, layer, paths, index, overlaps):
             [r["chrom"] for r in overlaps if r["strict_cm"]!="0"]==[14] and
             {r["copy_review"] for r in overlaps}=={"None","L2b_chr14_3site_drop","L3b_chr5_I14903_anc"},
             "Check continuous spans and previous copy reviews")
+    require([(r["chrom"],r["joint_sites"],r["transversions"]) for r in overlaps if r["conflicts"]=="0"]
+            ==[(14,"2129","470")], "Study 17 three-person compatibility")
 
 
 def search(folder, summary, examples, region, index, overlaps):
@@ -155,6 +170,9 @@ def run(write):
         for f in FILES + (extra if folder==new else ()):
             sources.append(dict(revision=folder.name,source=f,sha256=sha256((folder/f).read_bytes()).hexdigest()))
         search(folder,summary,examples,region,index,overlaps)
+    for p in (NORWICH/"outputs/sb604_3way_diploid_loci.tsv",NORWICH/"stage1_sb604_validation.py"):
+        sources.append(dict(revision="Study 17",source=str(p.relative_to(HERE.parents[2])),
+                            sha256=sha256(p.read_bytes()).hexdigest()))
     for f in ("loci.py","model.py","chronology.py","pedigrees/chains.py","pedigrees/validation.py","pedigrees/search.py"):
         sources.append(dict(revision="Discovery 0.8.3",source=f,
                             sha256=sha256((TOOL/"genetic_network"/f).read_bytes()).hexdigest()))

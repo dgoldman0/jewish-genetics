@@ -37,7 +37,7 @@ def render():
         read(HERE/"outputs/thresholds.tsv"))
     add("Indirect pairs","V1 reaches 287 pairs with no direct comparison. Of these, 51 have only an exploratory match on file and another 41 have other prior results. Backward windows depend on modern participants and are counted separately. Zero overlap means no shortest path reached 4 cM across every step.",
         read(HERE/"outputs/indirect.tsv"))
-    add("Overlapping paths","Four of 775 shortest paths share at least 4 cM across the two steps. Only chromosome 14 retains both matches after the stricter interval filter. The same person may have matched each endpoint on a different chromosome copy.",
+    add("Overlapping paths","Four of 775 shortest paths share at least 4 cM across both steps. Study 17 had tested all four. Only chromosome 14 retains both matches under stricter filters and has zero incompatible sites. Agreement at each site still leaves the order of the alleles on the two copies uncertain.",
         read(HERE/"outputs/overlaps.tsv"))
     prior=[dict(a=x["a"],b=x["b"],test=x["test"],outcome=x["outcome"],file=x["source"][0],row=x["source"][1])
            for tests in layer.validation.priors.values() for x in tests if x["test"].startswith("jewish-")]

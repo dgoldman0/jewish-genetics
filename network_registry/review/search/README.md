@@ -24,7 +24,11 @@ Discovery found [four shortest paths](outputs/overlaps.tsv) with an intersection
 | 2 | I14897.AG.TW and SB676.SG | SB604.SG | 8.0137 | 0 |
 | 3 | I13869.AG and SB604.SG | I14897.AG.TW | 6.4020 | 0 |
 
-The chromosome 14 interval connects Erfurt and Tàrrega through Norwich. It runs from 40,536,474 to 52,280,724 base pairs on GRCh37. Study 21 examined the same three people in a wider window (case L2b, 37.793–52 cM). One model favored a phasing error and the other favored a combination of events. The [sensitivity runs](../outputs/phase_review_sensitivity.tsv) changed the classification. Study 21 also examined the chromosome 5 group over the exact intersection (case L3b). Four of its five [validation checks](../outputs/validation_gates.tsv) failed. Neither comparison resolves which copy the intermediary shared. The search tested shortest paths only and does not establish any new direct link.
+Study 17 had tested all four paths. We matched the endpoints, intermediary, exact genetic coordinates and both source intervals to its three-person table. The [input list](outputs/inputs.tsv) identifies that table and its generating script. The line numbers in the overlap table include the header. Study 17 required an imputed genotype probability of at least 0.99 for each of the three people. A site is incompatible when two people carry opposite homozygous calls. Chromosomes 2, 3 and 5 had 80, 11 and 44 such sites respectively.
+
+The chromosome 14 interval connects Erfurt and Tàrrega through Norwich. It runs from 40,536,474 to 52,280,724 base pairs on GRCh37. All 2,129 sites, including 470 transversions, were compatible with one shared allele per site. These observations come from the original imputed data, so the search recovers an earlier finding. It supplies no independent replication.
+
+Study 21 examined the same three people in a wider window (case L2b, 37.793–52 cM). One model favored a phasing error and the other favored a combination of events. The [sensitivity runs](../outputs/phase_review_sensitivity.tsv) changed the classification. Study 21 also examined the chromosome 5 group over the exact intersection (case L3b). Four of its five [validation checks](../outputs/validation_gates.tsv) failed. The order of alleles on the intermediary's two copies remains uncertain. The search tested shortest paths only and does not establish any new direct link.
 
 ### Previously proposed intervals
 
