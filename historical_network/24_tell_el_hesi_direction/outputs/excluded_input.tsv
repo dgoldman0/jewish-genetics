@@ -1,0 +1,2 @@
+sample	accession	file	size	md5	sha256	reason	replacement	replacement_sha256
+I14741.AG.TW	PRJEB106907/ERR16136697	ERR16136697.sra	110326576	c468a4ec4e79255bbebed3a58cbae83b	af510968b13b943e7ecc25a171117471cbff4d07b9e0b306c337ebdd90b38aff	no GRCh37 chromosome 1 in sam-dump header probes	ERR16136697.bam	65d56fbad6741eaba0f0e2f93766269ee146b8ec99c4c86a21778eb065df72ca
