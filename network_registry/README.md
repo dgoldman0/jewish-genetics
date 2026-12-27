@@ -23,4 +23,4 @@ The [lineage registry](lineages/README.md) adds Y and mitochondrial searches to 
 
 The [five-panel preview](lineages/HANDOFF.md) gives 606 people with a searchable label among the same 763 historical people. The five shared burials contribute seven repeated records. The search counts each record once and retains both sources.
 
-The [current import list](sources.tsv) supplies 20 panel, family and lineage files and 20 review tables. The reference tree in the Norwich archive remains a study product. The portable collection maintains its own tree. The [path table](../study_paths.tsv) relates earlier study names to their current directories.
+The [current import list](sources.tsv) supplies 20 panel, family and lineage files and 25 review tables. The reference tree in the Norwich archive remains a study product. The portable collection maintains its own tree. The [path table](../study_paths.tsv) relates earlier study names to their current directories.

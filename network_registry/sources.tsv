@@ -39,3 +39,8 @@ jewish	context	jewish-genetics	network_registry/review/outputs/regional.tsv	cont
 jewish	context	jewish-genetics	network_registry/review/outputs/rejected.tsv	context/jewish/review/rejected.tsv
 jewish	context	jewish-genetics	network_registry/review/outputs/replay.tsv	context/jewish/review/replay.tsv
 jewish	context	jewish-genetics	network_registry/review/outputs/reserved.tsv	context/jewish/review/reserved.tsv
+jewish	context	jewish-genetics	network_registry/review/outputs/holdout_allele_audit.tsv	context/jewish/review/holdout_allele_audit.tsv
+jewish	context	jewish-genetics	network_registry/review/outputs/phase_review_primary.tsv	context/jewish/review/phase_review_primary.tsv
+jewish	context	jewish-genetics	network_registry/review/outputs/phase_review_sensitivity.tsv	context/jewish/review/phase_review_sensitivity.tsv
+jewish	context	jewish-genetics	network_registry/review/outputs/validation_gates.tsv	context/jewish/review/validation_gates.tsv
+jewish	context	jewish-genetics	network_registry/review/outputs/window_index.tsv	context/jewish/review/window_index.tsv

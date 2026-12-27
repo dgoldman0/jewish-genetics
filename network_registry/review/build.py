@@ -159,6 +159,7 @@ def family(folder, rows):
     require(Counter(d["basis"] for d in decisions)==dict(reserved=94,conflicting=1,documented=2,reads=1),
             "unexpected pair decisions")
     write(folder,"decisions",decisions)
+    return decisions
 
 
 def earlier(folder):
@@ -301,12 +302,34 @@ def identity(folder):
     write(folder,"identity",summaries)
 
 
+def window_history(folder, rows, decisions):
+    """Index earlier tests of missing endpoint pairs, retaining the original window."""
+    covered = {pair(r) for r in decisions}
+    repeated = {r["ref"] for r in table(OUT/"erfurt.tsv") if r["span"]=="previous"}
+    index=[]
+    for line,r in enumerate(rows,2):
+        if pair(r) in covered:
+            continue
+        require((r["check"],r["audit"])!=("pass","pass"), r["ref"])
+        index.append(dict(line=line, **pick(r,"ref a b chrom start_bp end_bp check audit"),
+                          source="erfurt" if r["ref"] in repeated else "reserved"))
+    require(len(index)==33 and len({pair(r) for r in index})==32 and
+            [r["ref"] for r in index if r["source"]=="erfurt"]==["06/490"],"previous marker tests")
+    write(folder,"window_index",index)
+    for name,n in (("phase_review_primary",51),("phase_review_sensitivity",479),
+                   ("holdout_allele_audit",10),("validation_gates",5)):
+        tests=study("21",name)
+        require(len(tests)==n, name)
+        write(folder,name,tests)
+
+
 def build(folder):
     folder.mkdir(exist_ok=True,parents=True)
     SOURCES.clear()
     records=panel("panel")
     rows=primary(folder,[r for r in records if r["kind"]=="link"])
-    family(folder,rows)
+    decisions=family(folder,rows)
+    window_history(folder,rows,decisions)
     earlier(folder)
     entries(folder,records)
     regions(folder)
@@ -320,7 +343,7 @@ def build(folder):
         record(path)
     for name in ("erfurt","reference","identity_samples","replay"):
         record(OUT/(name+".tsv"))
-    for n in ("06","10","11","14","15","16","17","18","20","23","24"):
+    for n in ("06","10","11","14","15","16","17","18","20","21","23","24"):
         record(STUDY[n]/"inputs.tsv")
     refs=table(OUT/"reference.tsv")
     r=next(r for r in study("06","inputs") if r["key"]=="matrix")

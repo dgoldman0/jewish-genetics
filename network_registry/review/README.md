@@ -10,9 +10,13 @@ The [pair decisions](outputs/decisions.tsv) cover all 97 direct contacts among t
 
 The [archived counts](outputs/reserved.tsv) reproduce the 197 admitted intervals from Studies 06, 10, 14 and 17. The later region and marker-density filters retain 152 intervals on 78 pairs. Each interval carries its own flag. Reusing the two marker partitions contributes no additional sensitivity tests. The [five read comparisons](outputs/reads.tsv) retain the two ROQ12 fits separately. The libraries may overlap, so the comparisons cannot establish independent replication.
 
-The [search replay](search/README.md) measures the effect of those decisions. At V1, paths through one or two intermediaries reach 287 unlinked medieval pairs. For 72 of them the search now returns earlier results.
+The [search replay](search/README.md) measures the effect of those decisions. At V1, paths through one or two intermediaries reach 287 unlinked medieval pairs. For 92 of them the search now returns earlier results.
 
 ## Earlier tests and chromosome searches
+
+The [window index](outputs/window_index.tsv) identifies 33 primary tests of 32 pairs without a direct comparison in the network. Four windows had too few markers to decide. The other 29 failed one or both tests. One chromosome 7 result already appears with the Erfurt recheck. Each result concerns only the original interval. In particular, the sparse chromosome 19 test of I14851.AG and ROQ7 says nothing about their possible overlap on chromosome 14.
+
+Study 21 examined which copy of a chromosome people might share. The [51 primary cases](outputs/phase_review_primary.tsv) and [479 sensitivity runs](outputs/phase_review_sensitivity.tsv) retain the original groups, coordinates in centimorgans and warnings. Four of the five [validation checks](outputs/validation_gates.tsv) failed, including a [held-out marker test](outputs/holdout_allele_audit.tsv) in which the method made no predictions for the maternal control. These results describe the model's behavior. They provide no validation credit for a pair.
 
 The [cross-panel results](outputs/cross_panel.tsv) retain 341 comparisons in Study 16 and 535 in Study 17. Both studies examined 304 of the same pairs. None of the 572 distinct pairs passed the joint screen. The [24 rejected windows](outputs/rejected.tsv) each describe a particular interval. One used I8369.TW, whereas the collection carries I8369.AG.TW. The [Eastern reviews](../norwich_release/outputs/family/reviews.tsv) keep 28 pending and three retired proposals. When the two exact assays are present and the graph has no comparison, the portable collection can report the test as a prior result.
 
