@@ -1,0 +1,9 @@
+region	grid	trim	panel	covered	eligible	tv	left_tv	right_tv	adequate	median_ts	median_tv	positive	stable
+right_core	all	7	eur	786	245	51	34	17	1	0.4073331	-0.2826286	0	0
+right_core	outside	7	eur	627	106	28	19	9	1	2.3512663	-0.4031625	0	0
+right_core	all	7	all	786	490	113	69	44	1	1.3498899	-0.3620516	0	0
+right_core	outside	7	all	627	334	88	53	35	1	1.8466502	-0.6207162	0	0
+right_core	all	2	eur	1102	344	83	55	28	1	1.6658755	-0.7320434	0	0
+right_core	outside	2	eur	893	158	50	33	17	1	2.2697169	-0.6014335	0	0
+right_core	all	2	all	1102	689	170	107	63	1	1.8489275	-0.5567368	0	0
+right_core	outside	2	all	893	483	134	83	51	1	1.2938721	-0.8306641	0	0

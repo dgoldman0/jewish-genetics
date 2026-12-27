@@ -1,0 +1,4 @@
+level	sites	three_calls	resolved	tv	same	same_tv	left	left_same	right	right_same	adequate	pass_rule	T_resolved	T_opposite	E_resolved	E_opposite	R_resolved	R_opposite
+0.75	1053	1053	613	119	535	103	370	311	243	224	1	0	940	57	675	46	832	68
+0.9	1053	1053	495	92	471	88	323	299	172	172	1	1	830	0	593	24	684	24
+0.95	1053	1053	454	85	454	85	291	291	163	163	1	1	804	0	506	0	655	0

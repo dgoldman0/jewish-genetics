@@ -1,0 +1,7 @@
+model	trials	covered	all_positive	primary_stable	passes
+common	120	120	10	0	0
+switch	120	120	10	0	0
+opposite	120	120	0	0	0
+cycle	120	120	1	0	0
+TE	120	120	0	0	0
+none	120	120	0	0	0

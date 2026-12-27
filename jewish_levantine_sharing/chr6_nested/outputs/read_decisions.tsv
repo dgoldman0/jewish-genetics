@@ -1,0 +1,13 @@
+region	grid	covered	all_positive	primary_stable	passes
+common	all	1	0	0	0
+common	outside	1	0	0	0
+short	all	0	0	0	0
+short	outside	0	0	0	0
+disputed	all	1	0	0	0
+disputed	outside	1	0	0	0
+disputed	unselected	1	0	0	0
+syrian	all	1	0	0	0
+syrian	outside	1	0	0	0
+syrian	unselected	1	0	0	0
+beyond	all	1	0	0	0
+beyond	outside	1	0	0	0

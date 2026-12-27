@@ -1,0 +1,9 @@
+model	noise	cutoff	trials	originally_split	now_unbroken	closed	reported	survey	aligned
+uninterrupted	clean	0.95	120	0	120	0	120	120	66
+uninterrupted	clean	0.99	120	0	120	0	120	120	65
+uninterrupted	stress	0.95	120	0	120	0	120	120	65
+uninterrupted	stress	0.99	120	0	120	0	120	120	66
+separate	clean	0.95	120	63	72	16	120	120	1
+separate	clean	0.99	120	63	83	26	120	117	0
+separate	stress	0.95	120	45	75	3	120	120	1
+separate	stress	0.99	120	45	83	11	120	116	2

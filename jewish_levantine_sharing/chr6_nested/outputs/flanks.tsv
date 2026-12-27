@@ -1,0 +1,5 @@
+side	threshold	markers	nearest	T_copy	E_copy
+left	0.9	3227	103229346	1	0
+left	0.95	2936	103229346	1	0
+right	0.9	626	104214242	1	1
+right	0.95	586	104494530	0	0

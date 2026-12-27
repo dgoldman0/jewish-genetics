@@ -13,6 +13,10 @@ one modern person with two copies of the estimated modern allele at
 all six disputed positions and all 12 previously open sites. The
 [original reads](chr6_boundary/README.md) favor a shorter overlap in
 Tell Masaikh than in Tàrrega. Its starting point remains uncertain.
+The [comparison with medieval Erfurt](chr6_nested/README.md) identifies
+a 3.23-centimorgan stretch where all three historical genotypes are
+compatible at 725 required bases. Whether that stretch belongs to one
+longer segment shared by the two medieval people remains open.
 
 A separate genome-wide search found two earlier matches that the original
 screen missed. One involves medieval Erfurt and Sidon. Neither survived
@@ -143,6 +147,24 @@ the copy matching B0047 more closely over the later stretch also
 carried the B0047 version at all six disputed sites. The
 historical search using B0047 with each original modern participant
 found no additional person meeting the continuity requirement.
+
+### Does the same chromosome copy connect Tell Masaikh, Tàrrega and Erfurt?
+
+At the [six disputed sites](chr6_nested/outputs/six.tsv) the comparison
+between ROQ4 from Tàrrega and I13865 from Erfurt favors the version
+observed in B0047. Both medieval genotypes also allow the Tell Masaikh
+version on their other copies. The local comparisons with R3359 favor
+that arrangement. The sites precede the reported Erfurt–Tell Masaikh
+segment and the original reads cannot establish how the copies continue.
+
+The [13.34-centimorgan Tàrrega–Erfurt match](chr6_nested/README.md)
+combines two calls of 9.23 and 3.79 centimorgans. Most of the
+three-person overlap lies in the shorter call. The gap disappears
+when we exclude less certain genotypes, but removing the same markers
+also hid genuine interruptions in simulations. The original reads
+lack the power to resolve continuity. The evidence leaves open whether
+the two medieval people inherited an older shared stretch through a
+more recent common ancestor.
 
 ### Can we date the chromosome 6 match?
 

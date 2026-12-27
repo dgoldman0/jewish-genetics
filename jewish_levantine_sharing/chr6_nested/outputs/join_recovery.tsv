@@ -1,0 +1,7 @@
+model	noise	trials	unbroken	split	reported	joined	deep	deep_gap	joined_deep	joined_deep_gap
+uninterrupted	clean	120	120	0	120	0	0	0	0	0
+uninterrupted	phase	120	120	0	120	0	0	0	0	0
+uninterrupted	stress	120	120	0	120	0	0	0	0	0
+separate	clean	120	57	63	120	63	35	35	35	35
+separate	phase	120	57	63	120	63	35	35	35	35
+separate	stress	120	75	45	120	45	20	20	20	20

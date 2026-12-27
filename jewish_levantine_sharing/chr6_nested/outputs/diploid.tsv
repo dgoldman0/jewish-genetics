@@ -1,0 +1,16 @@
+region	cutoff	sites	same_genotype	both_het	opposed
+first42	0	42	42	16	0
+first42	0.99	37	37	13	0
+first42	0.999	35	35	13	0
+common	0	1284	833	136	9
+common	0.99	980	687	97	0
+common	0.999	774	562	78	0
+short	0	179	115	30	0
+short	0.99	118	85	16	0
+short	0.999	93	69	11	0
+disputed	0	780	642	184	6
+disputed	0.99	533	492	139	0
+disputed	0.999	454	429	116	0
+syrian	0	2071	1479	320	15
+syrian	0.99	1520	1183	236	0
+syrian	0.999	1235	995	194	0
