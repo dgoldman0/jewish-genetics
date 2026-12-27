@@ -1,0 +1,16 @@
+run	model	prefix_modern	prefix_modern_bad	prefix_joint	prefix_four_bad	prefix_three_bad	joint_right	right_bad	all_modern	all_modern_bad	four_tested	four_bad
+1	selected	30	0	13	6	.	256	0	1012	1	269	6
+1	left_swap	30	13	13	6	.	256	0	1012	14	269	6
+1	right_swap	30	13	13	6	.	256	0	1012	14	269	6
+1	both_swap	30	0	13	0	.	256	0	1012	1	269	0
+1	later_R3359	30	0	13	.	0	256	0	1012	1	256	0
+2	selected	30	0	13	6	.	256	0	1012	2	269	6
+2	left_swap	30	13	13	6	.	256	0	1012	15	269	6
+2	right_swap	30	13	13	6	.	256	0	1012	15	269	6
+2	both_swap	30	0	13	0	.	256	0	1012	2	269	0
+2	later_R3359	30	0	13	.	0	256	0	1012	2	256	0
+3	selected	30	0	13	6	.	256	0	1012	1	269	6
+3	left_swap	30	13	13	6	.	256	0	1012	14	269	6
+3	right_swap	30	13	13	6	.	256	0	1012	14	269	6
+3	both_swap	30	0	13	0	.	256	0	1012	1	269	0
+3	later_R3359	30	0	13	.	0	256	0	1012	1	256	0

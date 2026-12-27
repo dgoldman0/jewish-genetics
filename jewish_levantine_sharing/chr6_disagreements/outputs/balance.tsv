@@ -1,0 +1,13 @@
+trim	grid	genotype	positions	covered	ref	alt	other
+2	all	ref_hom	407	176	245	0	0
+2	all	het	209	98	70	73	0
+2	all	alt_hom	103	52	0	77	0
+2	tv	ref_hom	95	53	75	0	0
+2	tv	het	47	19	15	12	0
+2	tv	alt_hom	22	11	0	18	0
+7	all	ref_hom	407	142	188	0	0
+7	all	het	209	84	60	57	0
+7	all	alt_hom	103	44	0	60	0
+7	tv	ref_hom	95	45	60	0	0
+7	tv	het	47	17	13	12	0
+7	tv	alt_hom	22	9	0	15	0

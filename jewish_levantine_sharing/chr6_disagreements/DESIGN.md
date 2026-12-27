@@ -118,3 +118,16 @@ without using them to reselect the segment.
   read counts at other imputed heterozygous sites inside the imputed
   interval. Do not use ideal independent sampling as a likelihood for
   the historical alternatives.
+
+### Conditional read-sampling calculation
+
+The 22 strict additional observations all supported the historical
+pattern. At each of the 18 positions they cover, all 29 reference
+chromosomes with the other six-site string carry the opposite allele.
+To show what this rules out under ideal sampling, calculate the chance
+of seeing zero opposite observations at specified observable fractions
+of 0.05, 0.10, 0.25 and 0.50. Show the effect of counting one observation
+per site and restricting to transversions. Treat this as an illustrative
+independent-draw model given the markers. It neither measures contamination
+nor establishes that the ancient chromosome had the reference pattern.
+Do not combine its probabilities with the exchangeability illustration.

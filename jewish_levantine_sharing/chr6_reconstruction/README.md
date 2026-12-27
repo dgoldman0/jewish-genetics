@@ -34,8 +34,9 @@ genotype probability of at least 99% in each historical person.
 Among 56 transversions, which are less susceptible to characteristic
 ancient DNA damage, the genotypes fix 53 bases. Raising the historical
 probability threshold to 99.9% retains 238 jointly tested sites and
-[fixes 228 bases](outputs/summary.tsv). Both burials have a direct
-single-allele observation at 71 of the 257 fixed sites. Both observations
+[fixes 228 bases](outputs/summary.tsv). The original 2M table has a
+single-allele observation from both burials at 71 of the 257 fixed sites.
+Both observations
 match the proposed base at 51, one matches at 18, and neither matches at
 two. Each observation can come from either chromosome copy.
 
@@ -52,10 +53,12 @@ The 35 sites where only a historical homozygote determines the base give
 a sharper test. The modern genotypes allow either base there, and the
 phasing program saw no historical data. Its estimated shared base agreed
 at **29 of 35**. The six disagreements all lie between positions
-100,292,363 and 100,403,514. All six involve R3359. At one of them, a
-single observed allele from R3359 supports that person's estimated
-genotype. The other five lack a direct observation from R3359. One of
-the six is a transversion, and five persist at 99.9% genotype probability.
+100,292,363 and 100,403,514. All six involve R3359. The original 2M
+table has an observation from R3359 at one. The [original sequencing
+reads](../chr6_disagreements/outputs/six.tsv) cover four, including a
+transversion. All four support the estimated Tell Masaikh base after
+strict trimming. Five of the six estimates persist at 99.9% genotype
+probability.
 
 ![Locations of the 269 markers and the six divergent base estimates](figures/marker_evidence.png)
 
@@ -65,6 +68,14 @@ all 239 fixed bases, including the remaining 29 historical tests. We
 shared segment, a local error in assigning the modern copies and errors
 in the historical genotypes remain possible. The data do not locate a
 breakpoint. We retain the full interval and all six disagreements.
+
+The [comparison of explanations](../chr6_disagreements/README.md) found
+that both modern people have identical genotypes at the first 30 tested
+markers. Using both other chromosome copies there resolves all six
+disagreements. Changing only one introduces 13 modern differences.
+An alternative in which Tell Masaikh joins the match later fits the 256
+jointly tested sites beyond the last disagreement. The link between the
+local copies and the remainder of the interval remains uncertain.
 
 Across all available sites, even when the other historical person lacks
 a call, [ROQ4 could carry the modern estimate at 301 of 301 positions](outputs/historical_checks.tsv).
@@ -79,8 +90,8 @@ The three runs agreed on a modern base at all 12 open sites. The
 remain provisional. Of 150 simulated pairs with a known shared copy,
 the test recovered none on chromosome 6 and two on chromosome 4.
 At sites where both simulated people carried both alleles and the
-procedure proposed a base, it
-was correct at 3,466 of 3,859 sites on chromosome 6 (89.8%) and
+procedure proposed a base, it was correct at 3,466 of 3,859 sites on
+chromosome 6 (89.8%) and
 5,193 of 5,883 sites on chromosome 4 (88.3%). Both fell short of the
 [registered 95% requirement](DESIGN.md). With the true copy labels
 supplied, [the same counting procedure](outputs/known_phase.tsv)

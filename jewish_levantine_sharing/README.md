@@ -84,8 +84,14 @@ selected modern copies agreed at 774 or 775 of 776 additional markers
 in all three runs. At the 35 sites where the historical genotypes could
 decide between the two modern alternatives, the estimated modern base
 agreed at 29. All six disagreements involved the Tell Masaikh genotype
-within the first 114,000 base pairs. The [control experiments](chr6_reconstruction/README.md)
-show why the proposed modern bases at the 12 open sites remain tentative.
+within the first 114,000 base pairs. The [original Tell Masaikh reads and
+alternative assignments](chr6_disagreements/README.md) favor taking this
+local difference seriously. Reads cover four disputed sites and support
+the Tell Masaikh base at each one. Using both modern people's other
+copies at the start fits all 269 markers. Keeping the original copies
+also works if the Tell Masaikh overlap begins later. The
+[control experiments](chr6_reconstruction/README.md) explain why the
+proposed modern bases at the 12 open sites remain tentative.
 
 ### The other historical regions
 
