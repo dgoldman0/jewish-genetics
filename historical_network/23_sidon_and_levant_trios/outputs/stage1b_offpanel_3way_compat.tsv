@@ -1,0 +1,7 @@
+trio_id	chrom	subset	n_cov3_target	p_3way_agree_target	n_cov3_bg	p_3way_agree_bg	dp2_sites_target	dp2_conflicts_target	dp2_sites_bg	dp2_conflicts_bg
+T1_chr10_R3361	10	off_panel_all	74	0.7354	2130	0.7410	17	0	409	35
+T1_chr10_R3361	10	off_panel_tv	27	0.7901	801	0.7441	6	0	160	17
+T1_chr10_R3361	10	in_panel_all	147	0.6376	7530	0.6174	32	3	2033	377
+T2_chr1_I11095	1	off_panel_all	145	0.8436	2534	0.7598	62	1	1191	105
+T2_chr1_I11095	1	off_panel_tv	55	0.8626	793	0.7471	20	0	402	40
+T2_chr1_I11095	1	in_panel_all	282	0.6363	6777	0.6200	160	13	4021	636

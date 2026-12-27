@@ -1,0 +1,46 @@
+# Study 23: Three-Person Levantine–Medieval Jewish Haplotype Reconstruction, Independent Read Verification, and Medieval Sidon (`SI-45.SG`) Phased Screen (`23_sidon_and_levant_trios`)
+
+**Date:** 2026-12-27  
+**Status:** Pre-registered before scoring  
+**Public data boundary:** Strictly public ancient and modern genomic datasets (`AADR v66.p1`, `ENA:ERP114192`, `PRJEB53564`, `PRJEB53219`, `PRJEB55223`, `PRJEB107193`, `ERR16136697`, `1000 Genomes Phase 3`, `HGDP/SGDP .DG`). Zero private or personal genomes or paths.
+
+## 1. Scientific Questions and Competing Hypotheses
+
+1. **Three-person Levantine × cross-site medieval Jewish haplotype candidates (Track 1A & 1B):**
+   Cross-referencing Study 22's euchromatic segment and medieval extension tables yields **six** Levantine × cross-site medieval Jewish three-way overlapping intervals (`T1–T6`), led by two undated loci involving Erfurt woman `I14741.AG.TW` (who also appears in the unresolved `QED-7` `chr3` investigation):
+   - **`T1_chr10_R3361`:** `R3361.SG` (`1176–1264 calCE` Tell Masaikh, Syria) × `I14741.AG.TW` (Erfurt `~1300 CE`) × `ROQ5` (Tàrrega `1348 CE`), `chr10:44.58–48.41 Mb` (`63.47–67.78 cM`, `4.308 cM` common; `161.9 / 175.2` SNPs/cM).
+   - **`T2_chr1_I11095`:** `I11095.AG` (`1400–1700 CE` Ottoman Tell el-Hesi, Palestine) × `I14741.AG.TW` (Erfurt) × `SB605.SG` (Norwich `1190 CE`), `chr1:244.27–245.49 Mb` (`276.94–280.99 cM`, `4.048 cM` common; `170.1 / 163.5` SNPs/cM).
+   - Comparators (`T3–T6`): `T3_chr16_R3473` (`R3473.SG × I14853.AG × SB676.SG`, `chr16:21.26–24.20 Mb`, `4.755 cM`), `T4_chr16_R3361` (`R3361.SG × I14852.AG.TW × ROQ2`, `chr16:21.03–23.64 Mb`, `3.810 cM`), `T5_chr17_I11095` (`I11095.AG × ROQ13 × I14736.AG`, `chr17:60.99–63.66 Mb`, `3.476 cM`, Study 22 `CL17` locus), and `T6_chr4_R3359` (`R3359.SG × ROQ13 × I13868.AG`, `chr4:31.43–34.90 Mb`, `3.029 cM`, Study 22 `CL04` locus).
+   - **Competing hypotheses on each trio:**
+     - **H1 (Single-copy shared haplotype):** All three individuals share the same transmitted chromosome copy across the common interval, supported by zero/near-zero 3-way diploid conflicts, identical phased haplotype copy parity, positive `genetic_kinship.phase_review` single-copy posteriors on raw un-imputed partner alleles, and excess sharing on independent off-panel raw reads (including transversions).
+     - **H2 (Opposite-homolog bridge):** One individual bridges the other two on opposite parental chromosomes (`A:h0 = B`, `A:h1 = C`), identifiable by 3-way diploid conflicts (`A` het where `B` and `C` are opposite homozygotes), opposite haplotype copy indices, and `phase_review` `background_subgroup` classification.
+     - **H3 (Marker-density / genomic-architecture artifact or common LD block):** Apparent `>= 4 cM` `ancIBD` tract reflects low `1240k` marker density (`< 220` SNPs/cM), elevated recombination rate over a short physical span (`1q44`, `1.22 Mb`), pericentromeric/segdup structure (`10q11.21–22`, `16p12.1`), or a common Mediterranean/Near Eastern LD haplotype lacking off-panel raw-read enrichment.
+
+2. **All nine medieval Sidon (`ENA:ERP114192`, Haber et al. 2019) un-imputed `AADR 2M` prescreen (Track 1A) and phased `SI-45.SG` genome-wide screen (Track 2 / Option B1):**
+   - **Zero-download `AADR 2M` prescreen (all 9 Sidon males: local Near Eastern `SI-38.SG`, `SI-42.SG`, `SI-45.SG`; admixed `SI-41.SG`, `SI-53.SG`; European/mixed `SI-39.SG`, `SI-40.SG`, `SI-44.SG`, `SI-47.SG`):** Do any of the nine Sidon burials carry raw `AADR 2M` (`1,145,078` SNPs, transversion-replicated) long-tract matches (`>= 4–8 cM`) to the 35 medieval Jews, or carry any of Study 22's `71` euchromatic clusters—including auditing `SI-45.SG`'s Study 18 `BORDERLINE_LOW_OH` `chr4:48.8–57.3 cM` lead?
+   - **Phased `SI-45.SG` Option B1 (`ERR3210452`, `1222–1280 calCE`, local Near Eastern, 1 HiSeq 4000 lane `20.47 GB` AWS S3 -> `~1.0×` WG, incrementally reusable for full 4-lane Option B2):** After `ds.minus` adapter-collapsing, `hs37d5` alignment, 7-bp terminal damage masking, and `GLIMPSE2_phase_avx512` imputation, what `>= 4.0 cM` phased haplotypes connect contemporary `SI-45.SG` to the 35 phased medieval Jewish genomes (`34` distinct individuals), the 10 Study 52 post-0 CE Levantine/Arabian/Nubian burials, and the 159 unique modern `.DG` genomes (including `Mod_CEU` negative control)?
+
+## 2. Pre-Registered Controls, Validation Gates, and Hygiene
+
+- **Module 1 (On-disk 3-way reconstruction & `phase_review`):**
+  - **Positive single-copy control:** `SB676.SG × ROQ2 × I14903.AG` (`chr4:25–34.9 cM`, Study 14/21 calibrated 3-site single-copy haplotype).
+  - **Negative opposite-copy controls:** `I14903.AG × I14741.AG.TW × SB676.SG` (`chr4:27–33 cM`) and `SB604.SG × SB605.SG × SB676.SG` (`chr10:112.1–126.8 cM`, Study 21 calibrated opposite-copy controls).
+  - **Imputation-isolation rule:** Every `genetic_kinship.phase_review` `PSS` test places one phased `GLIMPSE2` genome in focal `P0` (testing all 3 permutations of focal `P0` across the trio) while keeping **both** partner columns (`S1`, `S2`) strictly raw un-imputed alleles (`raw_ancient_10.npz`, `norwich_3_clean_2m.npz`, `medieval_jewish_and_hist_2m.npz`). Evaluate both `1000G EUR` and `1000G ALL` allele frequencies plus transversion-only tracks.
+  - **Genomic-architecture & pileup audit:** Report physical span (`Mb`), local `cM/Mb`, `1240k` SNPs/Mb and SNPs/cM, distance to centromere/telomere, segdup/CNV corridor overlap, cross-pair `ancIBD` pileup count across all `35 × 10` Study 22 pairs, and strict `dip_oh <= 1` modern carrier counts in `1000G EUR` (`n = 503`) and Study 52 `.DG` (`n = 159`).
+
+- **Module 2 (Independent off-panel raw-BAM read checks on `T1_chr10_R3361` and `T2_chr1_I11095`):**
+  - Targeted pulls (`<= 1.1 GB` total): `R3361.SG` (`ERR9856986`, AWS S3 SRA `454 MB`), `I11095.AG` (`ERR9806460`, AWS S3 SRA `92 MB`), `I14741.AG.TW` (`ERR16136697`, `316 MB` BAM), `ROQ5` (`ERR16914981`/`ERR16914982`, `205 MB` BAMs), and `SB605.SG` (`ERR10077612`, `.bai` HTTP range slice for `chr1`, `< 60 MB`).
+  - Read filters: primary, non-duplicate, `MQ >= 30`, `BQ >= 20`, terminal damage masking (`2 bp` UDG; `7 bp` `ds.minus` / Norwich `ATLAS`).
+  - **Strict off-panel isolation:** Restrict the primary independent test to `1000G Phase 3` polymorphic biallelic sites (`MAF >= 0.01` in `EUR+ALL`) **strictly absent from `AADR 2M`, `1240k`, and the `ancIBD` HDF5 grid**. Report all-site and transversion-only pairwise read-agreement LLR (comparing 1-shared-copy vs. 0-shared-copy likelihoods using `1000G EUR` and `ALL` frequencies), 4,096 depth-matched Monte Carlo background vs. 1-copy trials, same-chromosome flanking control windows from the exact same BAMs, and raw 3-way read-allele compatibility.
+  - **Pre-registered support gate for off-panel replication:** Positive off-panel LLR on BOTH `EUR` and `ALL` frequency panels, empirical Monte Carlo background tail `p < 0.05` on all three pairs (or both Levant–MJ pairs plus MJ–MJ), non-negative transversion LLR, and target mismatch ratio below the same-chromosome control median.
+
+- **Module 3 (Medieval Sidon `SI-45.SG` Option B1 `ERR3210452`):**
+  - **Pre-alignment `< 30 s` pilot gate:** Measure `fastp --merge` + `bwa mem -t 14` throughput on a `100,000`-pair slice of `ERR3210452` before full alignment.
+  - **Raw-BAM identity & damage gates:** Check `ERR3210452` exact NCBI MD5/size; measure `chr22` 5' `C→T` and 3' `G→A` deamination; apply `7 bp` terminal BQ masking (`ds.minus`); require raw-BAM vs. `AADR 2M` transversion concordance `>= 99.0%` and #1 rank of `SI-45.SG` among all 9 Sidon burials.
+  - **Imputation & IBD gates:** `GLIMPSE2_phase_avx512` (`12 workers × --threads 1`), require `aut_GP99 >= 0.70` and imputed `GP >= 0.99` homozygote TV concordance `>= 99.0%` vs. `AADR 2M`. Run `ancIBD v0.8` (`>= 4.0 cM`, `cutoff_post = 0.99`) against `MJ35`, `S52_anc10`, and `S52_mod159` (`Mod_CEU` negative control expected `<= 1.0 cM/pair` and `0` audited `>= 6 cM` hits), plus official imputation-free `hapROH` vs. diploid `GP-ROH`. Retain mapped lane-1 human BAM (`~1–1.5 GB`) in gitignored `work/` so any future B2 upgrade adds lanes 2–4 with zero redundant work.
+
+## 3. Identifiability Bounds
+
+- `4–5 cM` diploid IBD segments across medieval/early-modern distances (`500–1,000+` years) are expected under both deep shared Mediterranean/Near Eastern population ancestry (`2–10 kyr` haplotype families, as observed in Study 22) and rarer historical genealogical links; recovering a supported single-copy `4 cM` haplotype does not by itself pin a post-0 CE pedigree or specific religious/ethnic conversion route.
+- Capture libraries (`I14741.AG.TW`, `I11095.AG`, `ROQ5` Twist/1240k) have uneven off-target coverage outside captured probes; low off-panel site counts limit transversion power and are reported with exact simulated sensitivity (`4,096` draws) rather than treated as definitive absence or proof.
+- Option B1 (`~1.0×` `SI-45.SG` from 1 HiSeq 4000 lane) is sufficient for high-accuracy `GLIMPSE2` diploid imputation (`aut_GP99 ~0.85–0.92`) and `>= 4 cM` `ancIBD`, while subtle heterozygous read-level checks at rare single-SNP loci would benefit from upgrading to full 4-lane `~3.8×` coverage (Option B2).

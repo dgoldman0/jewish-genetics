@@ -1,0 +1,114 @@
+{
+  "sample_id": "SI-45.SG",
+  "run_accession": "ERR3210452",
+  "lane": "HiSeq4000_lane1_of_4",
+  "glimpse_binary": "GLIMPSE2_phase_avx512",
+  "n_1240k_snps": 1101011,
+  "aut_gp99_frac": 0.88397,
+  "aut_gp90_frac": 0.95115,
+  "chr3_gp99_frac": 0.89258,
+  "passes_gp99_70pct": true,
+  "aadr_gp99_hom_all_n": 478154,
+  "aadr_gp99_hom_all_conc": 0.994493,
+  "aadr_gp99_hom_tv_n": 88502,
+  "aadr_gp99_hom_tv_conc": 0.999548,
+  "glimpse2_min": 6.71,
+  "damage_chr22": {
+    "chr22_reads": 572732,
+    "mean_read_len": 59.84,
+    "median_read_len": 58.0,
+    "ct_5p_1_to_10": [
+      0.3054,
+      0.1407,
+      0.0679,
+      0.0466,
+      0.0344,
+      0.0391,
+      0.0309,
+      0.0253,
+      0.0226,
+      0.0202
+    ],
+    "ga_3p_1_to_10": [
+      0.2614,
+      0.1171,
+      0.0587,
+      0.0404,
+      0.0298,
+      0.0335,
+      0.0268,
+      0.0223,
+      0.0195,
+      0.0174
+    ]
+  },
+  "mask_info": {
+    "aut_reads_masked": 43818536,
+    "usable_aut_cov_x": 0.6948
+  },
+  "raw_sidon9_identity_rank": [
+    {
+      "comparator_id": "SI-45.SG",
+      "n_all": 394567,
+      "conc_all": "0.92721",
+      "n_tv": 71240,
+      "conc_tv": "0.93126"
+    },
+    {
+      "comparator_id": "SI-38.SG",
+      "n_all": 175400,
+      "conc_all": "0.79082",
+      "n_tv": 34903,
+      "conc_tv": "0.80179"
+    },
+    {
+      "comparator_id": "SI-44.SG",
+      "n_all": 159079,
+      "conc_all": "0.79022",
+      "n_tv": 29902,
+      "conc_tv": "0.79834"
+    },
+    {
+      "comparator_id": "SI-39.SG",
+      "n_all": 193223,
+      "conc_all": "0.78866",
+      "n_tv": 38136,
+      "conc_tv": "0.79830"
+    },
+    {
+      "comparator_id": "SI-40.SG",
+      "n_all": 140368,
+      "conc_all": "0.78934",
+      "n_tv": 27393,
+      "conc_tv": "0.79754"
+    },
+    {
+      "comparator_id": "SI-47.SG",
+      "n_all": 144170,
+      "conc_all": "0.79068",
+      "n_tv": 30160,
+      "conc_tv": "0.79658"
+    },
+    {
+      "comparator_id": "SI-42.SG",
+      "n_all": 200703,
+      "conc_all": "0.78728",
+      "n_tv": 38787,
+      "conc_tv": "0.79632"
+    },
+    {
+      "comparator_id": "SI-53.SG",
+      "n_all": 389918,
+      "conc_all": "0.78514",
+      "n_tv": 70700,
+      "conc_tv": "0.79233"
+    },
+    {
+      "comparator_id": "SI-41.SG",
+      "n_all": 379672,
+      "conc_all": "0.78230",
+      "n_tv": 68744,
+      "conc_tv": "0.79131"
+    }
+  ]
+}

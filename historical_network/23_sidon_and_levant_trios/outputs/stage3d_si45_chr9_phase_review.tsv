@@ -1,0 +1,7 @@
+trio	perm	ref_panel	people	used_ts	used_tv	event_label	sp_map	sp_p_cont	sp_p_bg	fh_mean_common	flags
+SI45_chr9_CL09	focal_SI45	EUR	SI-45.SG,I14850.AG,ROQ7	41	11	unresolved	background_subgroup	0.0941	0.4076	0.1659	germline_recombination_ambiguous
+SI45_chr9_CL09	focal_SI45	ALL	SI-45.SG,I14850.AG,ROQ7	41	11	unresolved	background_subgroup	0.1330	0.2971	0.2952	coincident_ordering_unidentifiable;germline_recombination_ambiguous
+SI45_chr9_CL09	focal_I14850	EUR	I14850.AG,SI-45.SG,ROQ7	40	11	unresolved	background_subgroup	0.1882	0.3443	0.2563	germline_recombination_ambiguous
+SI45_chr9_CL09	focal_I14850	ALL	I14850.AG,SI-45.SG,ROQ7	40	11	unresolved	continuous	0.2595	0.2207	0.4332	germline_recombination_ambiguous;model_class_disagreement
+SI45_chr9_CL09	focal_ROQ7	EUR	ROQ7,SI-45.SG,I14850.AG	76	24	background_subgroup	background_subgroup	0.0071	0.7737	0.0091	phased_dropout_unidentifiable
+SI45_chr9_CL09	focal_ROQ7	ALL	ROQ7,SI-45.SG,I14850.AG	76	24	background_subgroup	background_subgroup	0.0081	0.7552	0.0130	phased_dropout_unidentifiable

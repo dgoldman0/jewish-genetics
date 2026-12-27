@@ -1,0 +1,22 @@
+key	source	filename	size_bytes	sha256
+aadr_2m_snp	AADR v66.p1 2M compatibility SNP map (doi:10.7910/DVN/FFIDCW)	v66.p1_2M_compatibility.aadr.patch.PUB.snp	78342453	8ded7425997160914c2f9b6e31350a6c1d9a6b9467daaca06fb66043f9a406d0
+norwich_clean_2m	PRJEB55223 Norwich 3-burial damage-masked clean2m extract	norwich_3_clean_2m.npz	461780	45b6506cd70625f3e8f154b3e928bc52638892b5fa87af1a30d6b8f69a2fefaf
+mj_packed_2m	Public medieval Jewish + Sidon 9-burial autosomal AADR 2M extract	medieval_jewish_and_hist_2m.npz	1721341052	a3393fc8ef4401357229a8bc6534551c49044d03a14821f63b10a257acaa0a8b
+mj35_h5_ch22	Phased 35-genome medieval Jewish ancIBD HDF5 archive (chr22 anchor)	ch22.h5	1825849	18407cb5a18bdea75b277a665a3a90442157677f0b05af68492ac94f197c717f
+s52_h5_ch22	Post-0 CE Levant/Arabia/Nubia + 159 modern .DG ancIBD HDF5 archive (chr22 anchor)	ch22.h5	4290659	b3009a1b9cf561524ee88a18884781cca066d47a99142eea994aedf764204b49
+s52_raw_anc10	Imputation-free raw BAM pseudo-haploid calls for 10 post-0 CE burials	raw_ancient_10.npz	7459750	4b1dd02f84b443fcb89dc48774cf7a706c5f1df43f155352c28669b4ca99c8fa
+s52_modern_roster	Public HGDP/SGDP 161-sample Levant/Mediterranean/CEU .DG metadata roster	modern_161_roster.tsv	3916	df4f9c73bdf3b9410400cd44fa81517078ea358a94fccc05e924c0095896ff2f
+1000g_panel	1000 Genomes Phase 3 sample population panel	integrated_call_samples_v3.20130502.ALL.panel	55156	b4023dc6ee2d62ee89c8d4d347db4d348e65518d66d346574cdae7a4bbd76858
+1000g_chr10_bcf	1000 Genomes Phase 3 GRCh37 biallelic SNP BCF (chr10 anchor)	ALL.chr10.biallelic_snps.bcf	454207803	82258f2ad4d661dfc896e0eee7bce549fa128b18ebadc1ac5006beb95234701f
+1000g_chr1_bcf	1000 Genomes Phase 3 GRCh37 biallelic SNP BCF (chr1 anchor)	ALL.chr1.biallelic_snps.bcf	708977902	d72596b74df6789f2d30a3879ccb566ffe072c76caffb1ebb836f85925acde5a
+hs37d5_ref	GRCh37 / hs37d5 human reference genome FASTA	hs37d5.fa	3189750467	65add55817fc9a5de8221caf36e84bf8670f94bef9cff7889093692b271a765d
+si45_arch_glimpse2	Derived SI-45.SG lane-1 GLIMPSE2 diploid checkpoint (ERR3210452, 7-bp masked)	SI-45_lane1_glimpse2.npz	1888142	d0874371d1bfd2d53c42c0d3c2930ffcf75c7cbad07080160fdafe053fc49f55
+si45_arch_pileup	Derived SI-45.SG lane-1 raw-BAM 1240k pileup (ERR3210452, 7-bp masked)	SI-45_lane1_raw_pileup.npz	584796	9aae1315800e0ac0415f2a636a3873442a29710caa205c4c3e4e929ed8b1ebc8
+si45_arch_h5_ch22	Derived SI-45.SG lane-1 ancIBD HDF5 archive (chr22 anchor)	ch22.h5	225131	3a454545572f7f26942093fc3f611f81871e7a193f2168e004394e16c185e81f
+si45_err3210452_sra	ENA:ERP114192 / ERS3189355 SI-45.SG HiSeq 4000 lane 1 (AWS S3 SRA Normalized; MD5 9fcbf417a656c941bf263427f8209ad8; deleted after verified BAM/GLIMPSE2 archiving)	ERR3210452.sra	20470780781	e4f4be0ef16dd914f945a9bde2fd23dff9ce3dcfcb4b8e31727ab24902d61465
+t1b_r3361_chr10_bam	PRJEB53564 / ERR9856986 R3361.SG chr10:43-134Mb slice (SRA MD5 031af48d4459e5ff7d2b2acb3ac05b33)	R3361_chr10.bam	54700918	87a6e2e00d946976d7bec3520a6ba90164e0ce033513cf4d4187b0d6359645fc
+t1b_i11095_chr1_bam	PRJEB53219 / ERR9806460 I11095.AG chr1:210-249Mb slice (SRA MD5 8b8269336eafb9e9f37b415e056ba858)	I11095_chr1.bam	3207396	568b74930a6dfd37ea844048133e323cb964c34b7ae9b5e00b2d012df1df0943
+t1b_i14741_chr10_bam	PRJEB106907 / ERR16136697 I14741.AG.TW chr10:43-134Mb slice (BAM MD5 59218d8efa62c9b293f835d47614886a)	I14741_chr10.bam	5330733	c1b5f75d323889b5486edeac0528505bee0550f1c3cf6a2f924c5bbc970ca3bd
+t1b_i14741_chr1_bam	PRJEB106907 / ERR16136697 I14741.AG.TW chr1:210-249Mb slice (BAM MD5 59218d8efa62c9b293f835d47614886a)	I14741_chr1.bam	2425038	f0ec6f6f91c7538679327cb34cf06c207ffdf74c711746d7aae5d57eaa658194
+t1b_roq5_chr10_bam	PRJEB107193 / ERR16914981+ERR16914982 ROQ5 hs37d5-aligned dedup chr10:43-134Mb slice	ROQ5_chr10.bam	3648078	3f702ad20db2555f6fddec99301df8b253db6f0936e2605b4235ec1158b00871
+t1b_sb605_chr1_bam	PRJEB55223 / ERR10077612 SB605.SG HTTP .bai range-slice chr1:210-249Mb (BAI MD5 06c9dd4b127c8f3c577973c48eb09c05)	SB605_chr1.bam	228425758	445a5a75dde38c889207f597a5150910e4009e4a2c227428747a97007e74172e
