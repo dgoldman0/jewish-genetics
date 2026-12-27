@@ -107,3 +107,24 @@ from the 95% set under both selection thresholds and both sampling
 models before discussing a preferred period. These assumptions cannot
 establish uninterrupted descent, the source population, a migration
 date or a direction of travel.
+
+## HGDP coverage clarification before repeating the failed check
+
+The first implementation removed a position from all 929 people if any
+person lacked a phased genotype. This left only 454 of 2,791 positions
+on the combined marker grid and failed the coverage check before
+reporting HGDP carrier counts. The release includes missing diploid calls.
+The GRCh38 header, reciprocal mapping and marker identities were checked.
+At this point the 1000 Genomes marker selection was already known.
+
+Retain the strict complete-subset filter, including its polymorphism rule,
+to reproduce the survey's HGDP comparison. Record how many four-person
+positions are complete across each whole panel, even when this fails 90%.
+For the expanded comparison, require a complete phased genotype at
+each position actually compared in each person. Missing calls count
+toward neither agreement nor disagreement. Keep the original 90%
+minimum on the **full number of specified positions for that person**.
+Apply it to all expanded templates and report both denominators,
+including excluded people. Use complete observed sites for planted
+controls. Do not infer missing alleles. Preserve the original threshold
+of at most one mismatch. This change affects no complete genotype.
