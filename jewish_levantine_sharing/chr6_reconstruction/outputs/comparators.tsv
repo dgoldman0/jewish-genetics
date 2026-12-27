@@ -1,0 +1,13 @@
+person	segment	template	called	conflicts	tv	tv_conflicts
+B0324	whole	four	255	3	53	2
+B0324	whole	historical	235	3	45	2
+B0324	whole	modern	845	2	168	1
+A0072	whole	four	51	10	13	4
+A0072	whole	historical	219	30	39	7
+A0072	whole	modern	58	13	14	4
+I13865.AG	whole	four	188	0	34	0
+I13865.AG	whole	historical	1258	4	242	1
+I13865.AG	whole	modern	174	0	30	0
+I13865.AG	earlier_overlap	four	120	0	24	0
+I13865.AG	earlier_overlap	historical	848	0	156	0
+I13865.AG	earlier_overlap	modern	114	0	22	0
