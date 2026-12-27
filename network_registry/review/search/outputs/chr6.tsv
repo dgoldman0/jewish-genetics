@@ -1,0 +1,6 @@
+basis	source	a	b	ref	relationship	chrom	start_bp	end_bp	start_cm	end_cm
+screen	jewish-extension22	I13865.AG	ROQ4	regional.tsv/250	NA	6	91646159	106805167	98.034	111.372
+screen	jewish-chr6_unjoined	R3359.SG	ROQ4	regional.tsv/326	NA	6	100289626	106369045	104.8867941	110.8798981
+screen	jewish-levant22	R3359.SG	ROQ4	regional.tsv/16	NA	6	100289626	106369045	104.887	110.88
+screen	jewish-chr6_unjoined	I13865.AG	R3359.SG	regional.tsv/327	NA	6	102609098	106350725	106.921804	110.810101
+screen	jewish-chr6_unjoined	I13865.AG	ROQ4	regional.tsv/325	NA	6	103486590	106805167	107.5809956	111.3718987

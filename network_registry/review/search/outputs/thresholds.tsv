@@ -1,0 +1,13 @@
+release	minimum	all_eligible_pairs	medieval_pairs	medieval_isolates	components	largest	reachable_missing	shortest_paths	with_prior
+a3e4119d	none	7427	97	1	2	31	319	859	0
+a3e4119d	V0	3449	0	32	32	1	0	0	0
+a3e4119d	V1	3290	0	32	32	1	0	0	0
+a3e4119d	V2	54	0	32	32	1	0	0	0
+a3e4119d	V3	1	0	32	32	1	0	0	0
+a3e4119d	V4	0	0	32	32	1	0	0	0
+69ee337d	none	7427	97	1	2	31	319	859	72
+69ee337d	V0	3546	96	1	2	31	319	830	72
+69ee337d	V1	3384	93	3	4	29	287	775	72
+69ee337d	V2	54	0	32	32	1	0	0	0
+69ee337d	V3	1	0	32	32	1	0	0	0
+69ee337d	V4	0	0	32	32	1	0	0	0

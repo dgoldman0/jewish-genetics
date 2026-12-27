@@ -1,0 +1,128 @@
+"""Replay the exact public before and after releases with the same Discovery checkout."""
+import argparse
+from collections import Counter
+import csv
+from hashlib import sha256
+import io
+import json
+from pathlib import Path
+import sys
+
+HERE = Path(__file__).resolve().parent
+PARENT = HERE.parents[3]
+TOOL = PARENT / "genetic-network-discovery"
+sys.path.insert(0, str(TOOL))
+from genetic_network import loci
+from genetic_network.chronology import calendar
+from genetic_network.model import Panel, decode, require
+from genetic_network.pedigrees import chains
+from genetic_network.pedigrees.search import Layer
+from genetic_network.pedigrees.validation import TIERS
+
+BEFORE = "a3e4119d8f9a3b45fa038078666fffda24a2fa8be057bdf8be8577c805382657"
+AFTER = "69ee337d9d89cd8f208e9310d7fe3c12e2c99bf4389df7178217a40242e45ac9"
+FILES = ("merged.jsonl", "jewish.jsonl", "context/merged/pedigrees.jsonl", "context/merged/validation.jsonl")
+
+
+def rows(path):
+    return [decode(line) for line in path.read_text().splitlines()]
+
+
+def compare(old, new):
+    for path in ("membership.tsv", "maps.tsv", "identities.tsv", "jewish.jsonl",
+                 "alternatives/jewish-exploratory.jsonl"):
+        require((old/path).read_bytes() == (new/path).read_bytes(), path)
+    first, second = rows(old/FILES[0]), rows(new/FILES[0])
+    require(first[1:] == second[1:] and dict(first[0], sources=second[0]["sources"]) == second[0],
+            "Measured panel changed beyond source revisions")
+    panel = Panel.read(new/FILES[0])
+    require([dict(r,release=panel.digest) for r in rows(old/FILES[2])] == rows(new/FILES[2]), "family records")
+    for path in ("lineages.jsonl","regional_lineages.jsonl","projection.jsonl"):
+        old_rows,new_rows=[rows(p/"context/merged"/path) for p in (old,new)]
+        require([dict(r,release=panel.digest) if "release" in r else r for r in old_rows] == new_rows, path)
+    print("Verified identical measured records, families, membership, maps, identities and lineage content.")
+
+
+def components(adj):
+    todo=set(adj)
+    sizes=[]
+    while todo:
+        start=todo.pop()
+        queue=[start]
+        for who in queue:
+            other=adj[who] & todo
+            todo.difference_update(other)
+            queue.extend(other)
+        sizes.append(len(queue))
+    return len(sizes), max(sizes)
+
+
+def search(folder, summary, examples, region):
+    panel = Panel.read(folder/FILES[0])
+    roots = Panel.read(folder/FILES[1]).roots
+    records = rows(folder/FILES[2])
+    require(len(roots)==32, "medieval starting people")
+    current = folder.name == AFTER
+    counts=[]
+    for threshold in (None,*TIERS):
+        layer = Layer(panel,records,validation=folder/FILES[3],min_validation=threshold)
+        adj = {x:layer.adj[x] & roots for x in roots}
+        require(all(layer.adj[x]==adj[x] for x in roots), "New contact beyond root set")
+        pairs = sum(map(len,adj.values()))//2
+        counts.append(pairs)
+        missing=Counter((p[0],p[-1]) for p in chains.shortest(layer,maximum=2) if p[0] in roots and p[-1] in roots)
+        groups,largest=components(adj)
+        summary.append(dict(release=folder.name[:8],minimum=threshold or "none",
+                       all_eligible_pairs=sum(map(len,layer.adj.values()))//2,
+                       medieval_pairs=pairs,medieval_isolates=sum(not adj[x] for x in roots),
+                       components=groups,largest=largest,reachable_missing=len(missing),
+                       shortest_paths=sum(missing.values()),with_prior=sum(k in layer.validation.priors for k in missing)))
+        if threshold=="V1" and current:
+            times,_=calendar(panel.people,layer.births,[],panel.digest)
+            for pair in [("I13863.AG.TW","I14736.AG"),("I14847.SG","I14897.AG.TW")]:
+                matches,paths=chains.search(layer,times,endpoints=pair)
+                hit,=matches
+                history=json.loads(hit["prior_results"])
+                require(any(r["test"]=="jewish-erfurt-extended" and "audit fail" in r["outcome"]
+                            for r in history), "missing previous result")
+                examples.append(dict(a=pair[0],b=pair[1],paths=len(paths),minimum=hit["weakest_validation"],
+                           best_path=hit["best_path"],continuous_cm=hit["continuous_cm"],prior_results=hit["prior_results"]))
+    require(counts==([97,96,93,0,0,0] if current else [97,0,0,0,0,0]), counts)
+    if current:
+        screens=rows(folder/"context/merged/jewish_screens.jsonl")
+        report=loci.report(panel,records=records,screens=screens,region=(6,103486590,106350725))
+        selected=[r for r in report["intervals"][0] if r["basis"]=="screen"]
+        require(len(selected)==5 and len(screens)==297, "screen coverage")
+        require(len({(r["a"],r["b"]) for r in selected if r["source"]=="jewish-chr6_unjoined"})==3,
+                "three distinct unjoined calls")
+        region.extend(selected)
+
+
+def run(write):
+    old,new=[PARENT/"genetic-networks/releases"/x for x in (BEFORE,AFTER)]
+    compare(old,new)
+    sources, summary, examples, region = [], [], [], []
+    for folder in (old,new):
+        require(sha256((folder/"checksums.tsv").read_bytes()).hexdigest()==folder.name,"release identity")
+        for f in FILES + (("context/merged/jewish_screens.jsonl",) if folder==new else ()):
+            sources.append(dict(revision=folder.name,source=f,sha256=sha256((folder/f).read_bytes()).hexdigest()))
+        search(folder,summary,examples,region)
+    for f in ("loci.py","model.py","chronology.py","pedigrees/chains.py","pedigrees/validation.py","pedigrees/search.py"):
+        sources.append(dict(revision="Discovery 0.8.3",source=f,
+                            sha256=sha256((TOOL/"genetic_network"/f).read_bytes()).hexdigest()))
+    for name, data in (("inputs",sources),("thresholds",summary),("erfurt",examples),("chr6",region)):
+        buf=io.StringIO()
+        writer=csv.DictWriter(buf,fieldnames=list(data[0]),delimiter="\t",lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(data)
+        path=HERE/"outputs"/(name+".tsv")
+        if write:
+            path.write_bytes(buf.getvalue().encode())
+        require(path.read_bytes()==buf.getvalue().encode(),name)
+    print("Replayed both releases at six thresholds, both Erfurt endpoint searches and the chromosome 6 interval.")
+
+
+if __name__=="__main__":
+    parser=argparse.ArgumentParser()
+    parser.add_argument("--write",action="store_true")
+    run(parser.parse_args().write)

@@ -10,6 +10,8 @@ The [pair decisions](outputs/decisions.tsv) cover all 97 direct contacts among t
 
 The [archived counts](outputs/reserved.tsv) reproduce the 197 admitted intervals from Studies 06, 10, 14 and 17. The later region and marker-density filters retain 152 intervals on 78 pairs. Each interval carries its own flag. Reusing the two marker partitions contributes no additional sensitivity tests. The [five read comparisons](outputs/reads.tsv) retain the two ROQ12 fits separately. The libraries may overlap, so the comparisons cannot establish independent replication.
 
+The [search replay](search/README.md) measures the effect of those decisions. At V1, paths through one or two intermediaries reach 287 unlinked medieval pairs. For 72 of them the search now returns earlier results.
+
 ## Earlier tests and chromosome searches
 
 The [cross-panel results](outputs/cross_panel.tsv) retain 341 comparisons in Study 16 and 535 in Study 17. Both studies examined 304 of the same pairs. None of the 572 distinct pairs passed the joint screen. The [24 rejected windows](outputs/rejected.tsv) each describe a particular interval. One used I8369.TW, whereas the collection carries I8369.AG.TW. The [Eastern reviews](../norwich_release/outputs/family/reviews.tsv) keep 28 pending and three retired proposals. When the two exact assays are present and the graph has no comparison, the portable collection can report the test as a prior result.
