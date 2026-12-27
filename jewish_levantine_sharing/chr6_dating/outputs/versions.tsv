@@ -1,0 +1,2 @@
+python	numpy	scipy	msprime	pysam	h5py	bcftools
+3.11.18	2.4.6	1.17.1	1.3.4	0.24.1	3.16.0	bcftools 1.25

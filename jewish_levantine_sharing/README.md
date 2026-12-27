@@ -93,6 +93,20 @@ also works if the Tell Masaikh overlap begins later. The
 [control experiments](chr6_reconstruction/README.md) explain why the
 proposed modern bases at the 12 open sites remain tentative.
 
+### Can we date the chromosome 6 match?
+
+The [dating tests](chr6_dating/README.md) found no matching chromosome
+among 3,433 people in two reference panels, even after excluding the
+six disputed sites and the intervening sequence. The one mutation
+eligible for a separate age estimate occurs on 12.4% of chromosomes
+in 1000 Genomes. It cannot identify the shared stretch.
+
+The historical pair's segment had to reach 4 centimorgans in the
+genome scan and 5 centimorgans for follow-up. Changing which cutoff
+we use moves the most likely date of the common ancestor by about
+700 years. Both calculations allow all five dates tested from
+1000 BCE through 600 CE.
+
 ### The other historical regions
 
 One Behar Ashkenazi participant passed the chromosome 2 screen for
