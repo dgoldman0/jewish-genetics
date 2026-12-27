@@ -1,0 +1,4 @@
+sample	roster_id	role	public_series_or_run	gp99	site	full_date	assay	build	release	damage	mt	x	hapcon	warning	review	exclude	family	accession	publication	graph_id
+I13865.AG	I13865.AG	western	PRJEB53475/ERR9837046	0.8019	Erfurt (Thuringia, Erfurt, Ackerhof)	1250-1400 CE	1240k	GRCh37	Pass	0.027	[0.996,1.000]	[0,0.009]	[0,0.004]	damage.ds.half=0.027	warning	none	..	ENA:PRJEB53475	WaldmanReichCell2022	I13865.AG
+ROQ4	ROQ4	western	PRJEB107193/ERR16914980,PRJEB107193/ERR16914979	0.9655	Tarrega_LesRoquetes_FS164	1348 CE (July pogrom mass grave)	TW_WGS	GRCh37	PASS	0.0736	[0.9821147,0.9960065]	NA	NA	NA	X_unknown	none	n/a	PRJEB107193	PallaresVina2026_PRJEB107193	ROQ4
+R3359.SG	R3359.SG	eastern	PRJEB53564/ERR9856820	0.9126	Tell Masaikh (Syrian Middle Euphrates)	680-827 calCE (1250±15 BP, UCIAMS-235906)	Shotgun	GRCh37	Pass	..	..	..	[0.001,0.006]	..	mt_unknown,damage_unknown	none	..	ENA:PRJEB52852 & ENA:PRJEB49419	AntonioPritchardeLife2024	R3359.SG
