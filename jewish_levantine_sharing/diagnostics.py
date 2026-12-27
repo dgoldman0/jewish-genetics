@@ -4,7 +4,7 @@ import sys
 
 import h5py
 import numpy as np
-from register import SOURCE, OUT, PREP, GND, WORK, read, save, record, table
+from register import SOURCE, OUT, PREP, GND, read, save, record, table
 from prepare import MODERN, HIST, old, h5_map, FLIP
 from cores import slab, dosage, project, review, screen, build_consensus_template
 

@@ -1,0 +1,17 @@
+grid	group	related	eligible	starts	pairs	people	windows
+AA	Control+Control	0	9591	169	93	56	156
+AA	Control+Jewish	0	23352	5	5	9	4
+AA	Control+Levant	0	24603	3	3	6	3
+AA	Control+Samaritan	0	417	0	0	0	0
+AA	Jewish+Jewish	1	14027	817	413	163	502
+AA	Jewish+Levant	0	29736	3	3	6	3
+AA	Jewish+Samaritan	0	504	1	1	2	1
+AA	Levant+Levant	0	15576	7592	1340	162	807
+AA	Levant+Samaritan	0	531	0	0	0	0
+AA	Samaritan+Samaritan	1	2	101	2	3	97
+BB	Jewish+Jewish	0	108811	26052	22876	467	787
+DG	Control+Control	0	780	241	101	29	190
+DG	Control+Levant	0	4720	0	0	0	0
+DG	Control+Samaritan	0	40	0	0	0	0
+DG	Levant+Levant	0	6903	5017	926	115	796
+DG	Levant+Samaritan	0	118	0	0	0	0

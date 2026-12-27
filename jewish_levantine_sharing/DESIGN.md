@@ -3,11 +3,11 @@
 ## Track A. Which short historical segments have compatible modern carriers?
 
 Freeze the eight regions selected for dense modern comparison in
-[the historical survey](../historical_network/22_levant_medieval_jewish_geva/).
+[the historical survey](../historical_network/22_levant_medieval_jewish_geva/README.md).
 Take each published core and each listed medieval Jewish match of at least
 4 centimorgans (cM) separately. Shorter intersections are possible. In
 particular, test the two Tell el-Hesi matches separately. The
-[direction study](../historical_network/24_tell_el_hesi_direction/) left
+[direction study](../historical_network/24_tell_el_hesi_direction/README.md) left
 open whether they represent the same copy. Separate Soqotra from the Levant.
 The previous dense comparison helped select these loci and cannot serve as
 independent replication.
@@ -189,4 +189,3 @@ two chromosome 4 controls. For the chromosome 6 template compare the
 conflict filter on exactly the Bray positions and on all matched positions
 in the 503 European 1000 Genomes samples. Marker overlap and phase
 uncertainty limit the interpretation of this descriptive check.
-

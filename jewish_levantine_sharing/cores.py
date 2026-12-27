@@ -1,6 +1,5 @@
 """Fixed-locus replication and bidirectional toolkit phase challenge."""
 from collections import defaultdict
-from pathlib import Path
 import subprocess
 
 import h5py

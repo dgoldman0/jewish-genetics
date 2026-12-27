@@ -1,8 +1,5 @@
 """Run the toolkit's aligned partner scan and one backward step."""
-import csv
 import json
-from collections import Counter
-from multiprocessing import get_context
 import re
 import shutil
 import subprocess
@@ -11,7 +8,7 @@ import sys
 import numpy as np
 
 from prepare import HIST, MODERN, GRIDS
-from register import WORK, OUT, PREP, GND, digest, read, record, save, table
+from register import WORK, OUT, PREP, GND, digest, read, record, save
 from profile_inputs import unpack
 from profile_scores import Grid
 

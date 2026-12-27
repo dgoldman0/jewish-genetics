@@ -1,0 +1,9 @@
+test	first	second	focal	raw	joint	joint_tv	eligible	event	flags	pooled	tv	p_cont	tv_cont
+T17	B0324	B0418	R3359.SG	ROQ4	165	34	1	combined	coincident_ordering_unidentifiable,germline_recombination_ambiguous,model_class_disagreement,multi_switch_mimic,phased_dropout_unidentifiable	combined	continuous	4.7e-05	0.313193
+T17	B0324	B0418	ROQ4	R3359.SG	91	19	1	phase_error	germline_recombination_ambiguous	phase_error	phase_error	0.0	0.007711
+T17	B0324	B0462	R3359.SG	ROQ4	171	34	1	combined	coincident_ordering_unidentifiable,germline_recombination_ambiguous,model_class_disagreement,multi_switch_mimic,phased_dropout_unidentifiable	combined	continuous	5.3e-05	0.34682
+T17	B0324	B0462	ROQ4	R3359.SG	96	19	1	phase_error	germline_recombination_ambiguous	phase_error	phase_error	0.0	0.016271
+T17	B0418	B0462	R3359.SG	ROQ4	166	34	1	combined	coincident_ordering_unidentifiable,germline_recombination_ambiguous,model_class_disagreement,multi_switch_mimic,phased_dropout_unidentifiable	combined	continuous	1.7e-05	0.392062
+T17	B0418	B0462	ROQ4	R3359.SG	91	19	1	phase_error	coincident_opposite_copy,coincident_ordering_unidentifiable,germline_recombination_ambiguous	phase_error	phase_error	0.0	0.02791
+T26	B0265	B0411	SB676.SG	ROQ2	336	64	1	combined	coincident_opposite_copy,coincident_ordering_unidentifiable,germline_recombination_ambiguous,model_class_disagreement,multi_switch_mimic	combined	phase_error	0.0	0.054512
+T26	B0265	B0411	ROQ2	SB676.SG	356	69	1	combined	coincident_opposite_copy,coincident_ordering_unidentifiable,germline_recombination_ambiguous,model_class_disagreement,multi_switch_mimic	combined	combined	0.0	0.03052

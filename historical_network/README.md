@@ -4,6 +4,8 @@ Starting with a dated burial, which other people can we find, and how often does
 
 The [registry](../network_registry/README.md) supplies families and lineage observations to the shared collection. [Modern placement](../modern_placement/README.md) asks which of the measured intervals a present-day participant could share.
 
+The [Jewish and Levantine comparison](../jewish_levantine_sharing/README.md) follows the short regions identified in the [Levant survey](22_levant_medieval_jewish_geva/README.md). Two modern Ashkenazi participants remained compatible with the Syrian and Tàrrega genotypes at 269 jointly tested sites on chromosome 6. The phase check could not resolve a continuous copy. In a separate search from modern pairs, 30 of 32 passing backward paths involved targets that already met the strong screening threshold. The two new paths lacked sufficient same-site comparisons, and both had conflicts between the historical genotypes.
+
 ## Searching from dated burials
 
 The [first search from dated burials](05_discovery/README.md) started from the 28 historical people on the paths involving Erfurt or Tàrrega. Screening 87,182 pairs with enough observed DNA yielded 104 candidate pairs. Three crossed between sites. All 104 pairs had overlapping date ranges. The search expanded the evidence around the starting people, especially in Avar-period Austria and Hungary. None of the original 17 pairs qualified as genome-wide kinship candidates.

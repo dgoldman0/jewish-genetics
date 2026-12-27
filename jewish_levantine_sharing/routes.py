@@ -1,5 +1,4 @@
 """Summarize opportunities and run measured traversals on separate panel projections."""
-from collections import defaultdict
 from itertools import combinations
 from types import SimpleNamespace
 import json
@@ -7,7 +6,7 @@ import shutil
 
 import numpy as np
 from search import ROOT, READY, SCAN
-from register import CAT, GRAPHS, OUT, read, save, table
+from register import CAT, GRAPHS, OUT, read, save
 from profile_inputs import verify
 from profile_routes import routes, PATH
 from genetic_network.model import Panel

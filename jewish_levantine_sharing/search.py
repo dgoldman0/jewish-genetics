@@ -1,7 +1,7 @@
 """Nominate within-platform pairs and run the frozen full search."""
 import json
 import shutil
-from collections import Counter, defaultdict
+from collections import Counter
 from multiprocessing import get_context
 import sys
 

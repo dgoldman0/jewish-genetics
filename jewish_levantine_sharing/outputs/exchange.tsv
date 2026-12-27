@@ -1,0 +1,7 @@
+group	first	second	enough	passed	observed	mean	ge	p_upper
+all			68	0	0.0	0.010102348337642455	999	1.0
+grid	AA		7	0	0.0	0.0	999	1.0
+grid	BB		60	0	0.0	0.011454558006282143	999	1.0
+grid	DG		1	0	0.0	0.0	999	1.0
+period	late	early	41	0	0.0	0.0024564902613683102	999	1.0
+period	late	late	27	0	0.0	0.02165128091054017	999	1.0

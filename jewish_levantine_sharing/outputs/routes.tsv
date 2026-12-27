@@ -1,0 +1,7 @@
+network	rule	historical	entries	paths	starts	endpoints	also_direct	multi
+jewish	mean	31	1977	187	159	22	42	8
+jewish	calendar	31	1977	324	253	27	60	30
+levant_modern	mean	10	240	17	17	2	0	0
+levant_modern	calendar	10	240	27	27	3	0	0
+jewish-exploratory	mean	31	1977	426	289	25	115	100
+jewish-exploratory	calendar	31	1977	876	417	28	198	429

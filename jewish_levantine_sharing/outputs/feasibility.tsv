@@ -1,0 +1,7 @@
+grid	sample	participants	markers	min_windows	median_windows	max_windows
+AA	history	42	125222	0	803.0	809
+AA	modern	487	125222	807	807.0	807
+BB	history	42	95988	0	763.0	803
+BB	modern	467	95988	784	787.0	787
+DG	history	42	124255	0	803.0	809
+DG	modern	159	124255	807	807.0	807

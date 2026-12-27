@@ -1,0 +1,43 @@
+genetic_id	master_id	group	period	country	assay	site	coverage	early_ce	late_ce	called	heterozygotes
+I13862.AG	I13862	Medieval_Jewish	late	Germany	1240k	Erfurt	high	1250	1400	765976	0
+I13863.AG.TW	I13863	Medieval_Jewish	late	Germany	1240k,Twist1.4M	Erfurt	high	1250	1400	540278	0
+I13864.AG	I13864	Medieval_Jewish	late	Germany	1240k	Erfurt	high	1250	1400	619591	0
+I13865.AG	I13865	Medieval_Jewish	late	Germany	1240k	Erfurt	high	1250	1400	497723	0
+I13866.AG	I13866	Medieval_Jewish	late	Germany	1240k	Erfurt	high	1250	1400	585397	0
+I13867.AG	I13867	Medieval_Jewish	late	Germany	1240k	Erfurt	high	1250	1400	716953	0
+I13868.AG	I13868	Medieval_Jewish	late	Germany	1240k	Erfurt	high	1250	1400	555044	0
+I13869.AG	I13869	Medieval_Jewish	late	Germany	1240k	Erfurt	high	1276	1377	538308	0
+I14736.AG	I14736	Medieval_Jewish	late	Germany	1240k	Erfurt	high	1250	1400	602152	0
+I14738.SG	I14738	Medieval_Jewish	late	Germany	Shotgun	Erfurt	high	1250	1400	1108937	0
+I14740.SG	I14740	Medieval_Jewish	late	Germany	Shotgun	Erfurt	high	1304	1398	1075764	0
+I14741.AG.TW	I14741	Medieval_Jewish	late	Germany	1240k,Twist1.4M	Erfurt	high	1285	1389	574755	0
+I14847.SG	I14847	Medieval_Jewish	late	Germany	Shotgun	Erfurt	high	1250	1400	1109398	0
+I14850.AG	I14850	Medieval_Jewish	late	Germany	1240k	Erfurt	high	1297	1395	487376	0
+I14852.AG.TW	I14852	Medieval_Jewish	late	Germany	1240k,Twist1.4M	Erfurt	high	1250	1400	699050	0
+I14853.AG	I14853	Medieval_Jewish	late	Germany	1240k	Erfurt	low	1288	1389	450506	0
+I14897.AG.TW	I14897	Medieval_Jewish	late	Germany	1240k,Twist1.4M	Erfurt	high	1295	1394	513650	0
+I14903.AG	I14903	Medieval_Jewish	late	Germany	1240k	Erfurt	high	1250	1400	538045	0
+I14904.AG	I14904	Medieval_Jewish	late	Germany	1240k	Erfurt	high	1296	1390	640756	0
+ROQ13	ROQ13	Medieval_Jewish	late	Spain	TW_WGS	Tarrega	high	1348	1348	663725	0
+ROQ2	ROQ2	Medieval_Jewish	late	Spain	TW_WGS	Tarrega	high	1348	1348	1011267	0
+ROQ3	ROQ3	Medieval_Jewish	late	Spain	TW_WGS	Tarrega	high	1348	1348	873593	0
+ROQ4	ROQ4	Medieval_Jewish	late	Spain	TW_WGS	Tarrega	high	1348	1348	1028957	0
+ROQ5	ROQ5	Medieval_Jewish	late	Spain	TW_WGS	Tarrega	high	1348	1348	515182	0
+SB604.SG	SB604	Medieval_Jewish	late	England	Shotgun	Norwich	high	1150	1250	1144830	0
+SB605.SG	SB605	Medieval_Jewish	late	England	Shotgun	Norwich	high	1150	1250	1138084	0
+SB676.SG	SB676	Medieval_Jewish	late	England	Shotgun	Norwich	high	1150	1250	1143155	0
+R12229.SG	R12229	Levant	early	Lebanon	Shotgun	Ej-Jaouze Tombs	high	431	545	901387	0
+R3473.SG	R3473	Levant	early	Lebanon	Shotgun	Chhim	high	650	759	630627	0
+R3359.SG	R3359	Levant	early	Syria	Shotgun	Tell Masaikh	high	680	827	647597	0
+syr013.SG	syr013	Levant	early	Syria	Shotgun	TellQarassa	high	665	766	1136150	0
+R3361.SG	R3361	Levant	late	Syria	Shotgun	Tell Masaikh	high	1176	1264	762297	0
+SI-45.SG	SI-45	Sidon	late	Lebanon	Shotgun	Sidon	high	1222	1280	1109317	0
+I11094.AG	I11094	sister	ottoman	Palestine	1240k	Tell el-Hesi	low	1400	1700	327053	0
+I11095.AG	I11095	Levant	ottoman	Palestine	1240k	Tell el-Hesi	high	1400	1700	630537	0
+I14851.AG	I14851	lower_west	late	Germany	1240k	Erfurt	low	1301	1397	370467	0
+I14898.AG	I14898	lower_west	late	Germany	1240k	Erfurt	low	1282	1389	100266	0
+I14901.AG	I14901	lower_west	late	Germany	1240k	Erfurt	low	1250	1400	55974	0
+ROQ7	ROQ7	lower_west	late	Spain	TW_WGS	Tarrega	low	1348	1348	411160	0
+I6326.AG	I6326	Nubia	early	Sudan	1240k	Kulubnarti 21-S-46	high	676	773	637722	0
+I20703.AG	I20703	Soqotra	early	Yemen	1240k	Zaflah	high	650	773	594084	0
+I20705.AG	I20705	Soqotra	late	Yemen	1240k	Zaflah	high	900	1150	788265	0

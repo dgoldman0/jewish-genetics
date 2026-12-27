@@ -1,0 +1,4 @@
+input	source	bytes	sha256
+markers.snp	Study map derived from the AADR allele and historical network 18 genetic maps	43146227	e07f001e8cf78e040999a67e4dc4a4f64abe48352f2e5ff0664aa0afa920569b
+all.tsv	Historical network 18 modern starts, BB only	3104775	fba897e5350ab4b2e98617fcd2102ed60616097ebaf7a9b22b4dcd7e3eb03c2e
+protocol.json	backward-snowball-v1 using strict chronology	211	2426d6419ffb616215ce721271eb28ff7c7908d7c0459e295a631d272667f209
