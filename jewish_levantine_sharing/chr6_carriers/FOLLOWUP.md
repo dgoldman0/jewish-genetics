@@ -35,3 +35,28 @@ cannot supply a new independent discovery or date.
   marker grid. Repeat the primary search limited to that grid.
   For the calibration, separate the mismatch, subinterval and
   transversion requirements that prevented full recovery.
+
+## Dependence on the modern comparison panel
+
+The selected profile B0047 has one heterozygous genotype in 1,040
+calls across the original interval. The genotype specifies the original
+modern estimate at the 12 open sites and all six disputed positions.
+B0047 was in the background of both phasing runs. Test this dependence
+before interpreting the agreement.
+
+1. Check the ordered public chip genotypes against both original
+   phasing inputs. Count heterozygous sites in B0047 inside and on
+   both sides of the interval. Compare the two original modern people
+   and other selected profiles directly against B0047. Record missing
+   and heterozygous positions explicitly. This check cannot establish
+   what caused the low heterozygosity.
+2. Repeat the original Beagle procedure, including the original
+   controls, without B0047. Then remove every background person
+   compatible after the 250 kb trim as well as B0258. In both cases
+   keep the original two people separated, preserve the original
+   sample labels, marker order, seeds and map, and disable imputation.
+   Use the original orientation rule. Report differences at the 12
+   open and six disputed sites, withheld discordance and failure of
+   the original control thresholds. Treat differences between runs
+   as sensitivity to the changed panel, including stochastic effects
+   of changing the sample count.
