@@ -22,6 +22,8 @@ CASES = {6: ("T17", 418, 462), 4: ("T26", 265, 411)}
 TESTS = {r["test"]: r for r in read(PRIOR/"intervals.tsv")}
 KG = "1000 Genomes Project Phase 3 GRCh37, 20130502"
 TOOL = "genetic-network-discovery 34c6adaa9d1aaac046e16e9f671979efd50e7a71"
+SURVEY = PARENT.parent/"historical_network/22_levant_medieval_jewish_geva/outputs/stage1_cluster_carriers.tsv"
+ERFURT = (102609098, 106350725)
 
 
 def bed(ext):
@@ -70,7 +72,12 @@ def inventory():
     add(GND/"tools/experimental/scan_consensus.py", TOOL)
     assert items[-1]["sha256"] == "75fba4cce1f3d52b48781eeb21c2cb26487f914274bd6a3ff55897998ef72c8c"
     import genetic_kinship.phase_review as review
-    add(Path(review.__file__), TOOL)
+    for p in sorted(Path(review.__file__).parent.glob("*.py")):
+        add(p, TOOL, name="phase_review/"+p.name)
+    add(SURVEY, str(SURVEY.relative_to(PARENT.parent)))
+    carrier, = [r for r in read(SURVEY) if r["cluster_id"] == "CL06_R3359_100Mb" and
+                r["carrier_id"] == "I13865.AG"]
+    assert (int(carrier["ancibd_start_bp"]), int(carrier["ancibd_end_bp"])) == ERFURT
     save(OUT/"inputs.tsv", items)
     samples = [r for r in read(PRIOR/"samples.tsv") if r["sample"] in
                {"R3359.SG", "ROQ4", "I13865.AG", "SB676.SG", "ROQ2"}]
@@ -188,7 +195,7 @@ def donors(ch, data):
             z = np.frombuffer(calls+b"\t", "u1").reshape(len(ids), 4)
             assert (z[:, 1] == ord("|")).all()
             x = z[:, [0, 2]]-48
-            assert x.max() == 1 or x.max() == 0
+            assert x.max() <= 1
             alt = int(x[ref].sum())
             counts.append([alt, 2*int(ref.sum())-alt])
             phased.append(x[donors].ravel())

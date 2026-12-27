@@ -4,8 +4,10 @@
 Two people in the public Bray Ashkenazi sample carry genotypes compatible
 with both a person buried in Byzantine Syria and a Jewish person buried
 in Tàrrega in July 1348. At all 269 sites tested jointly across two disjoint
-marker sets, all four people could carry the same allele. Whether a
-single inherited chromosome copy explains the agreement remains open.
+marker sets, all four people could carry the same allele. Assuming a
+shared copy, we [reconstructed its base at 257 sites](chr6_reconstruction/README.md).
+Six disagreements with the estimated modern copy near the beginning
+leave uninterrupted sharing across the full interval unresolved.
 
 A separate genome-wide search found two earlier matches that the original
 screen missed. One involves medieval Erfurt and Sidon. Neither survived
@@ -68,6 +70,22 @@ gave different explanations depending on which historical person supplied
 the phased genotypes. The same procedure failed to recover uninterrupted
 sharing in a known chromosome 4 control. Its sensitivity is therefore
 insufficient to decide whether one inherited copy spans the interval.
+
+### Reconstructing the possible chromosome 6 copy
+
+The [marker sequence](chr6_reconstruction/outputs/sequence.tsv) separates
+what the genotypes require from the estimated arrangement of alleles
+on the two modern copies. At 196 markers, each pair on its own fixes the
+same base. Only the historical pair fixes another 35 and only the modern
+pair another 26. All four people have both alleles at the remaining 12.
+
+We then estimated each modern person's two copies separately. The
+selected modern copies agreed at 774 or 775 of 776 additional markers
+in all three runs. At the 35 sites where the historical genotypes could
+decide between the two modern alternatives, the estimated modern base
+agreed at 29. All six disagreements involved the Tell Masaikh genotype
+within the first 114,000 base pairs. The [control experiments](chr6_reconstruction/README.md)
+show why the proposed modern bases at the 12 open sites remain tentative.
 
 ### The other historical regions
 

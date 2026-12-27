@@ -1,7 +1,7 @@
 """Reconstruct conditional alleles, with pair-only and phase estimates kept apart."""
 import numpy as np
 
-from panel import CASES, TESTS, OUT, WORK, PRIOR, save, read
+from panel import CASES, ERFURT, OUT, WORK, PRIOR, save, read
 from compare import predictions, load_runs
 from scan_consensus import build_consensus_template
 
@@ -71,7 +71,7 @@ def extract(ch, d, pred):
                               historical_decides=(fixed & hf & ~mf & use).sum(),
                               modern_decides=(fixed & mf & ~hf & use).sum(),
                               phase_test=known.sum(), phase_agree=(known & (all4 == proposed)).sum(),
-                              phase_unresolved=((all4 == 1) & offered & use).sum(),
+                              phase_at_all_het=((all4 == 1) & offered & use).sum(),
                               raw_both=(both & (agreeing == 2)).sum(),
                               raw_one=(both & (agreeing == 1)).sum(), raw_neither=(both & (agreeing == 0)).sum()))
     code, left, right = CASES[ch]
@@ -105,7 +105,7 @@ def extract(ch, d, pred):
             z[at] = x
             slices = [("whole", coverage)]
             if name == "I13865.AG":
-                slices.append(("earlier_overlap", (bp >= 102609098) & (bp <= 106350725)))
+                slices.append(("earlier_overlap", (bp >= ERFURT[0]) & (bp <= ERFURT[1])))
             for label, region in slices:
                 for target, template in (("four", all4), ("historical", historic), ("modern", present)):
                     test = region & (z < 3) & np.isin(template, [0, 2])
