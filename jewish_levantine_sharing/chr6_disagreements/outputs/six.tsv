@@ -1,0 +1,7 @@
+bp	rsid	hist	modern	grid	tv	change	canonical	original_gp	raw_2m	prior_h	prior_m	strict2_h	strict2_m	strict2_other	strict7_h	strict7_m	strict7_other
+100292363	rs4395730	C	T	original	0	T>C	0	1.0000000	.	0	0	0	0	0	0	0	0
+100317146	rs12197810	T	G	other	1	G>T	0	1.0000000	.	1	0	1	0	0	1	0	0
+100328198	rs4840097	T	C	original	0	C>T	1	1.0000000	T	1	0	1	0	0	1	0	0
+100337956	rs2397670	A	G	other	0	G>A	1	1.0000000	.	1	0	1	0	0	1	0	0
+100353268	rs7751620	G	A	other	0	A>G	0	0.9900000	.	1	0	1	0	0	1	0	0
+100403514	rs4840106	A	G	original	0	G>A	1	0.9990000	.	0	0	0	0	0	0	0	0

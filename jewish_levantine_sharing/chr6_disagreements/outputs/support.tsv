@@ -1,0 +1,11 @@
+trim	group	positions	covered	historical	modern	other	reads	read_h	read_m	mixed	read_other
+2	six	6	4	4	0	0	4	4	0	0	0
+2	six_tv	1	1	1	0	0	1	1	0	0	0
+2	tags	54	24	32	0	0	32	32	0	0	0
+2	tags_tv	15	7	9	0	0	9	9	0	0	0
+2	outside_grid	48	21	27	0	0	27	27	0	0	0
+7	six	6	4	4	0	0	4	4	0	0	0
+7	six_tv	1	1	1	0	0	1	1	0	0	0
+7	tags	54	18	22	0	0	22	22	0	0	0
+7	tags_tv	15	5	6	0	0	6	6	0	0	0
+7	outside_grid	48	16	19	0	0	19	19	0	0	0

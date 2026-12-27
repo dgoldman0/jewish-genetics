@@ -1,0 +1,12 @@
+mode	seed	focal	retained	with_modern	control_homo	control_retained	control_changed	control_high_change	other_tests	other_tests_retained	other_tests_changed
+original	15052011	6	6	0	510	510	0	0	12	12	0
+strict2	15052011	6	6	0	510	507	0	0	12	12	0
+strict7	15052011	6	6	0	510	497	0	0	12	10	1
+strict7	13091	6	6	0	510	499	0	0	12	10	1
+strict7	40973	6	5	0	510	498	0	0	12	10	1
+hide_six	15052011	6	6	0	510	497	0	0	12	10	1
+hide_six	13091	6	6	0	510	499	0	0	12	10	1
+hide_six	40973	6	5	0	510	498	0	0	12	10	1
+hide_span	15052011	6	1	0	510	480	0	0	12	10	1
+hide_span	13091	6	1	0	510	483	0	0	12	10	1
+hide_span	40973	6	1	0	510	481	0	0	12	9	1

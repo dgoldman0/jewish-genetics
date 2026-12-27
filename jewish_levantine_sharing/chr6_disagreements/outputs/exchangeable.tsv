@@ -1,0 +1,13 @@
+cohort	split	event	sites	discrepancies	original	first_k	favorable	total	fraction
+all	pooled	start	35	6	18	1	1	1623160	6.1608221e-07
+all	pooled	either_end	35	6	18	1	2	1623160	1.23216442e-06
+all	pooled	any_run	35	6	18	1	30	1623160	1.84824663e-05
+all	grid	start	35	6	18	1	1	554880	1.80219146e-06
+all	grid	either_end	35	6	18	1	2	554880	3.60438293e-06
+all	grid	any_run	35	6	18	1	16	554880	2.88350634e-05
+R3359.SG	pooled	start	14	6	5	1	1	3003	0.000333000333
+R3359.SG	pooled	either_end	14	6	5	1	2	3003	0.000666000666
+R3359.SG	pooled	any_run	14	6	5	1	9	3003	0.002997003
+R3359.SG	grid	start	14	6	5	1	1	840	0.00119047619
+R3359.SG	grid	either_end	14	6	5	1	1	840	0.00119047619
+R3359.SG	grid	any_run	14	6	5	1	1	840	0.00119047619

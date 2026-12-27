@@ -85,3 +85,36 @@ Use the public inputs, retained quality warnings and previously
 calibrated limitations of the parent analysis. No new segment calls,
 phasing algorithm, population assignment, network updates or change
 to the 257 conditional bases follow from this comparison.
+
+## Follow-up after the first fit
+
+The two modern genotypes agreed at 30 of 30 positions through the last
+discrepancy. Swapping both copies fitted all available historical calls
+there. The selected modern copies also agreed at all 245 tested sites in
+the preceding megabase. To distinguish the remaining explanations, keep
+the fixed orientations and boundaries. Examine the following diagnostics
+without using them to reselect the segment.
+
+* Count sites and double heterozygotes in the continuous run of identical
+  modern genotypes containing the six sites. Give the nearest typed
+  disagreement on either side. Where a marker is missing for one person,
+  keep it out. Compare all four assignments on the common markers in
+  this run. Count conflicts between the selected pair and each
+  historical genotype on the two original flanks separately.
+* Test whether the two six-site patterns appear with the chosen
+  continuation in phased reference chromosomes. Condition on each
+  pattern separately. Test the nearest 1, 3, 5 and 10 modern markers
+  on each side where exactly one participant is heterozygous. Count
+  the matches to the selected copy and to the two other copies. These
+  are fixed counts of reference chromosomes compatible with an
+  arrangement. They are sensitive to sampling, population frequencies
+  and reference phase. They cannot identify physical phase in the two
+  participants. Use the genotype overlap with the original six sites
+  as a separate check, without conditioning on the reference flank.
+* Recheck the linked markers after excluding each reference
+  superpopulation in turn. Require 20 copies of each string in the
+  remaining panel. Treat a smaller count as unassessable. Give the
+  exact reference denominators. Diagnose unequal allele sampling with
+  read counts at other imputed heterozygous sites inside the imputed
+  interval. Do not use ideal independent sampling as a likelihood for
+  the historical alternatives.
