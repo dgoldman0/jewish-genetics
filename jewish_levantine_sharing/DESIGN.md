@@ -176,3 +176,17 @@ segment lists. Count incompatible sites separately by half and transversions.
 Retain the strong chromosome 5 window as an assay control. Check for duplicate
 representation between modern platforms before interpreting repeated signals.
 
+
+### Chr6 follow-up after adding the full Bray grid
+
+For every pair of the three qualifying modern samples compare all uniquely
+mapped non-palindromic chip markers absent from the historical 2M map.
+Use 1000 Genomes reference identifiers to place the original chip on GRCh37.
+Count opposing homozygotes, including the transversion subset. Compare the
+same positions for all Bray pairs. Count conflicts with both historical
+people where additional imputed sites exist. Run the same check on the
+two chromosome 4 controls. For the chromosome 6 template compare the
+conflict filter on exactly the Bray positions and on all matched positions
+in the 503 European 1000 Genomes samples. Marker overlap and phase
+uncertainty limit the interpretation of this descriptive check.
+

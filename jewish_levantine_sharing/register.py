@@ -19,6 +19,7 @@ TABLES = {
     "clean": "historical_network/22*/outputs/stage1_levant_mj35_segments.tsv",
     "qc": "historical_network/22*/outputs/stage1_sample_qc.tsv",
     "raw": "historical_network/23*/stage1a_trios_and_sidon_2m.py",
+    "sidon": "historical_network/23*/outputs/stage3b_si45_mj35_segments.tsv",
     "register": "historical_network/24*/outputs/samples.tsv",
     "other": "eastern_mediterranean/02*/outputs/people.tsv",
     "people": "medieval_jewish_diaspora/04*/outputs/people.tsv",
@@ -79,6 +80,14 @@ def stage(anno, catalog):
         p = catalog / path
         shutil.copyfile(p, CAT / p.name)
         inputs.append(record(p, p.name, "genetic-networks/current/" + path))
+    linked = set()
+    for path in ("merged.jsonl", "context/merged/pedigrees.jsonl"):
+        p = catalog/path
+        inputs.append(record(p, p.name, "genetic-networks/current/"+path))
+        with p.open() as f:
+            for obj in map(json.loads, f):
+                if obj["kind"] in ("arm", "link"):
+                    linked.update((obj["a"], obj["b"]))
     save(SOURCE / "sources.tsv", inputs)
 
     hist = {r["sample"]: r for r in table("register")}
@@ -87,13 +96,17 @@ def stage(anno, catalog):
     roles = dict(zip(("I14851.AG", "I14898.AG", "I14901.AG", "ROQ7",
                       "I6326.AG", "I20703.AG", "I20705.AG"),
                      ["lower_west"]*4 + ["Nubia", "Soqotra", "Soqotra"]))
+    peers = []
     with anno.open(encoding="utf-8-sig", errors="replace") as f:
         for a in csv.reader(f, delimiter="\t"):
+            if len(a) >= 49 and a[31] == ".." and a[0] not in linked and a[47].lower() == "pass":
+                peers.append(dict(id=a[0], individual=a[2]))
             if a and a[0] in ("I20703.AG", "I20705.AG"):
                 people[a[0]] = dict(site=a[15], full_date=a[12], assay=a[21], release=a[47],
                                     damage=a[40], mt=a[39], x=a[42], hapcon=a[43], warning=a[48],
                                     review="none", exclude="none", family="..", accession=a[8],
                                     publication=a[6], build="GRCh37")
+    save(SOURCE/"unlinked.tsv", peers)
     for k, role in roles.items():
         p = people[k]
         hist[k] = dict(p, sample=k, roster_id=k, role=role, public_series_or_run=p["accession"],
