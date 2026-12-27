@@ -145,3 +145,34 @@ observations from evidence of continuous sharing. Across both tracks the
 unit of evidence is the interval and the people involved. Windows, related
 burials, repeated modern partners and alternative panels are dependent.
 
+
+## Follow-up diagnostics after the two screens
+
+The strict short-region screen nominated two Ashkenazi array participants
+on the rare cores. Repeat the full Bray comparison with all aligned markers
+before the population frequency cut. Preserve every original result. At the
+prior overlaps and strict leads count direct opposing homozygotes against
+each historical person separately. Compare the dense genomes thinned to
+each array with their full calls.
+
+The profile search nominated two new paths, including the Sidon comparison,
+and an already strong Tàrrega–Syria target on chromosome 15. These
+post-selection checks assess contradictions and cannot constitute independent
+discovery. Audit every primary same-start cross-group pair, both new paths,
+and the Norwich–Tàrrega chromosome 4 and Norwich chromosome 5 controls.
+Use toolkit Stage 2 on historical raw calls with the exact registered windows.
+Use the previous historical quality register for peer candidates in Italy,
+the eastern Mediterranean, Iberia, France, Germany, the Balkans, the Caucasus
+and North Africa. Require passed review, at least 400,000 reported markers,
+independent records and no known registry links or pedigree arms. Exclude
+all 42 study people from the peer pool. Record peer composition, transversions,
+substitution balance and the observed and peer mismatch distributions.
+Use these as diagnostics. A one-sided interval excess cannot validate descent.
+
+Check whether each modern pair and the two historical diploids could
+simultaneously carry a single copy at high-confidence sites across the
+original window. Compare raw and imputed allele orientation and the earlier
+segment lists. Count incompatible sites separately by half and transversions.
+Retain the strong chromosome 5 window as an assay control. Check for duplicate
+representation between modern platforms before interpreting repeated signals.
+
