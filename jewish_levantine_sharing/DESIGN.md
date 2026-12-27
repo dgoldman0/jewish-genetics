@@ -1,0 +1,98 @@
+# Jewish and Levantine sharing across time
+
+## Track A. Which short historical segments have compatible modern carriers?
+
+Freeze the eight regions selected for dense modern comparison in
+[the historical survey](../historical_network/22_levant_medieval_jewish_geva/).
+Take each published core and each listed medieval Jewish match of at least
+4 centimorgans (cM) separately. Shorter intersections are possible. In
+particular, test the two Tell el-Hesi matches separately. The
+[direction study](../historical_network/24_tell_el_hesi_direction/) left
+open whether they represent the same copy. Separate Soqotra from the Levant.
+The previous dense comparison helped select these loci and cannot serve as
+independent replication.
+
+Also audit every previously noticed containment. Require a clean historical
+segment wholly inside a reported medieval-to-modern segment in both base
+pairs and genetic distance, on the same chromosome and with the same
+medieval person. The eight such overlaps in the two frozen lists are
+selected observations. Use their exact historical intervals, including the
+one involving Byzantine Syria and Tàrrega on chromosome 6. Count repeated
+tests of a core only once when summarizing the core survey.
+
+One hypothesis is that modern Jewish and Levantine people carry a copy
+compatible with both historical people. Alternatives include two different
+copies in the medieval person, a common regional background, errors in
+imputed phase or genotypes and chance compatibility with sparse arrays.
+An enriched or private diaspora segment would require independent evidence
+against geographically diverse controls. Discovery counts alone cannot
+establish that enrichment.
+
+### Fixed tests and controls
+
+* Use GRCh37 autosomes. Retain distinct strata for the Behar panel
+  (Jewish groups, Levantine communities, European and North African
+  comparators), Bray Ashkenazim and dense Levantine genomes. Never sum
+  platforms as independent people. Use coded modern identifiers. Harmonize
+  alleles explicitly, drop ambiguous array alignments and check dosage
+  against prior calls. Use background frequencies independent of the
+  queried modern people. Keep published ancient dates, assay, damage and
+  contamination assessments attached to each historical person. Use
+  one record per person and retain source warnings.
+* At imputed historical sites with maximum genotype probability at least
+  0.99 in both people, use the toolkit consensus of the two diploid calls.
+  A homozygote fixes the required allele unless the other person is the
+  opposite homozygote. On alternating 250 kilobase blocks starting at the
+  left boundary require at least 32 forced sites and at most 2.5% opposite
+  homozygotes per half. Use common markers (frequency 0.05–0.95) for the
+  toolkit excess-agreement test. On **each** half require 25 scored sites,
+  five transversions, a score of at least 2.5 and positive transversion
+  score. Record inadequate coverage as untested.
+* For strict compatibility require at least 90% calls across available
+  forced sites on that platform, at most one opposing homozygote over
+  all forced sites including rarer alleles, and none at transversions.
+  Report eligible denominators, control frequencies and distinct people
+  passing any template at a core. Thin the dense modern genomes to the
+  aligned Behar array and check the same people on the full marker set.
+  Report how often additional sites contradict apparent matches.
+* Review the eight nominated modern matches even if a screen fails. Count
+  opposition to each person's unimputed calls separately. Each historical
+  read may sample the other copy. Use the toolkit phase review with one
+  phased historical person, the modern diploid and the other person's raw
+  alleles, reversing historical roles. Compare pooled and transversion
+  evidence. Challenge the procedure on the known chromosome 4 Norwich,
+  Tàrrega and Bray example and a documented opposite-copy comparison.
+  Require successful control discrimination, a strict screen and consistent
+  continuous support across orientations and transversions before advancing
+  a shared-copy interpretation. A screen alone nominates carriers.
+  No frequency score is a calibrated significance test.
+
+## Track B. Can modern pairs reach earlier people through measured sharing?
+
+Proceed if both modern Jewish and Levantine strata have enough aligned
+markers for a 12 cM split-window search, the historical panels have callable
+overlap, and the known Bray to Norwich chromosome 5 window can be reproduced.
+A negative short-core result alone leaves this question open. Stop and
+record a failed feasibility check if inputs or controls cannot support it.
+
+Use the same fixed modern-pair windows against both sets of historical people.
+Keep starts independent of Track A. Measure how many modern people, pairs,
+windows and historical targets actually contribute. Compare with the previous
+305-person search and keep controls and previously flagged samples separate.
+Follow retained entries through measured links on each compatible map,
+requiring at least 4 cM of common interval throughout. Examine coincidences
+between historical groups at the same modern start. A path can change copies.
+
+Separately apply the toolkit's backward-snowball-v1 protocol. Test one
+earlier step with both halves on markers absent from the union of the modern
+arrays before filtering. Distinguish already strong targets from new ones.
+Compare substitution of the intermediate within period, country, site,
+assay and coverage strata of at least five, using 999 full exchanges and
+seed 1347. Keep unsupported strata descriptive. The null is that any comparable
+person provides as much agreement. Report the full search and the opportunity
+for exchanges, including zeros. No direction of migration, direct descent,
+ethnic identity or new portable network link follows from a nomination.
+
+Freeze the panel composition, calendar ordering and control details for B
+before its production search. Keep all intermediate genotypes in local
+working storage. Return compact public tables and verification code.
