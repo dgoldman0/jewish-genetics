@@ -8,6 +8,9 @@ marker sets, all four people could carry the same allele. Assuming a
 shared copy, we [reconstructed its base at 257 sites](chr6_reconstruction/README.md).
 Six disagreements with the estimated modern copy near the beginning
 leave uninterrupted sharing across the full interval unresolved.
+A [search for additional carriers](chr6_carriers/README.md) found
+one modern person with two copies of the estimated modern allele at
+all six disputed positions and all 12 previously open sites.
 
 A separate genome-wide search found two earlier matches that the original
 screen missed. One involves medieval Erfurt and Sidon. Neither survived
@@ -93,6 +96,22 @@ also works if the Tell Masaikh overlap begins later. The
 [control experiments](chr6_reconstruction/README.md) explain why the
 proposed modern bases at the 12 open sites remain tentative.
 
+### What do additional people tell us?
+
+Bray participant B0047 has identical alleles on both copies at
+[1,039 of 1,040 called markers](chr6_carriers/outputs/modern_proxy.tsv).
+Across the full interval the historical pair fixes a base at 236 of
+B0047’s called sites. The only disagreements are the same six at the
+start. Removing B0047 and six other participants from the phasing
+background leaves all six modern estimates unchanged.
+
+In the shorter window from 100,448,757 to 106,369,045, B0047 and
+B0168 are compatible with all four original people at all 251 jointly
+tested sites. Under the sharing hypothesis, B0047
+[determines all 12 previously open bases](chr6_carriers/outputs/conditional.tsv).
+This gives direct support for the combination of modern alleles while
+leaving the historical extent of sharing open.
+
 ### Can we date the chromosome 6 match?
 
 The [dating tests](chr6_dating/README.md) found no matching chromosome
@@ -106,6 +125,12 @@ genome scan and 5 centimorgans for follow-up. Changing which cutoff
 we use moves the most likely date of the common ancestor by about
 700 years. Both calculations allow all five dates tested from
 1000 BCE through 600 CE.
+
+In the [search of 13,706 historical people](chr6_carriers/README.md#did-anyone-earlier-match),
+I13865 from Erfurt ranked first with both frequency references.
+The best earlier profiles came from Denmark and Siberia. Neither
+establishes a continuous match, and the final test also missed every
+simulated full insertion. We retain the earlier dating limits.
 
 ### The other historical regions
 

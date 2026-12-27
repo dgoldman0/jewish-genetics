@@ -1,0 +1,34 @@
+sample	country	site	date	earlier_mean	both_references	also_trimmed	also_full	top_three	both_continuous	decision
+AKB001.AG	Kazakhstan	Akbeit-1 (Karaganda Region, Qarqaralı District)	826-547 calBCE (2583±44 BP)	1	1	1	1	0	0	no_continuity
+ART009.AG	Turkey	Arslantepe (Malatya, Battalgazi)	2838-2495 calBCE (4069±20 BP, MAMS-37487)	1	0	0	0	0	0	reference_sensitive
+BRC059_Brucken	Germany	Brücken	400-600 CE	1	0	0	0	0	0	reference_sensitive
+BUL001.AG	Mongolia	Bulgiin ekh	1422-1292 calBCE (3095±20 BP, UCIAMS-226561, PSUG-5475)	1	1	1	1	0	0	no_continuity
+C787.AG.SG	China	Tangbalesayi (Xinjiang, Yili Region, Nileke County)	400-150 BCE	1	0	0	0	0	0	reference_sensitive
+CAO021.AG.TW	Cuba	Canimar Abajo (Northwestern Cuba, Matanzas)	1162-1256 calCE (852±19 BP, MAMS-44076)	0	0	0	0	0	0	reference_sensitive
+CGG_2_024707.SG	Netherlands	Oosterbeintum	416-537 calCE (1474±60 BP, UCIAMS-232742)	1	0	0	0	0	0	reference_sensitive
+CGG_2_106714.SG	Denmark	Simonsborg (Zealand/ Alsted)	1-200 calCE (1850±100 BP)	1	0	0	0	0	0	reference_sensitive
+CGG_2_107508.SG	Denmark	Haraldsted (Zealand)	1-200 calCE (1850±100 BP)	1	1	1	1	1	0	no_continuity
+CSK036.AG	Austria	Csokorgasse (Vienna)	600-800 CE	1	0	0	0	0	0	reference_sensitive
+ERD001.AG	Mongolia	Erdene-Mountain	1000-1500 CE	0	0	0	0	0	0	reference_sensitive
+ESZ006	Kazakhstan	Eleke Sazy	-1000..-100 CE (contextual)	1	0	0	0	0	0	reference_sensitive
+I11696.AG	Mongolia	Marzyn-Khutul	5632-5484 calBCE (6655±30 BP, UCIAMS-226523, PSUG-5426)	1	1	0	0	0	0	no_continuity
+I14190.AG	Czechia	Praha-Jinonice	4600-4400 BCE	1	1	0	0	0	0	no_continuity
+I2143.AG	Russia	Ust'-Shamanka-1	2841-2494 calBCE (4071±21 BP) [R_combine: (4040±25 BP, PSUAMS-9085), (4130±35 BP, Poz-82203)]	1	1	1	1	1	0	no_continuity
+I2370.AG	Hungary	Alsónémedi	3345-2937 calBCE (4460±40 BP, Poz-88230)	1	1	1	1	0	0	no_continuity
+I23740.AG	Colombia	Tibanica (Cundinamarca, Bogotá)	1000-1600 CE	0	0	0	0	0	0	reference_sensitive
+I40453.TW	Argentina	Banda Meridional del Lago (Córdoba Province, Calamuchita Dpto., Cañada de Álvarez)	1289-1391 calCE (695±20 BP, UCIAMS-39104)	0	1	0	0	0	0	no_continuity
+I5105.SG	Hungary	Polgár-Basatanya	4330-4057 calBCE (5370±30 BP, PSUAMS-3870)	1	1	1	1	0	0	no_continuity
+KFJ033.AG	Hungary	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	550-850 CE	1	0	0	0	0	0	reference_sensitive
+KMR006_ss	Georgia	Kamarakhevi	1386-1207 calBCE	1	1	0	0	0	0	no_continuity
+KSH003.AG	Kazakhstan	Karashoky-1 (Karaganda Region, Qarqaralı District)	700-500 BCE	1	1	1	1	0	0	no_continuity
+MGS047.AG	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	1	0	0	0	0	0	reference_sensitive
+MM-61.SG	Hungary	Makó-Mikócsa-halom (Csongrád-Csanád County, Makó)	578-649 calCE (1450±23 BP, D-AMS010448)	1	0	0	0	0	0	reference_sensitive
+NEO116.SG	Russia	Pad’ Tokui	6396-6077 calBCE (7378±72 BP, UBA-33757)	1	1	0	0	0	0	no_continuity
+R6769.SG	Serbia	Jagodin Mala-Naissus (Nišava District, Niš Municipality, Niš)	26-126 calCE (1940±15 BP, UCIAMS-237797)	1	1	0	0	0	0	no_continuity
+RKF170.AG	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	550-850 CE	1	0	0	0	0	0	reference_sensitive
+SDLG17.AG	China	Sangdalongguo	350-50 BCE	1	1	0	0	0	0	no_continuity
+SEI-1.SG	Hungary	Sándorfalva-Eperjes-Unknown-Site-3 (Csongrád-Csanád County, Kistelek)	350-500 CE	1	1	0	0	0	0	no_continuity
+SZ3.SG	Hungary	Szólád (Somogy County, Kaposvár)	400-650 CE	1	1	1	0	0	0	no_continuity
+SZA-44.SG	Hungary	Szegvár-Szőlőkalja (Csongrád-Csanád County, Szentes)	900-1000 CE	0	0	0	0	0	0	reference_sensitive
+b28-1.AG.SG	Russia	Nepluyevsky Barrow Necropolis	1866-1628 calBCE	1	1	0	0	0	0	no_continuity
+poz659.SG	Poland	Żerniki Górne-1	1598-1416 calBCE (3220±35, Poz-104812)	1	1	0	0	0	0	no_continuity

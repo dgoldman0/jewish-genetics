@@ -1,0 +1,5 @@
+window	sites	chromosome6_crosscheck	panel	adequate	min_het	median_het	max_het	zero_het
+full	1043	688	467	467	1	301.0	419	0
+primary	1013	688	467	467	1	292.0	408	0
+trim250	996	688	467	467	1	286.0	403	0
+erfurt	668	688	467	467	1	197.0	295	0

@@ -1,0 +1,13 @@
+panel	chrom	sites	shared_pairs	shared_pass	rotated_pairs	rotated_pass	actual_pass	actual_double_het	actual_proposed	simulated_double_het	simulated_proposed	simulated_correct
+prior	6	all	150	0	150	0	1	159	158	21603	3859	3466
+prior	6	original	150	0	150	0	1	31	31	4284	797	688
+prior	6	other	150	0	150	0	1	121	120	16551	2934	2659
+prior	6	other_tv	150	0	150	0	1	28	27	3478	592	544
+omit47	6	all	150	0	150	0	1	159	158	21603	3424	3111
+omit47	6	original	150	0	150	0	1	31	31	4284	687	627
+omit47	6	other	150	0	150	0	1	121	120	16551	2615	2369
+omit47	6	other_tv	150	0	150	0	1	28	27	3478	544	489
+omit_leads	6	all	150	0	150	0	1	159	158	21603	3595	3115
+omit_leads	6	original	150	0	150	0	1	31	31	4284	721	617
+omit_leads	6	other	150	0	150	0	1	121	120	16551	2746	2379
+omit_leads	6	other_tv	150	0	150	0	1	28	27	3478	571	504

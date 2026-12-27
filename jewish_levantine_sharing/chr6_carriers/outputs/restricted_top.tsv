@@ -1,0 +1,11 @@
+reference	locus_id	chrom	start_cm	end_cm	rank_z	total_tested	target_role	passed_two_half	target_id	direction	date_delta	n_all	n_tv	z_full	ztv_full	mis_ratio_all	mis_ratio_tv
+east	primary	6	105.3734	111.3601	1	11664	control	1	I13865.AG	forward	584.0	229	35	6.0825	2.651	0.3912	0.243
+east	primary	6	105.3734	111.3601	2	11664	candidate	1	CGG_2_107508.SG	backward	-555.0	561	101	5.854	3.1204	0.6309	0.5222
+east	primary	6	105.3734	111.3601	3	11664	candidate	1	I2143.AG	backward	-3351.0	343	54	5.4348	1.9418	0.5481	0.5791
+east	primary	6	105.3734	111.3601	4	11664	candidate	1	NEO116.SG	backward	-6933.0	581	103	5.3579	1.1931	0.664	0.8181
+east	primary	6	105.3734	111.3601	5	11664	candidate	1	BRC059_Brucken	backward	-241.0	460	92	5.2731	1.3981	0.6273	0.7714
+west	primary	6	105.3734	111.3601	1	11635	control	1	I13865.AG	forward	584.0	228	37	5.9052	2.6614	0.4112	0.2433
+west	primary	6	105.3734	111.3601	2	11635	candidate	1	CGG_2_107508.SG	backward	-555.0	566	108	5.6936	3.2956	0.6434	0.5059
+west	primary	6	105.3734	111.3601	3	11635	candidate	1	I2143.AG	backward	-3351.0	343	53	5.4012	2.0202	0.5512	0.5708
+west	primary	6	105.3734	111.3601	4	11635	candidate	1	NEO116.SG	backward	-6933.0	583	108	5.0311	0.9647	0.6872	0.8573
+west	primary	6	105.3734	111.3601	5	11635	candidate	0	BRC059_Brucken	backward	-241.0	459	94	4.9507	1.3002	0.6524	0.7924

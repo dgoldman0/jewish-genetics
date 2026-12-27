@@ -1,0 +1,185 @@
+genetic_id	master_id	country	site	mean_ce	reported	assay	assessment	review	tv_only_guard	cohort_role	networks
+SZ3.SG	SZ3	Hungary	Szólád (Somogy County, Kaposvár)	525.0	400-650 CE	Shotgun	Pass	none	0	isolated	carpathian_migration
+I0038.AG	I0038	Peru	Lauricocha (Huánuco Region, Lauricocha Province, Antacolpa)	-6675.0	6780-6570 calBCE (7870±30 BP, MAMS-14391)	1240k	Pass	none	0	isolated	americas
+I3616.AG	I3616	Taiwan	Blihun site (Eastern Taiwan, Hanben)	309.0	245-378 calCE (1745±20 BP, PSUAMS-7911)	1240k	Pass	none	0	isolated	oceania_isea
+I7968.AG	I7968	Dominican Republic	Cueva Juana (Samaná, Cabo Samaná, Las Galeras)	935.0	884-994 calCE (1120±25 BP, PSUAMS-5331)	1240k	Pass	none	0	isolated	americas
+ADN003.AG	ADN003	Germany	Anderten (Niedersachsen, Hannover, Hannover Region)	800.0	600-1000 CE	1240k	Pass	none	1	connected	carpathian_migration
+SWG002.AG	SWG002	Germany	Schleswig (Schleswig-Holstein, Schleswig-Holstein, Schleswig-Flensburg)	1175.0	1100-1250 CE	1240k	Pass	none	0	isolated	carpathian_migration
+R133.SG	R133	Italy	Marcellino & Pietro (Lazio, Rome)	400.0	300-500 CE	Shotgun	Pass	none	0	isolated	roman_italy
+R836.SG	R836	Italy	Civitanova Marche (Marche, Macerata)	136.0	27 BCE - 300 CE	Shotgun	Pass	none	0	isolated	roman_italy
+R10499.SG	R10499	Portugal	Miroiço (Lisbon, Cascais)	341.0	257-404 calCE (1715±15 BP, UCIAMS-235892)	Shotgun	Pass	mt_unknown,damage_unknown	0	connected	jewish,roman_iberia
+R10502.SG	R10502	Portugal	Miroiço (Lisbon, Cascais)	425.0	250-600 CE	Shotgun	Pass	none	0	isolated	roman_iberia
+R10667.SG	R10667	Austria	Ovilava-PP (Upper Austria, Wels)	170.0	124-217 calCE (1875±15 BP, UCIAMS-235912)	Shotgun	Pass	mt_unknown,damage_unknown	0	isolated	iron_age_nw_europe,jewish
+R11550.SG	R11550	France	Pons Saravi-Marxberg (Grand Est Region, Moselle Department, Sarrebourg Arrondissement)	341.0	257-404 calCE (1715±15 BP, UCIAMS-237601)	Shotgun	Pass	mt_unknown,damage_unknown	0	isolated	iron_age_nw_europe,jewish
+R2211.SG	R2211	Slovakia	Tesárske-Mlyňany (Nitra Region, Zlatc Moravce District)	400.0	200-600 CE	Shotgun	Pass	none	0	isolated	carpathian_migration
+R3359.SG	R3359	Syria	Tell Masaikh (Syrian Middle Euphrates)	741.0	680-827 calCE (1250±15 BP, UCIAMS-235906)	Shotgun	Pass	none	0	isolated	roman_anatolia
+R3685.SG	R3685	Croatia	Velić (Split-Dalmatia County, Grad Trilj)	500.0	434-565 calCE (1560±15 BP, UCIAMS-237594)	Shotgun	Pass	none	0	isolated	roman_balkans
+R6769.SG	R6769	Serbia	Jagodin Mala-Naissus (Nišava District, Niš Municipality, Niš)	87.0	26-126 calCE (1940±15 BP, UCIAMS-237797)	Shotgun	Pass	none	0	isolated	roman_balkans
+DA26.SG	DA26	Kazakhstan	Bestamak (Kostanay Region, Auliekol District)	-350.0	800 BCE - 100 CE	Shotgun	Pass	none	1	isolated	iron_age_kazakhstan
+TAQ005.AG	TAQ005	Italy	Tarquinia (Lazio, Viterbo)	-201.0	400-1 BCE	1240k	Pass	none	0	connected	punic_greek_med
+USR1.SG	USR1	USA	Upward Sun River (Alaska, Southeast Fairbanks, Big Delta)	-9475.0	9700-9250 BCE	Shotgun	Pass	none	0	connected	americas
+SI-45.SG	SI-45	Lebanon	Sidon (Liban-Sud, Saida)	1252.0	1222-1280 calCE (774±27 BP)	Shotgun	Pass	none	0	isolated	medieval_mediterranean
+AHPS200W.SG	AHPS200W	Hungary	Bodajk-Proletárföldek (Fejér County, Mór)	950.0	900-1000 CE	Shotgun	Pass	none	0	isolated	carpathian_migration
+AKB001.AG	AKB001	Kazakhstan	Akbeit-1 (Karaganda Region, Qarqaralı District)	-727.0	826-547 calBCE (2583±44 BP)	1240k	Pass	none	0	connected	iron_age_kazakhstan
+BRE007.AG	BRE007	Kazakhstan	Berel (East Kazakhstan Region, Katonkaragay District)	283.0	234-326 calCE (1789±13 BP)	1240k	Pass	none	0	connected	steppe_altai
+KSH003.AG	KSH003	Kazakhstan	Karashoky-1 (Karaganda Region, Qarqaralı District)	-600.0	700-500 BCE	1240k	Pass	none	0	connected	iron_age_kazakhstan
+C787.AG.SG	C787	China	Tangbalesayi (Xinjiang, Yili Region, Nileke County)	-275.0	400-150 BCE	1240k sequenced so deeply it is effectively also Shotgun	Pass	none	0	connected	xinjiang
+VK15.SG	VK15	Russia	Staraya-Ladoga (Leningrad Oblast, Olhava District)	1050.0	900-1200 CE	Shotgun	Pass	none	0	isolated	carpathian_migration
+VK259.SG	VK259	United Kingdom	Ridgeway Hill Mass Grave (England, Dorset, Weymouth)	1000.0	950-1050 CE	Shotgun	Pass	none	1	isolated	medieval_nw_europe
+VK537.SG	VK537	Italy	Cancarro (Apulia, Foggia)	1150.0	1000-1300 CE	Shotgun	Pass	none	1	isolated	medieval_mediterranean
+VK543.SG	VK543	Ireland	Eyrephort (Galway County)	850.0	800-900 CE	Shotgun	Pass	none	1	isolated	medieval_nw_europe
+AGY-92.SG	AGY-92	Hungary	Algyő-258-kútkörzet (Csongrád-Csanád County, Hódmezővásárhely)	941.0	892-992 calCE (1110±20 BP, UGAMS-51297)	Shotgun	Pass	archive warning	0	isolated	carpathian_migration
+KK1-368.SG	KK1-368	Hungary	Kiskundorozsma-Kettőshatár-1 (Csongrád-Csanád County, Szeged)	725.0	700-750 CE	Shotgun	Pass	none	0	isolated	carpathian_migration
+MM-61.SG	MM-61	Hungary	Makó-Mikócsa-halom (Csongrád-Csanád County, Makó)	617.0	578-649 calCE (1450±23 BP, D-AMS010448)	Shotgun	Pass	mt_unknown,warning	0	isolated	carpathian_migration,jewish
+MT-74.SG	MT-74	Hungary	Madaras-Téglavető (Bács-Kiskun County, Bácsalmás)	664.0	645-758 calCE (1358±19 BP, DeA-26557)	Shotgun	Pass	mt_unknown,warning	0	isolated	carpathian_migration,jewish
+OBH-37.SG	OBH-37	Hungary	Orosháza-Béketsz-Homokbánya (Békés County, Orosháza)	722.0	663-775 calCE (1304±15 BP, DeA-26572)	Shotgun	Pass	none	0	isolated	carpathian_migration
+SEI-1.SG	SEI-1	Hungary	Sándorfalva-Eperjes-Unknown-Site-3 (Csongrád-Csanád County, Kistelek)	425.0	350-500 CE	Shotgun	Pass	archive warning	0	connected	carpathian_migration
+SZA-44.SG	SZA-44	Hungary	Szegvár-Szőlőkalja (Csongrád-Csanád County, Szentes)	950.0	900-1000 CE	Shotgun	Pass	none	0	isolated	carpathian_migration
+SZK-102.SG	SZK-102	Hungary	Szeged-Kundomb (Csongrád-Csanád County, Szeged)	650.0	600-700 CE	Shotgun	Pass	archive warning	0	isolated	carpathian_migration
+CAO011.AG	CAO011	Cuba	Canimar Abajo (Northwestern Cuba, Matanzas)	1045.0	992-1149 calCE (1000±20 BP, MAMS-44066)	1240k	Pass	none	0	isolated	americas
+CAO014.AG	CAO014	Cuba	Canimar Abajo (Northwestern Cuba, Matanzas)	408.0	263-531 calCE (1656±20 BP, MAMS-44069)	1240k	Pass	none	0	isolated	americas
+TW028.SG	TW028	Bolivia	Lukurmata (La Paz Department, Los Andes Province, Katari valley)	1495.0	1435-1620 calCE (450±30 BP, Poz-84950)	Shotgun	Pass	archive warning	0	isolated	americas
+ART009.AG	ART009	Turkey	Arslantepe (Malatya, Battalgazi)	-2603.0	2838-2495 calBCE (4069±20 BP, MAMS-37487)	1240k	Pass	none	0	isolated	aegean_anatolia_ba
+I11537.AG	I11537	Kazakhstan	Chanchar (Aqtöbe Region, Qarğaly District)	-604.0	752-417 calBCE (2455±20 BP, PSUAMS-5721)	1240k	Pass	archive warning	0	isolated	iron_age_kazakhstan
+I13387.AG	I13387	Italy	Polizzello (Sicily, Caltanissetta)	-700.0	850-550 BCE	1240k	Pass	none	0	isolated	punic_greek_med
+I13717.AG	I13717	United Kingdom	Barton-Stacey Pipeline (England, Hampshire)	-309.0	398-208 calBCE (2270±30 BP, SUERC-26240)	1240k	Pass	none	0	isolated	iron_age_nw_europe
+I13865.AG	I13865	Germany_Medieval_Jewish-lowEastEU	Erfurt (Thuringia, Erfurt, Ackerhof)	1325.0	1250-1400 CE	1240k	.	warning	0	connected	jewish
+I14562.AG	I14562	Argentina	Pueblo Nuevo (Santiago del Estero Province, Avellaneda Dpto.)	1550.0	1400-1700 CE	1240k	Pass	none	0	isolated	americas
+I14903.AG	I14903	Germany_Medieval_Jewish-lowEastEU	Erfurt (Thuringia, Erfurt, Ackerhof)	1325.0	1250-1400 CE	1240k	.	none	0	connected	jewish
+I17037.AG	I17037	Argentina	Panaholma (Córdoba Province, San Alberto Dpto.)	1522.0	1456-1621 calCE (410±15 BP, PSUAMS-10210)	1240k	Pass	archive warning	0	isolated	americas
+I18481.AG	I18481	Armenia	Noratus (Gegharkunik Province, Gavar Municipality)	-1100.0	1150-1050 BCE	I18481.AG	.	Pass	0	isolated	lake_sevan
+I18493.AG	I18493	Hungary	Markotabödöge-Mohos-tóra-dűlő (Győr-Moson-Sopron County, Csorna)	-300.0	350-250 BCE	1240k	Pass	none	0	isolated	iron_age_nw_europe
+I19287.AG	I19287	United Kingdom	Amesbury Down (England, Wiltshire)	-620.0	761-422 calBCE (2468±26 BP, SUERC-53039)	1240k	Pass	none	0	isolated	iron_age_nw_europe
+I22000.AG	I22000	Italy	Lilybaeum-Necropoli Monumentale (Sicily, Trapani, Marsala)	292.0	208-404 calCE (1775±41 BP, RTD-11160)	1240k	Pass	none	0	connected	roman_italy
+I23707.AG	I23707	Mexico	La Playa (Sonora, Cerro Trincheras)	1348.0	1305-1400 calCE (605±15 BP, PSUAMS-12553)	1240k	Pass	none	0	connected	americas
+I30478.TW	I30478	Federated States of Micronesia	Man Nadol - Pohn Douwas (Caroline Islands, Pohnpei, Temwen Island)	1704.0	1644-1797 calCE (235±15 BP, PSUAMS-12040)	Twist1.4M	Pass	none	0	isolated	oceania_isea
+I34466.TW	I34466	Argentina	Despeñaderos (Córdoba Province, Santa María Dpto.)	1298.0	1213-1394 calCE (760±60 BP, LP-3874)	Twist1.4M	Pass	none	0	isolated	americas
+I34471.TW	I34471	Argentina	Playa Grande (Córdoba Province, San Justo Dpto., Marull)	55.0	139 calBCE - 243 calCE (1990±80 BP, LP-3741)	Twist1.4M	Pass	none	0	isolated	americas
+I12347.AG	I12347	Dominican Republic	El Soco (Southeast Coast, San Pedro de Macorís, Ramón Santana, Playa Nueva Romana)	1150.0	850-1450 CE	1240k	Pass	none	0	isolated	americas
+UC12_20.SG	UC12_20	Peru	UC-012 (Chincha Valley)	1450.0	1400-1500 CE	Shotgun	Pass	none	0	isolated	americas
+I14741.AG.TW	I14741	Germany_Medieval_Jewish-lowEastEU	Erfurt (Thuringia, Erfurt, Ackerhof)	1341.0	1285-1389 calCE (660±15 BP, PSUAMS-7670)	1240k,Twist1.4M	.	none	0	connected	jewish
+KFJ033.AG	KFJ033	Hungary	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	600.0	550-850 CE	1240k	.	X_unknown	0	connected	jewish
+KFJ053.AG	KFJ053	Hungary	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	775.0	700-850 CE	1240k	Pass	none	0	connected	carpathian_migration
+RKC009.AG	RKC009	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	725.0	679-771 calCE	1240k	Pass	none	0	connected	carpathian_migration
+RKC026.AG	RKC026	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	725.0	650-800 CE	1240k	Pass	none	0	isolated	carpathian_migration
+RKF006.AG	RKF006	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	775.0	650-900 CE	1240k	Pass	none	0	isolated	carpathian_migration
+RKF069.AG	RKF069	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	622.0	604-641 calCE	1240k	Pass	none	0	isolated	carpathian_migration
+RKF092.AG	RKF092	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	775.0	650-900 CE	1240k	Pass	none	0	connected	carpathian_migration
+RKF170.AG	RKF170	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	600.0	550-850 CE	1240k	Pass	none	0	connected	carpathian_migration
+I40453.TW	I40453	Argentina	Banda Meridional del Lago (Córdoba Province, Calamuchita Dpto., Cañada de Álvarez)	1341.0	1289-1391 calCE (695±20 BP, UCIAMS-39104)	Twist1.4M	Pass	archive warning	0	isolated	americas
+I40458.TW	I40458	Argentina	El Vallecito (Catamarca Province, Belén Dpto.)	1450.0	1250-1650 CE	Twist1.4M	Pass	archive warning	0	isolated	americas
+I8369.AG.TW	I8369	Turkey	İznik-Basilica (Marmara, Bursa, İznik)	600.0	500-700 CE	1240k,Twist1.4M	Pass	none	0	isolated	roman_anatolia
+I3758.SG	I3758	Spain	La Hoya (Basque Country, Álava, Laguardia)	-276.0	373-199 calBCE (2215±20 BP, PSUAMS-3466)	Shotgun	Pass	mt_unknown,damage_unknown	0	isolated	jewish,punic_greek_med
+I5725.SG	I5725	Croatia	Sveti-Križ-Brdovečki (Zagreb County, Općina Marija Gorica)	-604.0	752-417 calBCE (2455±20 BP, PSUAMS-2867)	Shotgun	Pass	none	0	isolated	punic_greek_med
+YCH009.AG	YCH009	Mexico	Chichén Itzá (Yucatán)	875.0	550-1200 CE	1240k	Pass	none	0	connected	americas
+YCH015.AG	YCH015	Mexico	Chichén Itzá (Yucatán)	875.0	550-1200 CE	1240k	Pass	none	0	isolated	americas
+ST1714.SG	ST1714	Belgium	Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)	1150.0	1000-1300 CE	Shotgun	Pass	none	0	isolated	medieval_nw_europe
+ST3000.SG	ST3000	Belgium	Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)	802.0	702-884 calCE (1226±23 BP, RICH-30209)	Shotgun	Pass	identity hold on pairwise check	0	isolated	medieval_nw_europe
+ST3013.SG	ST3013	Belgium	Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)	850.0	700-1000 CE	Shotgun	Pass	none	0	isolated	medieval_nw_europe
+J45.SG	J45	United Kingdom	Cambridgeshire (England)	1725.0	1550-1900 CE	Shotgun	Pass	none	0	isolated	medieval_nw_europe
+STR162.AG	STR162	Belgium	St Rombout's (Vlaams Gewest, Antwerpen, Malines, Mechelen)	1250.0	1100-1400 CE	1240k	Pass	none	1	isolated	medieval_nw_europe
+STR168.AG	STR168	Belgium	St Rombout's (Vlaams Gewest, Antwerpen, Malines, Mechelen)	1282.0	1269-1296 calCE (723±18 BP, MAMS-52868)	1240k	Pass	none	1	isolated	medieval_nw_europe
+CHN016.AG	CHN016	Mongolia	Ulaangom (Uvs Province, Ulaangom District, Chandman Uul)	-336.0	399-231 calBCE (2280±20 BP, UCIAMS-226546, PSUG-5461)	1240k	Pass	none	0	connected	xiongnu_mongolia
+I13833.AG.TW	I13833	Albania	Barç (Korçë County, Korçë Municipality)	1625.0	1450-1800 CE	1240k,Twist1.4M	Pass	archive warning	0	isolated	medieval_mediterranean
+CSK036.AG	CSK036	Austria	Csokorgasse (Vienna)	700.0	600-800 CE	1240k	Pass	archive warning	0	connected	carpathian_migration
+CSK057.AG	CSK057	Austria	Csokorgasse (Vienna)	700.0	600-800 CE	1240k	Pass	none	0	connected	carpathian_migration
+LEO072.AG	LEO072	Austria	Leobersdorf (Lower Austria, Baden District)	725.0	650-800 CE	1240k	Pass	none	0	connected	carpathian_migration
+MGS047.AG	MGS047	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	725.0	650-800 CE	1240k	MERGE_PASS	MERGE_PASS	0	connected	carpathian_migration
+MGS152.AG	MGS152	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	725.0	650-800 CE	1240k	Pass	none	0	isolated	carpathian_migration
+MGS227.AG	MGS227	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	725.0	650-800 CE	1240k	Pass	none	0	isolated	carpathian_migration
+I11682.AG	I11682	Hungary	Kesznyéten-Szérűskert (Borsod-Abaúj-Zemplén County, Tiszaújváros)	-450.0	550-350 BCE	1240k	Pass	none	0	isolated	iron_age_nw_europe
+FORM006.AG	FORM006	Colombia	Laguna de La Herrera (Madrid)	-50.0	850 BCE - 750 CE	1240k	Pass	none	0	connected	americas
+OLV055.SG	OLV055	Belgium	Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)	1000.0	700-1300 CE	Shotgun	Pass	identity hold on pairwise check	0	isolated	medieval_nw_europe
+WPK005.SG	WPK005	Belgium	Wulpen (Flemish Region, West Flanders, Koksijde Municipality)	1150.0	1100-1200 CE	Shotgun	Pass	none	0	isolated	medieval_nw_europe
+CGG_2_023662.SG	CGG_2_023662	France	Les_Moidons (Bourgogne_Franche_Compt)	-604.0	610-450 calBCE (2480±80 BP)	Shotgun	PROVISIONAL_PASS	PROVISIONAL_PASS	0	isolated	iron_age_nw_europe
+CGG_2_023676.SG	CGG_2_023676	France	Parançot (Bourgogne_Franche_Compt)	-604.0	610-450 calBCE (2480±80 BP)	Shotgun	PROVISIONAL_PASS	PROVISIONAL_PASS	0	connected	iron_age_nw_europe
+CGG_2_024707.SG	CGG_2_024707	Netherlands	Oosterbeintum	579.0	416-537 calCE (1474±60 BP, UCIAMS-232742)	Shotgun	PROVISIONAL_PASS	PROVISIONAL_PASS	0	isolated	medieval_nw_europe
+CGG_2_106714.SG	CGG_2_106714	Denmark	Simonsborg (Zealand/ Alsted)	186.0	1-200 calCE (1850±100 BP)	Shotgun	PROVISIONAL_PASS	PROVISIONAL_PASS	0	isolated	iron_age_nw_europe
+CGG_2_107489.SG	CGG_2_107489	Denmark	Mosede Fort (Zealand)	186.0	1-200 calCE (1850±100 BP)	Shotgun	PROVISIONAL_PASS	PROVISIONAL_PASS	0	isolated	iron_age_nw_europe
+CGG_2_107508.SG	CGG_2_107508	Denmark	Haraldsted (Zealand)	186.0	1-200 calCE (1850±100 BP)	Shotgun	PROVISIONAL_PASS	PROVISIONAL_PASS	0	isolated	iron_age_nw_europe
+CAO021.AG.TW	CAO021	Cuba	Canimar Abajo (Northwestern Cuba, Matanzas)	1200.0	1162-1256 calCE (852±19 BP, MAMS-44076)	1240k,Twist1.4M	PROVISIONAL_PASS	PROVISIONAL_PASS	0	isolated	americas
+AND-131_MNT	AND-131	Hungary	Nagyút dűlő M43, 43. lh	275.0	150-400 CE (Carpathian Basin Middle-Late Sarmatian Period)	Shotgun	Pass	none	0	connected	sarmatian_wielbark
+HVF-21_MNT	HVF-21	Hungary	Fehértó	175.5	126-225 CE (S1a C14)	Shotgun	Pass	none	0	isolated	sarmatian_wielbark
+NKL-157_MNT	NKL-157	Hungary	Kis Ludas-tó dűlő	250.0	175-180; 203-256; 285-325 CE (S1a C14)	Shotgun	Pass	none	0	isolated	sarmatian_wielbark
+PLG-1_MNT	PLG-1	Hungary	Görepart	275.0	150-400 CE (Carpathian Basin Middle-Late Sarmatian Period)	Shotgun	Pass	none	0	connected	sarmatian_wielbark
+RAK-211_MNT	RAK-211	Hungary	Rákoscsaba, Péceli út	275.0	150-400 CE (Carpathian Basin Middle-Late Sarmatian Period)	Shotgun	Pass	none	0	isolated	sarmatian_wielbark
+ESZ006	ESZ006	Kazakhstan	Eleke Sazy	-550.0	-1000..-100 CE (contextual)	1240K	Pass	none	0	isolated	kazakh_elite_nomads
+I10929.AG	I10929	Colombia	Cable Bogotá (Cundinamarca, Bogotá)	1550.0	1450-1650 CE	1240k	S1 yes	none	0	connected	americas
+I22457.AG	I22457	Colombia	Candelaria La Nueva (Cundinamarca, Soacha)	1350.0	1200-1500 CE	1240k	S1 yes	none	0	connected	americas
+I22467.AG	I22467	Colombia	Candelaria La Nueva (Cundinamarca, Soacha)	1350.0	1200-1500 CE	1240k	S1 yes	none	0	isolated	americas
+I23740.AG	I23740	Colombia	Tibanica (Cundinamarca, Bogotá)	1300.0	1000-1600 CE	1240k	S1 yes	none	0	isolated	americas
+I24393.AG	I24393	Colombia	Tibanica (Cundinamarca, Bogotá)	1450.0	1300-1600 CE	1240k	S1 yes	none	0	isolated	americas
+I24400.AG	I24400	Colombia	Tibanica (Cundinamarca, Bogotá)	1350.0	1250-1450 CE	1240k	S1 yes	none	0	connected	americas
+I24985.AG	I24985	Colombia	Tequendama (Cundinamarca, Soacha)	-4800.0	5550-4050 BCE	1240k	S1 yes	none	0	isolated	americas
+KRW001	KRW001	Ukraine	Korolivka (Korolówka)	1250	1200-1300 CE	1240K	Pass	none	1	isolated	slavic_period
+DRH057	DRH057	Germany	Deersheim	500	400-600 CE	1240K	Pass	none	1	isolated	slavic_period
+NDW011	NDW011	Germany	Niederwünsch	1100	1000-1200 CE	1240K	Pass	none	1	connected	slavic_period
+NDW066	NDW066	Germany	Niederwünsch	1100	1000-1200 CE	1240K	Pass	none	1	connected	slavic_period
+VEM009	VEM009	Croatia	Velim	775	650-900 CE	1240K	Pass	none	1	isolated	slavic_period
+VEM010	VEM010	Croatia	Velim	775	650-900 CE	1240K	Pass	none	1	isolated	slavic_period
+BRC023_Brucken	BRC023_Brucken	Germany	Brücken	492	437-547 CE	1240K	Pass	none	1	connected	slavic_period
+BRC059_Brucken	BRC059_Brucken	Germany	Brücken	500	400-600 CE	1240K	Pass	none	1	isolated	slavic_period
+DRH008	DRH008	Germany	Deersheim	500	400-600 CE	1240K	Pass	none	1	isolated	slavic_period
+VK488.SG	VK488	Estonia	Salme	750	700-800 CE	Shotgun	Pass	none	1	isolated	viking_scandinavia
+VK227.SG	VK227	Iceland	Hofstadir	1100	900-1300 CE	Shotgun	Pass	none	1	isolated	viking_scandinavia
+VK405.SG	VK405	Sweden	Varnhem	1050	900-1200 CE	Shotgun	Pass	none	1	isolated	viking_scandinavia
+PRU001.AG	PRU001	Czechia	Praha-Ruzyně	-2381	2464-2296 calBCE (3893±25 BP, MAMS-38482)	1240k	Pass	none	0	isolated	central_europe_steppe_ba
+TUC001.AG	TUC001	Czechia	Tuchoměřice	-2975	3100-2850 BCE	1240k	Pass	none	0	connected	central_europe_steppe_ba
+poz659.SG	poz659	Poland	Żerniki Górne-1	-1480	1598-1416 calBCE (3220±35, Poz-104812)	Shotgun	Pass	none	1	connected	central_europe_steppe_ba
+MX210.AG	MX210	Switzerland	Oberbipp Horgen	-3000	3400-2600 BCE	1240k	Pass	none	0	isolated	central_europe_steppe_ba
+Asp6.SG	Asp6	Austria	Asparn Schletz	-5578	5626-5525 calBCE (6646±21 BP) [R_Combine: (6657±26 BP, MAMS-46038), (6627±35 BP, MAMS-48728)]	Shotgun	Pass	archive warning	0	isolated	central_europe_neolithic_ca
+I24283.AG	I24283	Austria	Asparn Schletz	-5150	5300-5000 BCE	1240k	Pass	none	0	isolated	central_europe_neolithic_ca
+I24893.AG	I24893	Austria	Asparn Schletz	-5100	5211-4995 calBCE (6145±35 BP, VERA-2008)	1240k	Pass	none	0	isolated	central_europe_neolithic_ca
+I24897.AG	I24897	Austria	Asparn Schletz	-5150	5300-5000 BCE	1240k	Pass	archive warning	0	isolated	central_europe_neolithic_ca
+I24900.AG	I24900	Austria	Asparn Schletz	-5150	5300-5000 BCE	1240k	Pass	none	0	isolated	central_europe_neolithic_ca
+I14190.AG	I14190	Czechia	Praha-Jinonice	-4500	4600-4400 BCE	1240k	Pass	none	0	connected	central_europe_neolithic_ca
+TUC007.AG	TUC007	Czechia	Tuchoměřice	-4130	4236-3996 calBCE (5288±25 BP, MAMS-41356)	1240k	Pass	none	0	isolated	central_europe_neolithic_ca
+Ess7.SG	Ess7	Germany	Essenbach-Ammerbreite	-5025	5100-4950 BCE	Shotgun	Pass	archive warning	0	isolated	central_europe_neolithic_ca
+I2370.AG	I2370	Hungary	Alsónémedi	-3172	3345-2937 calBCE (4460±40 BP, Poz-88230)	1240k	Pass	none	1	isolated	central_europe_neolithic_ca
+I16534.AG	I16534	Hungary	Aszód-Papiföldek	-4600	4900-4300 BCE	1240k	Pass	none	0	connected	central_europe_neolithic_ca
+I5105.SG	I5105	Hungary	Polgár-Basatanya	-4214	4330-4057 calBCE (5370±30 BP, PSUAMS-3870)	Shotgun	Pass	none	0	isolated	central_europe_neolithic_ca
+I8798.AG	I8798	Hungary	Polgár-Basatanya	-4150	4350-3950 BCE	1240k	Pass	none	0	isolated	central_europe_neolithic_ca
+I2794.AG	I2794	Hungary	Törökszentmiklós-4 / 3	-5614	5713-5536 calBCE (6700±40 BP, Poz-83628)	1240k	Pass	none	0	isolated	central_europe_neolithic_ca
+I1887.AG	I1887	Hungary	Versend-Gilencsa	-5200	5400-5000 BCE	1240k	Pass	none	0	isolated	central_europe_neolithic_ca
+I2441.AG	I2441	Poland	Kierzkowo	-3100	3400-2800 BCE	1240k	Pass	none	0	isolated	central_europe_neolithic_ca
+poz275.SG	poz275	Poland	Książnice	-3832	3954-3711 calBCE (5040±40 BP, Poz-91026)	Shotgun	Pass	none	1	isolated	central_europe_neolithic_ca
+N27.SG	N27	Poland	Oslonki	-4300	4600-4000 BCE	Shotgun	Pass	none	1	isolated	central_europe_neolithic_ca
+I7896.AG	I7896	Slovakia	Nitra-Mlynárce	-5025	5250-4800 BCE	1240k	Pass	none	0	isolated	central_europe_neolithic_ca
+I7920.AG	I7920	Moldova	Șoldănești	-3214	3350-3099 calBCE (4505±25 BP, PSUAMS-4872)	1240k	Pass	none	0	isolated	pontic_volga_steppe_ba
+I6068.SG	I6068	Russia	Ekaterinovskiy-Mys	-5280	5366-5217 calBCE (6325±25 BP, PSUAMS-2880)	Shotgun	Pass	none	0	connected	pontic_volga_steppe_ba
+ERG005.AG	ERG005	Russia	Ergeninskiy-1	-2650	2900-2400 BCE	1240k	Pass	none	1	isolated	pontic_volga_steppe_ba
+kzb006.SG	kzb006	Russia	Kazburun-1	-1698	1868-1618 calBCE (3407±30 BP, Ua-56446)	Shotgun	Pass	none	1	isolated	pontic_volga_steppe_ba
+I6735.SG	I6735	Russia	Khvalynsk-2	-5031	5206-4935 calBCE (6100±25 BP, PSUAMS-4163)	Shotgun	Pass	none	0	isolated	pontic_volga_steppe_ba
+NEO175.SG	NEO175	Russia	Ksizovo-6	-2612	2843-2471 calBCE (4052±34 BP, UBA-39987)	Shotgun	Pass	none	1	isolated	pontic_volga_steppe_ba
+NEO166.SG	NEO166	Russia	Vasilyevskiy kordon-17	-3960	4046-3964 calBCE (5198±22 BP, OxA-39293)	Shotgun	Pass	none	1	connected	pontic_volga_steppe_ba
+UOO037.AG	UOO037	Russia	Yuzhny Oleniy Ostrov	-6175	6300-6050 BCE	1240k	Pass	none	0	isolated	pontic_volga_steppe_ba
+VERT028.SG	VERT028	Ukraine	Verteba Cave	-3650	3800-3500 BCE	Shotgun	Pass	none	1	isolated	pontic_volga_steppe_ba
+I12168.AG.TW	I12168	Ukraine	Znamianka	-2966	3018-2911 calBCE [R_Combine: (4375±20 BP, PSUAMS-4762), (4335±25 BP, PSUAMS-9815)]	1240k,Twist1.4M	Pass	none	0	isolated	pontic_volga_steppe_ba
+BUL001.AG	BUL001	Mongolia	Bulgiin ekh	-1356	1422-1292 calBCE (3095±20 BP, UCIAMS-226561, PSUG-5475)	1240k	Pass	archive warning	0	isolated	central_asia_bmac_steppe
+DA116.SG	DA116	Kyrgyzstan	Turasu	1189	1049-1269 calCE (856±35 BP, UBA-31221)	Shotgun	Pass	none	1	isolated	central_asia_bmac_steppe
+DA128.SG	DA128	Kazakhstan	Janaturmus	1258	1224-1284 calCE (761±28 BP, UBA-31230)	Shotgun	Pass	none	1	isolated	central_asia_bmac_steppe
+DA28.SG	DA28	Kazakhstan	Karasuyr	1400	1200-1600 CE	Shotgun	Pass	none	1	isolated	central_asia_bmac_steppe
+EDM176.SG	EDM176	China	Erdaojingzi	-1800	2050-1550 BCE	Shotgun	Pass	none	1	isolated	east_asia_plains_ne_jp_kr
+ERD001.AG	ERD001	Mongolia	Erdene-Mountain	1250	1000-1500 CE	1240k	Pass	none	0	isolated	central_asia_bmac_steppe
+I11696.AG	I11696	Mongolia	Marzyn-Khutul	-5578	5632-5484 calBCE (6655±30 BP, UCIAMS-226523, PSUG-5426)	1240k	Pass	none	0	connected	central_asia_bmac_steppe
+I11741.AG	I11741	Russia	Firsovo-11	-5600	5700-5500 BCE	1240K	Pass	none	0	isolated	siberia_far_east
+I11748.AG	I11748	Russia	Tuzovskie-Bugry-1	-3925	4050-3800 BCE	1240k	Pass	none	0	connected	siberia_far_east
+I13674.AG	I13674	Russia	Afontova-Gora	-4560	4673-4461 calBCE (5720±25 BP, PSUAMS-7666)	1240k	Pass	archive warning	0	isolated	siberia_far_east
+I2069.SG	I2069	Russia	Kaminnaya-Cave	-3111	3331-2921 calBCE (4430±40 BP, Poz-83425)	Shotgun	Pass	none	0	isolated	siberia_far_east
+I2143.AG	I2143	Russia	Ust'-Shamanka-1	-2610	2841-2494 calBCE (4071±21 BP) [R_combine: (4040±25 BP, PSUAMS-9085), (4130±35 BP, Poz-82203)]	1240K	Pass	none	0	isolated	siberia_far_east
+I32501.TW	I32501	Russia	Kamyshta-1	-2800	3000-2600 BCE	Twist1.4M	Pass	none	0	connected	siberia_far_east
+I32819.TW	I32819	Russia	Elo-1	-3000	3300-2700 BCE	Twist1.4M	Pass	none	0	isolated	siberia_far_east
+I32898.TW	I32898	Russia	Rostovka	-2000	2300-1700 BCE	Twist1.4M	Pass	none	0	isolated	siberia_far_east
+I6348.AG	I6348	Mongolia	Kharuulyn-Gozgor	-1682	1749-1617 calBCE (3395±25 BP, PSUAMS-7274)	1240k	Pass	none	0	isolated	central_asia_bmac_steppe
+JpKo2.SG	JpKo2	Japan	Kosaku Shell Midden	-2435	2564-2344 calBCE (3942±22 BP, PLD-39690)	Shotgun	Pass	none	0	isolated	east_asia_plains_ne_jp_kr
+M71_wcg.TW	M71_wcg	China	Wangchenggang	-1891	2138-1641 calBCE (3551±85 BP)	Twist1.4M	Pass	none	1	isolated	east_asia_plains_ne_jp_kr
+NEO116.SG	NEO116	Russia	Pad’ Tokui	-6192	6396-6077 calBCE (7378±72 BP, UBA-33757)	Shotgun	Pass	none	1	isolated	siberia_far_east
+NEO281.SG	NEO281	Georgia	Kotias Klde	-7727	7939-7601 calBCE (8728±27 BP) [R_Combine: (8735±44 BP, UBA-40023), (8665±65 BP, RTT-5246), (8745±40 BP, OxA-28256)]	Shotgun	Pass	none	1	isolated	south_caucasus
+RISE683.SG	RISE683	Russia	Uybat-5	-2023	2138-1901 calBCE (3646±40 BP, UBA-31594)	Shotgun	Pass	none	1	connected	siberia_far_east
+S35.SG	S35	Nepal	Samdzong Tomb	450	200-700 CE	Shotgun	Pass	none	1	isolated	south_asia_himalayas
+SDLG17.AG	SDLG17	China	Sangdalongguo	-200	350-50 BCE	1240k	Pass	none	0	isolated	east_asia_tibet_sw
+TL5193.AG	TL5193	China	TongLin	-550	1550 BCE - 450 CE	1240k	Pass	none	1	isolated	east_asia_plains_ne_jp_kr
+b28-1.AG.SG	b28-1	Russia	Nepluyevsky Barrow Necropolis	-1747	1866-1628 calBCE	1240k,Shotgun	Pass	archive warning	1	connected	siberia_far_east
+irk051.SG	irk051	Russia	Glazkovo	-5972	6059-5898 calBCE (7100±30 BP, Beta-453097)	Shotgun pulled down only on 1240k autosomal targets - need to make a whole genome bam	Pass	none	1	isolated	siberia_far_east
+KMR006_ss	KMR006	Georgia	Kamarakhevi	-1296	1386-1207 calBCE	1240K	Pass	none	1	isolated	south_caucasus
+TSH007_ss	TSH007_contam	Georgia	Tsaishi	-800	900-700 BCE	1240K	Pass	none	1	isolated	south_caucasus
