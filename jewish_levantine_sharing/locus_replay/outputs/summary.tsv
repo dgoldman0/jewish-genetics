@@ -1,0 +1,3 @@
+scale	seeds	comparisons	testable	seeds_tested	people	chroms	top_both	top_people	top_seeds	top_chroms	simple	uniform	same_site	any_arm	shortlist	modern_joins	modern_pairs	joined_shortlist	joined_targets
+full	156	7	7	6	5	5	6	5	6	5	6	0.77778	2.78333	0	425	326	265	118	5
+tile	156	7	7	6	5	5	7	5	6	5	6	0.77778	2.78333	0	415	180	141	90	6

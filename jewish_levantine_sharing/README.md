@@ -112,6 +112,16 @@ tested sites. Under the sharing hypothesis, B0047
 This gives direct support for the combination of modern alleles while
 leaving the historical extent of sharing open.
 
+A [replay on five other chromosomes](locus_replay/README.md) suggests
+how to investigate the six disagreements. Starting from medieval pairs,
+we ranked a previously recorded third person among the first three
+candidates in six of seven comparisons, and in all seven when we
+searched shorter windows. Within those windows all 38 genotype
+conflicts fell beyond one end of the recorded three-way overlap.
+The overlap estimates and genotypes share inputs. The pattern makes
+a shorter overlap with Tell Masaikh worth testing against the original
+DNA reads. Its precise extent remains unknown.
+
 ### Can we date the chromosome 6 match?
 
 The [dating tests](chr6_dating/README.md) found no matching chromosome
