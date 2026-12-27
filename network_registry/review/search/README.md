@@ -4,12 +4,29 @@ With the accepted panels and the 32 starting people fixed, the [threshold compar
 
 | Minimum pair support | Direct contacts before | Direct contacts after | Missing comparisons reachable after | Of those, with previous results |
 |---|---:|---:|---:|---:|
-| Unrestricted | 97 | 97 | 319 | 72 |
-| V0, nominated | 0 | 96 | 319 | 72 |
-| V1, reproducible screen | 0 | 93 | 287 | 72 |
+| Unrestricted | 97 | 97 | 319 | 92 |
+| V0, nominated | 0 | 96 | 319 | 92 |
+| V1, reproducible screen | 0 | 93 | 287 | 92 |
 | V2 or higher | 0 | 0 | 0 | 0 |
 
 The V0 search reaches the same missing pairs as the unrestricted search, although it has fewer shortest paths. The V1 search excludes the three contacts based on family and read nominations. Two more people become isolated, ROQ12 and I14898.AG. I14901.AG is isolated throughout. The thresholds describe evidence available for traversal. They cannot estimate the probability that any two people were related.
+
+The [287 indirect pairs](outputs/indirect.tsv) have 775 shortest paths at V1. For 51 pairs the only linked result is an exploratory match. A further 41 have other results, including failed or sparse windows. The remaining 195 have no linked prior in this release. Some of them appear in tests involving modern participants. The column for backward windows counts those separately. An empty history leaves open the possibility that other studies examined the same pair.
+
+### Which paths overlap on the same chromosome?
+
+Discovery found [four shortest paths](outputs/overlaps.tsv) with an intersection of at least 4 centimorgans (cM) on the same genetic map. Each has a single intermediary. The two intervals can overlap on different copies of that person's chromosome. The last column repeats the intersection on the same path after applying the optional density and region filters to the original intervals.
+
+| Chromosome | Endpoints | Intermediary | Intersection (cM) | With stricter filters (cM) |
+|---|---|---|---:|---:|
+| 14 | I14851.AG and ROQ7 | SB604.SG | 8.5892 | 8.5892 |
+| 5 | I14903.AG and SB604.SG | SB676.SG | 10.8046 | 0 |
+| 2 | I14897.AG.TW and SB676.SG | SB604.SG | 8.0137 | 0 |
+| 3 | I13869.AG and SB604.SG | I14897.AG.TW | 6.4020 | 0 |
+
+The chromosome 14 interval connects Erfurt and Tàrrega through Norwich. It runs from 40,536,474 to 52,280,724 base pairs on GRCh37. Study 21 examined the same three people in a wider window (case L2b, 37.793–52 cM). One model favored a phasing error and the other favored a combination of events. The [sensitivity runs](../outputs/phase_review_sensitivity.tsv) changed the classification. Study 21 also examined the chromosome 5 group over the exact intersection (case L3b). Four of its five [validation checks](../outputs/validation_gates.tsv) failed. Neither comparison resolves which copy the intermediary shared. The search tested shortest paths only and does not establish any new direct link.
+
+### Previously proposed intervals
 
 Both [Erfurt candidates](outputs/erfurt.tsv) remain reachable at V1 through other people. Discovery returns seven shortest paths for I13863.AG.TW and I14736.AG and three for I14847.SG and I14897.AG.TW. The top path in each case has zero continuous overlap. The prior results give the two partitions together, including the separate capture assay in the chromosome 1 test.
 

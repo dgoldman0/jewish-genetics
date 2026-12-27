@@ -35,16 +35,28 @@ def render():
         dec,"a b tier accepted strict reason")
     add("Search coverage","The earlier release is a3e4119d. Each search allows two intermediate people. The first count covers the full collection. The remaining columns cover the 32 starting people.",
         read(HERE/"outputs/thresholds.tsv"))
+    add("Indirect pairs","V1 reaches 287 pairs with no direct comparison. Of these, 51 have only an exploratory match on file and another 41 have other prior results. Backward windows depend on modern participants and are counted separately. Zero overlap means no shortest path reached 4 cM across every step.",
+        read(HERE/"outputs/indirect.tsv"))
+    add("Overlapping paths","Four of 775 shortest paths share at least 4 cM across the two steps. Only chromosome 14 retains both matches after the stricter interval filter. The same person may have matched each endpoint on a different chromosome copy.",
+        read(HERE/"outputs/overlaps.tsv"))
     prior=[dict(a=x["a"],b=x["b"],test=x["test"],outcome=x["outcome"],file=x["source"][0],row=x["source"][1])
            for tests in layer.validation.priors.values() for x in tests if x["test"].startswith("jewish-")]
-    require(len(prior)==1305,"prior results")
-    add("Prior results","These 1,305 records concern 834 distinct pairs. A failed window applies only to the stated comparison. The test names identify the different studies.",prior)
+    require(len(prior)==1337 and len({(r["a"],r["b"]) for r in prior})==855,"prior results")
+    add("Prior results","These 1,337 records concern 855 distinct pairs. A failed window applies only to its interval. A sparse window lacked enough markers to decide.",prior)
     add("Erfurt rechecks","The primary decision requires both partitions. The capture and shotgun assays of I14847 share a library identifier.",
         read(data/"erfurt.tsv"),"first second chrom span assay partition result start_bp end_bp in_n in_tv in_diff in_diff_tv out_n out_tv out_diff out_diff_tv")
     add("Regional results","The table retains all 326 selected tests, including nine Tell el-Hesi target windows and 20 rows without exact matching profiles. Only the other 297 spans enter the candidate file.",
         read(data/"regional.tsv"),"test a b chrom start_bp end_bp start_cm end_cm interpretation markers ratio tv_ratio ref")
     add("Chromosome 6","Five screen records overlap positions 103,486,590–106,350,725. They represent three pairs and include alternative settings for the same data. Their overlap does not establish one shared copy.",
         read(HERE/"outputs/chr6.tsv"))
+    add("Copy reviews","Study 21 compared which chromosome copy people might share. Four of five validation checks failed. Search L2b for the chromosome 14 path or L3b for chromosome 5. The two models can disagree.",
+        read(data/"phase_review_primary.tsv"),"case_id people chrom win_start_cm win_end_cm event_label sp_map fh_map flags warnings")
+    add("Copy controls","The four failed checks limit what can be inferred from the copy reviews. The maternal control lacked held-out predictions.",
+        read(data/"validation_gates.tsv"))
+    add("Copy sensitivity","These 479 runs varied reference panels and model settings. The same case under different settings uses overlapping evidence.",
+        read(data/"phase_review_sensitivity.tsv"),"case_id people variant ref_panel status event_label sp_map fh_map flags warnings")
+    add("Held-out sites","Study 21 compared predicted alleles with markers withheld from the model. No prediction means that the method abstained.",
+        read(data/"holdout_allele_audit.tsv"))
     add("Identity controls","Rates are mismatch fractions on sites observed in all three samples. The three grave comparisons use separate assays of the same person. A transversion repeat is marked tv.",
         read(data/"identity.tsv"))
     for title,caption,name in [
@@ -60,7 +72,7 @@ def render():
     document=(HERE/"template.html").read_text()
     payload=json.dumps(tables,ensure_ascii=False).replace("<","\\u003c")
     page=out/"network-review.html"
-    page.write_text(document.replace("__TABLES__",payload))
+    page.write_text(document.replace("__TABLES__",payload).replace("__RELEASE__",AFTER[:8]))
     bundle=out/"network-review.zip"
     with ZipFile(bundle,"w",compression=ZIP_DEFLATED) as archive:
         archive.write(page,page.name)

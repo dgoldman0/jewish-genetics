@@ -1,6 +1,7 @@
 """Replay the exact public before and after releases with the same Discovery checkout."""
 import argparse
-from collections import Counter
+from collections import Counter, defaultdict
+from copy import copy
 import csv
 from hashlib import sha256
 import io
@@ -20,7 +21,7 @@ from genetic_network.pedigrees.search import Layer
 from genetic_network.pedigrees.validation import TIERS
 
 BEFORE = "a3e4119d8f9a3b45fa038078666fffda24a2fa8be057bdf8be8577c805382657"
-AFTER = "69ee337d9d89cd8f208e9310d7fe3c12e2c99bf4389df7178217a40242e45ac9"
+AFTER = "cdf547bc42e35c12c6c73db7c172854750ee4291c9e349a49b2ebdcac312e4c3"
 FILES = ("merged.jsonl", "jewish.jsonl", "context/merged/pedigrees.jsonl", "context/merged/validation.jsonl")
 
 
@@ -57,7 +58,50 @@ def components(adj):
     return len(sizes), max(sizes)
 
 
-def search(folder, summary, examples, region):
+def inspect_paths(folder, layer, paths, index, overlaps):
+    """Report exact histories and the toolkit's longest interval through each shortest path."""
+    def study_rows(name):
+        with (folder/"context/jewish/review"/(name+".tsv")).open() as f:
+            return list(csv.DictReader(f,delimiter="\t"))
+    strict = {"jewish/"+r["ref"] for r in study_rows("reserved") if r["strict"]=="1"}
+    sensitivity = copy(layer)
+    sensitivity.links = {k:[link for link in links if link.ref in strict] for k,links in layer.links.items()}
+    cases = study_rows("phase_review_primary")
+    backward = Counter(tuple(sorted((r["origin"],r["target"]))) for r in study_rows("backward"))
+    routes = defaultdict(list)
+    for path in paths:
+        routes[path[0],path[-1]].append(path)
+    for (a,b),options in sorted(routes.items()):
+        prior=layer.validation.priors.get((a,b),[])
+        tests=sorted({r["test"] for r in prior})
+        label=("No linked prior" if not tests else
+               "Exploratory only" if tests==["jewish-exploratory"] else "Other prior results")
+        shared=[]
+        for path in options:
+            span,refs=chains.common(layer,path)
+            if span is None:
+                continue
+            tight,_=chains.common(sensitivity,path)
+            cases_here=[r["case_id"] for r in cases if set(r["people"].split(","))==set(path)
+                        and int(r["chrom"])==span.chrom and float(r["win_start_cm"])<float(span.end_cm)
+                        and float(span.start_cm)<float(r["win_end_cm"])]
+            shared.append(span.length)
+            overlaps.append(dict(a=a,b=b,via=" / ".join(path[1:-1]),chrom=span.chrom,
+                overlap_cm=str(span.length),strict_cm=str(tight.length if tight else 0),
+                start_bp=span.start_bp,end_bp=span.end_bp,start_cm=span.start_cm,end_cm=span.end_cm,
+                copy_review=" / ".join(cases_here) or "None",references=" / ".join(refs)))
+        index.append(dict(a=a,b=b,history=label,prior_records=len(prior),shortest_paths=len(options),
+                          max_overlap_cm=str(max(shared,default=0)),backward_windows=backward[a,b],
+                          tests=" / ".join(tests) or "None"))
+    require(len(index)==287 and sum(r["shortest_paths"] for r in index)==775 and
+            sum(r["prior_records"]>0 for r in index)==92, "Indirect pair coverage")
+    require(len(overlaps)==4 and {r["chrom"] for r in overlaps}=={2,3,5,14} and
+            [r["chrom"] for r in overlaps if r["strict_cm"]!="0"]==[14] and
+            {r["copy_review"] for r in overlaps}=={"None","L2b_chr14_3site_drop","L3b_chr5_I14903_anc"},
+            "Check continuous spans and previous copy reviews")
+
+
+def search(folder, summary, examples, region, index, overlaps):
     panel = Panel.read(folder/FILES[0])
     roots = Panel.read(folder/FILES[1]).roots
     records = rows(folder/FILES[2])
@@ -70,7 +114,8 @@ def search(folder, summary, examples, region):
         require(all(layer.adj[x]==adj[x] for x in roots), "New contact beyond root set")
         pairs = sum(map(len,adj.values()))//2
         counts.append(pairs)
-        missing=Counter((p[0],p[-1]) for p in chains.shortest(layer,maximum=2) if p[0] in roots and p[-1] in roots)
+        paths=[p for p in chains.shortest(layer,maximum=2) if p[0] in roots and p[-1] in roots]
+        missing=Counter((p[0],p[-1]) for p in paths)
         groups,largest=components(adj)
         summary.append(dict(release=folder.name[:8],minimum=threshold or "none",
                        all_eligible_pairs=sum(map(len,layer.adj.values()))//2,
@@ -78,6 +123,7 @@ def search(folder, summary, examples, region):
                        components=groups,largest=largest,reachable_missing=len(missing),
                        shortest_paths=sum(missing.values()),with_prior=sum(k in layer.validation.priors for k in missing)))
         if threshold=="V1" and current:
+            inspect_paths(folder,layer,paths,index,overlaps)
             times,_=calendar(panel.people,layer.births,[],panel.digest)
             for pair in [("I13863.AG.TW","I14736.AG"),("I14847.SG","I14897.AG.TW")]:
                 matches,paths=chains.search(layer,times,endpoints=pair)
@@ -101,16 +147,19 @@ def search(folder, summary, examples, region):
 def run(write):
     old,new=[PARENT/"genetic-networks/releases"/x for x in (BEFORE,AFTER)]
     compare(old,new)
-    sources, summary, examples, region = [], [], [], []
+    sources, summary, examples, region, index, overlaps = [], [], [], [], [], []
     for folder in (old,new):
         require(sha256((folder/"checksums.tsv").read_bytes()).hexdigest()==folder.name,"release identity")
-        for f in FILES + (("context/merged/jewish_screens.jsonl",) if folder==new else ()):
+        extra=("context/merged/jewish_screens.jsonl","context/jewish/review/reserved.tsv",
+               "context/jewish/review/backward.tsv","context/jewish/review/phase_review_primary.tsv")
+        for f in FILES + (extra if folder==new else ()):
             sources.append(dict(revision=folder.name,source=f,sha256=sha256((folder/f).read_bytes()).hexdigest()))
-        search(folder,summary,examples,region)
+        search(folder,summary,examples,region,index,overlaps)
     for f in ("loci.py","model.py","chronology.py","pedigrees/chains.py","pedigrees/validation.py","pedigrees/search.py"):
         sources.append(dict(revision="Discovery 0.8.3",source=f,
                             sha256=sha256((TOOL/"genetic_network"/f).read_bytes()).hexdigest()))
-    for name, data in (("inputs",sources),("thresholds",summary),("erfurt",examples),("chr6",region)):
+    for name, data in (("inputs",sources),("thresholds",summary),("erfurt",examples),("chr6",region),
+                       ("indirect",index),("overlaps",overlaps)):
         buf=io.StringIO()
         writer=csv.DictWriter(buf,fieldnames=list(data[0]),delimiter="\t",lineterminator="\n")
         writer.writeheader()

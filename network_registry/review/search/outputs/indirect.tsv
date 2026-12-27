@@ -1,0 +1,288 @@
+a	b	history	prior_records	shortest_paths	max_overlap_cm	backward_windows	tests
+I13862.AG	I13863.AG.TW	No linked prior	0	7	0	0	None
+I13862.AG	I13864.AG	No linked prior	0	1	0	0	None
+I13862.AG	I13865.AG	No linked prior	0	1	0	0	None
+I13862.AG	I13867.AG	No linked prior	0	2	0	0	None
+I13862.AG	I13868.AG	Exploratory only	2	3	0	0	jewish-exploratory
+I13862.AG	I14736.AG	No linked prior	0	1	0	0	None
+I13862.AG	I14741.AG.TW	No linked prior	0	1	0	0	None
+I13862.AG	I14850.AG	Exploratory only	2	4	0	0	jewish-exploratory
+I13862.AG	I14851.AG	No linked prior	0	1	0	0	None
+I13862.AG	I14852.AG.TW	No linked prior	0	2	0	0	None
+I13862.AG	I14853.AG	Exploratory only	1	4	0	0	jewish-exploratory
+I13862.AG	I14897.AG.TW	Exploratory only	2	2	0	0	jewish-exploratory
+I13862.AG	I14903.AG	No linked prior	0	8	0	0	None
+I13862.AG	ROQ13	No linked prior	0	1	0	0	None
+I13862.AG	ROQ5	No linked prior	0	1	0	0	None
+I13862.AG	ROQ7	No linked prior	0	5	0	0	None
+I13862.AG	SB604.SG	No linked prior	0	1	0	0	None
+I13862.AG	SB605.SG	Exploratory only	1	6	0	0	jewish-exploratory
+I13862.AG	SB676.SG	No linked prior	0	2	0	0	None
+I13863.AG.TW	I13866.AG	No linked prior	0	12	0	0	None
+I13863.AG.TW	I13868.AG	No linked prior	0	1	0	0	None
+I13863.AG.TW	I13869.AG	No linked prior	0	9	0	0	None
+I13863.AG.TW	I14736.AG	Other prior results	3	7	0	0	jewish-erfurt-extended / jewish-erfurt-previous / jewish-extension22
+I13863.AG.TW	I14738.SG	No linked prior	0	2	0	0	None
+I13863.AG.TW	I14740.SG	Exploratory only	2	1	0	0	jewish-exploratory
+I13863.AG.TW	I14847.SG	No linked prior	0	1	0	0	None
+I13863.AG.TW	I14850.AG	No linked prior	0	2	0	0	None
+I13863.AG.TW	I14852.AG.TW	Exploratory only	2	5	0	0	jewish-exploratory
+I13863.AG.TW	I14897.AG.TW	No linked prior	0	3	0	0	None
+I13863.AG.TW	I14904.AG	No linked prior	0	1	0	0	None
+I13863.AG.TW	ROQ13	No linked prior	0	1	0	0	None
+I13863.AG.TW	ROQ2	No linked prior	0	6	0	0	None
+I13863.AG.TW	ROQ3	No linked prior	0	1	0	0	None
+I13863.AG.TW	ROQ4	Other prior results	1	2	0	0	jewish-hesi24
+I13863.AG.TW	ROQ5	No linked prior	0	1	0	0	None
+I13864.AG	I13865.AG	Exploratory only	1	3	0	0	jewish-exploratory
+I13864.AG	I13866.AG	No linked prior	0	2	0	0	None
+I13864.AG	I13868.AG	No linked prior	0	2	0	0	None
+I13864.AG	I13869.AG	Exploratory only	1	1	0	0	jewish-exploratory
+I13864.AG	I14740.SG	No linked prior	0	2	0	0	None
+I13864.AG	I14741.AG.TW	Exploratory only	1	5	0	0	jewish-exploratory
+I13864.AG	I14847.SG	No linked prior	0	10	0	0	None
+I13864.AG	I14850.AG	No linked prior	0	1	0	0	None
+I13864.AG	I14851.AG	Other prior results	1	2	0	0	jewish-reserved
+I13864.AG	I14853.AG	No linked prior	0	1	0	0	None
+I13864.AG	I14897.AG.TW	Other prior results	1	2	0	0	jewish-reserved
+I13864.AG	I14904.AG	Exploratory only	1	12	0	0	jewish-exploratory
+I13864.AG	ROQ2	No linked prior	0	2	0	0	None
+I13864.AG	ROQ3	No linked prior	0	4	0	0	None
+I13864.AG	ROQ4	No linked prior	0	1	0	0	None
+I13864.AG	ROQ5	No linked prior	0	2	0	0	None
+I13864.AG	ROQ7	Other prior results	3	2	0	0	jewish-exploratory / jewish-extension22 / jewish-reserved
+I13864.AG	SB604.SG	Other prior results	1	5	0	0	jewish-reserved
+I13864.AG	SB676.SG	Exploratory only	2	4	0	0	jewish-exploratory
+I13865.AG	I13866.AG	No linked prior	0	1	0	0	None
+I13865.AG	I13867.AG	Other prior results	1	3	0	0	jewish-reserved
+I13865.AG	I13868.AG	Exploratory only	1	2	0	0	jewish-exploratory
+I13865.AG	I13869.AG	Exploratory only	1	2	0	0	jewish-exploratory
+I13865.AG	I14738.SG	No linked prior	0	16	0	0	None
+I13865.AG	I14740.SG	No linked prior	0	1	0	0	None
+I13865.AG	I14847.SG	No linked prior	0	2	0	0	None
+I13865.AG	I14850.AG	No linked prior	0	1	0	0	None
+I13865.AG	I14852.AG.TW	No linked prior	0	15	0	0	None
+I13865.AG	I14853.AG	No linked prior	0	1	0	0	None
+I13865.AG	ROQ13	No linked prior	0	3	0	0	None
+I13865.AG	ROQ3	No linked prior	0	3	0	0	None
+I13865.AG	ROQ4	Other prior results	5	2	0	0	jewish-chr6_unjoined / jewish-exploratory / jewish-extension22
+I13865.AG	ROQ5	Other prior results	1	1	0	0	jewish-reserved
+I13865.AG	ROQ7	Other prior results	2	1	0	0	jewish-extension22 / jewish-reserved
+I13865.AG	SB604.SG	Exploratory only	2	4	0	0	jewish-exploratory
+I13865.AG	SB605.SG	Exploratory only	3	4	0	0	jewish-exploratory
+I13865.AG	SB676.SG	Exploratory only	1	3	0	0	jewish-exploratory
+I13866.AG	I13867.AG	No linked prior	0	3	0	0	None
+I13866.AG	I13868.AG	Other prior results	1	1	0	0	jewish-reserved
+I13866.AG	I13869.AG	Exploratory only	1	3	0	0	jewish-exploratory
+I13866.AG	I14741.AG.TW	No linked prior	0	1	0	0	None
+I13866.AG	I14847.SG	Other prior results	3	3	0	0	jewish-exploratory / jewish-reserved
+I13866.AG	I14851.AG	Other prior results	1	6	0	0	jewish-reserved
+I13866.AG	I14852.AG.TW	No linked prior	0	5	0	0	None
+I13866.AG	I14853.AG	Other prior results	1	1	0	0	jewish-reserved
+I13866.AG	I14897.AG.TW	Exploratory only	1	2	0	0	jewish-exploratory
+I13866.AG	I14903.AG	No linked prior	0	1	0	0	None
+I13866.AG	I14904.AG	No linked prior	0	2	0	0	None
+I13866.AG	ROQ13	No linked prior	0	2	0	0	None
+I13866.AG	ROQ4	No linked prior	0	2	0	0	None
+I13866.AG	ROQ5	No linked prior	0	1	0	0	None
+I13866.AG	ROQ7	No linked prior	0	1	0	0	None
+I13866.AG	SB604.SG	No linked prior	0	1	0	0	None
+I13866.AG	SB605.SG	No linked prior	0	1	0	0	None
+I13866.AG	SB676.SG	No linked prior	0	6	0	0	None
+I13867.AG	I13868.AG	No linked prior	0	1	0	0	None
+I13867.AG	I13869.AG	Other prior results	1	2	0	0	jewish-extension22
+I13867.AG	I14847.SG	Exploratory only	1	2	0	0	jewish-exploratory
+I13867.AG	I14850.AG	No linked prior	0	2	0	0	None
+I13867.AG	I14851.AG	Exploratory only	1	3	0	0	jewish-exploratory
+I13867.AG	I14852.AG.TW	Exploratory only	2	2	0	0	jewish-exploratory
+I13867.AG	I14853.AG	Exploratory only	1	1	0	0	jewish-exploratory
+I13867.AG	I14897.AG.TW	Exploratory only	1	2	0	0	jewish-exploratory
+I13867.AG	I14903.AG	Exploratory only	2	4	0	0	jewish-exploratory
+I13867.AG	I14904.AG	No linked prior	0	1	0	0	None
+I13867.AG	ROQ13	No linked prior	0	1	0	0	None
+I13867.AG	ROQ2	No linked prior	0	3	0	0	None
+I13867.AG	ROQ3	No linked prior	0	3	0	0	None
+I13867.AG	ROQ4	No linked prior	0	2	0	0	None
+I13867.AG	ROQ5	No linked prior	0	1	0	0	None
+I13867.AG	ROQ7	No linked prior	0	2	0	0	None
+I13867.AG	SB605.SG	Other prior results	3	5	0	0	jewish-exploratory / jewish-reserved
+I13867.AG	SB676.SG	Other prior results	5	3	0	0	jewish-exploratory / jewish-reserved
+I13868.AG	I14736.AG	Other prior results	1	1	0	0	jewish-reserved
+I13868.AG	I14740.SG	Exploratory only	1	3	0	0	jewish-exploratory
+I13868.AG	I14741.AG.TW	No linked prior	0	1	0	0	None
+I13868.AG	I14847.SG	Other prior results	1	2	0	0	jewish-reserved
+I13868.AG	I14850.AG	Exploratory only	1	1	0	0	jewish-exploratory
+I13868.AG	I14851.AG	No linked prior	0	1	0	0	None
+I13868.AG	I14852.AG.TW	No linked prior	0	3	0	0	None
+I13868.AG	I14853.AG	Other prior results	2	3	0	0	jewish-exploratory / jewish-extension22
+I13868.AG	I14897.AG.TW	No linked prior	0	2	0	0	None
+I13868.AG	ROQ13	No linked prior	0	2	0	0	None
+I13868.AG	ROQ3	No linked prior	0	1	0	0	None
+I13868.AG	ROQ4	No linked prior	0	2	0	0	None
+I13868.AG	ROQ5	No linked prior	0	3	0	0	None
+I13868.AG	ROQ7	No linked prior	0	3	0	0	None
+I13868.AG	SB604.SG	No linked prior	0	9	0	0	None
+I13868.AG	SB605.SG	Exploratory only	1	8	0	0	jewish-exploratory
+I13868.AG	SB676.SG	No linked prior	0	1	0	0	None
+I13869.AG	I14736.AG	No linked prior	0	1	0	0	None
+I13869.AG	I14741.AG.TW	No linked prior	0	1	0	0	None
+I13869.AG	I14850.AG	No linked prior	0	4	0	0	None
+I13869.AG	I14851.AG	No linked prior	0	8	0	0	None
+I13869.AG	I14852.AG.TW	No linked prior	0	3	0	0	None
+I13869.AG	I14853.AG	No linked prior	0	4	0	0	None
+I13869.AG	I14903.AG	No linked prior	0	1	0	0	None
+I13869.AG	ROQ13	No linked prior	0	1	0	0	None
+I13869.AG	ROQ4	Other prior results	1	3	0	0	jewish-reserved
+I13869.AG	ROQ5	No linked prior	0	1	0	0	None
+I13869.AG	ROQ7	No linked prior	0	5	0	0	None
+I13869.AG	SB604.SG	No linked prior	0	1	6.4020	0	None
+I13869.AG	SB605.SG	No linked prior	0	1	0	0	None
+I13869.AG	SB676.SG	No linked prior	0	4	0	0	None
+I14736.AG	I14738.SG	No linked prior	0	3	0	0	None
+I14736.AG	I14740.SG	No linked prior	0	2	0	0	None
+I14736.AG	I14847.SG	No linked prior	0	1	0	0	None
+I14736.AG	I14850.AG	No linked prior	0	2	0	0	None
+I14736.AG	I14851.AG	Other prior results	1	4	0	0	jewish-reserved
+I14736.AG	I14852.AG.TW	No linked prior	0	3	0	0	None
+I14736.AG	I14853.AG	No linked prior	0	13	0	0	None
+I14736.AG	I14904.AG	No linked prior	0	2	0	0	None
+I14736.AG	ROQ13	No linked prior	0	1	0	0	None
+I14736.AG	ROQ2	No linked prior	0	4	0	0	None
+I14736.AG	ROQ3	No linked prior	0	4	0	0	None
+I14736.AG	ROQ4	No linked prior	0	1	0	0	None
+I14736.AG	ROQ5	Other prior results	1	2	0	0	jewish-extension22
+I14736.AG	SB676.SG	Exploratory only	2	4	0	0	jewish-exploratory
+I14738.SG	I14741.AG.TW	No linked prior	0	1	0	0	None
+I14738.SG	I14847.SG	Other prior results	2	4	0	0	jewish-exploratory / jewish-reserved
+I14738.SG	I14851.AG	No linked prior	0	1	0	0	None
+I14738.SG	I14852.AG.TW	Exploratory only	1	1	0	0	jewish-exploratory
+I14738.SG	I14853.AG	No linked prior	0	1	0	0	None
+I14738.SG	I14897.AG.TW	No linked prior	0	2	0	0	None
+I14738.SG	I14903.AG	Exploratory only	1	2	0	0	jewish-exploratory
+I14738.SG	I14904.AG	Other prior results	5	5	0	0	jewish-exploratory / jewish-reserved
+I14738.SG	ROQ13	No linked prior	0	1	0	0	None
+I14738.SG	ROQ2	No linked prior	0	2	0	0	None
+I14738.SG	ROQ5	No linked prior	0	1	0	0	None
+I14738.SG	ROQ7	No linked prior	0	1	0	0	None
+I14738.SG	SB604.SG	No linked prior	0	2	0	0	None
+I14738.SG	SB605.SG	No linked prior	0	1	0	0	None
+I14738.SG	SB676.SG	No linked prior	0	11	0	0	None
+I14740.SG	I14741.AG.TW	No linked prior	0	2	0	0	None
+I14740.SG	I14851.AG	No linked prior	0	8	0	0	None
+I14740.SG	I14852.AG.TW	Exploratory only	1	4	0	0	jewish-exploratory
+I14740.SG	I14853.AG	Exploratory only	1	1	0	0	jewish-exploratory
+I14740.SG	I14897.AG.TW	No linked prior	0	3	0	0	None
+I14740.SG	I14903.AG	Exploratory only	1	11	0	0	jewish-exploratory
+I14740.SG	ROQ13	No linked prior	0	2	0	0	None
+I14740.SG	ROQ4	No linked prior	0	3	0	0	None
+I14740.SG	ROQ7	No linked prior	0	1	0	0	None
+I14740.SG	SB604.SG	No linked prior	0	1	0	0	None
+I14740.SG	SB605.SG	Exploratory only	1	11	0	0	jewish-exploratory
+I14740.SG	SB676.SG	No linked prior	0	6	0	2	None
+I14741.AG.TW	I14850.AG	No linked prior	0	1	0	0	None
+I14741.AG.TW	I14852.AG.TW	No linked prior	0	2	0	0	None
+I14741.AG.TW	I14853.AG	No linked prior	0	2	0	0	None
+I14741.AG.TW	I14897.AG.TW	No linked prior	0	3	0	0	None
+I14741.AG.TW	I14904.AG	Other prior results	1	2	0	0	jewish-extension22
+I14741.AG.TW	ROQ13	No linked prior	0	5	0	0	None
+I14741.AG.TW	ROQ2	No linked prior	0	2	0	0	None
+I14741.AG.TW	ROQ3	No linked prior	0	1	0	0	None
+I14741.AG.TW	ROQ4	Other prior results	1	1	0	0	jewish-reserved
+I14741.AG.TW	ROQ5	No linked prior	0	2	0	0	None
+I14741.AG.TW	ROQ7	Other prior results	2	2	0	0	jewish-extension22
+I14741.AG.TW	SB604.SG	No linked prior	0	6	0	0	None
+I14847.SG	I14851.AG	No linked prior	0	1	0	0	None
+I14847.SG	I14852.AG.TW	No linked prior	0	3	0	0	None
+I14847.SG	I14853.AG	Other prior results	1	1	0	0	jewish-reserved
+I14847.SG	I14897.AG.TW	Other prior results	2	3	0	0	jewish-erfurt-extended / jewish-erfurt-previous
+I14847.SG	I14903.AG	Exploratory only	1	1	0	0	jewish-exploratory
+I14847.SG	ROQ3	No linked prior	0	1	0	0	None
+I14847.SG	ROQ4	No linked prior	0	2	0	0	None
+I14847.SG	ROQ5	No linked prior	0	1	0	0	None
+I14847.SG	ROQ7	No linked prior	0	1	0	0	None
+I14847.SG	SB604.SG	No linked prior	0	13	0	0	None
+I14847.SG	SB605.SG	No linked prior	0	1	0	0	None
+I14847.SG	SB676.SG	Other prior results	1	1	0	0	jewish-reserved
+I14850.AG	I14851.AG	No linked prior	0	7	0	0	None
+I14850.AG	I14852.AG.TW	No linked prior	0	1	0	0	None
+I14850.AG	I14903.AG	No linked prior	0	10	0	0	None
+I14850.AG	I14904.AG	Exploratory only	2	3	0	0	jewish-exploratory
+I14850.AG	ROQ13	Exploratory only	1	1	0	0	jewish-exploratory
+I14850.AG	ROQ2	No linked prior	0	1	0	0	None
+I14850.AG	ROQ3	No linked prior	0	2	0	0	None
+I14850.AG	ROQ4	No linked prior	0	1	0	0	None
+I14850.AG	ROQ5	No linked prior	0	1	0	0	None
+I14850.AG	SB604.SG	No linked prior	0	2	0	0	None
+I14850.AG	SB605.SG	Exploratory only	1	1	0	0	jewish-exploratory
+I14850.AG	SB676.SG	No linked prior	0	2	0	0	None
+I14851.AG	I14852.AG.TW	No linked prior	0	1	0	0	None
+I14851.AG	I14853.AG	No linked prior	0	1	0	0	None
+I14851.AG	I14897.AG.TW	Other prior results	1	2	0	0	jewish-reserved
+I14851.AG	I14904.AG	No linked prior	0	2	0	0	None
+I14851.AG	ROQ13	No linked prior	0	2	0	0	None
+I14851.AG	ROQ2	No linked prior	0	1	0	0	None
+I14851.AG	ROQ3	No linked prior	0	4	0	0	None
+I14851.AG	ROQ7	Other prior results	1	2	8.5892	0	jewish-reserved
+I14851.AG	SB605.SG	No linked prior	0	3	0	1	None
+I14851.AG	SB676.SG	No linked prior	0	4	0	0	None
+I14852.AG.TW	I14853.AG	No linked prior	0	1	0	0	None
+I14852.AG.TW	I14897.AG.TW	Exploratory only	1	2	0	0	jewish-exploratory
+I14852.AG.TW	I14903.AG	No linked prior	0	2	0	0	None
+I14852.AG.TW	I14904.AG	No linked prior	0	3	0	0	None
+I14852.AG.TW	ROQ13	No linked prior	0	2	0	0	None
+I14852.AG.TW	ROQ3	No linked prior	0	1	0	0	None
+I14852.AG.TW	ROQ4	Exploratory only	2	1	0	0	jewish-exploratory
+I14853.AG	I14897.AG.TW	Other prior results	3	1	0	0	jewish-exploratory / jewish-reserved
+I14853.AG	I14903.AG	Exploratory only	1	2	0	0	jewish-exploratory
+I14853.AG	I14904.AG	Exploratory only	1	4	0	0	jewish-exploratory
+I14853.AG	ROQ13	No linked prior	0	1	0	0	None
+I14853.AG	ROQ2	No linked prior	0	1	0	0	None
+I14853.AG	ROQ3	No linked prior	0	1	0	0	None
+I14853.AG	ROQ4	No linked prior	0	4	0	0	None
+I14853.AG	ROQ5	No linked prior	0	1	0	0	None
+I14853.AG	ROQ7	No linked prior	0	3	0	0	None
+I14853.AG	SB604.SG	Other prior results	2	2	0	0	jewish-exploratory / jewish-reserved
+I14853.AG	SB605.SG	No linked prior	0	2	0	0	None
+I14897.AG.TW	I14903.AG	Exploratory only	1	2	0	0	jewish-exploratory
+I14897.AG.TW	ROQ13	No linked prior	0	2	0	0	None
+I14897.AG.TW	ROQ2	No linked prior	0	2	0	0	None
+I14897.AG.TW	ROQ3	No linked prior	0	2	0	0	None
+I14897.AG.TW	ROQ4	Exploratory only	1	2	0	0	jewish-exploratory
+I14897.AG.TW	ROQ5	Other prior results	1	3	0	0	jewish-reserved
+I14897.AG.TW	ROQ7	Other prior results	1	2	0	0	jewish-extension22
+I14897.AG.TW	SB676.SG	No linked prior	0	2	8.0137	2	None
+I14903.AG	I14904.AG	No linked prior	0	2	0	0	None
+I14903.AG	ROQ13	No linked prior	0	1	0	0	None
+I14903.AG	ROQ2	Exploratory only	1	3	0	0	jewish-exploratory
+I14903.AG	ROQ3	No linked prior	0	1	0	0	None
+I14903.AG	ROQ4	No linked prior	0	1	0	0	None
+I14903.AG	ROQ7	Other prior results	3	2	0	0	jewish-extension22 / jewish-reserved
+I14903.AG	SB604.SG	No linked prior	0	4	10.8046	0	None
+I14903.AG	SB605.SG	Other prior results	1	5	0	0	jewish-reserved
+I14904.AG	ROQ5	No linked prior	0	1	0	0	None
+I14904.AG	ROQ7	No linked prior	0	6	0	0	None
+I14904.AG	SB604.SG	No linked prior	0	2	0	1	None
+I14904.AG	SB605.SG	No linked prior	0	1	0	1	None
+I14904.AG	SB676.SG	No linked prior	0	8	0	0	None
+ROQ13	ROQ4	No linked prior	0	1	0	0	None
+ROQ13	ROQ7	Other prior results	1	3	0	0	jewish-extension22
+ROQ13	SB604.SG	No linked prior	0	6	0	0	None
+ROQ13	SB605.SG	No linked prior	0	1	0	0	None
+ROQ13	SB676.SG	No linked prior	0	5	0	2	None
+ROQ2	ROQ3	Exploratory only	1	1	0	0	jewish-exploratory
+ROQ2	ROQ4	No linked prior	0	1	0	0	None
+ROQ2	ROQ7	No linked prior	0	1	0	0	None
+ROQ2	SB604.SG	No linked prior	0	1	0	1	None
+ROQ2	SB605.SG	No linked prior	0	1	0	1	None
+ROQ2	SB676.SG	Exploratory only	1	1	0	26	jewish-exploratory
+ROQ3	ROQ4	No linked prior	0	1	0	0	None
+ROQ3	ROQ7	No linked prior	0	1	0	0	None
+ROQ3	SB604.SG	No linked prior	0	1	0	2	None
+ROQ3	SB605.SG	No linked prior	0	1	0	0	None
+ROQ4	ROQ5	No linked prior	0	3	0	0	None
+ROQ4	ROQ7	No linked prior	0	1	0	0	None
+ROQ4	SB605.SG	Other prior results	1	1	0	3	jewish-reserved
+ROQ4	SB676.SG	Exploratory only	2	1	0	6	jewish-exploratory
+ROQ5	ROQ7	Exploratory only	1	1	0	0	jewish-exploratory
+ROQ5	SB604.SG	No linked prior	0	1	0	0	None
+ROQ7	SB605.SG	Exploratory only	1	4	0	2	jewish-exploratory
