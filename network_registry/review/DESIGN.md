@@ -58,8 +58,11 @@ mixed or labelled together. Compare IAG001.AG and I12978.AG on public
 AADR v66.p1 autosomal calls, including a transversion repeat. Use fixed
 mismatch counts on the same sites in each triple with YAG001.AG
 (AT-590A, a different burial with archive warnings). Check against
-separate assays of known Erfurt individuals, the archive duplicate
-KUM001.AG versus I12977.AG, and distinct regional profiles. Require
+separate assays of known Erfurt individuals (I13863, I14897 and
+I14847) and distinct regional profiles. Use KUM001.AG and I12977.AG
+as a distinct-person comparison only. Their archive metadata give
+different skeletal codes (AT-628 and AT-626), sexes and maternal labels.
+The duplicate suffix on KUM001 does not identify its counterpart. Require
 at least 10,000 joint markers including 1,000 transversions. A clear
 same-sample pattern requires mismatch below 70% of both other pairs
 on both sets and consistent reduction across the autosomes, with
