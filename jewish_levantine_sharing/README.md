@@ -10,7 +10,9 @@ Six disagreements with the estimated modern copy near the beginning
 leave uninterrupted sharing across the full interval unresolved.
 A [search for additional carriers](chr6_carriers/README.md) found
 one modern person with two copies of the estimated modern allele at
-all six disputed positions and all 12 previously open sites.
+all six disputed positions and all 12 previously open sites. The
+[original reads](chr6_boundary/README.md) favor a shorter overlap in
+Tell Masaikh than in Tàrrega. Its starting point remains uncertain.
 
 A separate genome-wide search found two earlier matches that the original
 screen missed. One involves medieval Erfurt and Sidon. Neither survived
@@ -118,9 +120,29 @@ we ranked a previously recorded third person among the first three
 candidates in six of seven comparisons, and in all seven when we
 searched shorter windows. Within those windows all 38 genotype
 conflicts fell beyond one end of the recorded three-way overlap.
-The overlap estimates and genotypes share inputs. The pattern makes
-a shorter overlap with Tell Masaikh worth testing against the original
-DNA reads. Its precise extent remains unknown.
+The overlap estimates and genotypes share inputs.
+
+### Does the Tell Masaikh match start later?
+
+In the [original DNA reads](chr6_boundary/README.md) we compared a
+million bases on each side of the last disagreement, excluding all six
+disputed markers and 54 linked sites. Relative to European chromosomes
+at the same covered sites, agreement with B0047 increased by 5.9
+percentage points in Tell Masaikh and fell by 11.1 points in Tàrrega.
+Of 1,006 comparison chromosomes, 77 gave at least as large a difference
+between the two changes. The direction held when both people were
+restricted to the same markers. The increase in Tell Masaikh alone
+weakened on transversions. The reads favor a shorter overlap in Tell
+Masaikh but cannot locate a recombination.
+
+Seven modern participants, including B0047, have compatible genotypes
+across the next 5,965,531 bases. Three could carry either six-site
+version. We estimated each of those three people's chromosome copies
+without using the other close matches. In [all nine runs](chr6_boundary/outputs/refit.tsv)
+the copy matching B0047 more closely over the later stretch also
+carried the B0047 version at all six disputed sites. The
+historical search using B0047 with each original modern participant
+found no additional person meeting the continuity requirement.
 
 ### Can we date the chromosome 6 match?
 

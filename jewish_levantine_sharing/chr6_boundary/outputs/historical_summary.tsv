@@ -1,0 +1,5 @@
+ref	locus_id	source	chrom	start_bp	end_bp	start_cm	end_cm	length_cm	members	n_members	n_poly_sites	d_joint	d_bad	d_forced	h_joint	h_bad	h_forced	template_ok	fail_reason	control_hits	candidate_disc	candidate_both_pass	candidate_low_oh	candidate_borderline_oh	candidate_continuous	eligible
+east	B0418	tsv	6	100403515	106369045	105.3734	111.3601	5.987	B0047,B0418	2	207	94	0	94	104	0	104	1		0	123	7	0	0	0	9145
+east	B0462	tsv	6	100403515	106369045	105.3734	111.3601	5.987	B0047,B0462	2	207	98	0	98	107	0	107	1		0	137	6	0	0	0	9220
+west	B0418	tsv	6	100403515	106369045	105.3734	111.3601	5.987	B0047,B0418	2	206	94	0	94	103	0	103	1		0	152	5	0	0	0	9109
+west	B0462	tsv	6	100403515	106369045	105.3734	111.3601	5.987	B0047,B0462	2	206	98	0	98	106	0	106	1		0	174	6	0	0	0	9202

@@ -1,0 +1,6 @@
+sample	anchor	two_half	continuous	best_rank	group	tv_guard	date	assay	review	assessment	site	sources	publication	contamination	qc	screened_bases	six_H	six_M	tags_H	tags_M
+I13833.AG.TW	0	4	0	3	isolated	0	1450-1800 CE	1240k,Twist1.4M	archive warning	Pass	Barç (Korçë County, Korçë Municipality)					C.C...	1	1	2	1
+I13865.AG	1	4	0	3	connected	0	1250-1400 CE	1240k	warning	.	Erfurt (Thuringia, Erfurt, Ackerhof)					C.C...	1	1	1	1
+I29559.TW	0	4	0	1	isolated	0	2900-2700 BCE	Twist1.4M	none	Pass	Peschany-4	ENA:PRJEB81467	LazaridisReichNature2025			.....A	1	0	3	0
+M5.TW	0	4	0	6	isolated	1	2650-2050 BCE	Twist1.4M	none	Pass	Dinggong		FangWangCellRep2025			..T..G	1	1	2	1
+R3359.SG	1	2	0	2	isolated	0	680-827 calCE (1250±15 BP, UCIAMS-235906)	Shotgun	none	Pass	Tell Masaikh (Syrian Middle Euphrates)					..T...	1	0	1	0
