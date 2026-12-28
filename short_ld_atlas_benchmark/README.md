@@ -3,15 +3,21 @@
 **Pre-registered design:** [DESIGN.md](DESIGN.md)  
 **Runner script:** [run_benchmark.py](run_benchmark.py)  
 **Offline verifier:** `python3 -B verify.py` ([verify.py](verify.py))  
-**Status:** Complete review-only benchmark on public datasets (`atlas-catalog-v2`, `14,478`-row Tàrrega-inclusive bundle, `AADR v66.p1`, `GH_272`, `1000G CEU/TSI`, `Bray_467`, `Behar/khazar3`); frozen Studies 10 and 11 and upstream repositories remain untouched.
+**Status:** Complete review-only **baseline benchmark** of `atlas-catalog-v2` on public datasets (`14,478`-row Tàrrega-inclusive bundle, `AADR v66.p1`, `GH_272`, `1000G CEU/TSI`, `Bray_467`, `Behar/khazar3`); frozen Studies 10 and 11 and upstream repositories remain untouched.
 
 ---
 
-## Takeaway
+## Takeaway (and Baseline Scope)
 
-Testing `atlas-catalog-v2`'s prebuilt `0.5 cM` `short_ld` haplotype templates (`M2`) directly against single-SNP allele frequencies (`M1`) on the exact same transversion markers across two pattern-centered diaspora settings—Study 11's `44` East Eurasian Ashkenazi windows (`319` `0.5 cM` windows, `1,212` templates) and Study 10's `20` Afro-Mediterranean pockets (`135` `0.5 cM` windows, `509` templates)—yields a consistent result: **single-SNP allele frequencies outperformed `short_ld` templates across every regional separation, split-half ancient-donor power, and unimputed diaspora-matching benchmark.** Refitting `short_ld` strictly inside East Eurasian (`1,735` catalog genomes) or African and Mediterranean (`910` catalog genomes) ancient cohorts (`M3`) did not close the gap, ruling out global West-Eurasian crowding in `atlas-catalog-v2` as the primary bottleneck.
+Testing `atlas-catalog-v2`'s prebuilt `0.5 cM` `short_ld` haplotype templates (`M2`) directly against single-SNP allele frequencies (`M1`) on the exact same transversion markers across two diaspora settings—Study 11's `44` East Eurasian Ashkenazi windows (`319` `0.5 cM` windows, `1,212` templates) and Study 10's `20` Afro-Mediterranean pockets (`135` `0.5 cM` windows, `509` templates)—yields a consistent baseline result: **against the current `atlas-catalog-v2` build, single-SNP allele frequencies outperformed both prebuilt (`M2`) and region-fitted (`M3`) `short_ld` templates across every regional separation, split-half ancient-donor power, and unimputed diaspora-matching task.**
 
-The reason traces directly to what `short_ld` compresses. Built to denoise common local linkage blocks (`0.03 <= p_ref <= 0.97`, `K <= 4` unsupervised clusters per `0.5 cM` window of `~18` transversions) for within-window allele reconstruction and sparse IBD flanking rescue, `short_ld` removes low-frequency population-diagnostic variants and collapses subtle regional allele-frequency gradients into coarse continental templates. Alongside that architectural limit, exact Leave-One-Chromosome-Out `PC1..PC10` (`M0`) separates ancient regional cohorts at `0.68–1.00` AUC genome-wide, leaving almost no residual regional signal at individual `0.5–6 cM` windows once genome-wide ancestry is projected out.
+Crucially, inspecting how `atlas-catalog-v2` was populated shows why **this experiment is unfair as a verdict on a pattern-first atlas in principle, while serving as a clean quantitative baseline for redesigning how the atlas is populated**:
+
+1. **Person-atlas-seeded `ibd_clade` coverage:** Multi-cM `ibd_clade` cores in `atlas-catalog-v2` are seeded exclusively from `genetic-networks` `>= 8–12 cM` pairwise kinship links (`2,810` `fit` individuals, `21%` of eligible profiles), barring the remaining `10,342` unlinked profiles (`79%`) from forming or joining multi-cM patterns and grouping `fit` contributors only by pairwise kinship components rather than direct locus-level genotype clustering.
+2. **Empty `1–5 cM` mesoscale:** Because long patterns start at `6–12 cM` and `short_ld` is fixed to `0.5 cM` tiles, the entire `1–5 cM` scale where diaspora and founder haplotypes sit (including Study 10's verified `1.8–4.0 Mb` medieval African founder tracts) is unpopulated.
+3. **Lossy, unindexed `0.5 cM` `short_ld` layer:** `short_ld` restricts to transversions only (~`18` SNPs per `0.5 cM` tile), drops rare population-diagnostic variants (`p_ref < 0.03` or `> 0.97`), discards heterozygotes via `single_draws`, compresses each tile into `K <= 4` unsupervised clusters, and never persists `PersonPatternIncidence` rows for `short_ld` in the store.
+
+Accordingly, the metrics below do **not** evaluate a genotype-first, multi-scale pattern atlas; they lock in the **exact pre-redesign baseline (`M0` LOCO PCA, `M1` single-SNP, `M2` `atlas-catalog-v2`, `M3` regional `short_ld`)** on fixed public inputs and polarity-verified markers so any redesigned pattern atlas can be tested head-to-head on the exact same tasks.
 
 ---
 
@@ -76,12 +82,12 @@ Selected Benchmark A comparisons (mean local AUC across loci; full `24`-row tabl
 
 ---
 
-## Conclusion on `atlas-catalog-v2` Utility Boundaries
+## Conclusion: Baseline Verdict on `atlas-catalog-v2` (Pre-Redesign)
 
-These results draw a clear boundary around where `genetic-pattern-atlas` adds practical leverage and where it does not:
+These results establish a clear baseline for `atlas-catalog-v2` as currently populated—and explain why it is not yet a fair test of a truly pattern-first atlas:
 
-- **Where `short_ld` does not improve over single-SNP frequencies:** For fine regional ancestry attribution (`0.5–6 cM`), separating neighboring ancient populations, or recovering rare-allele diaspora pockets (`p_EUR <= 0.01`), standard single-SNP models on the same transversion grid outperform both prebuilt global `atlas-catalog-v2` (`M2`) and region-fitted `short_ld` (`M3`).
-- **Why:** Unsupervised `K <= 4` clustering at `0.5 cM` drops rare population-diagnostic SNPs (`p_ref < 0.03`) and compresses continuous multi-locus allele-frequency gradients into coarse clusters. Its demonstrated empirical leverage remains its original benchmarked niche—within-window allele reconstruction (`atlas-autosomes-v1`) and one-sided flanking rescue of sparse `6–12 cM` IBD cores—not sub-cM regional diaspora attribution.
+- **Current `atlas-catalog-v2` baseline:** For fine regional ancestry attribution (`0.5–6 cM`), separating neighboring ancient populations, or recovering rare-allele diaspora pockets (`p_EUR <= 0.01`), standard single-SNP models (`M1`) on the same transversion grid outperform both prebuilt `atlas-catalog-v2` (`M2`) and region-fitted `0.5 cM` `short_ld` (`M3`). Meanwhile, `0/20` overlapping native Jewish `ibd_clade` cores contain the verified `1.8–4.0 Mb` medieval African founder carriers because `ibd_clade` only seeds from `>= 6–12 cM` person-atlas kinship links.
+- **Why this is a baseline rather than a final verdict on pattern atlases:** `atlas-catalog-v2` populated long patterns exclusively as a wrapper around person-atlas kinship edges (`21%` of eligible individuals), left the `1–5 cM` mesoscale completely empty, dropped rare diagnostic variants (`p_ref < 0.03`) and transitions from `short_ld`, dropped heterozygotes via `single_draws`, and omitted `short_ld` person incidences from the store. Once `genetic-pattern-atlas` is repopulated directly from genotypes across the missing scales and marker spectrum, re-running Benchmarks A–C against this locked `M0`/`M1`/`M2` baseline will give the pattern-atlas architecture a genuinely fair head-to-head test.
 
 ---
 
