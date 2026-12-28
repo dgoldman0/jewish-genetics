@@ -20,7 +20,8 @@ EXPECTED_FILES = {
     "bench_b3_study11_attribution.tsv": 248,
     "bench_c1_medieval_afro_recovery.tsv": 24,
     "bench_c2_afro_regional_origins.tsv": 48,
-    "bench_c3_catalog_v2_jewish_cores.tsv": 20,
+    "bench_c3_catalog_v3_jewish_cores.tsv": 20,
+    "v2_vs_v3_replay_delta.tsv": 137,
 }
 
 FORBIDDEN_PATTERNS = [
@@ -62,16 +63,17 @@ def main() -> None:
 
     # 3. Verify inputs.tsv digests & toolkit version pins
     inputs = {r["name"]: r for r in read_tsv(OUT / "inputs.tsv")}
-    require("atlas-catalog-v2/manifest.json" in inputs, "Missing atlas-catalog-v2 manifest pin")
+    require("atlas-catalog-v3/manifest.json" in inputs, "Missing atlas-catalog-v3 manifest pin")
+    require(inputs["atlas-catalog-v3/manifest.json"]["sha256"].startswith("7cec8bea"), "Unexpected atlas-catalog-v3 manifest digest")
     require("merged_45panel_tarrega/merge_manifest.tsv" in inputs, "Missing bundle pin")
-    require("toolkit_versions" in inputs and "0.5.0" in inputs["toolkit_versions"]["sha256"], "Missing toolkit version pin")
+    require("toolkit_versions" in inputs and "0.5.0" in inputs["toolkit_versions"]["sha256"] and "0.2.0" in inputs["toolkit_versions"]["sha256"], "Missing toolkit version pin")
 
     # 4. Cross-check headline summary counts
     ba = read_tsv(OUT / "bench_a_ancient_separation.tsv")
     m1_beats_m2 = sum(1 for r in ba if float(r["m1_nb_auc"]) > float(r["m2_auc"]))
     require(m1_beats_m2 == 24, f"Expected M1_NB > M2 on 24/24 Benchmark A evaluations, got {m1_beats_m2}")
 
-    bc3 = read_tsv(OUT / "bench_c3_catalog_v2_jewish_cores.tsv")
+    bc3 = read_tsv(OUT / "bench_c3_catalog_v3_jewish_cores.tsv")
     require(sum(int(r["includes_verified_med_afr_carrier"]) for r in bc3) == 0, "Unexpected C3 carrier count")
 
     # 5. Public-data boundary check across all tracked text files

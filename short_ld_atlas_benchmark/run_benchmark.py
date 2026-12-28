@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Benchmark atlas-catalog-v2 0.5 cM short_ld haplotype templates against single-SNP
+Benchmark atlas-catalog-v3 0.5 cM short_ld haplotype templates against single-SNP
 allele frequencies and exact LOCO PC1..PC10 across Study 11 (44 East Eurasian
 Ashkenazi windows) and Study 10 (20 Afro-Mediterranean Ashkenazi pockets).
 
@@ -635,7 +635,8 @@ def read_khazar3_subset(
 def main() -> None:
     t0 = time.time()
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--store", type=Path, required=True, help="atlas-catalog-v2 store directory")
+    ap.add_argument("--store", type=Path, required=True, help="atlas-catalog-v3 store directory")
+    ap.add_argument("--store-source", type=str, default="genetic-pattern-atlas@a5f86e8", help="Provenance label for inputs.tsv")
     ap.add_argument("--bundle", type=Path, required=True, help="14,478-row verified genotype bundle directory")
     ap.add_argument("--aadr-dir", type=Path, required=True, help="AADR v66.p1 directory with 2M.geno.zst/.snp/.ind/.anno")
     ap.add_argument("--shared-public", type=Path, required=True, help="jewish-genetics/shared_public directory")
@@ -826,9 +827,9 @@ def main() -> None:
 
     # Gate checks!
     gates: list[dict[str, Any]] = []
-    # Gate 0a: AtlasStore digest check already passed
-    gates.append(dict(gate="Gate0a_AtlasStore_v2_verify", status="PASS",
-                      observed=f"vertices={len(store.vertices)},sld_win={len(sld_windows)}", threshold="verify_digests=True"))
+    # Gate 0a: AtlasStore digest & profile-column binding verification already passed
+    gates.append(dict(gate="Gate0a_AtlasStore_verify", status="PASS",
+                      observed=f"store={store.name},vertices={len(store.vertices)},sld_win={len(sld_windows)},profiles={len(store.profiles)}", threshold="verify_digests=True,profile_cols_verified"))
 
     # Gate 0b1: I13864.AG polarity across all short_ld TVs in tier1 vs merged_45panel_tarrega
     r_i13864 = gid_to_row["I13864.AG"]
@@ -939,7 +940,7 @@ def main() -> None:
 
     # Write inputs.tsv & polarity_gates.tsv
     input_rows = [
-        dict(name="atlas-catalog-v2/manifest.json", source="genetic-pattern-atlas@5232b65", bytes=(args.store / "manifest.json").stat().st_size, sha256=sha256_file(args.store / "manifest.json")),
+        dict(name=f"{store.name}/manifest.json", source=args.store_source, bytes=(args.store / "manifest.json").stat().st_size, sha256=sha256_file(args.store / "manifest.json")),
         dict(name="merged_45panel_tarrega/merge_manifest.tsv", source="genetic-networks@67aeb97", bytes=(args.bundle / "merge_manifest.tsv").stat().st_size, sha256=sha256_file(args.bundle / "merge_manifest.tsv")),
         dict(name="tier1_full.npz", source="AADR v66.p1 public subset", bytes=t1_path.stat().st_size, sha256=sha256_file(t1_path)),
         dict(name="tier2_matched.npz", source="Gladstein-Hammer GH_272 public subset", bytes=t2_path.stat().st_size, sha256=sha256_file(t2_path)),
@@ -1199,7 +1200,7 @@ def main() -> None:
     def run_template_census(domain: str, win_list: list[int], m3_dict: dict[int, np.ndarray],
                             reg_groups: dict[str, list[dict[str, Any]]], broad_pos: list[dict[str, Any]], broad_neg: list[dict[str, Any]]):
         # Evaluate each template's broad AUC & sub-regional ANOVA/max-pairwise LOCO-residualized AUC
-        for model_name, mat_dict in (("M2_AtlasV2_ShortLD", win_m2_anc), ("M3_RegionalFit_ShortLD", m3_dict)):
+        for model_name, mat_dict in (("M2_AtlasV3_ShortLD", win_m2_anc), ("M3_RegionalFit_ShortLD", m3_dict)):
             for split_name in ("non_catalog_heldout", "catalog_fit"):
                 def _filt(recs):
                     return [r for r in recs if (r["atlas_role"] != "catalog" if split_name == "non_catalog_heldout" else r["atlas_role"] == "catalog")]
@@ -1275,13 +1276,13 @@ def main() -> None:
                 ))
 
     run_template_census(
-        "EastEurasia_320win", s11_sld_list, win_m3_ee_anc,
+        f"EastEurasia_{len(s11_sld_list)}win", s11_sld_list, win_m3_ee_anc,
         {"Baikal": ee_by_reg["Baikal"], "Northern_China": ee_by_reg["Northern_China"], "Mongolia_East": ee_by_reg["Mongolia_East"], "Mongolia_West": ee_by_reg["Mongolia_West"]},
         ee_by_reg["Baikal"] + ee_by_reg["Northern_China"] + ee_by_reg["Mongolia_East"],
         ee_by_reg["Western_Europe"],
     )
     run_template_census(
-        "AfroMed_135win", s10_sld_list, win_m3_am_anc,
+        f"AfroMed_{len(s10_sld_list)}win", s10_sld_list, win_m3_am_anc,
         {"SSA_WCS": _rows_to_recs(am_cohorts["SSA_WestCentral"] + am_cohorts["SSA_South"], "WCS"),
          "SSA_East": _rows_to_recs(am_cohorts["SSA_East_Combined"], "East"),
          "Nubia": _rows_to_recs(am_cohorts["Nubia_Kulubnarti"], "Nubia"),
@@ -1535,7 +1536,7 @@ def main() -> None:
 
     b1_rows = []
     for cohort_name, marker_mode in (("GH_272", "all_sld_tv"), ("GH_272", "reserve_sld_tv"), ("Bray_467_disjoint", "all_sld_tv")):
-        for model_name in ("M1_SingleSNP", "M2_AtlasV2_ShortLD", "M2_SHUFFLE_LD_Ablation", "M3_RegionalFit_ShortLD"):
+        for model_name in ("M1_SingleSNP", "M2_AtlasV3_ShortLD", "M2_SHUFFLE_LD_Ablation", "M3_RegionalFit_ShortLD"):
             if cohort_name == "GH_272" and marker_mode == "reserve_sld_tv" and model_name == "M3_RegionalFit_ShortLD":
                 continue
             chr_scores: dict[int, list[float]] = defaultdict(list)
@@ -1563,7 +1564,7 @@ def main() -> None:
                         ok = np.isfinite(D) & np.isfinite(pE) & np.isfinite(pW)
                         if ok.sum() >= 2:
                             w_scores.append(float(np.mean(D[ok] * (pE[ok] - pW[ok]))))
-                    elif model_name == "M2_AtlasV2_ShortLD":
+                    elif model_name == "M2_AtlasV3_ShortLD":
                         Rm = (gh_m2_all[wi] if marker_mode == "all_sld_tv" else gh_m2_res[wi]) if cohort_name == "GH_272" else bray_m2[wi]
                         dM = np.nanmean(Rm[car], axis=0) - np.nanmean(Rm[~car], axis=0)
                         Ra = win_m2_anc[wi]
@@ -1743,7 +1744,7 @@ def main() -> None:
         recs_a: list[dict[str, Any]],
         recs_b: list[dict[str, Any]],
         mod_type: str,  # "GH_all", "GH_res", "Bray", "Medieval_ErfurtEU_vs_ME"
-        model_name: str,  # "M1_SingleSNP", "M2_AtlasV2_ShortLD", "M2_SHUFFLE", "M3_RegionalFit_ShortLD"
+        model_name: str,  # "M1_SingleSNP", "M2_AtlasV3_ShortLD", "M2_SHUFFLE", "M3_RegionalFit_ShortLD"
         adj_mode: str,  # "raw", "two_axis", "loco_pca"
         n_perm: int = 0,
     ) -> dict[str, Any]:
@@ -1757,7 +1758,7 @@ def main() -> None:
 
         # Fit two-axis betas on background windows if adj_mode == "two_axis"
         betas_chr: dict[int, tuple[float, float]] = {c: (0.0, 0.0) for c in range(1, 23)}
-        if adj_mode == "two_axis" and model_name in ("M1_SingleSNP", "M2_AtlasV2_ShortLD", "M2_SHUFFLE"):
+        if adj_mode == "two_axis" and model_name in ("M1_SingleSNP", "M2_AtlasV3_ShortLD", "M2_SHUFFLE"):
             if model_name == "M1_SingleSNP":
                 pA_bg = site_weighted_mean(np.where(BG_SNP_DR[eidx_a] >= 0, BG_SNP_DR[eidx_a].astype(np.float64), np.nan), sites_a)
                 pB_bg = site_weighted_mean(np.where(BG_SNP_DR[eidx_b] >= 0, BG_SNP_DR[eidx_b].astype(np.float64), np.nan), sites_b)
@@ -1781,7 +1782,7 @@ def main() -> None:
                     b1, b2 = betas_chr[ch]
                     d = d - (b1 * targ_snp_x1[wi] + b2 * targ_snp_x2[wi])
                 anc_diff_by_wi[wi] = d
-            elif model_name == "M2_AtlasV2_ShortLD":
+            elif model_name == "M2_AtlasV3_ShortLD":
                 mat = win_m2_anc[wi][np.r_[nidx_a, nidx_b]]
                 if adj_mode == "loco_pca":
                     mat = residualize_matrix(mat, loco_pcs[ch - 1, brows_ab])
@@ -1838,7 +1839,7 @@ def main() -> None:
                         pME = np.nanmean(np.where(dr[me_nidx] >= 0, dr[me_nidx].astype(np.float64), np.nan), axis=0)
                         ok = np.isfinite(pEU) & np.isfinite(pME) & np.isfinite(dA)
                         if ok.sum() >= 2: w_sc.append(float(np.mean((pEU[ok] - pME[ok]) * dA[ok])))
-                    elif model_name in ("M2_AtlasV2_ShortLD", "M2_SHUFFLE"):
+                    elif model_name in ("M2_AtlasV3_ShortLD", "M2_SHUFFLE"):
                         Ra = win_m2_anc[wi]
                         dM = np.nanmean(Ra[eu_nidx], axis=0) - np.nanmean(Ra[me_nidx], axis=0)
                         ok = np.isfinite(dM) & np.isfinite(dA)
@@ -1875,7 +1876,7 @@ def main() -> None:
                     called = np.isfinite(G_ok)
                     sc = np.where(called.sum(axis=1) > 0, np.nansum(G_ok * dA[ok_m][None, :], axis=1) / np.maximum(called.sum(axis=1), 1), np.nan)
                     per_win_mat.append(sc)
-                elif model_name == "M2_AtlasV2_ShortLD":
+                elif model_name == "M2_AtlasV3_ShortLD":
                     Rm = (gh_m2_all[wi] if mod_type == "GH_all" else gh_m2_res[wi]) if mod_type.startswith("GH") else bray_m2[wi]
                     ok_k = np.isfinite(dA)
                     if not ok_k.any(): continue
@@ -1977,8 +1978,8 @@ def main() -> None:
             model_specs = [
                 ("M1_SingleSNP", "loco_pca"),
                 ("M1_SingleSNP", "two_axis"),
-                ("M2_AtlasV2_ShortLD", "loco_pca"),
-                ("M2_AtlasV2_ShortLD", "two_axis"),
+                ("M2_AtlasV3_ShortLD", "loco_pca"),
+                ("M2_AtlasV3_ShortLD", "two_axis"),
                 ("M2_SHUFFLE", "loco_pca"),
                 ("M3_RegionalFit_ShortLD", "loco_pca"),
             ]
@@ -2026,9 +2027,9 @@ def main() -> None:
 
                     m_m2 = win_m2_anc[wi][np.r_[nidx_a2, nidx_b2]]
                     m_m2_loco = residualize_matrix(m_m2, loco_pcs[ch - 1, brows_ab2])
-                    h2_diff[("M2_AtlasV2_ShortLD", "loco_pca", wi)] = site_weighted_mean(m_m2_loco[:na2], sites_a2, min_sites=1) - site_weighted_mean(m_m2_loco[na2:], sites_b2, min_sites=1)
+                    h2_diff[("M2_AtlasV3_ShortLD", "loco_pca", wi)] = site_weighted_mean(m_m2_loco[:na2], sites_a2, min_sites=1) - site_weighted_mean(m_m2_loco[na2:], sites_b2, min_sites=1)
                     d_raw_2 = site_weighted_mean(m_m2[:na2], sites_a2, min_sites=1) - site_weighted_mean(m_m2[na2:], sites_b2, min_sites=1)
-                    h2_diff[("M2_AtlasV2_ShortLD", "two_axis", wi)] = d_raw_2 - (b_m22[ch][0] * targ_m2_x1[wi] + b_m22[ch][1] * targ_m2_x2[wi])
+                    h2_diff[("M2_AtlasV3_ShortLD", "two_axis", wi)] = d_raw_2 - (b_m22[ch][0] * targ_m2_x1[wi] + b_m22[ch][1] * targ_m2_x2[wi])
 
                     # Shuffled H2 for M2_SHUFFLE (ancestry-stratified!)
                     sh_st2 = make_ancestry_strata(np.array([1] * na2 + [0] * len(nidx_b2)), loco_pcs[ch - 1, brows_ab2, 0], n_bins=3)
@@ -2095,10 +2096,10 @@ def main() -> None:
                             R2_s = r2_s.T
                             dM2 = np.nanmean(R2_s[car_mask], axis=0) - np.nanmean(R2_s[~car_mask], axis=0)
                             for adj in ("loco_pca", "two_axis"):
-                                dA = h2_diff[("M2_AtlasV2_ShortLD", adj, wi)]
+                                dA = h2_diff[("M2_AtlasV3_ShortLD", adj, wi)]
                                 ok = np.isfinite(dM2) & np.isfinite(dA)
                                 if ok.any():
-                                    w_sc_ms[("M2_AtlasV2_ShortLD", adj)].append(float(np.sum(dM2[ok] * dA[ok])))
+                                    w_sc_ms[("M2_AtlasV3_ShortLD", adj)].append(float(np.sum(dM2[ok] * dA[ok])))
                             # Score M2_SHUFFLE
                             G_sh = shuffle_within_groups(G_syn, car_mask.astype(np.int64), rng_sp)
                             rsh_s, _, _, _ = project_templates_diploid(G_sh, w["p_ref"], w["seq"], w["prior"], min_obs=2)
@@ -2136,7 +2137,7 @@ def main() -> None:
                     power_z_ge_196=fmt(float(np.mean(zs >= 1.96)) if len(zs) else math.nan, 3),
                     power_z_ge_258=fmt(float(np.mean(zs >= 2.58)) if len(zs) else math.nan, 3),
                 ))
-            print(f"  [B2 Power | {reg_a}_vs_{reg_b} ({era}) | {density:12s}] mean_Z: M1_loco={np.mean(res_z[('M1_SingleSNP','loco_pca')]):.2f}, M1_2ax={np.mean(res_z[('M1_SingleSNP','two_axis')]):.2f}, M2_loco={np.mean(res_z[('M2_AtlasV2_ShortLD','loco_pca')]):.2f}, M2_2ax={np.mean(res_z[('M2_AtlasV2_ShortLD','two_axis')]):.2f}, SHUF={np.mean(res_z[('M2_SHUFFLE','loco_pca')]):.2f}, M3_loco={np.mean(res_z[('M3_RegionalFit_ShortLD','loco_pca')]):.2f}", flush=True)
+            print(f"  [B2 Power | {reg_a}_vs_{reg_b} ({era}) | {density:12s}] mean_Z: M1_loco={np.mean(res_z[('M1_SingleSNP','loco_pca')]):.2f}, M1_2ax={np.mean(res_z[('M1_SingleSNP','two_axis')]):.2f}, M2_loco={np.mean(res_z[('M2_AtlasV3_ShortLD','loco_pca')]):.2f}, M2_2ax={np.mean(res_z[('M2_AtlasV3_ShortLD','two_axis')]):.2f}, SHUF={np.mean(res_z[('M2_SHUFFLE','loco_pca')]):.2f}, M3_loco={np.mean(res_z[('M3_RegionalFit_ShortLD','loco_pca')]):.2f}", flush=True)
     write_tsv(args.out_dir / "bench_b2_splithalf_power.tsv", b2_rows)
 
     # Module B3: Real Ashkenazi Diaspora Attribution (GH_272 all & reserve, Bray_467, Medieval Erfurt-EU vs ME)
@@ -2151,9 +2152,9 @@ def main() -> None:
                 ("M1_SingleSNP", "raw"),
                 ("M1_SingleSNP", "two_axis"),
                 ("M1_SingleSNP", "loco_pca"),
-                ("M2_AtlasV2_ShortLD", "raw"),
-                ("M2_AtlasV2_ShortLD", "two_axis"),
-                ("M2_AtlasV2_ShortLD", "loco_pca"),
+                ("M2_AtlasV3_ShortLD", "raw"),
+                ("M2_AtlasV3_ShortLD", "two_axis"),
+                ("M2_AtlasV3_ShortLD", "loco_pca"),
                 ("M2_SHUFFLE", "loco_pca"),
                 ("M3_RegionalFit_ShortLD", "loco_pca"),
             ):
@@ -2218,7 +2219,7 @@ def main() -> None:
         anchor_mid = MED_PRIMARY_ANCHORS[pock]
         anchor_nidx = row_to_nidx[med_jew_rows[mj_mids.index(anchor_mid)]]
 
-        for mname in ("M1_SingleSNP", "M2_AtlasV2_ShortLD", "M2_SHUFFLE", "M3_RegionalFit_ShortLD"):
+        for mname in ("M1_SingleSNP", "M2_AtlasV3_ShortLD", "M2_SHUFFLE", "M3_RegionalFit_ShortLD"):
             # C1a: score 32 medieval Jewish burials by African (SSA_All vs Medieval_NW_Europe) contrast on exact short_ld grid
             sc_mj_list = []
             sc_gh_list = []
@@ -2244,7 +2245,7 @@ def main() -> None:
                         Gg = np.where(gh_s10_geno[wi][:, ok_a] <= 2, gh_s10_geno[wi][:, ok_a].astype(np.float64) / 2.0, np.nan)
                         wt = da[ok_a].astype(np.float64) - pE[ok_a]
                         sc_gh_list.append(np.nansum((Gg - pE[ok_a][None, :]) * wt[None, :], axis=1))
-                elif mname == "M2_AtlasV2_ShortLD":
+                elif mname == "M2_AtlasV3_ShortLD":
                     Ra = win_m2_anc[wi]
                     dA = np.nanmean(Ra[ssa_all_nidx], axis=0) - np.nanmean(Ra[eur_ctl_nidx], axis=0)
                     ok = np.isfinite(dA)
@@ -2305,7 +2306,7 @@ def main() -> None:
                 c1b_anchor_to_gh_auc=fmt(auc_gh, 4),
             ))
     # Print C1 summary
-    for mname in ("M1_SingleSNP", "M2_AtlasV2_ShortLD", "M2_SHUFFLE", "M3_RegionalFit_ShortLD"):
+    for mname in ("M1_SingleSNP", "M2_AtlasV3_ShortLD", "M2_SHUFFLE", "M3_RegionalFit_ShortLD"):
         sub = [r for r in c1_rows if r["model"] == mname]
         print(f"  [C1 Med Afro Recovery | {mname:22s}] mean C1a_AUC={np.mean([float(r['c1a_med_recovery_auc']) for r in sub]):.4f}, mean C1b_GH_AUC={np.mean([float(r['c1b_anchor_to_gh_auc']) for r in sub]):.4f}", flush=True)
     write_tsv(args.out_dir / "bench_c1_medieval_afro_recovery.tsv", c1_rows)
@@ -2330,7 +2331,7 @@ def main() -> None:
         brows_ab = np.array(rows_a + rows_b, dtype=np.int64)
         na = len(rows_a)
         for adj in ("raw", "loco_pca"):
-            for mname in ("M1_SingleSNP", "M2_AtlasV2_ShortLD", "M2_SHUFFLE", "M3_RegionalFit_ShortLD"):
+            for mname in ("M1_SingleSNP", "M2_AtlasV3_ShortLD", "M2_SHUFFLE", "M3_RegionalFit_ShortLD"):
                 pock_vals_gh, pock_vals_kh = [], []
                 for pock, ch, _, _ in POCKETS:
                     car = s10_gh_carriers[pock]
@@ -2351,19 +2352,19 @@ def main() -> None:
                             D_kh = np.nanmean(Gk[kh_jew_idx], axis=0) - np.nanmean(Gk[kh_eur_idx], axis=0)
                             ok2 = np.isfinite(dA) & np.isfinite(D_kh)
                             if ok2.any(): w_kh.append(float(np.mean(D_kh[ok2] * dA[ok2])))
-                        elif mname in ("M2_AtlasV2_ShortLD", "M3_RegionalFit_ShortLD"):
+                        elif mname in ("M2_AtlasV3_ShortLD", "M3_RegionalFit_ShortLD"):
                             if mname == "M3_RegionalFit_ShortLD" and wi not in win_m3_am_anc:
                                 continue
-                            Ra_src = win_m2_anc[wi] if mname == "M2_AtlasV2_ShortLD" else win_m3_am_anc[wi]
+                            Ra_src = win_m2_anc[wi] if mname == "M2_AtlasV3_ShortLD" else win_m3_am_anc[wi]
                             mat = Ra_src[np.r_[nidx_a, nidx_b]]
                             if adj == "loco_pca":
                                 mat = residualize_matrix(mat, loco_pcs[ch - 1, brows_ab])
                             dA = np.nanmean(mat[:na], axis=0) - np.nanmean(mat[na:], axis=0)
-                            Rm_gh = gh_s10_m2[wi] if mname == "M2_AtlasV2_ShortLD" else gh_s10_m3[wi]
+                            Rm_gh = gh_s10_m2[wi] if mname == "M2_AtlasV3_ShortLD" else gh_s10_m3[wi]
                             dM_gh = np.nanmean(Rm_gh[car], axis=0) - np.nanmean(Rm_gh[~car], axis=0)
                             ok = np.isfinite(dA) & np.isfinite(dM_gh)
                             if ok.any(): w_gh.append(float(np.sum(dM_gh[ok] * dA[ok])))
-                            if mname == "M2_AtlasV2_ShortLD":
+                            if mname == "M2_AtlasV3_ShortLD":
                                 Rm_kh = khaz_s10_m2[wi]
                                 dM_kh = np.nanmean(Rm_kh[kh_jew_idx], axis=0) - np.nanmean(Rm_kh[kh_eur_idx], axis=0)
                                 ok2 = np.isfinite(dA) & np.isfinite(dM_kh)
@@ -2459,8 +2460,8 @@ def main() -> None:
                 n_afr_enriched_sld_edges_ge015=n_afr_tagged,
                 max_linked_sld_ssa_minus_eur=fmt(max_afr_diff, 4),
             ))
-    write_tsv(args.out_dir / "bench_c3_catalog_v2_jewish_cores.tsv", c3_rows)
-    print(f"[{time.time()-t0:.1f}s] Module C3: audited {len(c3_rows)} native atlas-catalog-v2 Jewish cores overlapping P01-P20 ({sum(r['includes_verified_med_afr_carrier'] for r in c3_rows)} include verified med AFR carriers; {sum(1 for r in c3_rows if r['n_afr_enriched_sld_edges_ge015'] > 0)} link to AFR-enriched short_ld edges).", flush=True)
+    write_tsv(args.out_dir / "bench_c3_catalog_v3_jewish_cores.tsv", c3_rows)
+    print(f"[{time.time()-t0:.1f}s] Module C3: audited {len(c3_rows)} native {store.name} Jewish cores overlapping P01-P20 ({sum(r['includes_verified_med_afr_carrier'] for r in c3_rows)} include verified med AFR carriers; {sum(1 for r in c3_rows if r['n_afr_enriched_sld_edges_ge015'] > 0)} link to AFR-enriched short_ld edges).", flush=True)
     print(f"\n[{time.time()-t0:.1f}s] ALL BENCHMARKS COMPLETE.", flush=True)
 
 

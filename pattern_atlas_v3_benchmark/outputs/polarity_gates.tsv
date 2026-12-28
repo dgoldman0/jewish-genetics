@@ -1,0 +1,4 @@
+gate	status	observed	threshold
+GateV3_0a_AtlasStore_v3_verify	PASS	store=atlas-catalog-v3,vertices=37080,proj_cells=281176608	verify_digests=True,profile_cols_verified
+GateV3_0b_ProjectionsZip_Parity	PASS	rp_mm=0/14283072,sld_max_err=0.000000(4958304),col_conflicts=0	rp_mm=0,sld_max_err<=0.000031,col_conflicts=0
+GateV3_0c_Polarity_and_StudyAnchors	PASS	I13864_rp=3796/3796=1.000000,s11=True,s10=5019/20,khaz_rAJ=0.97883	>=0.995,n>=3000,44/44,5019/20,r_AJ>=0.97

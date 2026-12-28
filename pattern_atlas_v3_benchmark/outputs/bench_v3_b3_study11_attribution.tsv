@@ -1,0 +1,37 @@
+comparison	era	modern_cohort	model	n_chr	mean	jk_se	z	signflip_p
+Baikal_vs_Mongolia	3000-1001 BCE	GH_all	LC_Product	16	0.000383	0.000292	1.310	0.21149
+Baikal_vs_Mongolia	3000-1001 BCE	GH_all	LC_Additive	16	0.000285	0.001439	0.198	0.84909
+Baikal_vs_Mongolia	3000-1001 BCE	GH_all	LC_SingleSNP	16	-0.000173	0.003944	-0.044	0.97299
+Baikal_vs_Mongolia	3000-1001 BCE	Bray_467	LC_Product	10	-0.001810	0.001142	-1.584	0.04883
+Baikal_vs_Mongolia	3000-1001 BCE	Bray_467	LC_Additive	11	0.001466	0.001542	0.951	0.37598
+Baikal_vs_Mongolia	3000-1001 BCE	Bray_467	LC_SingleSNP	11	-0.001190	0.006350	-0.187	0.92188
+Baikal_vs_Northern_China	3000-1001 BCE	GH_all	LC_Product	16	0.000001	0.000591	0.001	0.99887
+Baikal_vs_Northern_China	3000-1001 BCE	GH_all	LC_Additive	16	-0.000839	0.001482	-0.566	0.58392
+Baikal_vs_Northern_China	3000-1001 BCE	GH_all	LC_SingleSNP	16	0.000744	0.003332	0.223	0.82346
+Baikal_vs_Northern_China	3000-1001 BCE	Bray_467	LC_Product	10	-0.001031	0.001767	-0.584	0.82227
+Baikal_vs_Northern_China	3000-1001 BCE	Bray_467	LC_Additive	11	0.002404	0.001971	1.220	0.25488
+Baikal_vs_Northern_China	3000-1001 BCE	Bray_467	LC_SingleSNP	11	-0.000977	0.007223	-0.135	0.88672
+Mongolia_vs_Northern_China	3000-1001 BCE	GH_all	LC_Product	16	-0.000382	0.000655	-0.584	0.67590
+Mongolia_vs_Northern_China	3000-1001 BCE	GH_all	LC_Additive	16	-0.001124	0.001402	-0.802	0.43292
+Mongolia_vs_Northern_China	3000-1001 BCE	GH_all	LC_SingleSNP	16	0.001431	0.003015	0.475	0.65274
+Mongolia_vs_Northern_China	3000-1001 BCE	Bray_467	LC_Product	10	0.000779	0.001097	0.710	0.57227
+Mongolia_vs_Northern_China	3000-1001 BCE	Bray_467	LC_Additive	11	0.000938	0.001786	0.525	0.60938
+Mongolia_vs_Northern_China	3000-1001 BCE	Bray_467	LC_SingleSNP	11	0.003069	0.007311	0.420	0.67773
+Mongolia_vs_Northern_China	1000 BCE-399 CE	GH_all	LC_Product	16	-0.001036	0.000775	-1.337	0.20389
+Mongolia_vs_Northern_China	1000 BCE-399 CE	GH_all	LC_Additive	16	-0.001533	0.001870	-0.820	0.53986
+Mongolia_vs_Northern_China	1000 BCE-399 CE	GH_all	LC_SingleSNP	16	-0.004655	0.002820	-1.651	0.12000
+Mongolia_vs_Northern_China	1000 BCE-399 CE	Bray_467	LC_Product	10	0.003185	0.004072	0.782	0.72656
+Mongolia_vs_Northern_China	1000 BCE-399 CE	Bray_467	LC_Additive	11	-0.002557	0.001194	-2.141	0.05762
+Mongolia_vs_Northern_China	1000 BCE-399 CE	Bray_467	LC_SingleSNP	11	-0.006486	0.002951	-2.198	0.05176
+Mongolia_East_vs_Northern_China	1000 BCE-399 CE	GH_all	LC_Product	16	-0.000930	0.000789	-1.179	0.29083
+Mongolia_East_vs_Northern_China	1000 BCE-399 CE	GH_all	LC_Additive	16	-0.001036	0.001791	-0.579	0.69849
+Mongolia_East_vs_Northern_China	1000 BCE-399 CE	GH_all	LC_SingleSNP	16	-0.002713	0.003568	-0.760	0.45770
+Mongolia_East_vs_Northern_China	1000 BCE-399 CE	Bray_467	LC_Product	10	0.005531	0.006422	0.861	0.61719
+Mongolia_East_vs_Northern_China	1000 BCE-399 CE	Bray_467	LC_Additive	11	-0.000819	0.002124	-0.386	0.70508
+Mongolia_East_vs_Northern_China	1000 BCE-399 CE	Bray_467	LC_SingleSNP	11	-0.000159	0.003208	-0.050	0.95605
+Mongolia_East_vs_Mongolia_West	1000 BCE-399 CE	GH_all	LC_Product	16	0.000182	0.000230	0.792	0.47278
+Mongolia_East_vs_Mongolia_West	1000 BCE-399 CE	GH_all	LC_Additive	16	0.000910	0.001104	0.824	0.43182
+Mongolia_East_vs_Mongolia_West	1000 BCE-399 CE	GH_all	LC_SingleSNP	16	0.003390	0.002271	1.493	0.15533
+Mongolia_East_vs_Mongolia_West	1000 BCE-399 CE	Bray_467	LC_Product	10	0.003871	0.003942	0.982	0.58984
+Mongolia_East_vs_Mongolia_West	1000 BCE-399 CE	Bray_467	LC_Additive	11	0.003000	0.002517	1.192	0.36523
+Mongolia_East_vs_Mongolia_West	1000 BCE-399 CE	Bray_467	LC_SingleSNP	11	0.010437	0.004073	2.563	0.01953
