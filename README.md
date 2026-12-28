@@ -69,6 +69,14 @@ In two Latin American datasets, a larger fraction of participants matched Jewish
 
 ## Repository Conventions
 
+For cross-panel comparisons, [Genetic Networks](https://github.com/dgoldman0/genetic-networks/blob/main/GENOTYPES.md)
+maintains the merged historical genotype bundle. Select it by registry
+collection and record the merge manifest digest. Seven Tàrrega profiles
+in the first registered collection have no row in that bundle. Check
+coverage before choosing a sample. The original study calls, imputed
+genotypes, modern comparisons and their source maps retain their own
+provenance and replay inputs.
+
 Choose a study directory by the question it answers. The numbers in existing study names preserve references to earlier work. The [directory map](study_paths.tsv) gives the current locations of studies cited under older paths.
 
 Use the [registry source list](network_registry/sources.tsv) for a new network import. For a historical replay, the [path lookup](study_paths.py) resolves the names in the original manifests. The [source checksums](relocated_code.tsv) record both versions of scripts and documents whose paths changed. A replay checks the current bytes before using the original identity. Data files retain their original checksums.
