@@ -1,0 +1,12 @@
+cohort	markers	model	n_chr	mean	jk_se	z	signflip_p
+GH_272	all_sld_tv	M1_SingleSNP	20	0.018759	0.003122	6.008	0.00000
+GH_272	all_sld_tv	M2_AtlasV2_ShortLD	20	0.027721	0.004585	6.047	0.00000
+GH_272	all_sld_tv	M2_SHUFFLE_LD_Ablation	20	0.026650	0.004701	5.670	0.00000
+GH_272	all_sld_tv	M3_RegionalFit_ShortLD	20	0.026985	0.004676	5.771	0.00006
+GH_272	reserve_sld_tv	M1_SingleSNP	19	0.016671	0.003402	4.901	0.00018
+GH_272	reserve_sld_tv	M2_AtlasV2_ShortLD	19	0.018175	0.005724	3.175	0.00395
+GH_272	reserve_sld_tv	M2_SHUFFLE_LD_Ablation	19	0.015587	0.005341	2.919	0.00557
+Bray_467_disjoint	all_sld_tv	M1_SingleSNP	17	0.013177	0.002388	5.518	0.00008
+Bray_467_disjoint	all_sld_tv	M2_AtlasV2_ShortLD	17	0.017028	0.003948	4.313	0.00037
+Bray_467_disjoint	all_sld_tv	M2_SHUFFLE_LD_Ablation	17	0.017546	0.003417	5.135	0.00008
+Bray_467_disjoint	all_sld_tv	M3_RegionalFit_ShortLD	17	0.015458	0.005011	3.085	0.00253

@@ -1,0 +1,7 @@
+gate	status	observed	threshold
+Gate0a_AtlasStore_v2_verify	PASS	vertices=28567,sld_win=3660	verify_digests=True
+Gate0b_I13864_polarity_on_sld_TVs	PASS	37402/37402=1.000000	>=0.995, n>=30000
+Gate0b_Bray_vs_GH272_sld_TVs	PASS	r=0.994537 (n=4325)	r>=0.99
+Gate0b_Khazar3_EUR_and_AJ_sld_TVs	PASS	r_EUR674=0.993587,r_AJ21=0.976441,flips=0,masked_discord=1(n=1288)	r_EUR>=0.99,r_AJ>=0.97,flips=0
+Gate0b_Study11_44win_carrier_counts	PASS	exact_match=True/44	44/44 exact
+Gate0b_Study10_5019_AFR_SNPs_and_20pockets	PASS	n_afr=5019,tv=968,pockets_exact=20/20	5019/968/20

@@ -1,0 +1,11 @@
+name	source	bytes	sha256
+atlas-catalog-v2/manifest.json	genetic-pattern-atlas@5232b65	2072	5763ba50159e509afbb05b06bdb8907b73e14f7e8d13509e118ccf2d7992292c
+merged_45panel_tarrega/merge_manifest.tsv	genetic-networks@67aeb97	1014	8baa81f0ea69c0d42334b4ea3313f770f698499d59fae51043329f8eec9d2c33
+tier1_full.npz	AADR v66.p1 public subset	41215814	9fed68dccce505a63545a2b73f4ae47dcc22104c185804abf40a7e9aed54c5dd
+tier2_matched.npz	Gladstein-Hammer GH_272 public subset	20713516	e1f587f752b05d6f80f84b810d58e43f57daa11f98fe9109794a7b28220800a6
+sim_donors_1kg.npz	1000 Genomes Phase 3 CEU/TSI	22363723	be35c776400960ab0b2605245dfa51d02dfbf1a3ec27c8a081c2f5c139eb0bbe
+BB_bray467_96k.npz	Bray et al. GSE23636 (n=467)	11498996	01418090d0da882e2cca8558dcc413e6f4caec7d64c11de9ced0d84a04ebf531
+khazar3_public.bim	Behar et al. 2010/2013 (n=1,774)	7522220	14db779480560d75806d38fea3be0bdae9d2f8be4bc4ba8fec3b7a6b9e23fe27
+study11_windows.tsv	jewish-genetics/11_east_eurasian_affinities	6462	dd5cb6f86df7b5398ecdbe3eb5c4f17c479f792f37ca73be562bf6b16a6e669f
+study10_exp1_pockets.tsv	jewish-genetics/10_afro_med_ancient_origins	4631	e2e57fb11319225eb7cbe6e48a1155988d862f454254e7269894b0ee90b8e733
+toolkit_versions	runtime	0	"{""adaptive_kinship"": ""0.5.0"", ""genetic_kinship"": ""0.2.6"", ""genetic_network"": ""0.9.0"", ""pattern_atlas"": ""0.1.0""}"

@@ -1,0 +1,9 @@
+domain	model	split	n_windows	n_templates	broad_auc_median	broad_auc_p90	n_broad_ge_065	subreg_raw_auc_median	subreg_locoresid_auc_median	subreg_locoresid_auc_p90	n_subreg_locoresid_ge_060	n_subreg_locoresid_ge_065
+EastEurasia_320win	M2_AtlasV2_ShortLD	non_catalog_heldout	319	1212	0.6205	0.7882	481	0.6957	0.6667	0.7778	1043	707
+EastEurasia_320win	M2_AtlasV2_ShortLD	catalog_fit	319	1212	0.6134	0.7623	436	0.6466	0.6411	0.7483	922	556
+EastEurasia_320win	M3_RegionalFit_ShortLD	non_catalog_heldout	302	1098	0.6293	0.7867	482	0.6944	0.6558	0.7678	897	596
+EastEurasia_320win	M3_RegionalFit_ShortLD	catalog_fit	302	1098	0.6170	0.7608	422	0.6494	0.6344	0.7440	783	463
+AfroMed_135win	M2_AtlasV2_ShortLD	non_catalog_heldout	135	509	0.6202	0.7555	195	0.7778	0.6827	0.8000	450	340
+AfroMed_135win	M2_AtlasV2_ShortLD	catalog_fit	135	509	0.6152	0.7609	191	0.7417	0.6507	0.7500	385	255
+AfroMed_135win	M3_RegionalFit_ShortLD	non_catalog_heldout	99	356	0.6332	0.8075	154	0.7778	0.6822	0.8056	319	237
+AfroMed_135win	M3_RegionalFit_ShortLD	catalog_fit	99	356	0.6176	0.8169	154	0.7608	0.6433	0.7505	278	164
