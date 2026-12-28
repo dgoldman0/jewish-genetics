@@ -1,0 +1,43 @@
+genetic_id	master_id	site	is_jewish_root	review	in_merged_45panel	atlas_split_role	status	n_primary_links	n_exploratory_links	n_atlas_jewish_cores
+I12991.AG	I12991	Blatné (Bratislava Region, Senec District)	0	none	1	fit	in_atlas (fit)	0	1	1
+I13862.AG	I13862	Erfurt (Thuringia, Erfurt, Ackerhof)	1	warning	1	EXCLUDED	excluded_from_atlas (warning)	9	22	0
+I13863.AG.TW	I13863	Erfurt (Thuringia, Erfurt, Ackerhof)	1	warning	1	EXCLUDED	excluded_from_atlas (warning)	20	34	0
+I13864.AG	I13864	Erfurt (Thuringia, Erfurt, Ackerhof)	1	none	1	fit	in_atlas (fit)	8	18	12
+I13865.AG	I13865	Erfurt (Thuringia, Erfurt, Ackerhof)	1	warning	1	EXCLUDED	excluded_from_atlas (warning)	9	25	0
+I13866.AG	I13866	Erfurt (Thuringia, Erfurt, Ackerhof)	1	none	1	fit	in_atlas (fit)	5	12	8
+I13867.AG	I13867	Erfurt (Thuringia, Erfurt, Ackerhof)	1	none	1	fit	in_atlas (fit)	9	32	22
+I13868.AG	I13868	Erfurt (Thuringia, Erfurt, Ackerhof)	1	none	1	fit	in_atlas (fit)	7	17	13
+I13869.AG	I13869	Erfurt (Thuringia, Erfurt, Ackerhof)	1	none	1	fit	in_atlas (fit)	10	19	18
+I14736.AG	I14736	Erfurt (Thuringia, Erfurt, Ackerhof)	1	warning	1	EXCLUDED	excluded_from_atlas (warning)	12	22	0
+I14738.SG	I14738	Erfurt (Thuringia, Erfurt, Ackerhof)	1	mt_unknown,damage_unknown	1	fit	in_atlas (fit)	16	29	21
+I14740.SG	I14740	Erfurt (Thuringia, Erfurt, Ackerhof)	1	mt_unknown,damage_unknown	1	fit	in_atlas (fit)	9	24	13
+I14741.AG.TW	I14741	Erfurt (Thuringia, Erfurt, Ackerhof)	1	none	1	fit	in_atlas (fit)	16	28	14
+I14847.SG	I14847	Erfurt (Thuringia, Erfurt, Ackerhof)	1	mt_unknown,damage_unknown	1	fit	in_atlas (fit)	7	14	10
+I14850.AG	I14850	Erfurt (Thuringia, Erfurt, Ackerhof)	1	warning	1	EXCLUDED	excluded_from_atlas (warning)	12	21	0
+I14851.AG	I14851	Erfurt (Thuringia, Erfurt, Ackerhof)	1	warning	1	EXCLUDED	excluded_from_atlas (warning)	15	19	0
+I14852.AG.TW	I14852	Erfurt (Thuringia, Erfurt, Ackerhof)	1	warning	1	EXCLUDED	excluded_from_atlas (warning)	22	39	0
+I14853.AG	I14853	Erfurt (Thuringia, Erfurt, Ackerhof)	1	warning	1	EXCLUDED	excluded_from_atlas (warning)	8	18	0
+I14897.AG.TW	I14897	Erfurt (Thuringia, Erfurt, Ackerhof)	1	none	1	fit	in_atlas (fit)	9	20	11
+I14898.AG	I14898	Erfurt (Thuringia, Erfurt, Ackerhof)	1	none	1	fit	in_atlas (fit)	0	0	0
+I14901.AG	I14901	Erfurt (Thuringia, Erfurt, Ackerhof)	1	none	1	catalog	in_atlas (catalog)	0	0	0
+I14903.AG	I14903	Erfurt (Thuringia, Erfurt, Ackerhof)	1	none	1	fit	in_atlas (fit)	18	33	18
+I14904.AG	I14904	Erfurt (Thuringia, Erfurt, Ackerhof)	1	none	1	fit	in_atlas (fit)	11	20	14
+I33809.TW	I33809	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	0	none	1	fit	in_atlas (fit)	17	18	18
+I33893.TW	I33893	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	0	none	1	fit	in_atlas (fit)	17	18	18
+I7833.AG	I7833	Vranas Marathon (Attica, East Attica, Marathonas)	0	mt_unknown,damage_unknown	1	reference	in_atlas (reference)	0	1	0
+R32.SG	R32	Mausoleo di Augusto (Lazio, Rome)	0	mt_unknown,damage_unknown	1	catalog	in_atlas (catalog)	0	1	0
+R51.SG	R51	Centocelle (Lazio, Rome)	0	mt_unknown,damage_unknown	1	fit	in_atlas (fit)	0	1	1
+ROQ12	ROQ12	Tarrega_LesRoquetes_FS164	1	none	0	EXCLUDED	missing_from_bundle	0	0	0
+ROQ13	ROQ13	Tarrega_LesRoquetes_FS54	1	none	0	EXCLUDED	missing_from_bundle	6	12	0
+ROQ2	ROQ2	Tarrega_LesRoquetes_FS166	1	X_unknown	0	EXCLUDED	missing_from_bundle	6	14	0
+ROQ3	ROQ3	Tarrega_LesRoquetes_FS164	1	none	0	EXCLUDED	missing_from_bundle	1	3	0
+ROQ4	ROQ4	Tarrega_LesRoquetes_FS164	1	X_unknown	0	EXCLUDED	missing_from_bundle	5	13	0
+ROQ5	ROQ5	Tarrega_LesRoquetes_FS164	1	none	0	EXCLUDED	missing_from_bundle	1	2	0
+ROQ7	ROQ7	Tarrega_LesRoquetes_FS164	1	X_unknown	0	EXCLUDED	missing_from_bundle	23	32	0
+SB604.SG	SB604	Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)	1	mt_unknown,damage_unknown	1	fit	in_atlas (fit)	33	49	37
+SB605.SG	SB605	Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)	1	mt_unknown,damage_unknown	1	fit	in_atlas (fit)	20	44	25
+SB676.SG	SB676	Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)	1	mt_unknown,damage_unknown	1	fit	in_atlas (fit)	33	59	41
+ROQ1	ROQ1	Tarrega_LesRoquetes (unpaneled PRJEB107193)	0	unpaneled_tarrega	0	UNPANELED	unpaneled_tarrega_npz	0	0	0
+ROQ10	ROQ10	Tarrega_LesRoquetes (unpaneled PRJEB107193)	0	unpaneled_tarrega	0	UNPANELED	unpaneled_tarrega_npz	0	0	0
+ROQ11	ROQ11	Tarrega_LesRoquetes (unpaneled PRJEB107193)	0	unpaneled_tarrega	0	UNPANELED	unpaneled_tarrega_npz	0	0	0
+ROQ15	ROQ15	Tarrega_LesRoquetes (unpaneled PRJEB107193)	0	unpaneled_tarrega	0	UNPANELED	unpaneled_tarrega_npz	0	0	0

@@ -1,0 +1,6 @@
+family	check	n_shared	concordance	note
+F1_chr6	ROQ4_I13865_R3359_vs_observed	169	1.000000	col0=ROQ4,col1=I13865,col2=R3359;invert_bundle=True
+F1_chr6	B0462_hom_vs_raw_ROQ4	140	0.821429	exact_match_before_flip
+F2_chr5	I13864.AG_bundle_vs_chr5_npz	226	1.000000	invert=True
+F2_chr15	I13865.AG_bundle_vs_chr15_npz	275	1.000000	invert=True
+F3_chr2	HG01191_vs_ItalyJew7_and_ROQ2	117	ij=1.0000;roq2=0.9060	alt_allele_aligned
