@@ -1,0 +1,5 @@
+corridor	n_mj_carried_haps	n_pre_roman_eur	n_imperial_eur	n_lateant_eur	n_earlymed_eur	n_highlatemed_eur	n_no_nonmj_eur	median_earliest_eur_ce	median_earliest_afr_ce	median_earliest_lev_ce	median_we_t_adj	n_we_rising_p05	n_we_falling_p05	mean_we_Paleo_Meso	mean_we_Neolithic_CA	mean_we_Bronze_Age	mean_we_Iron_Age	mean_we_Roman_LateAnt	mean_we_Early_Med	mean_we_High_Late_Med	mean_we_Post_Med
+AFRO_MAGHREB	23	15	2	3	1	1	1	-1832.5	-5818.0	544.0	0.565	6	4	0.00171	0.00424	0.00284	0.00368	0.00339	0.00267	0.00200	0.00403
+SSA_WCS_SPEC	14	12	1	0	1	0	0	-5036.0	-1862.0	511.0	0.909	3	0	0.00170	0.00688	0.00942	0.00902	0.00813	0.00709	0.00648	0.01038
+SSA_NON_MAGHREB_BROAD	15	13	1	0	1	0	0	-4922.0	-1862.0	511.0	0.918	3	0	0.00160	0.00687	0.00971	0.00923	0.00871	0.00726	0.00713	0.01166
+LEVANT_BA_IA_SPEC	1	1	0	0	0	0	0	-3900.0	nan	-1350.0	1.428	0	0	0.00239	0.00728	0.01946	0.01072	0.01688	0.01259	0.00664	0.01679

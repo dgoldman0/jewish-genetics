@@ -1,0 +1,6 @@
+gate	status	observed	requirement
+Gate0a_Atlas_And_Models	PASS	manifest=91f503e7c065;clusters=3131(m>=3:1067);lc=935;j_ibd=278(meta:52/226;sup:51/227)	manifest=91f503e7...;clusters=3131(1067);lc=935;j_ibd=278(52/226)
+Gate0b_ExtraMedieval_Concordance	PASS	n_anchors=12;n_ge200k=11;min_conc=1.000000;min_shared=103268;pack_rt_mm=0	all >= 0.9995 on >= 100k (>=8 anchors >= 200k); pack_rt_mm=0
+Gate0d_CohortDisjointness	PASS	overlap=0;Maghreb=47;Italy_Pre/Imp/LA/EM/HLM=228/87/30/56/35;Iberia_Pre/RLA/EM/Isl=58/168/118/55;AegeanAnat=41/22/69;Levant_BAIA/RM=100/29	overlap=0;Maghreb=47;Italy_Imp>=60;Iberia_RLA>=100;Levant_BA_IA>=80
+Gate0e_AllRare_Parity	PASS	n_all_rare=65451 (chroms=22)	65451 reference-eligible <3% MAF TVs across 22 autosomes
+Gate0c_CoverageInvariance_MJ43	PASS	MJ43_bin_50v100=0.0000(n=400);MJ43_em_50v100=1.0243(n=1228);MJ43_post_50v100=0.9451;NWEUR_bin=0.3333;NWEUR_em=1.0391	MJ43 binary < 0.50 AND EM pi in [0.85, 1.15]

@@ -1,0 +1,10 @@
+name	source	bytes	sha256
+atlas-catalog/manifest.json	pattern_atlas 0.1.0	3110	91f503e7c065c42034514d6a3eda50969a461399954da146eb641d9b5f7dca41
+merged_45panel_tarrega/merge_manifest.tsv	genetic-networks bundle 8baa81f0	1014	8baa81f0ea69c0d42334b4ea3313f770f698499d59fae51043329f8eec9d2c33
+merged_45panel_tarrega/panel.tsv	genetic-networks bundle 8baa81f0	3451523	2ef43b5927511c870bd68a6b56a82037a7723942233d4c96e307359027ee9302
+merged_45panel_tarrega/markers.snp	genetic-networks bundle 8baa81f0	78342453	8ded7425997160914c2f9b6e31350a6c1d9a6b9467daaca06fb66043f9a406d0
+roquetes_11_called.npz	ENA PRJEB107193 public calls	10305817	c63f90d298149a1e4fa36d91df2008f19996ff12cc1a8e824a5fed49ac091128
+erfurt_norwich_50_aut.npz	AADR v66.p1 medieval Jewish public calls	9539134	48e01165cdbca423973d25b0d4e6c76fccb38b08e7719aac03e6db4798dec89f
+tier1_full.npz	AADR v66.p1 public SNP coordinate map	41215814	9fed68dccce505a63545a2b73f4ae47dcc22104c185804abf40a7e9aed54c5dd
+v66.p1_1240K.aadr.PUB.anno	AADR v66.p1 metadata	13443726	4a8e15d0b8d5a8bd6c929ccab7ff83a17091dc91b5e0d8015d9896dd9a5f7f7a
+software_versions	toolkit_environment	0	ak=0.5.0;gk=0.2.6;gn=0.9.0;pa=0.1.0
