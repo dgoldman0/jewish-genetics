@@ -64,6 +64,18 @@ One proposed connection actually spans all three towns. A [search through the me
 
 For [modern placement](modern_placement/14_dual_carrier_placement/README.md), the strongest evidence also comes from asking exactly where the four people agree. In the [expanded network](historical_network/20_norwich_roq12_concordance/outputs/sensitivity.tsv), two modern people had to match both medieval people and overlap their measured segment by at least 4 cM. This yielded 27 qualifying groups against a mean of 6.29 in 9,999 matched reassignments. Removing the same-position requirement gave 86 against 73.70. The four-person excess persisted when the most influential Erfurt burial, I14903, was removed, with 12 groups against 4.26 expected. The position of the match carries much of the information. The grave 45 example explains why each proposed inheritance still needs a test of the chromosome copy.
 
+### Do the same Levantine burials connect the same families?
+
+[The Tell Qarassa study](https://www.nature.com/articles/s42003-022-03508-4) places two early Islamic burials in southern Syria in a wider Arabian genetic context. Comparing individual stretches of DNA lets us ask which people account for a regional resemblance. Two of the people in our comparisons also appear in [the Ancient DNA chromosome 15 study](https://github.com/dgoldman0/adna-cross-site-kinship/tree/main/52_levant_palestinian_mesoscale#chromosome-15). The overlap is in the people. Each comparison concerns a different stretch of DNA.
+
+| Chromosome and positions on GRCh37 | People compared | What the observations establish |
+|---|---|---|
+| [6, 100,289,626–106,369,045](jewish_levantine_sharing/chr6_reconstruction/README.md) | R3359 at Tell Masaikh (680–827 CE), ROQ4 at Tàrrega and two living Ashkenazi participants, B0418 and B0462 | Assuming a single shared copy fixes 257 of 269 positions. The historical genotypes are imputed. Six disagreements in the comparison with modern phase near one end leave continuity open. |
+| [1, 244,266,817–245,490,691](historical_network/24_tell_el_hesi_direction/README.md) | I11095 at Tell el-Hesi and **R3361**, a later person from Tell Masaikh (1176–1264 CE) | At 253 sites covered in both, the expected mismatch between reads was 12.6% against a median of 16.7% nearby. The comparison with I14741 at Erfurt fell short on the stricter identity check. |
+| 15, 42,765,624–47,119,751 | R3359 and I11095 with syr013 at Tell Qarassa and HGDP00649 in the Bedouin B sample | Five of six imputed segment calls span the interval. I11095 and HGDP00649 lack a qualifying call together there. |
+
+The closest agreement on chromosome 1 links two people buried in the Levant. Neither the later date at Tell el-Hesi nor the earlier burial at Tell Masaikh tells us which way their ancestors travelled. A claim that a particular copy reached a Jewish family in Europe needs evidence at that same locus.
+
 ## How far back do the regional affinities reach?
 
 The choice of comparison population can change the apparent geography. In [diaspora Study 7](medieval_jewish_diaspora/07_aegean_rome_f4/README.md) the medieval Jewish groups initially appeared much closer to Imperial Rome than to Roman Anatolia. The same preference appeared in unrelated Mediterranean controls. Much of the difference came from two burials at Cedit on the Black Sea whose ancestry also resembled the comparison outgroup. Excluding them left many central Mediterranean, Aegean and Anatolian samples hard to distinguish. The evidence supports a wider set of Mediterranean connections than the initial Roman result suggested.

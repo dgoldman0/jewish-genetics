@@ -24,6 +24,12 @@ The [row-by-row review](review/biographies.tsv) preserves all [exported labels](
 
 Of the 16 frequency-only rows in the first selection, eight have an earlier European comparison before 100 BCE. Two first meet the comparison rule in the Imperial period, three in Late Antiquity and two in medieval periods. One has no qualifying European comparison. These last eight account for the entire earlier claim of eight possible later arrivals. The [comparison rule](run_pattern_em_biographies.py#L669) takes the earliest available mean date among European samples outside the target group with probability at least 0.80 and at least one observed minor allele. Sampling, preservation and coverage all affect that date. It records an observation in Europe, leaving the place of origin and direction of transmission unresolved.
 
+### Can the regional study identify the same pattern?
+
+[Ancient DNA Study 73](https://github.com/dgoldman0/adna-cross-site-kinship/tree/main/73_regional_lineage_markers) fitted all 8,273 training people. Here the medieval exclusions left 8,267. We matched allele order and coding at each of the 39 labels and compared the fitted probabilities marker by marker. The largest absolute difference within a label had a median of 0.018 percentage points across labels and a maximum of 0.461. In the two clusters with a second rare state, the matching label was closer than its alternative in both directions. The [comparison by label](review/regional_fits.tsv) gives differences as proportions.
+
+The regional record therefore helps interpret which variants recur at these loci. All 39 profiles differ numerically between fits. Preserve the individual assignments and dates from each analysis. Their shared markers and overlapping training samples preclude counting the regional fit as an independent test of medieval enrichment.
+
 ## What changes in the Mediterranean samples?
 
 From 65,451 rare transversions, the study selected 1,741 markers enriched in both Maghreb and sub-Saharan samples and uncommon in several other groups. Transversions are base changes less susceptible to the common damage pattern in ancient DNA. A person contributes only where a call is available. The [observed rates](outputs/exp1b_allrare_control.tsv) count minor-allele equivalents per called position, with a heterozygote contributing one half.
