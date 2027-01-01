@@ -6,6 +6,8 @@ import csv
 import re
 from pathlib import Path
 
+from review import verify_review
+
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "outputs"
 FIG = HERE / "figures"
@@ -85,7 +87,7 @@ def main() -> None:
         if nm != "software_versions":
             assert len(r["sha256"]) == 64 and int(r["bytes"]) > 0, f"Bad digest/bytes for {nm}"
 
-    # 2. Five pre-registered validation gates
+    # 2. Five archived implementation checks (see the dated design comparison)
     gates = {r["gate"]: r for r in load_tsv("validation_gates.tsv")}
     assert len(gates) == 5, f"Expected 5 validation gates, got {len(gates)}"
     for gname, rec in gates.items():
@@ -174,8 +176,9 @@ def main() -> None:
         fp = FIG / fname
         assert fp.is_file() and fp.stat().st_size > 20_000, f"Missing or too small figure: {fp}"
 
+    verify_review()
     n_checked = check_public_hygiene()
-    print(f"PASS: Study 13 verified ({len(EXPECTED_TSVS)} TSVs, 5/5 gates, 216 paired Jewish cores, {n_checked} public-hygiene files clean).")
+    print(f"PASS: Study 13 archive and recount agree ({len(EXPECTED_TSVS)} TSVs, 5 recorded checks, 216 paired Jewish cores, {n_checked} public-hygiene files clean).")
 
 
 if __name__ == "__main__":
