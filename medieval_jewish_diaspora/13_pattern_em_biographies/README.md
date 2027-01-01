@@ -1,6 +1,6 @@
 # Study 13 · How far back can we trace the patterns seen in medieval Jewish burials?
 
-**Evidence review, 1 January 2027.** The 43 people from Erfurt, Tàrrega and Norwich have a higher rate of selected African-enriched alleles than the medieval northwestern European comparison group. The Italian samples also show a rise between pre-Roman and Imperial times. Can we identify particular genetic patterns in the medieval Jewish sample that first appear in Europe during that rise?
+The 43 people from Erfurt, Tàrrega and Norwich have a higher rate of selected African-enriched alleles than the medieval northwestern European comparison group. The Italian samples also show a rise between pre-Roman and Imperial times. Can we identify particular genetic patterns in the medieval Jewish sample that first appear in Europe during that rise?
 
 For the seven qualifying patterns enriched in both Maghreb and sub-Saharan samples, **every one already has a European comparison before 100 BCE**. The proposed later arrivals all came from estimates for the group in which no medieval Jewish individual reached the study's carrier threshold. The Italian comparison is still relevant to how common these alleles became. The present evidence leaves open when and through which communities the medieval families acquired them.
 
@@ -24,11 +24,7 @@ The [row-by-row review](review/biographies.tsv) preserves all [exported labels](
 
 Of the 16 frequency-only rows in the first selection, eight have an earlier European comparison before 100 BCE. Two first meet the comparison rule in the Imperial period, three in Late Antiquity and two in medieval periods. One has no qualifying European comparison. These last eight account for the entire earlier claim of eight possible later arrivals. The [comparison rule](run_pattern_em_biographies.py#L669) takes the earliest available mean date among European samples outside the target group with probability at least 0.80 and at least one observed minor allele. Sampling, preservation and coverage all affect that date. It records an observation in Europe, leaving the place of origin and direction of transmission unresolved.
 
-### Can the regional study identify the same pattern?
-
-[Ancient DNA Study 73](https://github.com/dgoldman0/adna-cross-site-kinship/tree/main/73_regional_lineage_markers) fitted all 8,273 training people. Here the medieval exclusions left 8,267. We matched allele order and coding at each of the 39 labels and compared the fitted probabilities marker by marker. The largest absolute difference within a label had a median of 0.018 percentage points across labels and a maximum of 0.461. In the two clusters with a second rare state, the matching label was closer than its alternative in both directions. The [comparison by label](review/regional_fits.tsv) gives differences as proportions.
-
-The regional record therefore helps interpret which variants recur at these loci. All 39 profiles differ numerically between fits. Preserve the individual assignments and dates from each analysis. Their shared markers and overlapping training samples preclude counting the regional fit as an independent test of medieval enrichment.
+See the [comparison of regional and medieval fits](REGIONAL_FITS.md) before using a shared pattern label across studies.
 
 ## What changes in the Mediterranean samples?
 
