@@ -1,0 +1,251 @@
+template	window	rank	id	master	source	pool	guard	site	place	mean_ce	date_source	reported	family	status	n0	n1	n2	discovery	hidden	tv	positive	minimum	rare_sites	rare_matches	rare_tv	over_limit	advance
+combined	full	1	akbari4:I46057.TW	I46057	capture	Akbari_C	0	NA	C	1050.0	mean_only	900 BP	akbari4:I46057.TW	search	646	643	133	40.5427	-8.9591	1.46	0	-8.9591	1	0	0	0	0
+combined	full	2	akbari4:I42901.TW	I42901	capture	Akbari_C	0	NA	C	-5125.0	mean_only	7075 BP	akbari4:I42901.TW	search	642	636	134	38.1397	-26.4887	-2.5253	0	-26.4887	1	0	0	0	0
+combined	full	3	I20751.AG.TW	I20751	registry	central_europe_steppe_ba	0	Köröm-Kápolnadomb (Jász-Nagykun-Szolnok County, Szolnok)	Hungary	-1250	registry	1500-1000 BCE	I20751.AG.TW	search	575	509	106	35.0749	-30.1903	-3.903	0	-30.1903	2	0	0	0	0
+combined	full	4	akbari4:I7792.AG	I7792	capture	Akbari_E	0	NA	E	-2718.0	mean_only	4668 BP	akbari4:I7783.AG	search	621	582	123	34.934	-24.2369	2.05	0	-24.2369	1	0	0	0	0
+combined	full	5	Bot17.SG	Bot17	registry	americas	0	Rio Doce Valley (Central Minas Gerais, Rio Doce)	Brazil	1650.0	registry	1450-1850 CE	Bot17.SG	search	512	507	107	33.8858	-12.1558	0.6579	0	-12.1558	15	1	1	0	0
+combined	full	6	akbari4:I46564.TW	I46564	capture	Akbari_SW	0	NA	SW	400.0	mean_only	1550 BP	akbari4:I46564.TW	search	651	651	137	33.633	-30.5383	-7.5855	0	-30.5383	0	0	0	0	0
+combined	full	7	akbari4:I44445.TW	I44445	capture	Akbari_C	0	NA	C	1425.0	mean_only	525 BP	akbari4:I43171.TW	search	638	634	135	33.4132	-6.707	-1.3449	0	-6.707	1	0	0	0	0
+combined	full	8	RKF134.AG	RKF134	registry	carpathian_migration,jewish	0	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	Hungary	650.0	registry	550-750 CE	RKF134.AG	search	577	560	117	31.9291	-21.6008	-4.4191	0	-21.6008	1	0	0	0	0
+combined	full	9	akbari4:I44327.TW	I44327	capture	Akbari_C	0	NA	C	1750.0	mean_only	200 BP	akbari4:I43171.TW	search	564	555	116	31.8185	-40.9269	-15.1401	0	-40.9269	1	0	0	0	0
+combined	full	10	akbari4:I29875.TW	I29875	capture	Akbari_C	0	NA	C	-3350.0	mean_only	5300 BP	akbari4:I29775.TW	search	655	658	141	30.7186	-17.4247	0.3048	0	-17.4247	1	0	0	0	0
+combined	full	11	akbari4:I47072.TW	I47072	capture	Akbari_SE	0	NA	SE	1350.0	mean_only	600 BP	akbari4:I47072.TW	search	647	639	131	30.5238	-45.7258	-10.8224	0	-45.7258	1	0	0	0	0
+combined	full	12	I22460.AG	I22460	registry	americas	0	Candelaria La Nueva (Cundinamarca, Soacha)	Colombia	1350.0	registry	1200-1500 CE	I22457.AG	search	554	496	107	30.2625	-54.8073	-9.3413	0	-54.8073	19	2	1	0	0
+combined	full	13	BSK002.AG	BSK002	registry	central_asia_bmac_steppe	0	Kara-Djigach Christian cemetery (Chüy Region, Ysyk-Ata District)	Kyrgyzstan	1338	registry	1338-1339 CE	BSK002.AG	search	423	391	81	29.3528	-10.5349	1.8726	0	-10.5349	1	0	0	0	0
+combined	full	14	akbari4:I14356.AG	I14356	capture	Akbari_N	0	NA	N	303.0	mean_only	1647 BP	akbari4:I14356.AG	search	500	440	91	29.141	-8.9552	-0.3605	0	-8.9552	1	0	0	0	0
+combined	full	15	I19327.AG	I19327	registry	jewish	0	Noratus (Gegharkunik Province, Gavar Municipality)	Armenia	-275.0	registry	370-197 calBCE (2210±20 BP, PSUAMS-9005)	I19327.AG	search	529	498	99	28.8322	0.0694	2.864	1	0.0694	0	0	0	0	0
+combined	full	16	akbari4:I40207_preQC.TW	I40207	capture	Akbari_E	0	NA	E	-5350.0	mean_only	7300 BP	akbari4:I40207_preQC.TW	search	531	528	114	28.6319	-4.6016	-0.3179	0	-4.6016	0	0	0	0	0
+combined	full	17	akbari4:I42368.TW	I42368	capture	Akbari_SE	0	NA	SE	150.0	mean_only	1800 BP	akbari4:I42368.TW	search	650	643	135	28.5145	19.0684	3.1363	1	19.0684	1	0	0	0	0
+combined	full	18	akbari4:I43630.TW	I43630	capture	Akbari_SE	0	NA	SE	150.0	mean_only	1800 BP	akbari4:I43630.TW	search	656	654	140	28.4905	-4.459	3.2077	0	-4.459	1	0	0	0	0
+combined	full	19	AHS54.SG	AHS54	registry	carpathian_migration	0	Zalavár-Vársziget-Hadrianus-Templom (Zala County, Keszthely)	Hungary	1150.0	registry	1000-1300 CE	AHS54.SG	search	528	533	118	28.4444	-21.5687	-9.7624	0	-21.5687	1	0	0	0	0
+combined	full	20	akbari4:S47497_Fluffle.18_SQ.TW	I47497	capture	Akbari_C	0	NA	C	650.0	mean_only	1300 BP	akbari4:S47497_Fluffle.18_SQ.TW	search	637	635	130	28.259	-28.6629	-8.355	0	-28.6629	1	0	0	0	0
+combined	full	21	I24556.AG	I24556	registry	punic_greek_med	0	Birgi (Sicily, Trapani, Marsala)	Italy	-542.0	registry	745-409 calBCE (2435±20 BP, PSUAMS-9228)	I24556.AG	search	509	432	83	28.0275	-19.3121	-4.0229	0	-19.3121	1	0	0	0	0
+combined	full	22	akbari4:I29654.TW	I29654	capture	Akbari_SW	0	NA	SW	-1375.0	mean_only	3325 BP	akbari4:I29654.TW	search	573	544	114	27.9223	-27.4192	-6.3666	0	-27.4192	0	0	0	0	0
+combined	full	23	VK538.SG	VK538	registry	medieval_mediterranean	1	Cancarro (Apulia, Foggia)	Italy	1150.0	registry	1000-1300 CE	VK538.SG	search	486	462	108	27.8985	7.7881	-1.5499	0	7.7881	2	1	0	0	0
+combined	full	24	I25418.AG	I25418	registry	americas	0	Nueva Esperanza (Cundinamarca, Bogotá)	Colombia	850.0	registry	700-1000 CE	I22637.AG	search	548	481	100	27.278	-73.0366	-15.1077	0	-73.0366	18	2	1	0	0
+combined	full	25	akbari4:I41615_preQC.TW	I41615	capture	Akbari_SE	0	NA	SE	1150.0	mean_only	800 BP	akbari4:I41615_preQC.TW	search	649	652	140	26.7441	-15.888	-8.0981	0	-15.888	1	0	0	0	0
+combined	first	1	I19327.AG	I19327	registry	jewish	0	Noratus (Gegharkunik Province, Gavar Municipality)	Armenia	-275.0	registry	370-197 calBCE (2210±20 BP, PSUAMS-9005)	I19327.AG	search	230	222	48	36.5328	4.9468	2.4312	1	4.9468	0	0	0	0	0
+combined	first	2	RKF262.AG	RKF262	registry	carpathian_migration	0	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	Hungary	600.0	registry	550-850 CE	RKF262.AG	search	234	224	49	29.3984	4.3018	1.5891	1	4.3018	1	0	0	0	0
+combined	first	3	Bot17.SG	Bot17	registry	americas	0	Rio Doce Valley (Central Minas Gerais, Rio Doce)	Brazil	1650.0	registry	1450-1850 CE	Bot17.SG	search	204	205	49	28.1754	2.1658	4.5492	1	2.1658	8	1	1	0	0
+combined	first	4	akbari4:I45357.TW	I45357	capture	Akbari_SW	0	NA	SW	750.0	mean_only	1200 BP	akbari4:I45357.TW	search	234	220	51	26.1395	-16.6369	-3.5697	0	-16.6369	0	0	0	0	0
+combined	first	5	akbari4:I46057.TW	I46057	capture	Akbari_C	0	NA	C	1050.0	mean_only	900 BP	akbari4:I46057.TW	search	259	241	54	25.3525	12.933	5.4096	1	12.933	1	0	0	0	0
+combined	first	6	akbari4:I38981.TW	I38981	capture	Akbari_SE	0	NA	SE	300.0	mean_only	1650 BP	akbari4:I38981.TW	search	262	243	54	25.2539	12.3511	2.7433	1	12.3511	1	0	0	0	0
+combined	first	7	akbari4:I44478.TW	I44478	capture	Akbari_SW	0	NA	SW	400.0	mean_only	1550 BP	akbari4:I44478.TW	search	244	236	52	24.9859	-11.8973	-2.8251	0	-11.8973	0	0	0	0	0
+combined	first	8	KBS19.SG	KBS19	registry	carpathian_migration	0	Himód-Káposztásföldek (Győr-Moson-Sopron County, Kapuvár)	Hungary	1050.0	registry	900-1200 CE	KBS19.SG	search	203	171	38	24.8788	-20.2282	-4.0361	0	-20.2282	1	0	0	0	0
+combined	first	9	I11215.AG	I11215	registry	americas	0	Cable Bogotá (Cundinamarca, Bogotá)	Colombia	1330.0	registry	1277-1384 calCE (685±20 BP, PSUAMS-6985)*	I11215.AG	search	209	186	44	24.8572	13.7148	7.126	1	13.7148	8	2	1	0	0
+combined	first	10	akbari4:I29066.AG	I29066	capture	Akbari_SW	0	NA	SW	-501.0	mean_only	2451 BP	akbari4:I29066.AG	search	229	220	48	24.1016	-2.5362	0.6476	0	-2.5362	0	0	0	0	0
+combined	first	11	akbari4:I37399.TW	I37399	capture	Akbari_SW	0	NA	SW	-700.0	mean_only	2650 BP	akbari4:I37399.TW	search	252	234	53	23.2585	9.368	7.3318	1	9.368	0	0	0	0	0
+combined	first	12	I7187.SG	I7187	registry	central_europe_neolithic_ca	0	Makotřasy (Central Bohemian Region, Kladno District)	Czechia	-4094	registry	4227-3986 calBCE (5260±20 BP, PSUAMS-4404)	I7187.SG	search	257	247	56	22.8836	-21.0656	-1.6913	0	-21.0656	1	0	0	0	0
+combined	first	13	akbari4:I7792.AG	I7792	capture	Akbari_E	0	NA	E	-2718.0	mean_only	4668 BP	akbari4:I7783.AG	search	246	231	54	22.7439	18.0972	7.6264	1	18.0972	1	0	0	0	0
+combined	first	14	VEM016	VEM016	registry		1	Velim	Croatia	782	registry	688-877 CE	VEM016	search	219	195	51	22.6744	-20.1119	-0.6794	0	-20.1119	2	1	1	0	0
+combined	first	15	akbari4:I46709.TW	I46709	capture	Akbari_SE	0	NA	SE	-650.0	mean_only	2600 BP	akbari4:I46709.TW	search	258	247	55	22.3693	-4.7196	-0.2603	0	-4.7196	1	0	0	0	0
+combined	first	16	I22203.AG.TW	I22203	registry	pontic_volga_steppe_ba	0	S'yezzheye (Samara Oblast, Bogatovsky District, S'yezzheye Village)	Russia	-4791	registry	4881-4720 calBCE (5925±25 BP, PSUAMS-8842)	I22203.AG.TW	search	261	236	52	21.7946	13.1411	4.4883	1	13.1411	1	0	0	0	0
+combined	first	17	akbari4:I29183.TW	I29183	capture	Akbari_SW	0	NA	SW	-5682.0	mean_only	7632 BP	akbari4:I29183.TW	search	230	222	49	21.537	7.1466	0.8585	1	7.1466	0	0	0	0	0
+combined	first	18	akbari4:I29001.AG	I29001	capture	Akbari_SW	0	NA	SW	-508.0	mean_only	2458 BP	akbari4:I28993.AG	search	229	203	41	21.3119	5.0175	1.0553	1	5.0175	0	0	0	0	0
+combined	first	19	akbari4:I42901.TW	I42901	capture	Akbari_C	0	NA	C	-5125.0	mean_only	7075 BP	akbari4:I42901.TW	search	256	241	54	21.1301	20.4867	8.1376	1	20.4867	1	0	0	0	0
+combined	first	20	akbari4:I42932.TW	I42932	capture	Akbari_SW	0	NA	SW	-600.0	mean_only	2550 BP	I43046.TW	search	256	242	54	21.0408	7.0134	-0.8744	0	7.0134	0	0	0	0	0
+combined	first	21	akbari4:I32555.TW	I32555	capture	Akbari_SW	0	NA	SW	-2775.0	mean_only	4725 BP	akbari4:I32555.TW	search	252	242	55	20.9572	1.1139	1.9145	1	1.1139	0	0	0	0	0
+combined	first	22	pcw361.SG	pcw361	registry	central_europe_steppe_ba	1	Łubcze (Lublin Province, Tomaszów County, Jarczów)	Poland	-2350	registry	2500-2200 BCE	pcw361.SG	search	247	219	52	20.8653	11.8301	6.4132	1	11.8301	1	0	0	0	0
+combined	first	23	I6894.AG	I6894	registry	south_asia_himalayas	0	Saidu Sharif (Khyber Pakhtunkwa, Swat Valley)	Pakistan	-300	registry	400-200 BCE	I6894.AG	search	244	223	52	20.839	8.257	0.9263	1	8.257	1	0	0	0	0
+combined	first	24	akbari4:I44753.TW	I44753	capture	Akbari_SW	0	NA	SW	-850.0	mean_only	2800 BP	akbari4:I44753.TW	search	258	241	54	20.7393	4.3517	2.2182	1	4.3517	0	0	0	0	0
+combined	first	25	VK538.SG	VK538	registry	medieval_mediterranean	1	Cancarro (Apulia, Foggia)	Italy	1150.0	registry	1000-1300 CE	VK538.SG	search	195	174	42	20.6277	9.6801	1.7972	1	9.6801	2	1	0	0	0
+combined	second	1	Kretuonas4.AG	Kretuonas4	registry	europe_paleo_meso	1	Kretuonas 1B	Lithuania	-4400	registry	4500-4300 BCE	Kretuonas1.AG	search	367	347	75	28.3455	-7.194	-1.337	0	-7.194	0	0	0	0	0
+combined	second	2	VK1.SG	VK1	registry	americas	0	64 (Eastern Settlement)	Greenland	1000.0	registry	900-1100 CE	VK1.SG	search	408	391	84	27.7781	-5.6102	1.784	0	-5.6102	9	1	0	0	0
+combined	second	3	VK448.SG	VK448	registry	viking_scandinavia	1	Ringsaker nor (Nor South, Innlandet, Hedmark)	Norway	900	registry	700-1100 CE	VK448.SG	search	379	367	75	26.6069	-2.1014	-1.2396	0	-2.1014	0	0	0	0	0
+combined	second	4	akbari4:I45411_preQC.TW	I45411	capture	Akbari_SW	0	NA	SW	-300.0	mean_only	2250 BP	I43046.TW	search	405	387	85	26.1942	1.6831	3.6587	1	1.6831	0	0	0	0	0
+combined	second	5	akbari4:I39600.TW	I39600	capture	Akbari_SE	0	NA	SE	609.0	mean_only	1341 BP	akbari4:I39600.TW	search	404	379	86	25.9783	7.7819	-0.7764	0	7.7819	0	0	0	0	0
+combined	second	6	akbari4:I43248.TW	I43248	capture	Akbari_C	0	NA	C	1700.0	mean_only	250 BP	akbari4:I43248.TW	search	358	324	67	25.5681	-11.7783	0.0086	0	-11.7783	0	0	0	0	0
+combined	second	7	akbari4:I37153.TW	I37153	capture	Akbari_SW	0	NA	SW	-2000.0	mean_only	3950 BP	akbari4:I35553.TW	search	410	393	86	25.5376	-1.304	-1.0574	0	-1.304	0	0	0	0	0
+combined	second	8	CSK036.AG	CSK036	registry	carpathian_migration	0	Csokorgasse (Vienna)	Austria	700.0	registry	600-800 CE	A1809.AG	search	300	295	62	25.2931	20.7461	0.0069	1	20.7461	0	0	0	0	0
+combined	second	9	akbari4:I40857.TW	I40857	capture	Akbari_SW	0	NA	SW	-300.0	mean_only	2250 BP	I43046.TW	search	401	383	83	25.1019	5.0816	6.1621	1	5.0816	0	0	0	0	0
+combined	second	10	akbari4:I47104.TW	I47104	capture	Akbari_SE	0	NA	SE	1350.0	mean_only	600 BP	akbari4:I47104.TW	search	408	387	83	24.16	-30.6051	-7.5085	0	-30.6051	0	0	0	0	0
+combined	second	11	KFJ021.AG	KFJ021	registry	carpathian_migration	0	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	Hungary	775.0	registry	700-850 CE	A1809.AG	search	354	341	71	23.9468	1.9473	2.7549	1	1.9473	0	0	0	0	0
+combined	second	12	akbari4:I38651.TW	I38651	capture	Akbari_C	0	NA	C	850.0	mean_only	1100 BP	akbari4:I38651.TW	search	395	373	79	23.1806	-12.5363	-3.8375	0	-12.5363	0	0	0	0	0
+combined	second	13	RKO012.AG	RKO012	registry	carpathian_migration	0	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	Hungary	600.0	registry	550-850 CE	RKO012.AG	search	305	292	60	23.0827	-13.1765	-1.1805	0	-13.1765	0	0	0	0	0
+combined	second	14	akbari4:I28389.AG.TW	I28389	capture	Akbari_SE	0	NA	SE	700.0	mean_only	1250 BP	I28388.AG.TW	search	404	391	87	22.8822	-22.4151	-2.2743	0	-22.4151	0	0	0	0	0
+combined	second	15	akbari4:I43807.TW	I43807	capture	Akbari_SE	0	NA	SE	250.0	mean_only	1700 BP	akbari4:I43807.TW	search	394	381	84	22.7113	9.4931	-2.0571	0	9.4931	0	0	0	0	0
+combined	second	16	akbari4:I46215.TW	I46215	capture	Akbari_SW	0	NA	SW	-650.0	mean_only	2600 BP	STR480.SG	search	402	384	82	22.6317	2.4399	-1.0999	0	2.4399	0	0	0	0	0
+combined	second	17	CGG_2_107436.SG	CGG_2_107436	registry	iron_age_nw_europe	0	Øbjergaard (Zealand)	Denmark	80.0	registry	50 calBCE - 54 calCE (1948±52 BP, UCIAMS-275219)	CGG_2_107436.SG	search	337	317	68	22.3505	2.7319	1.809	1	2.7319	0	0	0	0	0
+combined	second	18	I20186.AG	I20186	registry	balkans_adriatic_ia	0	Kapitan-Andreevo (Haskovo Province, Svilengrad Municipality)	Bulgaria	-800	registry	1100-500 BCE	I20186.AG	search	299	286	56	22.0293	-5.0268	-1.2594	0	-5.0268	0	0	0	0	0
+combined	second	19	I30423.TW	I30423	registry	central_europe_neolithic_ca	0	Asparn Schletz (Niederösterreich, Mistelbach)	Austria	-5150	registry	5300-5000 BCE	I30423.TW	search	411	390	84	21.6342	-9.5935	-6.2697	0	-9.5935	0	0	0	0	0
+combined	second	20	akbari4:I40206_preQC.TW	I40206	capture	Akbari_E	0	NA	E	-5350.0	mean_only	7300 BP	akbari4:I39313.TW	search	408	388	83	21.4723	21.0458	3.1298	1	21.0458	0	0	0	0	0
+combined	second	21	akbari4:I47027.TW	I47027	capture	Akbari_SE	0	NA	SE	1350.0	mean_only	600 BP	akbari4:I47018.TW	search	409	392	86	21.4221	-10.5321	4.0305	0	-10.5321	0	0	0	0	0
+combined	second	22	akbari4:I44621.TW	I44621	capture	Akbari_SE	0	NA	SE	700.0	mean_only	1250 BP	akbari4:I44621.TW	search	405	389	85	21.29	2.5825	1.5063	1	2.5825	0	0	0	0	0
+combined	second	23	LTH01.SG	LTH01	registry	iron_age_nw_europe	0	Langton Herring (England, Dorset)	United Kingdom	-16.0	registry	106 calBCE - 71 calCE (2028±29 BP, UBA-29849)	LTH01.SG	search	372	369	84	21.1917	-11.4992	1.2262	0	-11.4992	0	0	0	0	0
+combined	second	24	akbari4:I47324.TW	I47324	capture	Akbari_C	0	NA	C	650.0	mean_only	1300 BP	akbari4:I47324.TW	search	398	372	80	20.9823	-31.0459	-8.3201	0	-31.0459	0	0	0	0	0
+combined	second	25	VK179.SG	VK179	registry	americas	0	029a (Eastern Settlement)	Greenland	1050.0	registry	900-1200 CE	VK179.SG	search	364	328	75	20.5886	-0.3343	-0.1085	0	-0.3343	8	2	0	0	0
+combined	left	1	akbari4:I40955.TW	I40955	capture	Akbari_SE	0	NA	SE	550.0	mean_only	1400 BP	akbari4:I34429.TW	search	420	342	84	39.9512	-0.1775	-0.4707	0	-0.1775	1	0	0	0	0
+combined	left	2	akbari4:I47013.TW	I47013	capture	Akbari_SE	0	NA	SE	1250.0	mean_only	700 BP	akbari4:I47013.TW	search	422	347	85	36.6536	-0.4065	-0.0349	0	-0.4065	1	0	0	0	0
+combined	left	3	akbari4:I46190.TW	I46190	capture	Akbari_SW	0	NA	SW	-650.0	mean_only	2600 BP	STR480.SG	search	419	345	85	36.3957	0.7781	0.5968	1	0.7781	1	0	0	0	0
+combined	left	4	akbari4:I37155.TW	I37155	capture	Akbari_SW	0	NA	SW	-2000.0	mean_only	3950 BP	akbari4:I35548.TW	search	360	295	64	32.3361	7.9949	1.848	1	7.9949	0	0	0	0	0
+combined	left	5	I11215.AG	I11215	registry	americas	0	Cable Bogotá (Cundinamarca, Bogotá)	Colombia	1330.0	registry	1277-1384 calCE (685±20 BP, PSUAMS-6985)*	I11215.AG	search	317	243	63	31.6855	-12.3348	-1.8244	0	-12.3348	9	2	1	0	0
+combined	left	6	akbari4:I41978.TW	I41978	capture	Akbari_SW	0	NA	SW	-400.0	mean_only	2350 BP	akbari4:I41978.TW	search	417	341	84	31.2564	3.4133	0.108	1	3.4133	1	0	0	0	0
+combined	left	7	akbari4:I42804.TW	I42804	capture	Akbari_N	0	NA	N	-259.0	mean_only	2209 BP	akbari4:I42804.TW	search	421	345	81	31.1083	14.228	4.2677	1	14.228	1	0	0	0	0
+combined	left	8	akbari4:I43091.TW	I43091	capture	Akbari_SW	0	NA	SW	-450.0	mean_only	2400 BP	I43046.TW	search	422	349	85	30.9259	8.6637	-2.1939	0	8.6637	0	0	0	0	0
+combined	left	9	akbari4:I46614.TW	I46614	capture	Akbari_SW	0	NA	SW	400.0	mean_only	1550 BP	akbari4:I46614.TW	search	424	351	86	30.8796	0.1312	-2.9588	0	0.1312	1	0	0	0	0
+combined	left	10	Bot17.SG	Bot17	registry	americas	0	Rio Doce Valley (Central Minas Gerais, Rio Doce)	Brazil	1650.0	registry	1450-1850 CE	Bot17.SG	search	352	279	73	30.0306	8.0096	5.4296	1	8.0096	8	1	1	0	0
+combined	left	11	VK538.SG	VK538	registry	medieval_mediterranean	1	Cancarro (Apulia, Foggia)	Italy	1150.0	registry	1000-1300 CE	VK538.SG	search	317	250	64	29.6116	13.089	5.2522	1	13.089	2	1	0	0	0
+combined	left	12	akbari4:I42901.TW	I42901	capture	Akbari_C	0	NA	C	-5125.0	mean_only	7075 BP	akbari4:I42901.TW	search	416	345	83	29.263	11.1313	3.6015	1	11.1313	1	0	0	0	0
+combined	left	13	akbari4:I29066.AG	I29066	capture	Akbari_SW	0	NA	SW	-501.0	mean_only	2451 BP	akbari4:I29066.AG	search	351	284	71	28.9219	-3.018	3.7774	0	-3.018	0	0	0	0	0
+combined	left	14	I2379.AG	I2379	registry	central_europe_neolithic_ca	0	Hejőkürt-Lidl-logisztikai-központ (Borsod-Abaúj-Zemplén County, Tiszaújváros)	Hungary	-5034	registry	5209-4855 calBCE (6100±40 BP, Poz-88115)	I2379.AG	search	277	216	49	28.5808	-2.6825	0.4236	0	-2.6825	0	0	0	0	0
+combined	left	15	KPM-14.SG	KPM-14	registry	carpathian_migration	0	Kiskőrös-Pohibuj-Mackódűlő (Bács-Kiskun County, Kecskemét)	Hungary	625.0	registry	600-650 CE	KPM-14.SG	search	373	282	69	28.5647	-4.3397	-0.7041	0	-4.3397	1	0	0	0	0
+combined	left	16	I33893.TW	I33893	registry	jewish	0	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	Croatia	400.0	registry	300-500 CE	I33809.TW	search	402	332	81	28.3929	-3.7751	-0.2498	0	-3.7751	1	0	0	0	0
+combined	left	17	I6894.AG	I6894	registry	south_asia_himalayas	0	Saidu Sharif (Khyber Pakhtunkwa, Swat Valley)	Pakistan	-300	registry	400-200 BCE	I6894.AG	search	381	302	79	28.2286	7.3606	4.9044	1	7.3606	1	0	0	0	0
+combined	left	18	akbari4:I44384_preQC.TW	I44384	capture	Akbari_C	0	NA	C	1750.0	mean_only	200 BP	akbari4:I44384_preQC.TW	search	367	305	72	28.1181	-7.0489	-3.2686	0	-7.0489	1	0	0	0	0
+combined	left	19	I0112.SG	I0112	registry	central_europe_steppe_ba	0	Quedlinburg-12 (Saxony-Anhalt, Landkreis Harz)	Germany	-2274	registry	2455-2141 calBCE (3820±42 BP, Erl-7038)	I0112.SG	search	424	345	85	27.9185	-0.1517	2.0364	0	-0.1517	1	0	0	0	0
+combined	left	20	akbari4:I47231.TW	I47231	capture	Akbari_SE	0	NA	SE	-5350.0	mean_only	7300 BP	akbari4:I47231.TW	search	419	348	85	27.7583	-0.522	-2.9501	0	-0.522	1	0	0	0	0
+combined	left	21	akbari4:I29183.TW	I29183	capture	Akbari_SW	0	NA	SW	-5682.0	mean_only	7632 BP	akbari4:I29183.TW	search	367	295	72	27.6228	0.8599	-0.3938	0	0.8599	0	0	0	0	0
+combined	left	22	akbari4:I44389_preQC.TW	I44389	capture	Akbari_C	0	NA	C	1275.0	mean_only	675 BP	akbari4:I44387_preQC.TW	search	413	331	79	27.0665	9.6695	1.4708	1	9.6695	1	0	0	0	0
+combined	left	23	I10006.AG	I10006	registry	central_europe_neolithic_ca	0	Polgár-Basatanya (Hajdú-Bihar County, Hajdúnánás)	Hungary	-4175	registry	4350-4000 BCE	I10006.AG	search	353	280	66	26.7113	-3.5575	-1.7525	0	-3.5575	0	0	0	0	0
+combined	left	24	akbari4:I41199.TW	I41199	capture	Akbari_SE	0	NA	SE	350.0	mean_only	1600 BP	akbari4:I41199.TW	search	421	353	86	26.5246	8.7429	-0.554	0	8.7429	1	0	0	0	0
+combined	left	25	akbari4:I7792.AG	I7792	capture	Akbari_E	0	NA	E	-2718.0	mean_only	4668 BP	akbari4:I7783.AG	search	397	324	83	26.4751	24.1279	5.8353	1	24.1279	1	0	0	0	0
+combined	overlap	1	akbari4:I39272.TW	I39272	capture	Akbari_E	0	NA	E	-5350.0	mean_only	7300 BP	akbari4:I39238.TW	search	249	270	63	25.8666	0.3072	2.0176	1	0.3072	0	0	0	0	0
+combined	overlap	2	RKF143.AG	RKF143	registry	carpathian_migration	0	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	Hungary	725.0	registry	650-800 CE	RKC002.AG	search	221	241	57	25.7834	-9.1317	-1.2346	0	-9.1317	0	0	0	0	0
+combined	overlap	3	I0705.SG	I0705	registry	europe_paleo_meso	0	Dzhulyunitsa	Bulgaria	-5553	registry	5621-5481 calBCE (6615±30 BP, PSUAMS-1836)	I0705.SG	search	226	255	59	24.9349	40.8568	9.7866	1	24.9349	0	0	0	0	0
+combined	overlap	4	akbari4:I43069.TW	I43069	capture	Akbari_SW	0	NA	SW	-450.0	mean_only	2400 BP	I43046.TW	search	251	274	63	20.7597	25.7406	6.6106	1	20.7597	0	0	0	0	0
+combined	overlap	5	CSK036.AG	CSK036	registry	carpathian_migration	0	Csokorgasse (Vienna)	Austria	700.0	registry	600-800 CE	A1809.AG	search	193	209	50	19.5979	12.7975	-2.8371	0	12.7975	0	0	0	0	0
+combined	overlap	6	akbari4:I44549.TW	I44549	capture	Akbari_SW	0	NA	SW	600.0	mean_only	1350 BP	akbari4:I44549.TW	search	247	273	62	18.2514	6.4634	-2.3609	0	6.4634	0	0	0	0	0
+combined	overlap	7	akbari4:I44880.TW	I44880	capture	Akbari_SW	0	NA	SW	-600.0	mean_only	2550 BP	akbari4:I44880.TW	search	224	236	52	17.9332	-10.9293	-3.1993	0	-10.9293	0	0	0	0	0
+combined	overlap	8	Log02.SG	Log02	registry	aegean_anatolia_ba	0	Elati-Logkas site (Kozani, Elati)	Greece	-2300.0	registry	2600-2000 BCE	Log02.SG	search	256	284	67	17.9097	-18.0679	-4.8093	0	-18.0679	0	0	0	0	0
+combined	overlap	9	akbari4:I44269_preQC.TW	I44269	capture	Akbari_SW	0	NA	SW	-450.0	mean_only	2400 BP	akbari4:I10700.AG	search	249	276	66	17.8572	-7.9378	-2.6036	0	-7.9378	0	0	0	0	0
+combined	overlap	10	KFJ021.AG	KFJ021	registry	carpathian_migration	0	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	Hungary	775.0	registry	700-850 CE	A1809.AG	search	219	246	59	17.7311	2.6106	6.2668	1	2.6106	0	0	0	0	0
+combined	overlap	11	akbari4:I42402.TW	I42402	capture	Akbari_SE	0	NA	SE	150.0	mean_only	1800 BP	akbari4:I42402.TW	search	254	272	61	17.5957	-19.7732	-3.9477	0	-19.7732	0	0	0	0	0
+combined	overlap	12	akbari4:I39240.TW	I39240	capture	Akbari_E	0	NA	E	-5350.0	mean_only	7300 BP	akbari4:I39238.TW	search	201	213	53	17.444	19.656	5.5643	1	17.444	0	0	0	0	0
+combined	overlap	13	akbari4:I44459.TW	I44459	capture	Akbari_C	0	NA	C	1575.0	mean_only	375 BP	akbari4:I44459.TW	search	219	231	52	17.3514	4.7184	-0.6857	0	4.7184	0	0	0	0	0
+combined	overlap	14	akbari4:I43713.TW	I43713	capture	Akbari_SE	0	NA	SE	250.0	mean_only	1700 BP	akbari4:I43713.TW	search	247	275	65	17.3323	-6.5291	-0.7528	0	-6.5291	0	0	0	0	0
+combined	overlap	15	VERT107.SG	VERT107	registry	pontic_volga_steppe_ba	1	Verteba Cave (Ternopil Oblast, Chortkiv District, Bilche-Zolote Municipality)	Ukraine	-3650	registry	3800-3500 BCE	VERT107.SG	search	183	202	51	16.8426	4.3797	-1.2897	0	4.3797	1	1	0	0	0
+combined	overlap	16	CGG_2_023709.SG	CGG_2_023709	registry	iron_age_nw_europe	0	Les_Moidons (Bourgogne_Franche_Compt)	France	-604.0	registry	610-450 calBCE (2480±80 BP)	CGG_2_023659.SG	search	258	285	67	16.8282	8.8556	3.8274	1	8.8556	0	0	0	0	0
+combined	overlap	17	akbari4:I42585.TW	I42585	capture	Akbari_E	0	NA	E	1000.0	mean_only	950 BP	akbari4:I42585.TW	search	242	272	63	16.7047	9.2753	0.3865	1	9.2753	0	0	0	0	0
+combined	overlap	18	akbari4:I40161.TW	I40161	capture	Akbari_E	0	NA	E	-5353.0	mean_only	7303 BP	akbari4:I39313.TW	search	250	277	65	16.469	24.6258	4.6394	1	16.469	0	0	0	0	0
+combined	overlap	19	akbari4:I42600.TW	I42600	capture	Akbari_SE	0	NA	SE	-4000.0	mean_only	5950 BP	akbari4:I42600.TW	search	256	280	64	16.4639	-9.1469	-3.1368	0	-9.1469	0	0	0	0	0
+combined	overlap	20	akbari4:I35053.TW	I35053	capture	Akbari_C	0	NA	C	-600.0	mean_only	2550 BP	akbari4:I35053.TW	search	255	276	63	16.4478	13.0181	-1.5133	0	13.0181	0	0	0	0	0
+combined	overlap	21	akbari4:I37871.TW	I37871	capture	Akbari_SW	0	NA	SW	-2500.0	mean_only	4450 BP	akbari4:I37871.TW	search	248	270	62	16.3704	-0.0875	-0.4655	0	-0.0875	0	0	0	0	0
+combined	overlap	22	akbari4:I31875.TW	I31875	capture	Akbari_SW	0	NA	SW	150.0	mean_only	1800 BP	akbari4:I31875.TW	search	249	275	65	16.2849	6.5915	2.6071	1	6.5915	0	0	0	0	0
+combined	overlap	23	akbari4:I36629_enhanced.TW	I36629	capture	Akbari_SW	0	NA	SW	-2000.0	mean_only	3950 BP	akbari4:I35548.TW	search	259	284	66	15.9705	9.8937	-0.2905	0	9.8937	0	0	0	0	0
+combined	overlap	24	akbari4:I35780.TW	I35780	capture	Akbari_SW	0	NA	SW	-750.0	mean_only	2700 BP	akbari4:I35780.TW	search	238	267	63	15.9619	-3.8592	-0.2591	0	-3.8592	0	0	0	0	0
+combined	overlap	25	akbari4:I46364.TW	I46364	capture	Akbari_SW	0	NA	SW	500.0	mean_only	1450 BP	akbari4:I46364.TW	search	249	272	62	15.6654	-1.5182	-1.6322	0	-1.5182	0	0	0	0	0
+ancient	full	1	akbari4:I42901.TW	I42901	capture	Akbari_C	0	NA	C	-5125.0	mean_only	7075 BP	akbari4:I42901.TW	search	616	626	133	41.9728	-28.4034	-2.6143	0	-28.4034	1	0	0	0	0
+ancient	full	2	Bot17.SG	Bot17	registry	americas	0	Rio Doce Valley (Central Minas Gerais, Rio Doce)	Brazil	1650.0	registry	1450-1850 CE	Bot17.SG	search	491	500	106	37.5629	-9.5327	0.5687	0	-9.5327	13	1	1	0	0
+ancient	full	3	akbari4:I46564.TW	I46564	capture	Akbari_SW	0	NA	SW	400.0	mean_only	1550 BP	akbari4:I46564.TW	search	624	641	136	37.4936	-28.3115	-6.8924	0	-28.3115	0	0	0	0	0
+ancient	full	4	akbari4:I29654.TW	I29654	capture	Akbari_SW	0	NA	SW	-1375.0	mean_only	3325 BP	akbari4:I29654.TW	search	548	534	113	35.7001	-27.1057	-5.6735	0	-27.1057	0	0	0	0	0
+ancient	full	5	akbari4:I42368.TW	I42368	capture	Akbari_SE	0	NA	SE	150.0	mean_only	1800 BP	akbari4:I42368.TW	search	623	633	134	35.6003	22.2095	3.0489	1	22.2095	1	0	0	0	0
+ancient	full	6	I22460.AG	I22460	registry	americas	0	Candelaria La Nueva (Cundinamarca, Soacha)	Colombia	1350.0	registry	1200-1500 CE	I22457.AG	search	531	486	106	35.4377	-51.6869	-9.4305	0	-51.6869	17	2	1	0	0
+ancient	full	7	akbari4:I44445.TW	I44445	capture	Akbari_C	0	NA	C	1425.0	mean_only	525 BP	akbari4:I43171.TW	search	611	625	134	34.7565	-6.1113	-1.4446	0	-6.1113	1	0	0	0	0
+ancient	full	8	akbari4:I41615_preQC.TW	I41615	capture	Akbari_SE	0	NA	SE	1150.0	mean_only	800 BP	akbari4:I41615_preQC.TW	search	622	642	139	34.4915	-13.5197	-8.1845	0	-13.5197	1	0	0	0	0
+ancient	full	9	akbari4:I29875.TW	I29875	capture	Akbari_C	0	NA	C	-3350.0	mean_only	5300 BP	akbari4:I29775.TW	search	628	648	140	34.052	-15.8642	0.2051	0	-15.8642	1	0	0	0	0
+ancient	full	10	akbari4:I40207_preQC.TW	I40207	capture	Akbari_E	0	NA	E	-5350.0	mean_only	7300 BP	akbari4:I40207_preQC.TW	search	509	519	113	33.4992	-2.6424	-0.4107	0	-2.6424	0	0	0	0	0
+ancient	full	11	akbari4:I46057.TW	I46057	capture	Akbari_C	0	NA	C	1050.0	mean_only	900 BP	akbari4:I46057.TW	search	620	633	132	33.4655	-11.2847	1.3607	0	-11.2847	1	0	0	0	0
+ancient	full	12	akbari4:S47975_Pickle.28_SQ.TW	I47975	capture	Akbari_C	0	NA	C	650.0	mean_only	1300 BP	akbari4:S47975_Pickle.28_SQ.TW	search	627	641	139	33.4407	-42.5959	-8.4698	0	-42.5959	1	0	0	0	0
+ancient	full	13	akbari4:I30817.TW	I30817	capture	Akbari_SW	0	NA	SW	-500.0	mean_only	2450 BP	akbari4:I30817.TW	search	592	603	125	33.4002	-0.8787	3.3229	0	-0.8787	0	0	0	0	0
+ancient	full	14	akbari4:I7792.AG	I7792	capture	Akbari_E	0	NA	E	-2718.0	mean_only	4668 BP	akbari4:I7783.AG	search	595	573	122	32.567	-24.2922	1.953	0	-24.2922	1	0	0	0	0
+ancient	full	15	I20751.AG.TW	I20751	registry	central_europe_steppe_ba	0	Köröm-Kápolnadomb (Jász-Nagykun-Szolnok County, Szolnok)	Hungary	-1250	registry	1500-1000 BCE	I20751.AG.TW	search	549	499	105	32.3717	-29.5677	-3.9851	0	-29.5677	2	0	0	0	0
+ancient	full	16	akbari4:I14356.AG	I14356	capture	Akbari_N	0	NA	N	303.0	mean_only	1647 BP	akbari4:I14356.AG	search	476	431	90	31.8983	-7.8772	-0.4597	0	-7.8772	1	0	0	0	0
+ancient	full	17	VK1.SG	VK1	registry	americas	0	64 (Eastern Settlement)	Greenland	1000.0	registry	900-1100 CE	VK1.SG	search	632	637	135	31.7347	2.4032	1.1551	1	2.4032	16	2	1	0	0
+ancient	full	18	akbari4:I29775.TW	I29775	capture	Akbari_C	0	NA	C	-3350.0	mean_only	5300 BP	akbari4:I29775.TW	search	535	516	105	31.0506	-25.7849	-8.8893	0	-25.7849	1	0	0	0	0
+ancient	full	19	akbari4:I43736.TW	I43736	capture	Akbari_SE	0	NA	SE	250.0	mean_only	1700 BP	akbari4:I43736.TW	search	618	639	137	31.0135	-20.8609	4.7708	0	-20.8609	1	0	0	0	0
+ancient	full	20	akbari4:S47497_Fluffle.18_SQ.TW	I47497	capture	Akbari_C	0	NA	C	650.0	mean_only	1300 BP	akbari4:S47497_Fluffle.18_SQ.TW	search	610	625	129	30.9996	-25.4863	-8.4543	0	-25.4863	1	0	0	0	0
+ancient	full	21	I11674.AG	I11674	registry	iron_age_nw_europe	0	Kesznyéten-Szérűskert (Borsod-Abaúj-Zemplén County, Tiszaújváros)	Hungary	-450.0	registry	550-350 BCE	I11674.AG	search	565	543	117	30.4878	-31.1782	-0.4285	0	-31.1782	1	0	0	0	0
+ancient	full	22	I11215.AG	I11215	registry	americas	0	Cable Bogotá (Cundinamarca, Bogotá)	Colombia	1330.0	registry	1277-1384 calCE (685±20 BP, PSUAMS-6985)*	I11215.AG	search	428	396	76	29.5662	-35.1895	-8.1075	0	-35.1895	13	2	1	0	0
+ancient	full	23	RKF134.AG	RKF134	registry	carpathian_migration,jewish	0	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	Hungary	650.0	registry	550-750 CE	RKF134.AG	search	550	552	117	29.401	-23.0922	-4.4191	0	-23.0922	1	0	0	0	0
+ancient	full	24	AHS54.SG	AHS54	registry	carpathian_migration	0	Zalavár-Vársziget-Hadrianus-Templom (Zala County, Keszthely)	Hungary	1150.0	registry	1000-1300 CE	AHS54.SG	search	504	525	117	29.1324	-20.6255	-9.8455	0	-20.6255	1	0	0	0	0
+ancient	full	25	VERT028.SG	VERT028	registry	pontic_volga_steppe_ba	1	Verteba Cave (Ternopil Oblast, Chortkiv District, Bilche-Zolote Municipality)	Ukraine	-3650	registry	3800-3500 BCE	VERT028.SG	search	444	426	91	28.9092	-0.9565	3.1736	0	-0.9565	3	1	0	0	0
+ancient	first	1	Bot17.SG	Bot17	registry	americas	0	Rio Doce Valley (Central Minas Gerais, Rio Doce)	Brazil	1650.0	registry	1450-1850 CE	Bot17.SG	search	189	201	49	28.6872	4.2236	4.5492	1	4.2236	7	1	1	0	0
+ancient	first	2	I11215.AG	I11215	registry	americas	0	Cable Bogotá (Cundinamarca, Bogotá)	Colombia	1330.0	registry	1277-1384 calCE (685±20 BP, PSUAMS-6985)*	I11215.AG	search	193	181	44	28.0124	15.6426	7.126	1	15.6426	7	2	1	0	0
+ancient	first	3	I19327.AG	I19327	registry	jewish	0	Noratus (Gegharkunik Province, Gavar Municipality)	Armenia	-275.0	registry	370-197 calBCE (2210±20 BP, PSUAMS-9005)	I19327.AG	search	211	217	48	27.5536	5.9913	2.4312	1	5.9913	0	0	0	0	0
+ancient	first	4	VEM016	VEM016	registry		1	Velim	Croatia	782	registry	688-877 CE	VEM016	search	205	191	51	22.1675	-20.2702	-0.6794	0	-20.2702	2	1	1	0	0
+ancient	first	5	akbari4:I45357.TW	I45357	capture	Akbari_SW	0	NA	SW	750.0	mean_only	1200 BP	akbari4:I45357.TW	search	218	215	51	21.4051	-14.0954	-3.5697	0	-14.0954	0	0	0	0	0
+ancient	first	6	akbari4:I10584.AG	I10584	capture	Akbari_C	0	NA	C	-1925.0	mean_only	3875 BP	akbari4:I10584.AG	search	201	202	44	21.1944	11.4822	0.6598	1	11.4822	1	0	0	0	0
+ancient	first	7	RKF262.AG	RKF262	registry	carpathian_migration	0	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	Hungary	600.0	registry	550-850 CE	RKF262.AG	search	216	220	49	21.0872	4.63	1.5891	1	4.63	1	0	0	0	0
+ancient	first	8	I22203.AG.TW	I22203	registry	pontic_volga_steppe_ba	0	S'yezzheye (Samara Oblast, Bogatovsky District, S'yezzheye Village)	Russia	-4791	registry	4881-4720 calBCE (5925±25 BP, PSUAMS-8842)	I22203.AG.TW	search	242	231	52	20.6318	13.6357	4.4883	1	13.6357	1	0	0	0	0
+ancient	first	9	akbari4:I37399.TW	I37399	capture	Akbari_SW	0	NA	SW	-700.0	mean_only	2650 BP	akbari4:I37399.TW	search	233	230	53	20.4917	12.1406	7.3318	1	12.1406	0	0	0	0	0
+ancient	first	10	akbari4:I29066.AG	I29066	capture	Akbari_SW	0	NA	SW	-501.0	mean_only	2451 BP	akbari4:I29066.AG	search	211	215	48	20.3796	-1.1641	0.6476	0	-1.1641	0	0	0	0	0
+ancient	first	11	I22460.AG	I22460	registry	americas	0	Candelaria La Nueva (Cundinamarca, Soacha)	Colombia	1350.0	registry	1200-1500 CE	I22457.AG	search	223	223	51	20.3316	12.9462	6.0216	1	12.9462	9	2	1	0	0
+ancient	first	12	KBS19.SG	KBS19	registry	carpathian_migration	0	Himód-Káposztásföldek (Győr-Moson-Sopron County, Kapuvár)	Hungary	1050.0	registry	900-1200 CE	KBS19.SG	search	192	167	38	20.0971	-18.6738	-4.0361	0	-18.6738	1	0	0	0	0
+ancient	first	13	akbari4:I38981.TW	I38981	capture	Akbari_SE	0	NA	SE	300.0	mean_only	1650 BP	akbari4:I38981.TW	search	243	238	54	20.0771	13.7503	2.7433	1	13.7503	1	0	0	0	0
+ancient	first	14	akbari4:I30711.TW	I30711	capture	Akbari_SW	0	NA	SW	-600.0	mean_only	2550 BP	akbari4:I30710.TW	search	237	231	54	19.8638	5.8943	6.0729	1	5.8943	0	0	0	0	0
+ancient	first	15	VK513.SG	VK513	registry	americas	0	029a (Eastern Settlement)	Greenland	1050.0	registry	900-1200 CE	VK513.SG	search	222	221	54	19.8071	-6.8185	1.1142	0	-6.8185	7	2	1	0	0
+ancient	first	16	akbari4:I46057.TW	I46057	capture	Akbari_C	0	NA	C	1050.0	mean_only	900 BP	akbari4:I46057.TW	search	240	237	54	19.6827	11.9546	5.4096	1	11.9546	1	0	0	0	0
+ancient	first	17	akbari4:I7792.AG	I7792	capture	Akbari_E	0	NA	E	-2718.0	mean_only	4668 BP	akbari4:I7783.AG	search	228	227	54	19.272	18.0501	7.6264	1	18.0501	1	0	0	0	0
+ancient	first	18	akbari4:I44478.TW	I44478	capture	Akbari_SW	0	NA	SW	400.0	mean_only	1550 BP	akbari4:I44478.TW	search	225	231	52	18.8206	-9.368	-2.8251	0	-9.368	0	0	0	0	0
+ancient	first	19	akbari4:I42368.TW	I42368	capture	Akbari_SE	0	NA	SE	150.0	mean_only	1800 BP	akbari4:I42368.TW	search	239	240	54	18.6965	16.1094	3.785	1	16.1094	1	0	0	0	0
+ancient	first	20	akbari4:I4961.AG	I4961	capture	Akbari_C	0	NA	C	-1342.0	mean_only	3292 BP	akbari4:I4961.AG	search	218	203	45	18.6786	7.746	3.1905	1	7.746	0	0	0	0	0
+ancient	first	21	I7187.SG	I7187	registry	central_europe_neolithic_ca	0	Makotřasy (Central Bohemian Region, Kladno District)	Czechia	-4094	registry	4227-3986 calBCE (5260±20 BP, PSUAMS-4404)	I7187.SG	search	239	242	56	18.6703	-18.5809	-1.6913	0	-18.5809	1	0	0	0	0
+ancient	first	22	akbari4:I42901.TW	I42901	capture	Akbari_C	0	NA	C	-5125.0	mean_only	7075 BP	akbari4:I42901.TW	search	237	236	54	18.5789	21.6397	8.1376	1	18.5789	1	0	0	0	0
+ancient	first	23	akbari4:I39744.TW	I39744	capture	Akbari_C	0	NA	C	1150.0	mean_only	800 BP	akbari4:I39744.TW	search	231	237	54	18.3429	-5.953	0.7787	0	-5.953	0	0	0	0	0
+ancient	first	24	akbari4:I35639.TW	I35639	capture	Akbari_SE	0	NA	SE	150.0	mean_only	1800 BP	akbari4:I35639.TW	search	226	222	51	18.217	7.3043	4.1722	1	7.3043	1	0	0	0	0
+ancient	first	25	akbari4:I42282.TW	I42282	capture	Akbari_SE	0	NA	SE	1200.0	mean_only	750 BP	akbari4:I42282.TW	search	244	238	54	18.2014	12.3584	4.2679	1	12.3584	1	0	0	0	0
+ancient	second	1	VK1.SG	VK1	registry	americas	0	64 (Eastern Settlement)	Greenland	1000.0	registry	900-1100 CE	VK1.SG	search	400	386	84	30.6483	-4.5779	1.784	0	-4.5779	8	1	0	0	0
+ancient	second	2	akbari4:I39600.TW	I39600	capture	Akbari_SE	0	NA	SE	609.0	mean_only	1341 BP	akbari4:I39600.TW	search	396	374	86	30.1293	9.1394	-0.7764	0	9.1394	0	0	0	0	0
+ancient	second	3	VK448.SG	VK448	registry	viking_scandinavia	1	Ringsaker nor (Nor South, Innlandet, Hedmark)	Norway	900	registry	700-1100 CE	VK448.SG	search	372	363	75	29.3228	-0.252	-1.2396	0	-0.252	0	0	0	0	0
+ancient	second	4	akbari4:I37153.TW	I37153	capture	Akbari_SW	0	NA	SW	-2000.0	mean_only	3950 BP	akbari4:I35553.TW	search	402	388	86	28.8867	-0.7237	-1.0574	0	-0.7237	0	0	0	0	0
+ancient	second	5	Kretuonas4.AG	Kretuonas4	registry	europe_paleo_meso	1	Kretuonas 1B	Lithuania	-4400	registry	4500-4300 BCE	Kretuonas1.AG	search	360	342	75	27.2163	-4.6185	-1.337	0	-4.6185	0	0	0	0	0
+ancient	second	6	CGG_2_107436.SG	CGG_2_107436	registry	iron_age_nw_europe	0	Øbjergaard (Zealand)	Denmark	80.0	registry	50 calBCE - 54 calCE (1948±52 BP, UCIAMS-275219)	CGG_2_107436.SG	search	330	314	68	27.2025	2.7066	1.809	1	2.7066	0	0	0	0	0
+ancient	second	7	akbari4:I43248.TW	I43248	capture	Akbari_C	0	NA	C	1700.0	mean_only	250 BP	akbari4:I43248.TW	search	352	320	67	27.1541	-14.0646	0.0086	0	-14.0646	0	0	0	0	0
+ancient	second	8	akbari4:I45411_preQC.TW	I45411	capture	Akbari_SW	0	NA	SW	-300.0	mean_only	2250 BP	I43046.TW	search	397	382	85	26.7877	4.2657	3.6587	1	4.2657	0	0	0	0	0
+ancient	second	9	akbari4:I28389.AG.TW	I28389	capture	Akbari_SE	0	NA	SE	700.0	mean_only	1250 BP	I28388.AG.TW	search	396	386	87	26.4003	-21.6715	-2.2743	0	-21.6715	0	0	0	0	0
+ancient	second	10	RKO012.AG	RKO012	registry	carpathian_migration	0	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	Hungary	600.0	registry	550-850 CE	RKO012.AG	search	299	287	60	26.237	-12.6427	-1.1805	0	-12.6427	0	0	0	0	0
+ancient	second	11	I20186.AG	I20186	registry	balkans_adriatic_ia	0	Kapitan-Andreevo (Haskovo Province, Svilengrad Municipality)	Bulgaria	-800	registry	1100-500 BCE	I20186.AG	search	293	281	56	26.1882	-2.6223	-1.2594	0	-2.6223	0	0	0	0	0
+ancient	second	12	VK179.SG	VK179	registry	americas	0	029a (Eastern Settlement)	Greenland	1050.0	registry	900-1200 CE	VK179.SG	search	357	324	75	25.4406	2.4383	-0.1085	0	2.4383	7	2	0	0	0
+ancient	second	13	akbari4:I40857.TW	I40857	capture	Akbari_SW	0	NA	SW	-300.0	mean_only	2250 BP	I43046.TW	search	393	378	83	25.1106	5.6165	6.1621	1	5.6165	0	0	0	0	0
+ancient	second	14	akbari4:I40206_preQC.TW	I40206	capture	Akbari_E	0	NA	E	-5350.0	mean_only	7300 BP	akbari4:I39313.TW	search	400	383	83	24.9458	20.4615	3.1298	1	20.4615	0	0	0	0	0
+ancient	second	15	CSK036.AG	CSK036	registry	carpathian_migration	0	Csokorgasse (Vienna)	Austria	700.0	registry	600-800 CE	A1809.AG	search	293	291	62	24.6492	21.2892	0.0069	1	21.2892	0	0	0	0	0
+ancient	second	16	akbari4:I44621.TW	I44621	capture	Akbari_SE	0	NA	SE	700.0	mean_only	1250 BP	akbari4:I44621.TW	search	397	384	85	24.4958	3.9343	1.5063	1	3.9343	0	0	0	0	0
+ancient	second	17	akbari4:I47104.TW	I47104	capture	Akbari_SE	0	NA	SE	1350.0	mean_only	600 BP	akbari4:I47104.TW	search	400	382	83	23.5237	-28.0722	-7.5085	0	-28.0722	0	0	0	0	0
+ancient	second	18	I30423.TW	I30423	registry	central_europe_neolithic_ca	0	Asparn Schletz (Niederösterreich, Mistelbach)	Austria	-5150	registry	5300-5000 BCE	I30423.TW	search	403	385	84	23.4877	-9.9504	-6.2697	0	-9.9504	0	0	0	0	0
+ancient	second	19	KFJ021.AG	KFJ021	registry	carpathian_migration	0	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	Hungary	775.0	registry	700-850 CE	A1809.AG	search	347	337	71	23.3775	2.6803	2.7549	1	2.6803	0	0	0	0	0
+ancient	second	20	akbari4:I40758_preQC.TW	I40758	capture	Akbari_SW	0	NA	SW	-600.0	mean_only	2550 BP	akbari4:I29214.TW	search	405	384	84	23.2581	-7.2458	-2.1553	0	-7.2458	0	0	0	0	0
+ancient	second	21	akbari4:I29926.TW	I29926	capture	Akbari_C	0	NA	C	-2010.0	mean_only	3960 BP	BK10.SG	search	330	308	63	23.2507	-3.612	0.6364	0	-3.612	0	0	0	0	0
+ancient	second	22	akbari4:I47027.TW	I47027	capture	Akbari_SE	0	NA	SE	1350.0	mean_only	600 BP	akbari4:I47018.TW	search	402	387	86	22.847	-9.9498	4.0305	0	-9.9498	0	0	0	0	0
+ancient	second	23	akbari4:I40749.TW	I40749	capture	Akbari_SW	0	NA	SW	-600.0	mean_only	2550 BP	akbari4:I29214.TW	search	387	382	86	22.7143	-10.3102	-5.4245	0	-10.3102	0	0	0	0	0
+ancient	second	24	akbari4:I47324.TW	I47324	capture	Akbari_C	0	NA	C	650.0	mean_only	1300 BP	akbari4:I47324.TW	search	390	367	80	22.6921	-28.6607	-8.3201	0	-28.6607	0	0	0	0	0
+ancient	second	25	akbari4:I43807.TW	I43807	capture	Akbari_SE	0	NA	SE	250.0	mean_only	1700 BP	akbari4:I43807.TW	search	386	376	84	21.9659	10.9823	-2.0571	0	10.9823	0	0	0	0	0
+ancient	left	1	akbari4:I46190.TW	I46190	capture	Akbari_SW	0	NA	SW	-650.0	mean_only	2600 BP	STR480.SG	search	404	326	79	39.051	7.0191	3.9786	1	7.0191	1	0	0	0	0
+ancient	left	2	akbari4:I43091.TW	I43091	capture	Akbari_SW	0	NA	SW	-450.0	mean_only	2400 BP	I43046.TW	search	407	330	79	36.5492	11.5003	1.1864	1	11.5003	0	0	0	0	0
+ancient	left	3	akbari4:I40955.TW	I40955	capture	Akbari_SE	0	NA	SE	550.0	mean_only	1400 BP	akbari4:I34429.TW	search	405	323	78	34.5372	3.8574	0.8983	1	3.8574	1	0	0	0	0
+ancient	left	4	akbari4:I47013.TW	I47013	capture	Akbari_SE	0	NA	SE	1250.0	mean_only	700 BP	akbari4:I47013.TW	search	407	328	79	32.7053	4.0199	2.109	1	4.0199	1	0	0	0	0
+ancient	left	5	I11215.AG	I11215	registry	americas	0	Cable Bogotá (Cundinamarca, Bogotá)	Colombia	1330.0	registry	1277-1384 calCE (685±20 BP, PSUAMS-6985)*	I11215.AG	search	304	228	60	32.3666	-6.8277	-2.2036	0	-6.8277	8	2	1	0	0
+ancient	left	6	I0112.SG	I0112	registry	central_europe_steppe_ba	0	Quedlinburg-12 (Saxony-Anhalt, Landkreis Harz)	Germany	-2274	registry	2455-2141 calBCE (3820±42 BP, Erl-7038)	I0112.SG	search	411	326	79	30.8599	4.7137	3.4346	1	4.7137	1	0	0	0	0
+ancient	left	7	akbari4:I37155.TW	I37155	capture	Akbari_SW	0	NA	SW	-2000.0	mean_only	3950 BP	akbari4:I35548.TW	search	348	279	60	30.1782	6.171	1.7542	1	6.171	0	0	0	0	0
+ancient	left	8	akbari4:I36321.TW	I36321	capture	Akbari_SW	0	NA	SW	-1250.0	mean_only	3200 BP	akbari4:I36321.TW	search	404	323	77	29.8452	10.6223	6.0128	1	10.6223	1	0	0	0	0
+ancient	left	9	akbari4:I44389_preQC.TW	I44389	capture	Akbari_C	0	NA	C	1275.0	mean_only	675 BP	akbari4:I44387_preQC.TW	search	399	312	73	29.3603	13.9182	3.9364	1	13.9182	1	0	0	0	0
+ancient	left	10	Bot17.SG	Bot17	registry	americas	0	Rio Doce Valley (Central Minas Gerais, Rio Doce)	Brazil	1650.0	registry	1450-1850 CE	Bot17.SG	search	340	265	68	29.2598	13.6944	5.6052	1	13.6944	7	1	1	0	0
+ancient	left	11	ADN005.AG	ADN005	registry	carpathian_migration	1	Anderten (Niedersachsen, Hannover, Hannover Region)	Germany	800.0	registry	600-1000 CE	ADN001.AG	search	326	251	65	29.1969	17.217	4.0157	1	17.217	1	0	0	0	0
+ancient	left	12	akbari4:I47231.TW	I47231	capture	Akbari_SE	0	NA	SE	-5350.0	mean_only	7300 BP	akbari4:I47231.TW	search	405	329	79	29.0605	6.4955	0.4281	1	6.4955	1	0	0	0	0
+ancient	left	13	akbari4:I46614.TW	I46614	capture	Akbari_SW	0	NA	SW	400.0	mean_only	1550 BP	akbari4:I46614.TW	search	409	332	80	28.8501	4.1869	-1.625	0	4.1869	1	0	0	0	0
+ancient	left	14	akbari4:I44380.TW	I44380	capture	Akbari_C	0	NA	C	1575.0	mean_only	375 BP	akbari4:I43171.TW	search	394	317	76	28.7485	8.3716	4.949	1	8.3716	1	0	0	0	0
+ancient	left	15	akbari4:S33794_Scrum.38_SQ.TW	I33794	capture	Akbari_SW	0	NA	SW	-1150.0	mean_only	3100 BP	I19987.AG	search	374	296	68	27.9787	10.6901	2.0391	1	10.6901	1	0	0	0	0
+ancient	left	16	akbari4:I44384_preQC.TW	I44384	capture	Akbari_C	0	NA	C	1750.0	mean_only	200 BP	akbari4:I44384_preQC.TW	search	353	287	66	27.8116	-1.4731	-0.0204	0	-1.4731	1	0	0	0	0
+ancient	left	17	akbari4:I42901.TW	I42901	capture	Akbari_C	0	NA	C	-5125.0	mean_only	7075 BP	akbari4:I42901.TW	search	401	327	77	27.7618	13.3862	5.0321	1	13.3862	1	0	0	0	0
+ancient	left	18	akbari4:I10584.AG	I10584	capture	Akbari_C	0	NA	C	-1925.0	mean_only	3875 BP	akbari4:I10584.AG	search	323	242	58	27.7201	-1.5377	-2.6305	0	-1.5377	1	0	0	0	0
+ancient	left	19	I10006.AG	I10006	registry	central_europe_neolithic_ca	0	Polgár-Basatanya (Hajdú-Bihar County, Hajdúnánás)	Hungary	-4175	registry	4350-4000 BCE	I10006.AG	search	339	263	61	27.4113	1.999	-0.0538	0	1.999	0	0	0	0	0
+ancient	left	20	akbari4:I45605.TW	I45605	capture	Akbari_SW	0	NA	SW	-650.0	mean_only	2600 BP	akbari4:I10700.AG	search	409	326	78	27.179	9.9453	-0.3308	0	9.9453	0	0	0	0	0
+ancient	left	21	Bichon.SG	Bichon	registry	europe_paleo_meso	1	Grotte du Bichon	Switzerland	-11748	registry	11850-11579 calBCE (11855±50 BP, OxA-27763)	AAT001.AG	search	418	333	80	27.1736	-2.0536	-0.8225	0	-2.0536	1	0	0	0	0
+ancient	left	22	akbari4:I42804.TW	I42804	capture	Akbari_N	0	NA	N	-259.0	mean_only	2209 BP	akbari4:I42804.TW	search	406	326	75	27.1451	18.8166	5.6908	1	18.8166	1	0	0	0	0
+ancient	left	23	I13376.AG	I13376	registry	punic_greek_med	0	Polizzello (Sicily, Caltanissetta)	Italy	-700.0	registry	850-550 BCE	I13376.AG	search	356	271	67	27.1123	0.8972	0.5909	1	0.8972	1	0	0	0	0
+ancient	left	24	akbari4:I44345.TW	I44345	capture	Akbari_C	0	NA	C	1750.0	mean_only	200 BP	akbari4:I44345.TW	search	403	328	79	27.0842	-6.9498	-2.7106	0	-6.9498	1	0	0	0	0
+ancient	left	25	I2379.AG	I2379	registry	central_europe_neolithic_ca	0	Hejőkürt-Lidl-logisztikai-központ (Borsod-Abaúj-Zemplén County, Tiszaújváros)	Hungary	-5034	registry	5209-4855 calBCE (6100±40 BP, Poz-88115)	I2379.AG	search	265	203	46	26.7289	1.6609	0.7522	1	1.6609	0	0	0	0	0
+ancient	overlap	1	akbari4:I39272.TW	I39272	capture	Akbari_E	0	NA	E	-5350.0	mean_only	7300 BP	akbari4:I39238.TW	search	248	268	63	26.5598	1.6935	2.0176	1	1.6935	0	0	0	0	0
+ancient	overlap	2	I0705.SG	I0705	registry	europe_paleo_meso	0	Dzhulyunitsa	Bulgaria	-5553	registry	5621-5481 calBCE (6615±30 BP, PSUAMS-1836)	I0705.SG	search	225	253	59	25.628	41.3529	9.7866	1	25.628	0	0	0	0	0
+ancient	overlap	3	RKF143.AG	RKF143	registry	carpathian_migration	0	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	Hungary	725.0	registry	650-800 CE	RKC002.AG	search	220	239	57	24.3023	-10.634	-1.2346	0	-10.634	0	0	0	0	0
+ancient	overlap	4	akbari4:I43069.TW	I43069	capture	Akbari_SW	0	NA	SW	-450.0	mean_only	2400 BP	I43046.TW	search	250	272	63	21.4528	26.2438	6.6106	1	21.4528	0	0	0	0	0
+ancient	overlap	5	CSK036.AG	CSK036	registry	carpathian_migration	0	Csokorgasse (Vienna)	Austria	700.0	registry	600-800 CE	A1809.AG	search	192	208	50	20.291	13.4906	-2.8371	0	13.4906	0	0	0	0	0
+ancient	overlap	6	akbari4:I44549.TW	I44549	capture	Akbari_SW	0	NA	SW	600.0	mean_only	1350 BP	akbari4:I44549.TW	search	246	271	62	18.9446	6.9727	-2.3609	0	6.9727	0	0	0	0	0
+ancient	overlap	7	Log02.SG	Log02	registry	aegean_anatolia_ba	0	Elati-Logkas site (Kozani, Elati)	Greece	-2300.0	registry	2600-2000 BCE	Log02.SG	search	255	282	67	18.6029	-19.3452	-4.8093	0	-19.3452	0	0	0	0	0
+ancient	overlap	8	akbari4:I44269_preQC.TW	I44269	capture	Akbari_SW	0	NA	SW	-450.0	mean_only	2400 BP	akbari4:I10700.AG	search	248	274	66	18.5504	-9.2156	-2.6036	0	-9.2156	0	0	0	0	0
+ancient	overlap	9	KFJ021.AG	KFJ021	registry	carpathian_migration	0	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	Hungary	775.0	registry	700-850 CE	A1809.AG	search	218	244	59	18.4242	3.0895	6.2668	1	3.0895	0	0	0	0	0
+ancient	overlap	10	akbari4:I42402.TW	I42402	capture	Akbari_SE	0	NA	SE	150.0	mean_only	1800 BP	akbari4:I42402.TW	search	253	270	61	18.2888	-18.3869	-3.9477	0	-18.3869	0	0	0	0	0
+ancient	overlap	11	akbari4:I39240.TW	I39240	capture	Akbari_E	0	NA	E	-5350.0	mean_only	7300 BP	akbari4:I39238.TW	search	200	211	53	18.1372	17.9493	5.5643	1	17.9493	0	0	0	0	0
+ancient	overlap	12	akbari4:I44459.TW	I44459	capture	Akbari_C	0	NA	C	1575.0	mean_only	375 BP	akbari4:I44459.TW	search	218	229	52	18.0445	6.1047	-0.6857	0	6.1047	0	0	0	0	0
+ancient	overlap	13	akbari4:I44880.TW	I44880	capture	Akbari_SW	0	NA	SW	-600.0	mean_only	2550 BP	akbari4:I44880.TW	search	224	234	52	17.9332	-10.4201	-3.1993	0	-10.4201	0	0	0	0	0
+ancient	overlap	14	CGG_2_023709.SG	CGG_2_023709	registry	iron_age_nw_europe	0	Les_Moidons (Bourgogne_Franche_Compt)	France	-604.0	registry	610-450 calBCE (2480±80 BP)	CGG_2_023659.SG	search	257	283	67	17.5213	10.2419	3.8274	1	10.2419	0	0	0	0	0
+ancient	overlap	15	akbari4:I40161.TW	I40161	capture	Akbari_E	0	NA	E	-5353.0	mean_only	7303 BP	akbari4:I39313.TW	search	249	275	65	17.1621	26.0121	4.6394	1	17.1621	0	0	0	0	0
+ancient	overlap	16	VERT107.SG	VERT107	registry	pontic_volga_steppe_ba	1	Verteba Cave (Ternopil Oblast, Chortkiv District, Bilche-Zolote Municipality)	Ukraine	-3650	registry	3800-3500 BCE	VERT107.SG	search	183	202	51	16.8426	4.3797	-1.2897	0	4.3797	1	1	0	0	0
+ancient	overlap	17	akbari4:I36629_enhanced.TW	I36629	capture	Akbari_SW	0	NA	SW	-2000.0	mean_only	3950 BP	akbari4:I35548.TW	search	258	282	66	16.6636	8.5845	-0.2905	0	8.5845	0	0	0	0	0
+ancient	overlap	18	akbari4:I46364.TW	I46364	capture	Akbari_SW	0	NA	SW	500.0	mean_only	1450 BP	akbari4:I46364.TW	search	248	270	62	16.3585	-1.8648	-1.6322	0	-1.8648	0	0	0	0	0
+ancient	overlap	19	akbari4:I43713.TW	I43713	capture	Akbari_SE	0	NA	SE	250.0	mean_only	1700 BP	akbari4:I43713.TW	search	246	273	65	16.2304	-6.0698	-0.7528	0	-6.0698	0	0	0	0	0
+ancient	overlap	20	akbari4:I41428.TW	I41428	capture	Akbari_SE	0	NA	SE	1150.0	mean_only	800 BP	akbari4:I41428.TW	search	248	275	66	15.9599	0.6606	-1.6929	0	0.6606	0	0	0	0	0
+ancient	overlap	21	akbari4:I37432.TW	I37432	capture	Akbari_C	0	NA	C	350.0	mean_only	1600 BP	akbari4:I37432.TW	search	245	267	62	15.9356	-2.7076	0.1419	0	-2.7076	0	0	0	0	0
+ancient	overlap	22	BRC025_Brucken	BRC025_Brucken	registry		1	Brücken	Germany	475	registry	420-531 CE	BRC004_Brucken	search	215	246	63	15.93	-1.3674	-2.7456	0	-1.3674	0	0	0	0	0
+ancient	overlap	23	akbari4:I41289.TW	I41289	capture	Akbari_C	0	NA	C	-5125.0	mean_only	7075 BP	akbari4:I41289.TW	search	244	268	62	15.7255	5.8235	0.675	1	5.8235	0	0	0	0	0
+ancient	overlap	24	KH-596.SG	KH-596	registry	carpathian_migration	0	Kiskundorozsma-Hosszúhát (Csongrád-Csanád County, Szeged)	Hungary	975.0	registry	950-1000 CE	KH-596.SG	search	228	242	58	15.5338	-0.3517	0.6489	0	-0.3517	0	0	0	0	0
+ancient	overlap	25	I4318.AG	I4318	registry	central_asia_bmac_steppe	0	Kairan-1 (Karaganda Region, Qarqaralı District)	Kazakhstan	-1706	registry	1863-1628 calBCE (3415±20 BP, PSUAMS-2961)	I4318.AG	search	178	198	46	15.5279	7.7744	0.7733	1	7.7744	1	1	0	0	0

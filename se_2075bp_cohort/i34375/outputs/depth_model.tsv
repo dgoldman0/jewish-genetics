@@ -1,0 +1,13 @@
+trim	source	model	covered	observed	expected	low	high
+2	reference	none	1739	4	84.128	67	102
+2	reference	shared	1739	4	3.607	0	8
+2	medieval_observed	none	999	2	35.795	25	47
+2	medieval_observed	shared	999	2	1.706	0	5
+2	medieval_imputed	none	1739	4	80.488	64	98
+2	medieval_imputed	shared	1739	4	3.435	0	7
+5	reference	none	1557	2	76.443	60	93
+5	reference	shared	1557	2	3.436	0	7
+5	medieval_observed	none	889	0	32.094	22	43
+5	medieval_observed	shared	889	0	1.605	0	4
+5	medieval_imputed	none	1557	2	73.228	58	90
+5	medieval_imputed	shared	1557	2	3.273	0	7

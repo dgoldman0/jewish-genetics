@@ -1,0 +1,7 @@
+added	template	trials	eligible	nominated	positive	over_limit	both
+absent	combined	2000	21949	1	0	0	NA
+absent	ancient	2000	21949	3	0	0	0
+first_half	combined	2000	21949	126	38	1	NA
+first_half	ancient	2000	21949	68	22	1	1
+full	combined	2000	21949	1022	990	267	NA
+full	ancient	2000	21949	581	568	174	166
