@@ -1,0 +1,22 @@
+name	source	role	bytes	sha256	notes
+akbari_capture_panel_npz	PRJEB106907 / Dataverse 10.7910/DVN/7RVV9N (via akbari_1240k intake)	target_genotypes	2931666248	d35ef7d405838b30cd1a3db4b3fdf7dc20de0e7e0f639f547f066baabbd96d16	9426 Akbari 2026 capture assays packed on 1243531 GRCh37 2M grid (711580 observed)
+akbari_capture_panel_tsv	PRJEB106907 / Dataverse 10.7910/DVN/7RVV9N (via akbari_1240k intake)	target_roster	1496906	60c5ceb2dea47d657fed38949fcafadca5e1ef9d20943be19aab10f186118b33	Packed panel roster for 9426 Akbari capture assays
+akbari_markers_snp	AADR v66.p1 2M compatibility grid	marker_map	78342453	8ded7425997160914c2f9b6e31350a6c1d9a6b9467daaca06fb66043f9a406d0	1243531 autosomal GRCh37 markers (byte-identical to shared bundle markers.snp)
+akbari_capture_tsv	Akbari et al. 2026 Table S1/S3 (via akbari_1240k intake)	target_metadata	998407	b5cc422d1463fa883f0605aae841f02657ec8b55d1465d08ee5b9b7f0c6e0106	Region, mean_bp, sex, coverage, unrelated_set, udg, tv_only_guard, mt_library_labels
+akbari_identity_audit_tsv	akbari_1240k 22-autosome guard	identity_holds	3067	5bd6a2c8d6ae9aaeba14fd97dcd686fd2d0b043fca6f9198ba7e62b9ce23947a	55 cross-atlas duplicate holds (4 within SE)
+akbari_screen_joint_leads_tsv	akbari_1240k/screen prior joint fit	prior_evidence	2602598	1abf1a18cc24bf7158d62d71ee0c885ee8fe6874280beed21c87fc0f7bad39d4	17554 prior joint primary leads (9371 capture x 14399 historical + internal)
+akbari_screen_common_leads_tsv	akbari_1240k/screen prior internal shared-map fit	prior_evidence	1067859	cbd347b17b92c4be3c6affb8a7763682658a2d8f986dfed567baf84bf6df9151	7169 prior internal shared-map primary leads
+akbari_screen_native_leads_tsv	akbari_1240k/screen prior internal native-map fit	prior_evidence	1065492	8df9281fd17d7849e5da06f3aebe00e3a41312e2324b5f8940bc12998479937e	7114 prior internal native-map primary leads
+akbari_screen_focus_internal_tsv	akbari_1240k/screen prior Wave-1 internal pairs	prior_evidence	170642	271eabfbb59d24d28084d367102967a02b02c05b5e83a70142461c9512f08402	1053 rows (351 Wave-1 internal pairs x 3 screens)
+akbari_screen_historical_tsv	akbari_1240k/screen stronger historical leads	prior_evidence	4454	3d171c1208650a73c09af0d70cabb5f6631e7da2839a32e37bbc06f9b8a50aae	32 stronger historical leads
+akbari_screen_validation_tsv	akbari_1240k/screen Stage-2 validations	prior_evidence	39331	e7e18dddbd555eda83a2b61ab89da335430877807d4dc7a9dc4910d81b39ae88	188 Stage-2 validation runs across 96 pairs
+akbari_screen_pools_tsv	akbari_1240k/screen pool counts	prior_evidence	1022	967b525f09ea030caee5dc3b41e82dc774da1e6670198f725cd6d1f756d795ff	Prior screen pool denominators
+gn_bundle_merge_manifest_tsv	genetic-networks release 5d425938...	reference_manifest	1014	8baa81f0ea69c0d42334b4ea3313f770f698499d59fae51043329f8eec9d2c33	Reviewed 14478-person shared historical genotype bundle digest
+gn_bundle_panel_npz	genetic-networks bundle 8baa81f0...	reference_genotypes	4502760488	f5c8f489ee9fa5c58b0970fbf0a49df093371b66f1750d52e92f1b3e5c70d98a	14478 historical profiles (Erfurt 28, Tarrega 7, Norwich 3, ancient anchors)
+gn_bundle_panel_tsv	genetic-networks bundle 8baa81f0...	reference_roster	3451523	2ef43b5927511c870bd68a6b56a82037a7723942233d4c96e307359027ee9302	Roster for 14478 historical profiles
+norwich_3_clean_2m_npz	PRJEB55223 clean damage-masked 2M calls	query_genotypes	461780	45b6506cd70625f3e8f154b3e928bc52638892b5fa87af1a30d6b8f69a2fefaf	Clean damage-masked SB604.SG, SB605.SG, SB676.SG on 1145078 unambiguous 2M SNPs
+roquetes_11_called_npz	PRJEB107193 Tarrega 11-person 2M calls	query_genotypes	10305817	c63f90d298149a1e4fa36d91df2008f19996ff12cc1a8e824a5fed49ac091128	All 11 Tarrega profiles (ROQ1-15) on 1145078 unambiguous 2M SNPs
+aadr_v66p1_2m_geno_zst	AADR v66.p1 2M compatibility archive	outgroup_genotypes	3798700047	298918b354106031b568d552e5655219a7e919c05c7f15060c5c7eb447c1bd92	Source for Mbuti.DG, Han.DG, Egypt_AbusirelMeleq.AG, and modern .DG comparators
+aadr_v66p1_2m_ind	AADR v66.p1 2M compatibility .ind	outgroup_roster	1017856	90f4afa19115bcbacc65ad5c4cf149a80cf8b9cd7d622cf0591da64ff0e3fe8b	Individual index for 2M.geno.zst
+aadr_v66p1_1240k_anno	AADR v66.p1 1240K annotation table	reference_metadata	13443726	4a8e15d0b8d5a8bd6c929ccab7ff83a17091dc91b5e0d8015d9896dd9a5f7f7a	Group IDs, dates, localities for capture-matched ancient anchors
+wave1_se_2075bp_manifest_tsv	se_2075bp_cohort Wave 1 reference	wave1_seed_roster	10112	0342fa5ba1e716eb0b6dd6ac61114d0f7e0738074fd65be21e3dc3b55774cd27	Initial 27 ascertained SE 2075/2026 BP assays

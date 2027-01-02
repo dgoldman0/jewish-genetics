@@ -1,0 +1,18 @@
+source_file	jewish_panel_id	owning_panel	is_medieval_jewish	ref_country	ref_site	other_id	other_region	other_mean_bp	other_sex	ov_all	r_all	z_all	r_tv	z_tv	conservative	numerical_pass
+joint_leads.tsv	I35285.TW	jewish,punic_greek_med	0	Tunisia	Carthage (Tunis)	akbari4:I46660.TW	SE	2500	F	355715	0.7589266896247864	76.76921081542969	0.7450742125511169	34.797645568847656	1	
+joint_leads.tsv	R10665.SG	carpathian_migration,jewish	0	Austria	Ovilava (Upper Austria, Wels)	akbari4:I35396.TW	C	1508	M	591667	0.8550481200218201	59.76451873779297	0.8494161367416382	27.25310516357422	0	
+joint_leads.tsv	I5506.AG	iron_age_nw_europe,jewish	0	United Kingdom	Pocklington (England, East Yorkshire)	akbari4:I21263.AG	N	2175	M	430013	0.8878541588783264	38.63756561279297	0.8858643174171448	16.704532623291016	0	
+joint_leads.tsv	I5506.AG	iron_age_nw_europe,jewish	0	United Kingdom	Pocklington (England, East Yorkshire)	akbari4:I21623.AG	N	2175	F	433602	0.8900416493415833	38.05152893066406	0.8793611526489258	17.735719680786133	0	
+joint_leads.tsv	I8211.AG.TW	jewish,punic_greek_med	0	Spain	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	akbari4:I41984.TW	SW	2400	F	463810	0.8908405900001526	39.41726303100586	0.8806476593017578	18.795507431030273	0	
+joint_leads.tsv	I5506.AG	iron_age_nw_europe,jewish	0	United Kingdom	Pocklington (England, East Yorkshire)	akbari4:I21625.AG	N	2175	F	418303	0.9275670051574707	24.577457427978516	0.9265053272247314	10.621870994567871	0	
+joint_leads.tsv	MGS150.AG	carpathian_migration,jewish	0	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	akbari4:I39773.TW	C	1050	M	415922	0.9300738573074341	23.743637084960938	0.9289081692695618	10.51252269744873	0	
+joint_leads.tsv	I14106.AG	iron_age_nw_europe,jewish	0	United Kingdom	Pocklington (England, East Yorkshire)	akbari4:I21260.AG	N	2175	F	305428	0.9604842662811279	11.429309844970703	0.9610037803649902	4.767903804779053	0	
+joint_leads.tsv	I5506.AG	iron_age_nw_europe,jewish	0	United Kingdom	Pocklington (England, East Yorkshire)	akbari4:I21865.AG	N	2200	F	380185	0.9612032771110535	12.557428359985352	0.958027720451355	5.755382061004639	0	
+joint_leads.tsv	I14106.AG	iron_age_nw_europe,jewish	0	United Kingdom	Pocklington (England, East Yorkshire)	akbari4:I21639.AG	N	2225	M	355677	0.9710309505462646	9.052811622619629	0.9675447344779968	4.300252914428711	0	
+joint_leads.tsv	I35327.TW	jewish,punic_greek_med	0	Tunisia	Carthage (Tunis)	akbari4:I46658.TW	SE	2500	M	627209	0.9732574224472046	11.421339988708496	0.9728133678436279	5.0488152503967285	0	
+joint_leads.tsv	I19991.AG.TW	jewish,roman_iberia	0	Spain	Monte Bernorio (Castilla y León, Palencia, Villarén de Valdivia)	akbari4:I23442.AG	SW	3075	M	224834	0.9649480581283569	8.689708709716797	0.9735037088394165	2.7612669467926025	0	
+joint_leads.tsv	I14106.AG	iron_age_nw_europe,jewish	0	United Kingdom	Pocklington (England, East Yorkshire)	akbari4:I21645.AG	N	2175	M	359566	0.9742686748504639	8.077454566955566	0.9725568294525146	3.644693613052368	0	
+joint_leads.tsv	SGZ002.AG	iron_age_kazakhstan,jewish	0	Kazakhstan	Segizsay (Aqtöbe Region, Oiyl District)	akbari4:I33861.TW	E	1775	M	481739	0.974335789680481	9.501518249511719	0.9722181558609009	4.442078590393066	0	
+joint_leads.tsv	I5506.AG	iron_age_nw_europe,jewish	0	United Kingdom	Pocklington (England, East Yorkshire)	akbari4:I21616.AG	N	2175	F	388568	0.9662579298019409	11.074228286743164	0.9743462204933167	3.5697848796844482	0	
+validation.tsv	A1814.AG	carpathian_migration,jewish	0	Hungary	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	A1809.AG	Hungary			530746						1
+validation.tsv	I35285.TW	jewish,punic_greek_med	0	Tunisia	Carthage (Tunis)	akbari4:I46660.TW	SE	2500	F	355715						1

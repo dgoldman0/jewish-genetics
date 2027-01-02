@@ -1,0 +1,10 @@
+individual_id	role	n_roh_4_8	sum_roh_4_8	n_roh_8_12	sum_roh_8_12	n_roh_12_20	sum_roh_12_20	n_roh_ge20	sum_roh_ge20	n_roh_4_20	sum_roh_4_20	n_roh_ge4	sum_roh_ge4	max_roh_cm
+I34375	focal_postmed_founder	2	10.93	0	0.0	0	0.0	0	0.0	2	10.93	2	10.93	5.77
+I41119	focal_lateant_h1aj1a	1	4.23	0	0.0	0	0.0	0	0.0	1	4.23	1	4.23	4.23
+I12682	wave2_tier2a_2079_1700bp	0	0.0	0	0.0	0	0.0	0	0.0	0	0.0	0	0.0	0.0
+I37241	wave2_tier2a_2079_1700bp	0	0.0	0	0.0	0	0.0	0	0.0	0	0.0	0	0.0	0.0
+I6858	wave2_tier2a_2079_1700bp	0	0.0	0	0.0	0	0.0	0	0.0	0	0.0	0	0.0	0.0
+I19431	wave2_tier2a_2079_1700bp	2	12.8	0	0.0	0	0.0	0	0.0	2	12.8	2	12.8	6.89
+I42378	wave2_tier2a_2079_1700bp	0	0.0	0	0.0	0	0.0	0	0.0	0	0.0	0	0.0	0.0
+I37242	wave2_tier2a_2079_1700bp	1	7.6	1	10.93	0	0.0	0	0.0	2	18.53	2	18.53	10.93
+I13832	wave2_tier2a_2079_1700bp	0	0.0	0	0.0	0	0.0	0	0.0	0	0.0	0	0.0	0.0

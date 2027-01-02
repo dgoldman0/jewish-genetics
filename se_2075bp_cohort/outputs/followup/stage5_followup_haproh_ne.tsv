@@ -1,0 +1,4 @@
+group	n_inds	n_blocks	mean_roh_4_20_cm	ne_diploid_mle	ne_ci_lo	ne_ci_hi
+I34375_only	1	2	10.93	2640.6	848.6	15910.8
+I41119_only	1	1	4.23	5303.2	1197.7	92810.6
+Wave2_Tier2A_7	7	4	4.48	9279.3	3992.9	29826.4

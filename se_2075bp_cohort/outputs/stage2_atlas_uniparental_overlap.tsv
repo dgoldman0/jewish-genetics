@@ -1,0 +1,867 @@
+atlas_person	atlas_panel	atlas_country	atlas_site	atlas_mean_ce	match_type	matched_mt	matched_y	y_exact_terminal
+MGS307.AG	jewish	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		Y		T-Y4964	1
+MGS315.AG	jewish	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		Y		T-Y4964	1
+MGS316.AG	jewish	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		Y		T-CTS6507	1
+ALA001.AG	aegean_anatolia_ba	Turkey	Atchana-Alalakh (Hatay, Reyhanlı)		Y		J-Z2331	1
+ALA035.AG	aegean_anatolia_ba	Turkey	Atchana-Alalakh (Hatay, Reyhanlı)		Y		J-Z2331	1
+I1705.AG.TW	aegean_anatolia_ba	Jordan	'Ain Ghazal (Amman, Sahab)		Y		J-Z2331	1
+MGS032.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		Y		J-PF4876	1
+MGS053.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		Y		T-CTS6507	1
+MGS077.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		Y		T-Y4964	1
+MGS106.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		Y		T-CTS6507	1
+MGS222.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		Y		R-PF7562	1
+MGS240.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		Y		T-CTS6507	1
+MGS241.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		Y		T-CTS6507	1
+MGS243.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		Y		T-CTS6507	1
+MGS244.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		Y		T-Y4964	1
+MGS247.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		Y		T-CTS6507	1
+MGS463.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		Y		T-Y4964	1
+RKF050.AG	carpathian_migration	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)		Y		J-Z2331	1
+RKF186.AG	carpathian_migration	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)		Y		J-Z2331	1
+RKF220.AG	carpathian_migration	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)		Y		J-Z2331	1
+YAG001.AG	central_asia_bmac_steppe	Mongolia	Yagshiin-Khuduu	-2512	Y		R-M12149	1
+I13467.AG	central_europe_steppe_ba	Czechia	Praha-Stodůlky-Malá-Ohrada	-2339	Y		R-M12149	1
+I2761.AG	central_europe_steppe_ba	Hungary	Kétegyháza-Törökhalom-Kishalom	-2725	BOTH	T2g	R-M12149	1
+I2762.AG	central_europe_steppe_ba	Hungary	Barcehalom	-2897	Y		R-M12149	1
+I2787.AG	central_europe_steppe_ba	Hungary	Szigetszentmiklós-Felső-Ürge-hegyi-dűlő	-2304	Y		R-M12149	1
+I3511.AG	central_europe_steppe_ba	Hungary	Sárrétudvari-Őrhalom	-2624	Y		R-M12149	1
+I7891.AG	central_europe_steppe_ba	Slovakia	Michalovce	-2568	Y		R-M12149	1
+I17312.AG	iron_age_nw_europe	Czechia	Lovosice (Ústecký Region, Litoměřice District)		Y		R-M12149	1
+VAS79-2.SG	iron_age_nw_europe	France	"Vasseny ""Dessus des Groins"" (Hauts-de-France Region, Aisne Department, Soissons Arrondissement)"		Y		R-M12149	1
+I14824.AG	jewish,roman_anatolia	Turkey	Zeytinliada (Balikesir, Erdek)		Y		J-Z2331	1
+I13948.AG	lake_sevan	Armenia	Lori-Berd (Lori Province, Lori Berd Municipality)		Y		R-M12149	1
+I14588.AG	lake_sevan	Armenia	Bagheri-Tchala (Lori Province, Tumanyan Municipality)		Y		R-M12149	1
+I16707.AG	lake_sevan	Armenia	Karnut (Shirak Province, Akhuryan Municipality)		Y		R-M12149	1
+I19325.AG	lake_sevan	Armenia	Noratus (Gegharkunik Province, Gavar Municipality)		Y		R-M12149	1
+I19335.AG	lake_sevan	Armenia	Karashamb (Kotayk Province, Nor Hachn Municipality)		Y		R-M12149	1
+I19336.AG	lake_sevan	Armenia	Karashamb (Kotayk Province, Nor Hachn Municipality)		Y		R-M12149	1
+I19346.AG	lake_sevan	Armenia	Karashamb (Kotayk Province, Nor Hachn Municipality)		Y		R-M12149	1
+LER005.AG	lake_sevan	Armenia	Lernakert-Veri Berd (Shirak Province, Artik Municipality)		Y		R-M12149	1
+I32872.TW	late_medieval_early_modern_europe	Russia	Chograyskiy	1250	Y		R-M12149	1
+ETR014.AG	medieval_mediterranean	Italy	Chiusi (Tuscany, Siena)		Y		J-Z2331	1
+SI-44.SG	medieval_mediterranean	Lebanon	Sidon (Liban-Sud, Saida)		BOTH	HV1b	J-CTS900	1
+cambridgeshire938.SG	medieval_nw_europe	United Kingdom	Cambridgeshire (England)		Y		R-PF7562	1
+I10093.AG	mediterranean	Israel	Tel Megiddo (Jezreel Valley)		Y		J-Z2331	1
+I3703.AG	mediterranean	Jordan	Baq'ah (Balqa, Ardhah)		Y		J-Z2331	1
+I3965.AG	mediterranean	Israel	Hazor (Northern District, Yizre'el)		Y		J-Z2331	1
+I6461.AG	mediterranean	Jordan	Baq'ah (Balqa, Ardhah)		Y		J-Z2331	1
+I4232.AG	middle_east	Iran	Hasanlu (West Azerbaijan Province, Naqadeh County)		Y		R-M12149	1
+ESY006_ESY007.AG	pontic_volga_steppe_ba	Russia	Essentukskiy-1	-1123	Y		R-M12149	1
+ESY009.AG	pontic_volga_steppe_ba	Russia	Essentukskiy-1	-1037	Y		R-M12149	1
+GW1001.AG	pontic_volga_steppe_ba	Russia	Goryachevodskiy-2	-2768	Y		R-M12149	1
+I0126.AG	pontic_volga_steppe_ba	Russia	Kutuluk	-2660	Y		R-M12149	1
+I10208.TW	pontic_volga_steppe_ba	Moldova	Crihana-Veche	-2700	Y		R-M12149	1
+I10436.AG	pontic_volga_steppe_ba	Moldova	Crihana-Veche	-1910	Y		R-M12149	1
+I10597.AG.TW	pontic_volga_steppe_ba	Russia	Tsatsa	-2900	Y		R-M12149	1
+I11840.AG	pontic_volga_steppe_ba	Russia	Kutuluk	-2898	Y		R-M12149	1
+I11999.AG.TW	pontic_volga_steppe_ba	Ukraine	Znamianka	-2548	Y		R-M12149	1
+I12168.AG.TW	pontic_volga_steppe_ba	Ukraine	Znamianka	-2966	Y		R-M12149	1
+I12241.AG	pontic_volga_steppe_ba	Russia	Krasikovo	-2702	Y		R-M12149	1
+I12637.AG	pontic_volga_steppe_ba	Moldova	Slobodzeya	-2900	Y		R-M12149	1
+I17744.AG.TW	pontic_volga_steppe_ba	Moldova	Sărăteni	-2711	Y		R-M12149	1
+I17747.AG.TW	pontic_volga_steppe_ba	Moldova	Tiraspol	-2710	Y		R-M12149	1
+I20068.AG	pontic_volga_steppe_ba	Moldova	Cotiujeni	-2771	Y		R-M12149	1
+I22197.AG	pontic_volga_steppe_ba	Russia	Berezhnovka-2	-2921	Y		R-PF7562	1
+I26435.AG	pontic_volga_steppe_ba	Russia	Krivyansky-9	-2884	Y		R-M12149	1
+I26638.AG	pontic_volga_steppe_ba	Russia	Krivyansky-9	-2781	Y		R-M12149	1
+I26785.AG	pontic_volga_steppe_ba	Russia	Krivyansky-9	-2892	Y		R-M12149	1
+I29559.TW	pontic_volga_steppe_ba	Russia	Peschany-4	-2800	Y		R-M12149	1
+I32868.TW	pontic_volga_steppe_ba	Russia	Evdyk-1	-2950	Y		R-M12149	1
+I32873.TW	pontic_volga_steppe_ba	Russia	Chograyskiy	-2950	Y		R-M12149	1
+I32875.TW	pontic_volga_steppe_ba	Russia	Chograyskiy	-2703	Y		R-M12149	1
+I4112.AG.TW	pontic_volga_steppe_ba	Ukraine	Deriivka	-5409	Y		R-PF7562	1
+I5884.AG	pontic_volga_steppe_ba	Ukraine	Deriivka	-2785	Y		R-M12149	1
+I6705.AG.TW	pontic_volga_steppe_ba	Russia	Chograi-2	-2652	Y		R-M12149	1
+I6885.AG.TW	pontic_volga_steppe_ba	Russia	Balkin	-2750	Y		R-M12149	1
+I7671.AG	pontic_volga_steppe_ba	Russia	Bobrovka	-2779	Y		R-M12149	1
+I7677.AG	pontic_volga_steppe_ba	Russia	Poplavskoe-1	-2894	Y		R-M12149	1
+KMM002.AG	pontic_volga_steppe_ba	Russia	Komsomolec 1-Marfa	-2750	Y		R-M12149	1
+KMM032.AG	pontic_volga_steppe_ba	Russia	Komsomolec 1-Marfa	-2797	Y		R-M12149	1
+LYG001.AG	pontic_volga_steppe_ba	Russia	Lysogorskaya-6	-2720	Y		R-M12149	1
+MAJ017.AG	pontic_volga_steppe_ba	Ukraine	Mayaky	-2853	Y		R-M12149	1
+RK4001.AG	pontic_volga_steppe_ba	Russia	Rasshevatskiy-4	-2288	Y		R-M12149	1
+I11794.AG	punic_greek_med	Israel	Akhziv (Upper Galilee, Akko)		Y		E-CTS6667	1
+VIL007.AG	punic_greek_med	Italy	Villamar (Sardinia, South Sardinia)		Y		J-Z2331	1
+I15551.AG	roman_balkans	Serbia	Timacum-Minus-Slog (Zaječar District, Knjaževac Municipality, Ravna)		Y		R-M12149	1
+I28359.AG	roman_iberia	Spain	Tarragona, Vilardida		Y		Q-L245	1
+I13812.AG	siberia_far_east	Russia	Khankarinsky-Dol	-2900	Y		R-M12149	1
+I13813.AG	siberia_far_east	Russia	Inskoy-Dol	-2900	Y		R-M12149	1
+I2071.AG	siberia_far_east	Russia	Ust'-Kuyum	-2990	Y		R-M12149	1
+I26089.AG	siberia_far_east	Russia	Karakol-2	-3132	Y		R-M12149	1
+I32619.TW	siberia_far_east	Russia	Bolshoy-Tolgoyok	-3050	Y		R-M12149	1
+I3387.SG	siberia_far_east	Russia	Afanasieva Gora	-2750	Y		R-M12149	1
+I5270.AG	siberia_far_east	Russia	Elo-1	-3108	Y		R-M12149	1
+I5278.AG	siberia_far_east	Russia	Nizhny-Tyumechin-1	-2978	Y		R-M12149	1
+I5279.SG	siberia_far_east	Russia	Nizhny-Tyumechin-1	-2941	Y		R-M12149	1
+I6712.AG	siberia_far_east	Russia	Afanasieva Gora	-2675	Y		R-M12149	1
+RISE675.SG	siberia_far_east	Russia	Uybat-5	-2567	Y		R-M12149	1
+I14057.AG	south_caucasus	Armenia	Brardzryal	-649	Y		R-M12149	1
+I16376.AG	south_caucasus	Armenia	Bover II Cemetery	-725	Y		R-M12149	1
+I17410.AG	swahili_coast	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)		Y		J-Z2331	1
+I19391.AG	swahili_coast	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)		Y		J-Z2331	1
+I19413.AG	swahili_coast	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)		Y		J-Z2331	1
+C1707.AG	xinjiang	China	Bolati (Xinjiang, Aletai Region, Buerjin (Burqin) County)		Y		R-M12149	1
+C2037.AG.SG	xinjiang	China	Chaganguole (Chagangole) (Xinjiang, Aletai Region, Qinghe County)		Y		R-M12149	1
+C2048.AG	xinjiang	China	Chaganguole (Chagangole) (Xinjiang, Aletai Region, Qinghe County)		Y		R-M12149	1
+C3340.AG	xinjiang	China	G218 (Xinjiang, Yili Region, Nileke County)		Y		R-M12149	1
+C785.AG	xinjiang	China	Tangbalesayi (Xinjiang, Yili Region, Nileke County)		Y		R-M12149	1
+UGU006.AG	xiongnu_mongolia	Mongolia	Uguumur-Uul (Selenge Province, Sant District)		Y		J-Z2331	1
+I19327.AG	jewish	Armenia_Noratus_Antiquity	Noratus (Gegharkunik Province, Gavar Municipality)		Y		G-Z36520	0
+NDW035		Germany	Niederwünsch	1100.0	MT	X2b		0
+NDW186		Germany	Niederwünsch	1100.0	MT	X2b		0
+OBM006		Germany	Obermöllern	500.0	MT	H1u		0
+OBM020		Germany	Obermöllern	500.0	MT	H1u		0
+OBM024		Germany	Obermöllern	500.0	MT	H1u		0
+OBM051		Germany	Obermöllern	500.0	MT	H1u		0
+OBM052		Germany	Obermöllern	500.0	MT	H1u		0
+PC1008		Poland	Koziarnia	394.0	MT	J1d1b1		0
+RTW002		Germany	Rathewitz	478.0	MT	HV+16311		0
+TOR001		Croatia	Torčec - Cirkvišće	1450.0	MT	J2b1		0
+VEM009		Croatia	Velim	775.0	MT	H+152		0
+AID009.AG	aegean_anatolia_ba	Greece	Aidonia (Peloponnese, Corinthia, Phlious Valley)		Y		R-P297	0
+ALA004.AG	aegean_anatolia_ba	Turkey	Atchana-Alalakh (Hatay, Reyhanlı)		MT	X2e2a		0
+ALA026.AG	aegean_anatolia_ba	Turkey	Atchana-Alalakh (Hatay, Reyhanlı)		Y		J-Z1884	0
+ALA110.AG	aegean_anatolia_ba	Turkey	Atchana-Alalakh (Hatay, Reyhanlı)		Y		T-L208	0
+ALA124.AG	aegean_anatolia_ba	Turkey	Tell-Atchana (Hatay, Reyhanlı)		Y		J-Z2317	0
+ART010.AG	aegean_anatolia_ba	Turkey	Arslantepe (Malatya, Battalgazi)		MT	U8b1a1		0
+ETM018.AG	aegean_anatolia_ba	Syria	Ebla / Tell Mardikh (northwestern Syria, Idlib Governorate)		MT	J1b1b1		0
+HGC001.AG	aegean_anatolia_ba	Greece	Lasithi (Crete, Ierapetra, Schinokapsala, Vornospilia)		Y		J-P58	0
+HGC005.AG	aegean_anatolia_ba	Greece	Lasithi (Crete, Ierapetra, Schinokapsala, Vornospilia)		Y		J-L136	0
+HGC010.AG	aegean_anatolia_ba	Greece	Lasithi (Crete, Ierapetra, Schinokapsala, Vornospilia)		Y		T-M70	0
+HGC011.AG	aegean_anatolia_ba	Greece	Lasithi (Crete, Ierapetra, Schinokapsala, Vornospilia)		MT	HV+16311		0
+HGC015.AG	aegean_anatolia_ba	Greece	Lasithi (Crete, Ierapetra, Schinokapsala, Vornospilia)		Y		J-PF5119	0
+HGC018.AG	aegean_anatolia_ba	Greece	Lasithi (Crete, Ierapetra, Schinokapsala, Vornospilia)		MT	HV+16311		0
+HGC025.AG	aegean_anatolia_ba	Greece	Lasithi (Crete, Ierapetra, Schinokapsala, Vornospilia)		Y		G-PF3148	0
+HGC027.AG	aegean_anatolia_ba	Greece	Lasithi (Crete, Ierapetra, Schinokapsala, Vornospilia)		Y		J-PF5119	0
+HGC031.AG	aegean_anatolia_ba	Greece	Lasithi (Crete, Ierapetra, Schinokapsala, Vornospilia)		Y		J-PF5119	0
+HGC032.AG	aegean_anatolia_ba	Greece	Lasithi (Crete, Ierapetra, Schinokapsala, Vornospilia)		Y		J-PF5119	0
+HGC037.AG	aegean_anatolia_ba	Greece	Lasithi (Crete, Ierapetra, Schinokapsala, Vornospilia)		Y		J-PF5119	0
+HGC053-057.AG	aegean_anatolia_ba	Greece	Lasithi (Crete, Ierapetra, Schinokapsala, Vornospilia)		Y		J-PF5116	0
+HGC063.AG	aegean_anatolia_ba	Greece	Lasithi (Crete, Ierapetra, Schinokapsala, Vornospilia)		Y		J-P58	0
+I13428.AG	aegean_anatolia_ba	Greece	Kastrouli (Desfina, Phokis, near Delphi)		Y		G-P15	0
+I13506.AG	aegean_anatolia_ba	Greece	Palace of Nestor (Peloponnese, Messenia, Pylos)		Y		R-M269	0
+I13519.AG	aegean_anatolia_ba	Greece	Palace of Nestor (Peloponnese, Messenia, Pylos)		Y		R-M269	0
+I14762.SG	aegean_anatolia_ba	Turkey	Oylum Höyük (Southeast Turkey, Kilis)		Y		J-Z2317	0
+I14782.AG	aegean_anatolia_ba	Turkey	Oylum Höyük (Southeast Turkey, Kilis)		MT	H+152		0
+I14788.AG	aegean_anatolia_ba	Turkey	Oylum Höyük (Southeast Turkey, Kilis)		Y		T-CTS11451	0
+I14797.AG	aegean_anatolia_ba	Turkey	Oylum Höyük (Southeast Turkey, Kilis)		Y		T-L208	0
+I14798.AG	aegean_anatolia_ba	Turkey	Oylum Höyük (Southeast Turkey, Kilis)		Y		J-P58	0
+I19364.AG	aegean_anatolia_ba	Greece	Palace of Nestor (Peloponnese, Messenia, Pylos)		Y		R-M269	0
+I9041.AG	aegean_anatolia_ba	Greece	Apatheia (Peloponnese, Galatas)		Y		J-L26	0
+LAZ017.AG	aegean_anatolia_ba	Greece	Lazarides (Aegina)		Y		C-Y83490	0
+MA2205.SG	aegean_anatolia_ba	Turkey	Kalehöyük (Kırşehir, Kaman)		MT	J2b1		0
+TIR001.AG	aegean_anatolia_ba	Greece	Tiryns (Argolid)		Y		J-L26	0
+TIR010.AG	aegean_anatolia_ba	Greece	Tiryns (Argolid)		Y		J-M67	0
+XAN028.AG	aegean_anatolia_ba	Greece	Chania (Crete)		MT	HV1a'b'c		0
+XAN030.AG	aegean_anatolia_ba	Greece	Chania (Crete)		BOTH	J2b1	R-M269	0
+AM66.SG	americas	Argentina	Strait of Magellan (Tierra del Fuego)		Y		P-P337	0
+I0324.AG	americas	Peru	El Brujo (North Coast)		Y		P-P337	0
+I11286.AG	americas	USA	CA-SBA-477 (California, Lake Cachuma, Tequepis Creek)		Y		P-P337	0
+I11776.AG	americas	Colombia	San Francisco (Cundinamarca, Bogotá)		Y		P-P337	0
+I1748.AG	americas	Argentina	Arroyo Seco II (Buenos Aires Province, Ptdo. Tres Arroyos)		Y		P-P337	0
+I19505.AG	americas	Mexico	La Playa (Sonora, Cerro Trincheras)		Y		P-P337	0
+I23896.AG	americas	Colombia	Vista Hermosa (Cundinamarca, Mosquera)		Y		P-P226	0
+I34941.TW	americas	Argentina	Arroyo Sarandí (Buenos Aires Province, Ptdo. de Tigre)		Y		P-P337	0
+PAPV_175.SG	americas	Panama	Coco del Mar (Panama City)		Y		P-P226	0
+SN-55.SG	americas	USA	San Nicolas Island (California)		Y		P-P337	0
+BAJ022.AG	anatolia_levant_early_neolithic	Jordan	Ba’ja	-7025	Y		E-M84	0
+I0723.AG	anatolia_levant_early_neolithic	Turkey	Menteşe	-5920	Y		G-PF3147	0
+I0727.AG	anatolia_levant_early_neolithic	Turkey	Menteşe	-6000	Y		G-P15	0
+I1069.AG	anatolia_levant_early_neolithic	Israel	Raqefet Cave	-10750	Y		E-M35	0
+I1072.AG	anatolia_levant_early_neolithic	Israel	Raqefet Cave	-10750	Y		E-PF1962	0
+I1102.AG.TW	anatolia_levant_early_neolithic	Turkey	Barcın-Höyük	-6350	Y		C-V20	0
+I1414.AG	anatolia_levant_early_neolithic	Jordan	'Ain Ghazal	-8100	Y		E-Z830	0
+I1415.AG	anatolia_levant_early_neolithic	Jordan	'Ain Ghazal	-7877	Y		E-M35	0
+I1685.AG	anatolia_levant_early_neolithic	Israel	Raqefet Cave	-10750	Y		E-M35	0
+I1690.AG	anatolia_levant_early_neolithic	Israel	Raqefet Cave	-10750	Y		E-M215	0
+I1710.AG	anatolia_levant_early_neolithic	Jordan	'Ain Ghazal	-7615	Y		E-L539	0
+I3121_d.AG	anatolia_levant_early_neolithic	Turkey	Ilıpınar	-5975	Y		G-Z36520	0
+KRD003.AG	anatolia_levant_early_neolithic	Turkey	Tell-Kurdu	-5652	Y		J-L620	0
+Tep003.WGC.SG	anatolia_levant_early_neolithic	Turkey	Tepecik-Ciftlik	-6469	Y		G-Z36520	0
+ZBC.AG	anatolia_levant_early_neolithic	Turkey	Pınarbaşı	-13461	Y		C-V20	0
+ZMOJ.AG	anatolia_levant_early_neolithic	Turkey	Boncuklu	-7950	Y		C-V20	0
+cay007.SG	anatolia_levant_early_neolithic	Turkey	Boncuklu	-7425	Y		J-L26	0
+cay008.SG	anatolia_levant_early_neolithic	Turkey	Boncuklu	-6591	MT	T2g		0
+cch124.SG	anatolia_levant_early_neolithic	Turkey	Çatalhöyük	-6650	Y		C-Y83490	0
+cch130.SG	anatolia_levant_early_neolithic	Turkey	Çatalhöyük	-6738	Y		C-Y83490	0
+cch142.SG	anatolia_levant_early_neolithic	Turkey	Çatalhöyük	-6550	Y		G-PF3148	0
+cch151.SG	anatolia_levant_early_neolithic	Turkey	Çatalhöyük	-6388	Y		G-PF3147	0
+cch155.SG	anatolia_levant_early_neolithic	Turkey	Çatalhöyük	-6550	Y		C-F16270	0
+cch158.SG	anatolia_levant_early_neolithic	Turkey	Çatalhöyük	-6738	Y		C-V86	0
+cch161.SG	anatolia_levant_early_neolithic	Turkey	Çatalhöyük	-6738	Y		G-P15	0
+cch175.SG	anatolia_levant_early_neolithic	Turkey	Çatalhöyük	-6475	Y		C-Y83490	0
+cch180.SG	anatolia_levant_early_neolithic	Turkey	Çatalhöyük	-6738	Y		G-PF3148	0
+cch198.SG	anatolia_levant_early_neolithic	Turkey	Çatalhöyük	-6550	Y		C-F16270	0
+cch205.SG	anatolia_levant_early_neolithic	Turkey	Çatalhöyük	-6550	Y		T-M70	0
+cch223.SG	anatolia_levant_early_neolithic	Turkey	Çatalhöyük	-6650	Y		G-Y238	0
+cch288.SG	anatolia_levant_early_neolithic	Turkey	Çatalhöyük	-6325	Y		G-P15	0
+cch296.SG	anatolia_levant_early_neolithic	Turkey	Çatalhöyük	-6550	Y		C-Y83490	0
+cch300.SG	anatolia_levant_early_neolithic	Turkey	Çatalhöyük	-6813	Y		C-V86	0
+cch361.SG	anatolia_levant_early_neolithic	Turkey	Çatalhöyük	-6550	Y		G-Y238	0
+cch471.SG	anatolia_levant_early_neolithic	Turkey	Çatalhöyük	-6550	Y		C-Y83490	0
+cch476.SG	anatolia_levant_early_neolithic	Turkey	Çatalhöyük	-6475	Y		C-V86	0
+cch477.SG	anatolia_levant_early_neolithic	Turkey	Çatalhöyük	-6125	Y		J-PF5119	0
+cch505.SG	anatolia_levant_early_neolithic	Turkey	Çatalhöyük	-6550	Y		C-Y83490	0
+cch508.SG	anatolia_levant_early_neolithic	Turkey	Çatalhöyük	-6550	Y		J-M67	0
+I10377.AG	balkans_adriatic_ia	North Macedonia	Buchinci-Skopje	-600	Y		R-M269	0
+I10381.AG	balkans_adriatic_ia	North Macedonia	Govrlevo-Skopje	-636	Y		C-Y83490	0
+I19487.AG	balkans_adriatic_ia	Bulgaria	Svilengrad	-800	Y		E-M35	0
+I19490.AG	balkans_adriatic_ia	Bulgaria	Kapitan-Andreevo	-800	Y		E-M78	0
+I20181.AG	balkans_adriatic_ia	Bulgaria	Kapitan-Andreevo	-800	MT	U8b1a1		0
+I22934.AG	balkans_adriatic_ia	Slovenia	Dolge njive	-675	Y		R-M269	0
+I5769.SG	balkans_adriatic_ia	Bulgaria	Dzhulyunitsa	-642	MT	H+152		0
+AED204.SG	carpathian_migration	Germany	Altenerding-Klettham (Bayern, Oberbayern, Erding)		MT	X2b		0
+ARK-16.SG	carpathian_migration	Hungary	Árkus-Homokbánya (Hajdú-Bihar County, Balmazújváros)		MT	T1a5		0
+ARK-24.SG	carpathian_migration	Hungary	Árkus-Homokbánya (Hajdú-Bihar County, Balmazújváros)		MT	T1a5		0
+CGG_2_021912.SG	carpathian_migration	Hungary	Madaras (Madaras-Halmok)		Y		J-L136	0
+CSK008.AG	carpathian_migration	Austria	Csokorgasse (Vienna)		MT	X2b		0
+CSK043.AG	carpathian_migration	Austria	Csokorgasse (Vienna)		Y		E-M35	0
+CSK059.AG	carpathian_migration	Austria	Csokorgasse (Vienna)		MT	H1u		0
+DRU001.AG	carpathian_migration	Germany	Drantum (Niedersachsen, Weser-Ems, Cloppenburg)		MT	HV+16311		0
+I25528.AG	carpathian_migration	Russia	Tankeevka (Tatarstan Republic of, Spassky District, Tankeevka Village)		Y		R-M269	0
+I5026.AG	carpathian_migration	Czechia	Brandýsek (Central Bohemian Region, Kladno District)		MT	H+152		0
+LEO140.AG	carpathian_migration	Austria	Leobersdorf (Lower Austria, Baden District)		MT	X2b		0
+MGS033.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		MT	H+152		0
+MGS038.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		MT	J2b1		0
+MGS048.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		MT	X2b		0
+MGS059.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		Y		T-L208	0
+MGS060.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		Y		R-M269	0
+MGS062.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		Y		T-M70	0
+MGS122.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		Y		T-Z709	0
+MGS138.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		Y		E-M78	0
+MGS185.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		MT	J2b1		0
+MGS188.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		MT	J2b1		0
+MGS194.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		Y		G-P15	0
+MGS203.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		MT	H+152		0
+MGS236.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		Y		J-PF5119	0
+MGS238.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		Y		T-Z709	0
+MGS242.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		Y		T-P77	0
+MGS277.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		MT	HV+16311		0
+MGS294.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		Y		E-M84	0
+MGS325.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		Y		R-M269	0
+MGS344.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		Y		R-M269	0
+MGS345.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		Y		T-Z709	0
+MGS355.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		Y		T-P77	0
+MGS410.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		Y		R-M269	0
+MGS414.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		MT	J1b1b1		0
+MGS464.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		MT	H+152		0
+MGS478.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		Y		R-M269	0
+MGS490.AG	carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		Y		T-L208	0
+NIEcap12b.AG	carpathian_migration	Germany	Niederstotzingen (Baden-Württemberg, Stuttgart, Heidenheim)		Y		R-L754	0
+NIEcap12c.AG	carpathian_migration	Germany	Niederstotzingen (Baden-Württemberg, Stuttgart, Heidenheim)		Y		R-M269	0
+NIEcap9.AG	carpathian_migration	Germany	Niederstotzingen (Baden-Württemberg, Stuttgart, Heidenheim)		Y		R-M269	0
+PCA0193.SG	carpathian_migration	Poland	Ląd (Greater Poland Province, Słupca County, Lądek)		Y		R-M269	0
+R11868.SG	carpathian_migration	Germany	Hassleben (Thüringen, Thüringen, Sömmerda)		Y		R-M269	0
+RKC015.AG	carpathian_migration	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)		MT	H+152		0
+RKC020.AG	carpathian_migration	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)		MT	H+152		0
+RKC023.AG	carpathian_migration	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)		MT	H+152		0
+RKF060.AG	carpathian_migration	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)		Y		J-Z2317	0
+RKF071.AG	carpathian_migration	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)		Y		E-P177	0
+RKF076.AG	carpathian_migration	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)		Y		J-Z2317	0
+RKF079.AG	carpathian_migration	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)		Y		J-P58	0
+RKF114.AG	carpathian_migration	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)		Y		J-P58	0
+RKF126.AG	carpathian_migration	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)		Y		J-P58	0
+RKF180.AG	carpathian_migration	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)		Y		J-P58	0
+RKF227.AG	carpathian_migration	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)		Y		J-P58	0
+RKF230.AG	carpathian_migration	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)		Y		J-P58	0
+RKF255.AG	carpathian_migration	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)		MT	HV+16311		0
+SEI-6.SG	carpathian_migration	Hungary	Sándorfalva-Eperjes-Unknown-Site-3 (Csongrád-Csanád County, Kistelek)		MT	H1u		0
+SZ18.AG	carpathian_migration	Hungary	Szólád (Somogy County, Kaposvár)		Y		E-Y20282	0
+SZ5.SG	carpathian_migration	Hungary	Szólád (Somogy County, Kaposvár)		MT	J2b1		0
+TMH-199.SG	carpathian_migration	Hungary	Tiszafüred-Majoros-halom (Borsod-Abaúj-Zemplén County, Mezőkövesd)		MT	HV+16311		0
+VK211.SG	carpathian_migration	Poland	Cedynia (West Pomeranian Province, Grodzisk County, Cedynia)		Y		R-M269	0
+KK1-252.SG	carpathian_migration,jewish	Hungary	Kiskundorozsma-Kettőshatár-1 (Csongrád-Csanád County, Szeged)		MT	HV1b		0
+KK2-429.SG	carpathian_migration,jewish	Hungary	Kiskundorozsma-Kettőshatár-2 (Csongrád-Csanád County, Szeged)		MT	H+152		0
+MGS174.AG	carpathian_migration,jewish	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		MT	H+152		0
+MGS407.AG	carpathian_migration,jewish	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)		Y		G-P15	0
+DA379.SG	central_asia_bmac_steppe	Turkmenistan	Kara-Depe	-3210	Y		J-L24	0
+I11519.AG	central_asia_bmac_steppe	Uzbekistan	Bustan	-1800	MT	J1b1b1		0
+I1781.AG	central_asia_bmac_steppe	Turkmenistan	Gonur	-1882	Y		T-M70	0
+I2085.AG	central_asia_bmac_steppe	Turkmenistan	Gonur	-1931	Y		E-M35	0
+I4156.AG	central_asia_bmac_steppe	Uzbekistan	Bustan	-1450	Y		G-Y238	0
+I7420.SG	central_asia_bmac_steppe	Uzbekistan	Sappali-Tepe	-1825	Y		G-Z36520	0
+I7421.SG	central_asia_bmac_steppe	Uzbekistan	Sappali-Tepe	-1840	MT	J1b1b1		0
+OLN003.AG	central_asia_bmac_steppe	Mongolia	Olon-Dov	862	Y		R-M269	0
+OLN009.AG	central_asia_bmac_steppe	Mongolia	Olon-Dov	875	MT	J1b1b1		0
+TSB001.AG	central_asia_bmac_steppe	Mongolia	Shiveet-Tolgoi	719	Y		J-L25	0
+ANY-4027.SG	central_europe_neolithic_ca	Hungary	Alsónyék-Bátaszék-Mérnökségitelep	-4500	Y		G-PF3148	0
+DER009.SG	central_europe_neolithic_ca	Germany	Derenburg-Meerenstieg-2	-5078	MT	HV+16311		0
+DER017.AG	central_europe_neolithic_ca	Germany	Derenburg-Meerenstieg-2	-5150	Y		C-V86	0
+DER018.AG	central_europe_neolithic_ca	Germany	Derenburg-Meerenstieg-2	-5150	MT	X2b		0
+DER019.AG	central_europe_neolithic_ca	Germany	Derenburg-Meerenstieg-2	-5150	MT	X2b		0
+DER021.AG	central_europe_neolithic_ca	Germany	Derenburg-Meerenstieg-2	-5150	MT	HV+16311		0
+DER031.AG	central_europe_neolithic_ca	Germany	Derenburg-Meerenstieg-2	-5097	MT	HV+16311		0
+DER032.AG	central_europe_neolithic_ca	Germany	Derenburg-Meerenstieg-2	-5222	MT	HV+16311		0
+Dil16_new.SG	central_europe_neolithic_ca	Germany	Dillingen-Steinheim	-5135	Y		C-V20	0
+HBS006.AG	central_europe_neolithic_ca	Germany	Halberstadt-Sonntagsfeld	-5025	Y		G-P15	0
+HBS008.AG	central_europe_neolithic_ca	Germany	Halberstadt-Sonntagsfeld	-5025	Y		G-PF3147	0
+I0048.AG	central_europe_neolithic_ca	Germany	Halberstadt-Sonntagsfeld	-5107	Y		G-PF3148	0
+I0056.AG	central_europe_neolithic_ca	Germany	Halberstadt-Sonntagsfeld	-5109	Y		G-PF3147	0
+I0551.AG	central_europe_neolithic_ca	Germany	Salzmünde-Schiepzig	-3200	Y		G-PF3147	0
+I0659.AG	central_europe_neolithic_ca	Germany	Halberstadt-Sonntagsfeld	-5081	Y		G-PF3148	0
+I0797.AG	central_europe_neolithic_ca	Germany	Karsdorf	-5175	Y		T-M70	0
+I0821.AG	central_europe_neolithic_ca	Germany	Halberstadt-Sonntagsfeld	-4988	Y		G-PF3148	0
+I10008.AG	central_europe_neolithic_ca	Hungary	Polgár-Basatanya	-4175	Y		C-V20	0
+I14176.AG	central_europe_neolithic_ca	Czechia	Makotřasy	-3600	Y		R-L754	0
+I14177.AG	central_europe_neolithic_ca	Slovakia	Nitra-Horné-Krškany	-5150	Y		G-PF3147	0
+I15074.AG	central_europe_neolithic_ca	Hungary	Szentpéterszeg-Körtvélyes-2	-5550	MT	J1c15		0
+I15826.AG	central_europe_neolithic_ca	Czechia	Praha-Jinonice	-3555	Y		R-L754	0
+I16014.AG	central_europe_neolithic_ca	Slovakia	Nitra-Horné-Krškany	-5150	MT	J2b1		0
+I16241.AG	central_europe_neolithic_ca	Slovakia	Nitra-Horné-Krškany	-5150	Y		G-L91	0
+I16245.AG	central_europe_neolithic_ca	Slovakia	Nitra-Horné-Krškany	-5150	Y		G-PF3147	0
+I16522.AG	central_europe_neolithic_ca	Hungary	Aszód-Papiföldek	-4600	Y		G-P15	0
+I16530.SG	central_europe_neolithic_ca	Hungary	Polgár-Csőszhalom	-4634	Y		E-L539	0
+I16551.AG	central_europe_neolithic_ca	Hungary	Polgár-Nagy-Kasziba, M3-12	-4650	MT	J2b1		0
+I17343.AG	central_europe_neolithic_ca	Slovakia	Nitra-Horné-Krškany	-5150	Y		G-PF3148	0
+I17455.AG	central_europe_neolithic_ca	Hungary	Hencida-Csörszárak-2	-5250	MT	H+152		0
+I17933.AG	central_europe_neolithic_ca	Hungary	Rákóczifalva-Bivaly-Tó	-4900	Y		G-PF3177	0
+I17934.AG	central_europe_neolithic_ca	Hungary	Rákóczifalva-Bivaly-Tó	-5100	MT	H+152		0
+I17937.AG	central_europe_neolithic_ca	Hungary	Rákóczifalva-Bivaly-Tó	-5100	MT	J2b1		0
+I17950.AG	central_europe_neolithic_ca	Hungary	Polgár-Ferenci-hát	-5150	Y		G-PF3148	0
+I18097.AG	central_europe_neolithic_ca	Slovakia	Nitra-Horné-Krškany	-5150	Y		G-PF3148	0
+I18143.AG	central_europe_neolithic_ca	Slovakia	Nitra-Horné-Krškany	-5150	Y		G-P15	0
+I18640.AG	central_europe_neolithic_ca	Hungary	Rákóczifalva-Bivaly-Tó	-5100	Y		G-PF3177	0
+I1876.AG	central_europe_neolithic_ca	Hungary	Mérnöki-telep	-5591	Y		G-PF3148	0
+I1899.AG	central_europe_neolithic_ca	Hungary	Veszprém-Jutasi-út	-4600	Y		C-Y83490	0
+I1900.AG	central_europe_neolithic_ca	Hungary	Veszprém-Jutasi-út	-4736	Y		E-M78	0
+I2020.AG	central_europe_neolithic_ca	Germany	Halberstadt-Sonntagsfeld	-5175	Y		G-PF3147	0
+I2037.AG	central_europe_neolithic_ca	Germany	Halberstadt-Sonntagsfeld	-5100	Y		G-PF3147	0
+I21828.AG	central_europe_neolithic_ca	Hungary	Tiszaszőlős-Domaháza_Unknown-Site-1	-4944	Y		C-F16270	0
+I21829.AG	central_europe_neolithic_ca	Hungary	Apc-Berekalya-1	-5304	Y		C-F16270	0
+I2356.AG	central_europe_neolithic_ca	Hungary	Pusztataskony-Ledence-I	-4250	Y		G-P15	0
+I2371.AG	central_europe_neolithic_ca	Hungary	Alsónémedi	-3219	Y		G-Z36525	0
+I2385.AG	central_europe_neolithic_ca	Hungary	Eszlári út	-5118	MT	J2b1		0
+I2395.AG	central_europe_neolithic_ca	Hungary	Pusztataskony-Ledence-I	-4250	Y		G-P15	0
+I24016.AG	central_europe_neolithic_ca	Austria	Asparn Schletz	-4946	Y		C-Y83490	0
+I24022.AG	central_europe_neolithic_ca	Austria	Asparn Schletz	-5150	MT	U8b1a1		0
+I24025.AG	central_europe_neolithic_ca	Austria	Asparn Schletz	-5151	MT	X2b		0
+I24279.AG	central_europe_neolithic_ca	Austria	Asparn Schletz	-5150	Y		C-F16270	0
+I24895.AG	central_europe_neolithic_ca	Austria	Asparn Schletz	-5150	Y		C-Y83490	0
+I24904.AG	central_europe_neolithic_ca	Austria	Asparn Schletz	-5150	Y		C-Y83490	0
+I24907.AG	central_europe_neolithic_ca	Austria	Asparn Schletz	-5150	Y		C-Y83490	0
+I25350.AG	central_europe_neolithic_ca	Austria	Asparn Schletz	-5200	Y		C-Y83490	0
+I2744.AG	central_europe_neolithic_ca	Hungary	Cegléd, site 4/1	-5100	MT	J2b1		0
+I2755.AG	central_europe_neolithic_ca	Hungary	Balatonlelle-Felső-Gamász	-3225	MT	U8b1a1		0
+I29883.TW	central_europe_neolithic_ca	Hungary	Rákóczifalva-Bivaly-Tó	-5106	MT	H+152		0
+I29884.TW	central_europe_neolithic_ca	Hungary	Rákóczifalva-Bivaly-Tó	-5100	MT	H+152		0
+I29885.TW	central_europe_neolithic_ca	Hungary	Rákóczifalva-Bivaly-Tó	-5100	MT	H+152		0
+I29888.TW	central_europe_neolithic_ca	Hungary	Polgár-Csöszhalom	-4650	MT	J2b1		0
+I29957.TW	central_europe_neolithic_ca	Hungary	Arnót-Nagy-bugyik	-5150	MT	J2b1		0
+I5106.AG	central_europe_neolithic_ca	Hungary	Polgár-Basatanya	-4175	MT	J2b1		0
+I7895.AG	central_europe_neolithic_ca	Slovakia	Nitra-Mlynárce	-5025	Y		G-P15	0
+I7951.AG	central_europe_neolithic_ca	Czechia	Hostivice-Sadova	-5250	MT	U8b1a1		0
+MX150.AG	central_europe_neolithic_ca	Switzerland	Oberbipp Horgen	-3214	Y		G-L91	0
+MX219.AG	central_europe_neolithic_ca	Switzerland	Oberbipp Horgen	-3180	Y		G-PF3147	0
+N20.SG	central_europe_neolithic_ca	Poland	Pikutkowo	-3517	Y		C-Y83490	0
+SCH016.AG	central_europe_neolithic_ca	Germany	Schwetzingen	-5141	Y		C-V86	0
+XN191.AG	central_europe_neolithic_ca	Germany	Stuttgart-Mühlhausen-2	-5249	Y		G-P15	0
+poz177.SG	central_europe_neolithic_ca	Poland	Książnice	-3977	MT	J2b1		0
+poz275.SG	central_europe_neolithic_ca	Poland	Książnice	-3832	MT	HV+16311		0
+AITI_36.AG.SG	central_europe_steppe_ba	Germany	Kleinaitingen-Gewerbegebiet-Nord	-1886	Y		P-P337	0
+Aes6.AG	central_europe_steppe_ba	Switzerland	Aesch	-2849	Y		G-PF3147	0
+BNL009.AG	central_europe_steppe_ba	Czechia	Brandýs-nad-Labem	-2025	Y		R-M269	0
+HUGO_180Sk1.AG	central_europe_steppe_ba	Germany	Augsburg-Hugo-Eckener-Straße	-2339	Y		R-L754	0
+I13469.AG	central_europe_steppe_ba	Czechia	Praha-Stodůlky-Malá-Ohrada	-1995	MT	J1c15		0
+I15644.AG	central_europe_steppe_ba	Czechia	Praha-Stodůlky-Malá-Ohrada	-2000	MT	H+152		0
+I15957.AG	central_europe_steppe_ba	Czechia	Hostivice-Palouky	-1100	MT	H+152		0
+I3510.AG	central_europe_steppe_ba	Hungary	Sárrétudvari-Őrhalom	-2719	Y		R-L754	0
+I3588.AG	central_europe_steppe_ba	Germany	Stkr -Straubing	-2225	Y		R-M269	0
+I3596.AG	central_europe_steppe_ba	Germany	Stkr -Straubing	-2225	Y		R-M269	0
+I3597.AG	central_europe_steppe_ba	Germany	Stkr -Straubing	-2225	Y		R-M269	0
+I3604.AG	central_europe_steppe_ba	Germany	Kunzing-Bruck	-2250	Y		R-L754	0
+I4141.AG	central_europe_steppe_ba	Czechia	Moravská-Nová-Ves	-2300	Y		G-L91	0
+I4178.AG	central_europe_steppe_ba	Hungary	Szigetszentmiklós-Felső-Ürge-hegyi-dűlő	-2350	Y		R-M269	0
+I4251.AG	central_europe_steppe_ba	Poland	Samborzec-1	-2269	Y		R-M269	0
+I4253.AG	central_europe_steppe_ba	Poland	Samborzec-1	-2316	Y		R-M269	0
+I5659.AG	central_europe_steppe_ba	Germany	Irlbach-LKR	-2250	Y		R-L754	0
+I5660.AG	central_europe_steppe_ba	Germany	Irlbach-LKR	-2250	Y		R-M269	0
+I5755.AG	central_europe_steppe_ba	Switzerland	Sion-Petit-Chasseur	-2225	Y		R-M269	0
+I6480.AG	central_europe_steppe_ba	Czechia	Velké-Přílepy	-2200	Y		R-M269	0
+I6534.AG	central_europe_steppe_ba	Poland	Kornice	-2287	Y		R-M269	0
+I6537.AG	central_europe_steppe_ba	Poland	Racibórz-Stara Wieś	-2180	Y		R-M269	0
+I7044.AG	central_europe_steppe_ba	Hungary	Szigetszentmiklós-Üdülősor	-2350	Y		R-M269	0
+I7213.SG	central_europe_steppe_ba	Czechia	Radovesice	-2281	MT	HV+16311		0
+I7288.AG	central_europe_steppe_ba	Czechia	Radovesice	-2250	Y		R-P297	0
+LEU033.AG	central_europe_steppe_ba	Germany	Leubingen-1	-1950	Y		P-P337	0
+LEU053.AG	central_europe_steppe_ba	Germany	Leubingen-1	-2011	Y		R-M269	0
+LEU064.AG	central_europe_steppe_ba	Germany	Leubingen-1	-2069	Y		R-M269	0
+MX259.AG	central_europe_steppe_ba	Germany	Anselfingen	-2296	Y		R-M269	0
+OBKR_86.AG.SG	central_europe_steppe_ba	Germany	Königsbrunn-Obere-Kreuzstraße	-1976	Y		P-P337	0
+OTTM_109.AG.SG	central_europe_steppe_ba	Germany	Oberottmarshausen-Kiesgrube-Lauter	-1639	MT	X2b		0
+PMI009.AG	central_europe_steppe_ba	Czechia	Praha-Miškovice	-1899	Y		R-M269	0
+RISE434.SG	central_europe_steppe_ba	Germany	Tiefbrunn	-2753	Y		P-P337	0
+RISE471.SG	central_europe_steppe_ba	Germany	Untermeitingen	-1593	Y		R-M269	0
+RISE563.AG	central_europe_steppe_ba	Germany	Osterhofen-Altenmarkt	-2461	Y		R-M269	0
+RISE564.AG	central_europe_steppe_ba	Germany	Osterhofen-Altenmarkt	-2250	Y		R-M269	0
+RISE566.SG	central_europe_steppe_ba	Czechia	Kněževes	-2139	Y		R-M269	0
+UNTA58_153.AG	central_europe_steppe_ba	Germany	Haunstetten-Unterer-Talweg-58-62	-1889	Y		R-P297	0
+VLI015.AG	central_europe_steppe_ba	Czechia	Vliněves	-2775	Y		R-M269	0
+VLI017.AG	central_europe_steppe_ba	Czechia	Vliněves	-2386	MT	X2b		0
+VLI025.AG	central_europe_steppe_ba	Czechia	Vliněves	-2200	Y		R-M269	0
+VLI026.AG	central_europe_steppe_ba	Czechia	Vliněves	-2200	MT	X2b		0
+VLI028.AG	central_europe_steppe_ba	Czechia	Vliněves	-2200	Y		R-L754	0
+VLI030.AG	central_europe_steppe_ba	Czechia	Vliněves	-2200	Y		R-P297	0
+VLI081.AG	central_europe_steppe_ba	Czechia	Vliněves	-2700	Y		R-M269	0
+WEZ59.SG	central_europe_steppe_ba	Germany	Tollense-battlefield	-1250	Y		R-M269	0
+pcw041.SG	central_europe_steppe_ba	Poland	Święte	-2450	Y		R-M269	0
+pcw070.SG	central_europe_steppe_ba	Poland	Święte	-2371	Y		R-M269	0
+FRL006_d.AG	europe_paleo_meso	France	Fournol	-26775	Y		C-V20	0
+GoyetQ116-1.AG	europe_paleo_meso	Belgium	Goyet Cave	-33258	Y		C-V20	0
+I0706.AG	europe_paleo_meso	Bulgaria	Dzhulyunitsa	-5949	Y		C-Y83490	0
+I0843.AG	europe_paleo_meso	Spain	La Braña-Arintero	-5908	Y		C-Y11591	0
+I1108.AG	europe_paleo_meso	Bulgaria	Malak-Preslavets	-5600	Y		T-L162	0
+I1109.AG	europe_paleo_meso	Bulgaria	Malak-Preslavets	-5600	MT	J2b1		0
+I11134.AG	europe_paleo_meso	Bulgaria	Dzhulyunitsa	-5775	MT	X2b		0
+I1295.AG	europe_paleo_meso	Bulgaria	Malak-Preslavets	-5600	Y		G-P15	0
+I17968.AG.TW	europe_paleo_meso	Netherlands	Het Klooster	-4800	MT	H+152		0
+I2216.AG	europe_paleo_meso	Bulgaria	Malak-Preslavets	-5889	MT	J2b1		0
+I3498.AG	europe_paleo_meso	Croatia	Popova-zemlja	-5731	Y		C-Y83490	0
+I3879.AG	europe_paleo_meso	Bulgaria	Malak-Preslavets	-5600	Y		G-Y238	0
+I3947.AG	europe_paleo_meso	Croatia	Zemunica Cave	-5884	Y		C-Y83490	0
+I4081.AG	europe_paleo_meso	Romania	Ostrovul-Corbului	-7762	Y		R-L754	0
+I4626.AG	europe_paleo_meso	Latvia	Zvejnieki	-5727	Y		R-P297	0
+I4666.AG	europe_paleo_meso	Serbia	Lepenski-Vir	-6067	Y		R-Y482	0
+I5770.AG	europe_paleo_meso	Serbia	Donja Strana-Velesnica	-6111	MT	J2b1		0
+I7712.AG	europe_paleo_meso	Serbia	Donja-Branjevina	-5650	Y		G-P15	0
+I8105.AG	europe_paleo_meso	Serbia	Starčevo-Grad	-5700	Y		C-F16270	0
+Kivisaare3.AG	europe_paleo_meso	Estonia	Kivisaare	-4644	Y		R-P297	0
+LMA001_d.AG	europe_paleo_meso	France	La Marche	-16127	Y		C-V20	0
+LaBrana1.AG	europe_paleo_meso	Spain	La Braña-Arintero	-5861	Y		C-V20	0
+NEO655.SG	europe_paleo_meso	Serbia	Vlasac	-7225	MT	HV+16311		0
+Rev5.SG	europe_paleo_meso	Greece	Revenia	-6366	MT	X2b		0
+Sunghir1.SG	europe_paleo_meso	Russia	Sunghir	-31259	Y		C-CTS11043	0
+Vestonice16.AG.BY.AA	europe_paleo_meso	Czechia	Dolní Věstonice-2	-27850	Y		C-Y11591	0
+Villabruna.AG.BY.AA	europe_paleo_meso	Italy	Villabruna	-12071	Y		R-L754	0
+AIG005.AG	iron_age_kazakhstan	Kazakhstan	Aigirly (Mangystau Region, Tüpqarağan District, Taushyk Village)		Y		R-M269	0
+DA19.SG	iron_age_kazakhstan	Kazakhstan	Karaterekh (Turkistan Region, Otyrar District)		Y		E-M123	0
+APG001.AG	iron_age_nw_europe	Germany	"Asperg ""Grafenbuehl"" (Baden-Württemberg, Ludwigsburg)"		Y		R-M269	0
+APG003.AG	iron_age_nw_europe	Germany	"Asperg ""Grafenbuehl"" (Baden-Württemberg, Ludwigsburg)"		MT	X2b		0
+BUCH48-2.SG	iron_age_nw_europe	France	"Buchères ""PLA D37"" (Grand Est Region, Aube Department, Troyes Arrondissement)"		Y		R-P297	0
+CGG_2_021931.SG	iron_age_nw_europe	Slovakia	Gerulata		Y		R-M269	0
+CGG_2_022441.SG	iron_age_nw_europe	France	Bucy_le_Long (Aisne_Haut_de_France)		Y		R-M269	0
+CGG_2_022447.SG	iron_age_nw_europe	France	Bucy_le_Long (Aisne_Haut_de_France)		Y		R-L23	0
+CGG_2_023667.SG	iron_age_nw_europe	France	Les_Moidons (Bourgogne_Franche_Compt)		Y		R-M269	0
+CGG_2_106484.SG	iron_age_nw_europe	Denmark	Skivum VI (Jutland)		Y		R-P297	0
+CGG_2_107433.SG	iron_age_nw_europe	Denmark	Øbjergaard (Zealand)		Y		R-M269	0
+CGG_2_107495.SG	iron_age_nw_europe	Denmark	Mosede Fort (Zealand)		Y		R-M269	0
+CGG_2_107498.SG	iron_age_nw_europe	Denmark	Mosede Fort (Zealand)		Y		R-M269	0
+CGG_2_107738.SG	iron_age_nw_europe	Netherlands	Valkenburg Marktveld (Province South-Holland)		Y		R-L23	0
+GLN126.SG	iron_age_nw_europe	France	Gurgy Les Noisats (Bourgogne-Franche-Comté Region, Yonne Department, Auxerre Arrondissement)		Y		R-M269	0
+GLN141.SG	iron_age_nw_europe	France	Gurgy Les Noisats (Bourgogne-Franche-Comté Region, Yonne Department, Auxerre Arrondissement)		Y		R-M269	0
+I0156.SG	iron_age_nw_europe	United Kingdom	Hinxton Quarry (England, South Cambridgeshire, East Anglia)		Y		R-P297	0
+I11146.AG	iron_age_nw_europe	United Kingdom	Meare Lake Village West (England, Somerset)		Y		R-M269	0
+I12610.AG	iron_age_nw_europe	United Kingdom	Blackberry Field (England, Wiltshire, Potterne)		Y		R-M269	0
+I14745.AG	iron_age_nw_europe	United Kingdom	Cliffs End Farm (England, Kent, Ramsgate)		MT	X2b		0
+I14800.AG	iron_age_nw_europe	United Kingdom	Thame (England, Oxfordshire)		MT	J2b1		0
+I16086.AG	iron_age_nw_europe	Czechia	Poláky (Ústecký Region, Chomutov District)		Y		R-M269	0
+I16440.AG	iron_age_nw_europe	United Kingdom	Harlyn Bay (England, Cornwall, Padstow, Harlyn)		Y		R-M269	0
+I16455.AG	iron_age_nw_europe	United Kingdom	Trethellan Farm (England, Cornwall, Redruth, Trethellan Water)		Y		R-P297	0
+I16600.AG	iron_age_nw_europe	United Kingdom	Amesbury Down (England, Wiltshire)		Y		R-M269	0
+I17320.AG	iron_age_nw_europe	Czechia	Praha-Jinonice (Prague Region, Prague District, Prague-5)		Y		R-M269	0
+I17607.AG	iron_age_nw_europe	Czechia	Stradonice (Central Bohemian Region, Kladno District)		Y		R-P297	0
+I17616.AG	iron_age_nw_europe	Czechia	Radovesice-2 (Ústecký Region, Litoměřice District)		Y		R-P297	0
+I18246.AG	iron_age_nw_europe	Hungary	Földua`r (Heves County, Eger)		MT	J2b1		0
+I20624.AG	iron_age_nw_europe	United Kingdom	Fin Cop Hillfort (England, Derbyshire)		Y		R-P297	0
+I20625.AG	iron_age_nw_europe	United Kingdom	Fin Cop Hillfort (England, Derbyshire)		Y		P-P337	0
+I20634.AG	iron_age_nw_europe	United Kingdom	Fin Cop Hillfort (England, Derbyshire)		Y		R-M269	0
+I21403.AG	iron_age_nw_europe	France	Chemin de Coupetz (Grand Est Region, Marne Department, Châlons-en-Champagne Arrondissement)		Y		R-M269	0
+I25507.AG	iron_age_nw_europe	Hungary	Kápolnadomb-Gór (Vas County, Sárvár)		MT	T1a5		0
+LAN001.AG	iron_age_nw_europe	Germany	"Langenenslingen ""Alte Burg"" (Baden-Württemberg, Biberach)"		Y		R-M269	0
+MBG017.AG	iron_age_nw_europe	Germany	Magdalenenberg (Baden-Württemberg, Villingen-Schwenningen)		Y		R-Y482	0
+PCA0476.SG	iron_age_nw_europe	Poland	Pruszcz Gdański (Pomeranian Province, Gdańsk, Pruszcz Gdański)		Y		R-M269	0
+PCA0497.SG	iron_age_nw_europe	Poland	Pruszcz Gdański (Pomeranian Province, Gdańsk, Pruszcz Gdański)		MT	HV1a'b'c		0
+UKR089.SG	iron_age_nw_europe	Ukraine	Bilsk hillfort (Forest-steppe, Left bank of Dnipro, Poltava)		MT	H+152		0
+UKR091.SG	iron_age_nw_europe	Ukraine	Bilsk hillfort (Forest-steppe, Left bank of Dnipro, Poltava)		MT	H+152		0
+UN85.SG	iron_age_nw_europe	France	Urville-Nacqueville (Normandie Region, Manche Department, Cherbourg-en-Cotentin Arrondissement)		Y		R-M269	0
+WBK106.SG	iron_age_nw_europe	United Kingdom	Winterbourne Kingston (England, Dorset)		Y		R-M269	0
+WBK191.SG	iron_age_nw_europe	United Kingdom	Winterbourne Kingston (England, Dorset)		Y		R-M269	0
+WBK30.SG	iron_age_nw_europe	United Kingdom	Winterbourne Kingston (England, Dorset)		Y		R-M269	0
+UKR152.SG	iron_age_nw_europe,jewish	Ukraine	Oleksandrivskyi necropolis (Left bank of Ingul, Mykolaiv)		MT	HV1b		0
+KOS028.SG	jewish,medieval_nw_europe	Belgium	Koksijde (Abbey of Saint Idesbald)		Y		R-P297	0
+QED-7.SG	jewish,mediterranean	Lebanon	Qornet ed-Deir (Keserwan-Jbeil, Kesrouan)		MT	HV1b		0
+I22122.AG	jewish,punic_greek_med	Italy	Tharros (Sardinia, Oristano, Cabras)		Y		E-Y2498	0
+I28504.AG	jewish,punic_greek_med	Tunisia	Carthage (Tunis)		Y		R-M269	0
+I4532.SG	jewish,roman_anatolia	Turkey	Dara (Mardin, Artuklu)		Y		J-PF5116	0
+I26766.AG	jewish,roman_balkans	Croatia	Sipar (Istria County, Umag Municipality, Zambratija)		MT	HV1a'b'c		0
+R10341.SG	jewish,roman_italy	Italy	Monterozzi necropolis (Lazio, Viterbo, Tarquinia)		Y		J-Z1884	0
+I15732.AG	lake_sevan	Armenia	Nerkin-Getashen (Gegharkunik Province, Martuni Municipality)		Y		E-S11387	0
+I16120.AG	lake_sevan	Armenia	Dzori-Gekh (Lori Province, Pambak Municipality))		Y		J-Z2317	0
+I16537.AG	lake_sevan	Armenia	Pidjut (Lori Province, Tumanyan Muncipality)		MT	J2b1		0
+I18162.AG	lake_sevan	Armenia	Black-Fortress (Shirak Province, Akhuryan District, Gyumri)		MT	U8b1a1		0
+I18163.AG	lake_sevan	Armenia	Black-Fortress (Shirak Province, Akhuryan District, Gyumri)		MT	J1b1b1		0
+I18273.AG	lake_sevan	Armenia	Lchashen (Gegharkunik Province, Sevan Municipality)		MT	H+152		0
+I18279.AG	lake_sevan	Armenia	Lchashen (Gegharkunik Province, Sevan Municipality)		MT	J1b1b1		0
+I19323.AG	lake_sevan	Armenia	Noratus (Gegharkunik Province, Gavar Municipality)		MT	HV1a'b'c		0
+I19347.AG	lake_sevan	Armenia	Karashamb (Kotayk Province, Nor Hachn Municipality)		MT	J1b1b1		0
+I19349.AG	lake_sevan	Armenia	Karashamb (Kotayk Province, Nor Hachn Municipality)		Y		J-PF5119	0
+CGG100431.SG	late_medieval_early_modern_europe	Denmark	Vor Frue Kirkegård	1750	Y		P-M1254	0
+CGG100512.SG	late_medieval_early_modern_europe	Denmark	Vor Frue Kirkegård	1325	Y		R-M269	0
+CGG100682.SG	late_medieval_early_modern_europe	Denmark	Tjærby	1325	Y		R-M269	0
+CGG100689.SG	late_medieval_early_modern_europe	Denmark	Tjærby	1325	Y		R-L754	0
+CGG100691.SG	late_medieval_early_modern_europe	Denmark	Tjærby	1350	Y		P-P337	0
+CGG100749.SG	late_medieval_early_modern_europe	Denmark	Tjærby	1325	Y		R-M269	0
+I14846.AG	late_medieval_early_modern_europe	Germany	Erfurt	1325	Y		J-P58	0
+I14855.AG	late_medieval_early_modern_europe	Germany	Erfurt	1325	Y		E-Z830	0
+I32802.TW	late_medieval_early_modern_europe	Russia	Zuevy-Klyuchi-2	1300	Y		R-M269	0
+ILS01.SG	late_medieval_early_modern_europe	Estonia	Vana-Kuuste	1575	Y		P-P337	0
+UKR012-I.SG	late_medieval_early_modern_europe	Ukraine	Mamay-Gora	1275	MT	J1b1b1		0
+VK239.SG	late_medieval_early_modern_europe	Faroe Islands	Church 2	1600	Y		R-M269	0
+VK44.SG	late_medieval_early_modern_europe	Faroe Islands	Church 2	1600	Y		R-M269	0
+CAN.002.SG	maghreb_canaries	Canary Islands	Punta Azul (Canary Islands Islands, El Hierra Region)		Y		R-P297	0
+CAN.018.SG	maghreb_canaries	Canary Islands	Guayadeque (Canary Islands Islands, Gran Canaria Region)		Y		R-M269	0
+I13901.AG	maghreb_canaries	Algeria	Afalou (Kabylie Region, Béjaïa Province)		Y		E-L539	0
+I20825.AG	maghreb_canaries	Tunisia	Djebba (Béja, Djaba)		Y		E-M78	0
+I22577.AG	maghreb_canaries	Tunisia	Dukanet el Ketif (Kairouan, Al-Bahayr)		Y		E-M78	0
+I22867.AG	maghreb_canaries	Tunisia	Dukanet el Ketif (Kairouan, Al-Bahayr)		Y		E-M78	0
+IAM.4.plus.5.WGC.SG	maghreb_canaries	Morocco	Ifri n’Amr o’Moussa (Oued Beth Basin, Zemmour Plateau, near Khemisset)		Y		E-M35	0
+IAM.7.WGC.SG	maghreb_canaries	Morocco	Ifri n’Amr o’Moussa (Oued Beth Basin, Zemmour Plateau, near Khemisset)		BOTH	X2b	E-M35	0
+KEB.6.WGC.SG	maghreb_canaries	Morocco	Kehf el Baroud (Ziaïda Municipality, 10 km northeast of Ben Slimane)		Y		T-L162	0
+TAF009.AG	maghreb_canaries	Morocco	Taforalt Cave (Oriental, Cercle d'Aklim, Tafoughalt, Lotissement Riyad Al Istiyaf)		Y		E-M78	0
+TAF014.AG	maghreb_canaries	Morocco	Taforalt Cave (Oriental, Cercle d'Aklim, Tafoughalt, Lotissement Riyad Al Istiyaf)		Y		E-M215	0
+TAF015.AG	maghreb_canaries	Morocco	Taforalt Cave (Oriental, Cercle d'Aklim, Tafoughalt, Lotissement Riyad Al Istiyaf)		Y		E-M78	0
+I10853.AG	medieval_mediterranean	Spain	Sant Juilà de Ramis (Catalonia, Girona)		Y		E-M78	0
+I14652.AG	medieval_mediterranean	Turkey	Tilbeşar Höyük (Southeast Turkey, Gaziantep, Oğuzeli)		MT	H+152		0
+LP113_5.TW	medieval_mediterranean	Portugal	Monte da Cabida (Évora)		Y		R-P297	0
+LP115_6.TW	medieval_mediterranean	Portugal	Loulé - Quinta da Boavista		Y		E-Y6720	0
+R970.SG	medieval_mediterranean	Italy	Tivoli Palazzo Cianti (Lazio, Rome)		Y		J-L25	0
+R973.SG	medieval_mediterranean	Italy	Tivoli Palazzo Cianti (Lazio, Rome)		MT	HV+16311		0
+SI-38.SG	medieval_mediterranean	Lebanon	Sidon (Liban-Sud, Saida)		Y		E-L1250	0
+VK535.SG	medieval_mediterranean	Italy	San Lorenzo (Sud, Puglia, Foggia)		BOTH	T1a5	R-M269	0
+CGG_2_023722.SG	medieval_nw_europe	France	Camp_du_Château (Bourgogne_Franche_Compt)		Y		E-Y6720	0
+CGG_2_023725.SG	medieval_nw_europe	France	Camp_du_Château (Bourgogne_Franche_Compt)		Y		R-M269	0
+EAS004.SG	medieval_nw_europe	United Kingdom	Eastry (England, Kent)		Y		R-M269	0
+I0791.AG	medieval_nw_europe	United Kingdom	Linton (England, Cambridgeshire)		MT	U8b1a1		0
+I11584.AG	medieval_nw_europe	United Kingdom	West Heslerton (England, North Yorkshire, Vale of Pickering)		Y		R-M269	0
+I11586.AG	medieval_nw_europe	United Kingdom	West Heslerton (England, North Yorkshire, Vale of Pickering)		Y		R-M269	0
+I20607.AG	medieval_nw_europe	United Kingdom	Apple Down (England, West Sussex, Chichester)		Y		R-M269	0
+I20608.AG	medieval_nw_europe	United Kingdom	Apple Down (England, West Sussex, Chichester)		Y		R-M269	0
+KOS010.SG	medieval_nw_europe	Belgium	Koksijde (Abbey of Saint Idesbald)		Y		R-M269	0
+KOS024.SG	medieval_nw_europe	Belgium	Koksijde (Abbey of Saint Idesbald)		Y		R-M269	0
+KOS026.SG	medieval_nw_europe	Belgium	Koksijde (Abbey of Saint Idesbald)		Y		R-M269	0
+POH006.SG	medieval_nw_europe	United Kingdom	Polhill (England, Kent)		Y		R-P297	0
+cambridgeshire1268.SG	medieval_nw_europe	United Kingdom	Cambridgeshire (England)		Y		R-M269	0
+cambridgeshire502.SG	medieval_nw_europe	United Kingdom	Cambridgeshire (England)		Y		G-Y238	0
+cambridgeshire503.SG	medieval_nw_europe	United Kingdom	Cambridgeshire (England)		Y		R-M269	0
+cambridgeshire505.SG	medieval_nw_europe	United Kingdom	Cambridgeshire (England)		Y		R-L389	0
+cambridgeshire508.SG	medieval_nw_europe	United Kingdom	Cambridgeshire (England)		Y		E-M78	0
+cambridgeshire512.SG	medieval_nw_europe	United Kingdom	Cambridgeshire (England)		Y		R-M269	0
+cambridgeshire518.SG	medieval_nw_europe	United Kingdom	Cambridgeshire (England)		Y		R-M269	0
+cambridgeshire520.SG	medieval_nw_europe	United Kingdom	Cambridgeshire (England)		Y		R-M269	0
+cambridgeshire703.SG	medieval_nw_europe	United Kingdom	Cambridgeshire (England)		Y		E-M78	0
+cambridgeshire747.SG	medieval_nw_europe	United Kingdom	Cambridgeshire (England)		Y		R-M269	0
+cambridgeshire771.SG	medieval_nw_europe	United Kingdom	Cambridgeshire (England)		Y		R-M269	0
+cambridgeshire920.SG	medieval_nw_europe	United Kingdom	Cambridgeshire (England)		Y		R-M269	0
+ASH008.AG	mediterranean	Israel	Ashkelon (Southern District, Ashkelon)		Y		J-PF4816	0
+ASH067.AG	mediterranean	Israel	Ashkelon (Southern District, Ashkelon)		Y		R-M269	0
+ETM005.AG	mediterranean	Syria	Ebla / Tell Mardikh (northwestern Syria, Idlib Governorate)		Y		J-P58	0
+I10101.AG	mediterranean	Israel	Tel Megiddo (Jezreel Valley)		Y		J-P58	0
+I10106.AG	mediterranean	Israel	Tel Megiddo (Jezreel Valley)		Y		J-P58	0
+I10264.AG	mediterranean	Israel	Tel Megiddo (Jezreel Valley)		Y		J-P58	0
+I10768.AG	mediterranean	Israel	Tel Megiddo (Jezreel Valley)		Y		R-M269	0
+I10769.AG	mediterranean	Israel	Tel Megiddo (Jezreel Valley)		Y		E-PF6748	0
+I10770.AG	mediterranean	Israel	Tel Megiddo (Jezreel Valley)		Y		E-M84	0
+I2062.SG	mediterranean	Israel	Tel Shadud (Northern Disctrict, Yizre'el)		Y		R-L23	0
+I2198.AG	mediterranean	Israel	Tel Megiddo (Jezreel Valley)		Y		J-P58	0
+I2201.AG	mediterranean	Israel	Abel-Beth-Maacah (Upper Galilee , Metula)		Y		T-L208	0
+I4519.AG	mediterranean	Israel	Tel Megiddo (Jezreel Valley)		MT	H+152		0
+I6462.AG	mediterranean	Jordan	Baq'ah (Balqa, Ardhah)		MT	U3a3		0
+I8188.AG	mediterranean	Israel	Tel Megiddo (Jezreel Valley)		Y		J-Z1853	0
+I3882.AG	middle_east	Iraq	Shanidar (Mergasur District, Erbil Governorate, Shanadar)		Y		G-P15	0
+I4099.AG	middle_east	Iran	Hasanlu (West Azerbaijan Province, Naqadeh County)		MT	T1a10		0
+I4353.AG	middle_east	Iran	Hasanlu (West Azerbaijan Province, Naqadeh County)		MT	HV1a'b'c		0
+I6388.AG	middle_east	Iran	Hasanlu (West Azerbaijan Province, Naqadeh County)		MT	J1d1b1		0
+I6441.AG.BY	middle_east	Iraq	Nemrik 9 (Iraqi Kurdistan Region, Duhok Governorate, Simele District)		MT	HV1a'b'c		0
+sha006.SG	middle_east	Iran	Shah Tepe (Golestan Province, Gorgan Plain)		MT	J1b1b1		0
+I18514.AG	nubia_kulubnarti	Sudan	Kulubnarti 21-S-46 (Nubia, Batn El Hajar, S Cemetery)		Y		E-Y6730	0
+I18520.AG	nubia_kulubnarti	Sudan	Kulubnarti 21-S-46 (Nubia, Batn El Hajar, S Cemetery)		Y		J-P58	0
+I19132.AG	nubia_kulubnarti	Sudan	Kulubnarti 21-R-2 (Nubia, Batn El Hajar, R Cemetery)		Y		E-L539	0
+I6139.AG	nubia_kulubnarti	Sudan	Kulubnarti 21-R-2 (Nubia, Batn El Hajar, R Cemetery)		Y		E-V22	0
+MH7.SG	oceania_australia_ext	Australia	Mapoon	1100	Y		P-M1254	0
+9NP004.AG	pontic_volga_steppe_ba	Russia	9 Nasypey	-2795	Y		R-M269	0
+AY2005.AG	pontic_volga_steppe_ba	Russia	Aygurskiy-2	-2090	Y		R-M269	0
+BOK010.AG	pontic_volga_steppe_ba	Russia	Boykoponura	-2800	Y		R-M269	0
+BOK017.AG	pontic_volga_steppe_ba	Russia	Boykoponura	-2799	BOTH	J2b1	R-M269	0
+BU2001.AG	pontic_volga_steppe_ba	Russia	Bely-Ugol'-2	-2725	Y		R-P297	0
+ERG001.AG	pontic_volga_steppe_ba	Russia	Ergeninskiy-1	-2550	Y		R-M269	0
+ERG008.AG	pontic_volga_steppe_ba	Russia	Ergeninskiy-1	-2650	Y		P-P337	0
+I0243.AG	pontic_volga_steppe_ba	Russia	Grachevka-2	-3014	Y		R-M269	0
+I0370.AG	pontic_volga_steppe_ba	Russia	Ishkinovka-1	-2900	Y		R-M269	0
+I0374.AG	pontic_volga_steppe_ba	Russia	Nikolaevka-2	-2400	Y		R-M269	0
+I0439.AG	pontic_volga_steppe_ba	Russia	Lopatino	-3071	Y		R-P297	0
+I0443.AG	pontic_volga_steppe_ba	Russia	Lopatino	-3134	Y		R-M269	0
+I10034.AG.TW	pontic_volga_steppe_ba	Russia	Krasikovo	-2761	Y		R-M269	0
+I10174.AG	pontic_volga_steppe_ba	Moldova	Crihana-Veche	-2627	Y		R-L754	0
+I10397.AG	pontic_volga_steppe_ba	Moldova	Ciumai	-2000	Y		P-P337	0
+I10441.AG	pontic_volga_steppe_ba	Russia	Bykovo	-2972	Y		R-M269	0
+I10449.AG	pontic_volga_steppe_ba	Moldova	Țânțăreni	-1950	Y		P-P226	0
+I10627.AG.TW	pontic_volga_steppe_ba	Russia	Arapachin Kurgan	-2772	Y		R-L23	0
+I10628.AG.TW	pontic_volga_steppe_ba	Russia	Arapachin Kurgan	-2731	Y		R-L23	0
+I11837.AG	pontic_volga_steppe_ba	Russia	Khvalynsk-1	-4425	Y		R-L754	0
+I11838.AG	pontic_volga_steppe_ba	Russia	Krasnosamarskoe-4	-2652	Y		R-M269	0
+I12619.AG	pontic_volga_steppe_ba	Ukraine	Vapnyarka	-2615	Y		R-M269	0
+I12704.AG.TW	pontic_volga_steppe_ba	Ukraine	Mayaky	-4388	Y		E-M78	0
+I12883.AG	pontic_volga_steppe_ba	Russia	Dzhangar-Kermen-Tolga	-2319	Y		R-M269	0
+I12893.AG	pontic_volga_steppe_ba	Russia	Idzhil-1	-2950	Y		R-M269	0
+I1450.AG	pontic_volga_steppe_ba	Russia	Podlesny-1	-3203	Y		R-M269	0
+I20079.AG	pontic_volga_steppe_ba	Moldova	Taraclia	-2499	Y		P-P226	0
+I20082.AG	pontic_volga_steppe_ba	Moldova	Tiraspol	-2500	Y		P-P226	0
+I20298.AG	pontic_volga_steppe_ba	Russia	Kulmetovskiy-Grot	-4150	Y		P-P337	0
+I24093.AG	pontic_volga_steppe_ba	Russia	Mokro-Chaltyrsky-1	-2952	Y		R-L754	0
+I25026.AG	pontic_volga_steppe_ba	Russia	Lopatino	-3125	Y		R-M269	0
+I2809.AG	pontic_volga_steppe_ba	Russia	Olelitiube	-2329	Y		R-M269	0
+I28683.AG	pontic_volga_steppe_ba	Russia	Ulan-4	-3963	Y		R-L389	0
+I29570.TW	pontic_volga_steppe_ba	Russia	Sukhaya-Termista-2	-2550	Y		R-M269	0
+I3151.AG	pontic_volga_steppe_ba	Ukraine	Verteba Cave	-3578	Y		E-L539	0
+I32998.TW	pontic_volga_steppe_ba	Russia	Evdyk-1	-2950	Y		R-M269	0
+I33315.TW	pontic_volga_steppe_ba	Russia	Volga-Chogray-Channel-56	-2450	Y		R-L23	0
+I33864.TW	pontic_volga_steppe_ba	Russia	Volga-Chogray-Channel-37	-2900	Y		R-L23	0
+I3787.AG	pontic_volga_steppe_ba	Russia	Ergeninskiy-1	-2366	Y		R-L754	0
+I4000.AG	pontic_volga_steppe_ba	Russia	Ergeninskiy-1	-2394	Y		R-M269	0
+I5891.AG	pontic_volga_steppe_ba	Ukraine	Deriivka	-5347	Y		P-P226	0
+I5892.AG	pontic_volga_steppe_ba	Ukraine	Deriivka	-5119	Y		R-L754	0
+I6062.SG	pontic_volga_steppe_ba	Russia	Ekaterinovskiy-Mys	-5266	Y		R-L389	0
+I6064.AG	pontic_volga_steppe_ba	Russia	Ekaterinovskiy-Mys	-5399	Y		R-L754	0
+I6066.SG	pontic_volga_steppe_ba	Russia	Ekaterinovskiy-Mys	-5262	Y		R-L389	0
+I6067.SG	pontic_volga_steppe_ba	Russia	Ekaterinovskiy-Mys	-5262	Y		R-L389	0
+I6068.SG	pontic_volga_steppe_ba	Russia	Ekaterinovskiy-Mys	-5280	Y		R-L389	0
+I6104.SG	pontic_volga_steppe_ba	Russia	Khvalynsk-1	-4443	Y		R-L389	0
+I6107.SG	pontic_volga_steppe_ba	Russia	Khvalynsk-2	-4844	Y		R-L389	0
+I6109.AG	pontic_volga_steppe_ba	Russia	Khvalynsk-2	-4766	Y		R-L389	0
+I6294.AG	pontic_volga_steppe_ba	Russia	Grachevka-2	-2759	Y		R-M269	0
+I6402.AG	pontic_volga_steppe_ba	Russia	Khvalynsk-2	-4707	Y		R-L754	0
+I6405.TW	pontic_volga_steppe_ba	Russia	Khvalynsk-2	-4832	Y		R-L389	0
+I6406.AG	pontic_volga_steppe_ba	Russia	Khvalynsk-2	-4825	Y		R-L754	0
+I6408.SG	pontic_volga_steppe_ba	Russia	Khvalynsk-2	-5108	Y		R-L389	0
+I6729.SG	pontic_volga_steppe_ba	Russia	Nizhnaya-Orlyanka-1	-3071	Y		R-L23	0
+I6733.SG	pontic_volga_steppe_ba	Russia	Panitskoe-6B	-3213	Y		R-L23	0
+I6736.SG	pontic_volga_steppe_ba	Russia	Khvalynsk-2	-4887	Y		R-L389	0
+I6737.SG	pontic_volga_steppe_ba	Russia	Khvalynsk-2	-4675	Y		R-L389	0
+I6738.SG	pontic_volga_steppe_ba	Russia	Khvalynsk-2	-4798	Y		R-L389	0
+I6741.SG	pontic_volga_steppe_ba	Russia	Khvalynsk-2	-4870	Y		R-L389	0
+I6884.AG.TW	pontic_volga_steppe_ba	Russia	Krestovyi	-2664	Y		R-L754	0
+I6920.AG	pontic_volga_steppe_ba	Russia	Tsatsa	-2900	Y		R-M269	0
+I7670.AG	pontic_volga_steppe_ba	Russia	Grachevka-1	-2008	Y		R-M269	0
+I8283.AG	pontic_volga_steppe_ba	Russia	Ekaterinovskiy-Mys	-5260	Y		R-L754	0
+I8285.AG	pontic_volga_steppe_ba	Russia	Ekaterinovskiy-Mys	-5266	Y		R-L389	0
+I8745.AG	pontic_volga_steppe_ba	Russia	Nikolaevka-2	-2350	Y		R-M269	0
+I8950.AG.TW	pontic_volga_steppe_ba	Russia	Krivyansky-9	-2844	Y		R-M269	0
+I8952.AG.TW	pontic_volga_steppe_ba	Russia	Mokro-Chaltyrsky-1	-2800	Y		R-L754	0
+ILL001.AG	pontic_volga_steppe_ba	Russia	Ilinskiy-1	-2158	Y		R-M269	0
+KMM010.AG	pontic_volga_steppe_ba	Russia	Komsomolec 1-Marfa	-2736	Y		R-M269	0
+KMM015.AG	pontic_volga_steppe_ba	Russia	Komsomolec 1-Marfa	-2639	Y		R-M269	0
+KMM030.AG	pontic_volga_steppe_ba	Russia	Komsomolec 1-Marfa	-2783	Y		R-M269	0
+KNK001.AG	pontic_volga_steppe_ba	Russia	Krasnogvardeyskoe	-2755	Y		R-M269	0
+KNK002.AG	pontic_volga_steppe_ba	Russia	Krasnogvardeyskoe	-2944	Y		R-M269	0
+KNK006.AG	pontic_volga_steppe_ba	Russia	Krasnogvardeyskoe	-1338	Y		R-M269	0
+KNK007.AG	pontic_volga_steppe_ba	Russia	Krasnogvardeyskoe	-2803	Y		R-M269	0
+KST001.AG	pontic_volga_steppe_ba	Russia	Konstantinovskiy-4	-3814	Y		R-M269	0
+KTL005.AG	pontic_volga_steppe_ba	Ukraine	Kartal	-3682	Y		R-L754	0
+KUG006.AG	pontic_volga_steppe_ba	Russia	Kurganny-1	-2538	Y		R-M269	0
+KVO008.AG	pontic_volga_steppe_ba	Russia	Kravchenko-12	-2131	Y		R-M269	0
+KVO009.AG	pontic_volga_steppe_ba	Russia	Kravchenko-12	-2170	Y		R-M269	0
+MAJ009.AG	pontic_volga_steppe_ba	Ukraine	Mayaky	-4393	Y		R-L754	0
+MK5003.AG	pontic_volga_steppe_ba	Russia	Marinskaya-5	-821	Y		R-P297	0
+MK5009.AG	pontic_volga_steppe_ba	Russia	Maryinskaya-5	-2755	Y		R-M269	0
+MK5025.AG	pontic_volga_steppe_ba	Russia	Marinskaya-5	-2625	Y		R-M269	0
+MN2003.AG	pontic_volga_steppe_ba	Russia	Minino-2	-8576	Y		R-P297	0
+NEO536.SG	pontic_volga_steppe_ba	Russia	Minino 1	-8231	Y		R-P297	0
+NV3003.AG	pontic_volga_steppe_ba	Russia	Nevinnomyskiy-3	-3712	Y		R-M269	0
+RISE550.SG	pontic_volga_steppe_ba	Russia	Peschany-5	-2966	Y		R-M269	0
+RK4002.AG	pontic_volga_steppe_ba	Russia	Rasshevatskiy-4	-2560	Y		R-P297	0
+SA6003.AG	pontic_volga_steppe_ba	Russia	Sharakhalsun-6	-2368	Y		R-M269	0
+SNG001.AG	pontic_volga_steppe_ba	Russia	Sengeleevskiy-7	-4224	Y		R-L754	0
+UOO004.AG	pontic_volga_steppe_ba	Russia	Yuzhny Oleniy Ostrov	-6063	Y		P-P226	0
+USV005.AG	pontic_volga_steppe_ba	Ukraine	Usatove-Bolšoj Kujalnik	-3582	MT	X2b		0
+VERT105.SG	pontic_volga_steppe_ba	Ukraine	Verteba Cave	-3650	MT	H+152		0
+VERT113.SG	pontic_volga_steppe_ba	Ukraine	Verteba Cave	-1873	MT	HV+16311		0
+VS2001.AG	pontic_volga_steppe_ba	Russia	Vinsady-4	-2717	Y		R-M269	0
+CSN004.AG	punic_greek_med	Italy	Casenovole (Tuscany, Grosseto)		MT	X2b		0
+CSN005.AG	punic_greek_med	Italy	Casenovole (Tuscany, Grosseto)		Y		R-M269	0
+CSN010.AG.SG	punic_greek_med	Italy	Casenovole (Tuscany, Grosseto)		Y		R-M269	0
+I11788.AG	punic_greek_med	Israel	Akhziv (Upper Galilee, Akko)		Y		E-M78	0
+I12641.AG	punic_greek_med	Spain	Can Roquetes (Catalonia, Barcelona, Sabadell)		Y		P-P226	0
+I13382.AG	punic_greek_med	Italy	Polizzello (Sicily, Caltanissetta)		MT	HV1a'b'c		0
+I14644.AG	punic_greek_med	Turkey	Kuriki Höyük (Southeast Turkey, Batman)		MT	J2b1		0
+I16253.AG	punic_greek_med	Albania	Çinamak (Northern Albania, Kukës County, Kukës Municipality, Surroj)		MT	H+152		0
+I16256.AG	punic_greek_med	Albania	Çinamak (Northern Albania, Kukës County, Kukës Municipality, Surroj)		MT	H+152		0
+I17633.AG	punic_greek_med	Albania	Çinamak (Northern Albania, Kukës County, Kukës Municipality, Surroj)		MT	H+152		0
+I18189.AG	punic_greek_med	Spain	Villaricos (Andalusia, Almería, Cuevas del Almazora)		Y		E-P147	0
+I19190.TW	punic_greek_med	Italy	Selinunte-Case Manuzza (Sicily, Trapani, Castelvetrano)		Y		E-M215	0
+I19918.AG	punic_greek_med	France	Roquepertuse (Provence-Alpes-Côte d'Azur Region, Bouches-du-Rhône Department, Aix-en-Provence Arrondissement, Velaux)		MT	H+152		0
+I21966.AG	punic_greek_med	Italy	Tharros (Sardinia, Oristano, Cabras)		MT	H+152		0
+I22093.AG	punic_greek_med	Italy	Tharros (Sardinia, Oristano, Cabras)		Y		G-P15	0
+I22118.AG	punic_greek_med	Italy	Tharros (Sardinia, Oristano, Cabras)		Y		E-CTS567	0
+I22253.AG	punic_greek_med	Israel	Akhziv (Upper Galilee, Akko)		Y		E-CTS567	0
+I22260.AG	punic_greek_med	Israel	Akhziv (Upper Galilee, Akko)		Y		E-CTS567	0
+I24194.AG	punic_greek_med	Tunisia	Kerkouene (Nabeul, Dar Allosh, Ezzahra)		Y		E-PF6748	0
+I3303.AG	punic_greek_med	Turkey	Halikarnassos (Muğla, Bodrum, Yokuşbaşı)		Y		J-L25	0
+I3323.AG	punic_greek_med	Spain	Puig de Sant Andreu (Catalonia, Girona, Ullastret)		MT	X2b		0
+I3324.AG	punic_greek_med	Spain	Puig de Sant Andreu (Catalonia, Girona, Ullastret)		Y		R-P297	0
+I3327.AG	punic_greek_med	Spain	Puig de Sant Andreu (Catalonia, Girona, Ullastret)		Y		R-M269	0
+I35336.TW	punic_greek_med	Tunisia	Carthage (Tunis)		Y		E-Y20282	0
+I5723.AG	punic_greek_med	Croatia	Sveti-Križ-Brdovečki (Zagreb County, Općina Marija Gorica)		MT	HV1a'b'c		0
+I5728.SG	punic_greek_med	Croatia	Sveti-Križ-Brdovečki (Zagreb County, Općina Marija Gorica)		MT	T1a5		0
+I7650.AG	punic_greek_med	Italy	Motya (Mozia) (Sicily, Trapani, Marsala, San Pantaleo Island)		Y		R-P297	0
+I7651.AG	punic_greek_med	Italy	Motya (Mozia) (Sicily, Trapani, Marsala, San Pantaleo Island)		MT	J2b1		0
+ITTQ8.SG	punic_greek_med	Italy	Tarquinia Civita (Lazio, Viterbo)		MT	HV+16311		0
+JK2911.AG	punic_greek_med	Egypt	Abusir-el Meleq (Middle Egypt, Beni Suef Governorate)		MT	M1a1		0
+MAS004.AG	punic_greek_med	Italy	Marsiliana d'Albegna (Tuscany, Grosseto)		Y		R-M269	0
+MSR002.AG	punic_greek_med	Italy	Monte Sirai (Sardinia, South Sardinia, Carbonia)		Y		G-PF3177	0
+PECH8.SG	punic_greek_med	France	Pech-Maho (Occitanie Region, Aude Department, Narbonne Arrondissement)		Y		R-M269	0
+PEY163.SG	punic_greek_med	France	Le Peyrou-2 (Occitanie Region, Hérault Department, Béziers Arrondissement, Agde)		Y		R-M269	0
+R850.SG	punic_greek_med	Italy	Ardea (Lazio)		Y		T-L208	0
+SFI-42.SG	punic_greek_med	Lebanon	Beirut		Y		J-Z1884	0
+TAQ013.AG	punic_greek_med	Italy	Tarquinia (Lazio, Viterbo)		Y		R-M269	0
+TIR008.AG	punic_greek_med	Greece	Tiryns (Argolid)		Y		R-M269	0
+I20259.AG	roman_anatolia	Turkey	Samantaş (Aegean, Muğla, Yatağan)		MT	N1b1a8		0
+I8368.AG	roman_anatolia	Turkey	İznik-Basilica (Marmara, Bursa, İznik)		MT	HV1a'b'c		0
+I8369.AG.TW	roman_anatolia	Turkey	İznik-Basilica (Marmara, Bursa, İznik)		MT	U8b1a1		0
+R12229.SG	roman_anatolia	Lebanon	Ej-Jaouze Tombs (Mount Lebanon)		MT	J2b1		0
+R3359.SG	roman_anatolia	Syria	Tell Masaikh (Syrian Middle Euphrates)		Y		J-Z2317	0
+R3473.SG	roman_anatolia	Lebanon	Chhim (Mount Lebanon, Chouf, Iqlim el-Kharrub)		MT	J1d1b1		0
+SFI-12.SG	roman_anatolia	Lebanon	Beirut		Y		E-V22	0
+syr005.SG	roman_anatolia	Syria	TellQarassa (Al-Hasakah Governorate, Al Qamisil, Hasawiyah Fawgani)		Y		J-Z2317	0
+I15510.AG	roman_balkans	Serbia	Viminacium-Pirivoj (Branicevo District, Požarevac Municipality, Kostolac)		Y		G-PF3148	0
+I15532.AG	roman_balkans	Serbia	Viminacium-Pécine (Braničevo District, Požarevac Municipality, Kostolac)		Y		T-M70	0
+I15554.AG	roman_balkans	Serbia	Timacum-Minus-Slog (Zaječar District, Knjaževac Municipality, Ravna)		Y		E-M78	0
+I26702.AG	roman_balkans	Croatia	Trogir-Dragulin (Split-Dalmatia County, Grad Trogir)		MT	H+152		0
+I26708.AG	roman_balkans	Croatia	Trogir-Dragulin (Split-Dalmatia County, Grad Trogir)		MT	H+152		0
+I26749.AG	roman_balkans	Croatia	Glina (Sisak-Moslavina County, Grad Glina)		Y		J-Z2317	0
+I28388.AG.TW	roman_balkans	Croatia	Nuštar (Vukovar-Syrmia County, Općina Nuštar, Dvorac)		MT	U8b1a1		0
+I32304.TW	roman_balkans	Serbia	Viminacium-Stari-Kostolac (Braničevo District, Požarevac Municipality, Kostolac)		Y		T-L208	0
+I34290.TW	roman_balkans	Croatia	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)		MT	U8b1a1		0
+I35082.TW	roman_balkans	Croatia	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)		Y		R-M269	0
+R3542.SG	roman_balkans	Croatia	Popova-zemlja (Osijek-Baranja County, Grad Beli Manastir)		Y		R-M269	0
+R3742.SG	roman_balkans	Croatia	Zadar-Relja (Zadar County, Grad Zadar, Ulica Polačišća)		MT	J1d1b1		0
+R3744.SG	roman_balkans	Croatia	Zadar-Relja (Zadar County, Grad Zadar, Ulica Polačišća)		Y		R-L23	0
+CGG_2_022052.SG	roman_iberia	Spain	Estevillas_Virgen_de_la_Torre (Madrid)		Y		R-M269	0
+I18408.AG	roman_iberia	Spain	Segovia, Necrópolis de Castiltierra		Y		R-M269	0
+I19667.AG	roman_iberia	Spain	Guadalajara, Cubillejo de la Sierra		MT	H+152		0
+I19880.TW	roman_iberia	Spain	Barcelona, Castellar del Valles		Y		R-M269	0
+I19883.AG	roman_iberia	Spain	Barcelona, Castellar del Valles		Y		R-M269	0
+I20278.AG	roman_iberia	Spain	Girona, Sant Julià de Ramis, Les Goges		Y		J-Z2317	0
+I20385.AG	roman_iberia	Spain	Girona, Pla de l'Horta		Y		J-Z1853	0
+I20392.AG	roman_iberia	Spain	Girona, Pla de l'Horta		Y		R-M269	0
+I23157.AG	roman_iberia	Spain	Málaga, Estepona, Necrópolis Arroyo Vaquero		Y		R-L754	0
+I23171.AG	roman_iberia	Spain	Málaga, Estepona, Necrópolis Arroyo Vaquero		Y		R-M269	0
+I23179.AG	roman_iberia	Spain	Málaga, Estepona, Necrópolis Arroyo Vaquero		Y		R-M269	0
+I23758.AG	roman_iberia	Spain	Mérida, Necrópolis Blanes		MT	H1u		0
+I29535.TW	roman_iberia	Spain	Tarragona, La Selva del Camp, Barranc de Sales		Y		E-M78	0
+I29537.TW	roman_iberia	Spain	Tarragona, Cambrils, Voltants de la Torre Bargallona		Y		R-L23	0
+I29629.TW	roman_iberia	Spain	Tarragona, Cambrils, La Mineta		Y		R-L23	0
+I30932.TW	roman_iberia	Spain	Zaragoza, Épila, Las Lomas del Molino		MT	H1u		0
+I37212.TW	roman_iberia	Spain	Cordoba, Lucena, Cortijo Coracho Basilica		Y		R-M269	0
+I3775.AG	roman_iberia	Spain	L'Esquerda (Catalonia, Barcelona, Roda de Ter)		Y		R-L389	0
+I3983.AG	roman_iberia	Spain	Plaza Einstein (Andalusia, Granada)		Y		J-M67	0
+I4054.AG	roman_iberia	Spain	Plaza Einstein (Andalusia, Granada)		Y		J-L26	0
+I7500.AG	roman_iberia	Spain	El Maraute (Andalusia, Granada, Torrenueva)		Y		E-M35	0
+I8206.AG	roman_iberia	Spain	Necrópolis Granada (Catalonia, Girona, Empúries)		Y		R-M269	0
+I8343.AG	roman_iberia	Spain	Necrópolis Santa Magdalena (Catalonia, Girona, Empúries)		Y		R-M269	0
+CL36.AG	roman_italy	Italy	Collegno (Piedmont, Turin)		MT	X2b		0
+CL53.AG	roman_italy	Italy	Collegno (Piedmont, Turin)		Y		R-M269	0
+ETR007.AG	roman_italy	Italy	Chiusi (Tuscany, Siena)		MT	J1c15		0
+I12223.AG	roman_italy	Italy	Grotta Colombi (Sardinia, Cagliari, Sant'Elia Cape)		Y		G-P15	0
+I12665.AG	roman_italy	Italy	Birgi (Sicily, Trapani, Marsala)		MT	H14a2		0
+I22091.AG	roman_italy	Italy	Tharros (Sardinia, Oristano, Cabras)		MT	U3a3		0
+I24560.AG	roman_italy	Italy	Lilybaeum (Sicily, Trapani, Marsala)		MT	U3a3		0
+I3685.AG	roman_italy	Italy	Pompeii (Campania, Naples)		Y		T-L208	0
+MAS002.AG	roman_italy	Italy	Marsiliana d'Albegna (Tuscany, Grosseto)		Y		R-M269	0
+R128.SG	roman_italy	Italy	Casale del Dolce (Lazio, Frosinone)		MT	HV+16311		0
+R49.SG	roman_italy	Italy	Centocelle (Lazio, Rome)		MT	H1u		0
+R72.SG	roman_italy	Italy	ANAS necropolis (Lazio, Rome, Acilia)		MT	T2g		0
+T46.SG	roman_italy	Italy	Casal Bertole (Lazio, Rome)		MT	H+152		0
+VEN008.AG	roman_italy	Italy	Venosa (Basilicata, Potenza)		Y		E-M78	0
+CSO-502_MNT	sarmatian_wielbark	Hungary	Országhatár		MT	HV+16311		0
+CSO-507_MNT	sarmatian_wielbark	Hungary	Országhatár		MT	HV+16311		0
+DZS-44_MNT	sarmatian_wielbark	Hungary	Zsidótemető		MT	H+152		0
+MDH-178_MNT	sarmatian_wielbark	Hungary	Halmok		MT	H+152		0
+MDH-410_MNT	sarmatian_wielbark	Hungary	Halmok		MT	HV+16311		0
+OFU-27_MNT	sarmatian_wielbark	Hungary	Ürmös II M43 10. lh.		MT	H+152		0
+SPF-1_MNT	sarmatian_wielbark	Hungary	Polya-fok		MT	HV+16311		0
+I0980.AG	siberia_far_east	Russia	Kamenny-Ambar-5	-1875	Y		R-M269	0
+I11112.AG	siberia_far_east	Russia	Podsukhanikha-2	-2900	Y		R-M269	0
+I20090.AG	siberia_far_east	Russia	Beltyry	-2850	Y		R-P297	0
+I32819.TW	siberia_far_east	Russia	Elo-1	-3000	Y		R-M269	0
+I33646.TW	siberia_far_east	Russia	Ayrydash-1	-3000	Y		R-P297	0
+I6711.AG	siberia_far_east	Russia	Afanasieva Gora	-2800	Y		R-M269	0
+KPT005.AG	siberia_far_east	Russia	Khaptsagai	-2084	Y		P-P337	0
+NEO77.SG	siberia_far_east	Russia	Okunevo burials	-3452	Y		P-P226	0
+Yana2.SG	siberia_far_east	Russia	Yana-River	-29900	Y		P-P284	0
+I12139.AG	south_asia_himalayas	Pakistan	Katelai	-900	Y		E-M35	0
+I12465.AG	south_asia_himalayas	Pakistan	Katelai	-900	Y		J-L25	0
+I12473.AG	south_asia_himalayas	Pakistan	Katelai	-900	MT	T2g		0
+I3262.AG	south_asia_himalayas	Pakistan	Udegram	-894	Y		E-M123	0
+I3346.AG	south_asia_himalayas	India	Roopkund	821	Y		E-M84	0
+I3404.AG	south_asia_himalayas	India	Roopkund	1821	Y		E-M84	0
+I6547.AG	south_asia_himalayas	Pakistan	Barikot	-50	MT	U8b1a1		0
+I6899.AG	south_asia_himalayas	Pakistan	Udegram	-861	Y		E-PF1962	0
+I6939.AG	south_asia_himalayas	India	Roopkund	1822	Y		Q-F1213	0
+I6946.AG	south_asia_himalayas	India	Roopkund	841	MT	U8b1a1		0
+I7718.AG	south_asia_himalayas	Pakistan	Saidu Sharif	-300	Y		Q-L275	0
+AG3021_ss	south_caucasus	Armenia	Aghitu-3	-250	MT	J1b1b1		0
+AG3024-AG3044_ss	south_caucasus	Armenia	Aghitu-3	-250	MT	T2g		0
+AG3047_ss	south_caucasus	Armenia	Aghitu-3	-250	MT	J1b1b1		0
+ARO006.AG	south_caucasus	Georgia	Arukhlo 2	-5608	Y		P-P337	0
+BZT001_ss	south_caucasus	Georgia	Bazaleti	-300	MT	T1a5		0
+I13035.AG	south_caucasus	Armenia	Karmir Blur	-604	Y		R-M269	0
+I1633.SG	south_caucasus	Armenia	Kalavan	-2515	MT	H1u		0
+I17184.AG	south_caucasus	Armenia	Keti	-664	Y		G-P15	0
+I20444.AG	south_caucasus	Armenia	Sarukhan	-672	Y		E-M84	0
+I3892.AG	south_caucasus	Armenia	Karmir Blur	-799	Y		G-Y238	0
+KMR001-NOK002_ss	south_caucasus	Georgia	Kamarakhevi	-583	MT	H+152		0
+KMR013_ss	south_caucasus	Georgia	Kamarakhevi	-450	MT	H+152		0
+NBG001_ss	south_caucasus	Georgia	Nabagrebi	-750	MT	U3a3		0
+NSK004_ss	south_caucasus	Georgia	Nastakisi	-150	MT	H+152		0
+SDL001_ss	south_caucasus	Georgia	Samadlo	-294	MT	U3a3		0
+SMT005_ss	south_caucasus	Georgia	Samtavro	176	MT	H+152		0
+SMT009_ss	south_caucasus	Georgia	Samtavro	176	MT	H+152		0
+SMT010-SMT011_ss	south_caucasus	Georgia	Samtavro	200	MT	H+152		0
+SMT017_ss	south_caucasus	Georgia	Samtavro	477	MT	J1b1b1		0
+SVL016_ss	south_caucasus	Georgia	Samshvilde	650	MT	U8b1a1		0
+TSV009_ss	south_caucasus	Georgia	Tserovani	-1300	MT	U8b1a1		0
+geo017.SG	south_caucasus	Georgia	Doghlauri	-1214	MT	H4b		0
+CGG_2_021495.SG	steppe_altai	Russia	Aymyrlyg (Tuva)		Y		R-M269	0
+DA65.SG	steppe_altai	Kyrgyzstan	Kuibysheva 1 (Tian Shan, Central Steppe, Naryn Region, Naryn)		Y		E-V22	0
+I12260.AG	steppe_altai	Tajikistan	Ksirov (Khatlon Region, Qabodiyon District)		Y		P-P226	0
+I12293.AG	steppe_altai	Tajikistan	Ksirov (Khatlon Region, Qabodiyon District)		Y		G-P15	0
+I8809.AG	sub_saharan_africa	Kenya	Kisima Farm A5	-1017	MT	M1a1		0
+I8874.AG	sub_saharan_africa	Kenya	Cole's Burial	-1291	Y		E-V12	0
+I13972.AG	swahili_coast	Tanzania	Gishimangeda Cave (Karatu District, Eyasi Basin)		Y		E-M215	0
+I19381.AG	swahili_coast	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)		Y		J-Z1853	0
+I19388.AG	swahili_coast	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)		Y		E-M35	0
+I19409.AG	swahili_coast	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)		Y		J-L136	0
+I19417.AG	swahili_coast	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)		Y		J-P58	0
+I19423.AG	swahili_coast	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)		Y		E-M34	0
+I7941.AG	swahili_coast	Kenya	Manda (Lamu)		Y		G-P15	0
+I8932.AG	swahili_coast	Tanzania	Kilwa (Kilwa District)		Y		J-L136	0
+ADN012.AG	viking_scandinavia	Germany	Anderten	800	Y		R-M269	0
+CGG_2_106792.SG	viking_scandinavia	Denmark	Kaagården	976	Y		R-M269	0
+CGG_2_107529.SG	viking_scandinavia	Denmark	Nymarksgaard	795	Y		R-M269	0
+I11578.AG	viking_scandinavia	United Kingdom	Worth Matravers	625	Y		R-P297	0
+I20603.AG	viking_scandinavia	United Kingdom	Apple Down	650	Y		P-P337	0
+KPN014.AG	viking_scandinavia	Denmark	Kopenhagen	1050	MT	HV+16311		0
+PCA0422.SG	viking_scandinavia	Poland	Santok	1100	Y		R-M269	0
+PCA0548.SG	viking_scandinavia	Poland	Poznań	1100	Y		J-L26	0
+PCA0562.SG	viking_scandinavia	Poland	Poznań-Śródka	1100	Y		G-PF3147	0
+SHE001.AG	viking_scandinavia	Russia	Shekshovo-9	930	Y		E-M215	0
+SRS002.AG	viking_scandinavia	Germany	Schortens	800	Y		P-P226	0
+SWG014.AG	viking_scandinavia	Germany	Schleswig	1100	Y		R-M269	0
+VK117.SG	viking_scandinavia	Norway	Public Library Site/Folkebibliotekstomten	1200	Y		R-M269	0
+VK138.SG	viking_scandinavia	Denmark	Galgedil	950	Y		R-M269	0
+VK215.SG	viking_scandinavia	Denmark	Gerdrup	850	Y		R-L754	0
+VK217.SG	viking_scandinavia	Sweden	Ljungbacka	1000	MT	J1b1b1		0
+VK232.SG	viking_scandinavia	Sweden	Kopparsvik	975	Y		R-M269	0
+VK268.SG	viking_scandinavia	Sweden	Karda	950	Y		R-M269	0
+VK313.SG	viking_scandinavia	Denmark	Rantzausminde	875	Y		R-M269	0
+VK34.SG	viking_scandinavia	Sweden	Varnhem	1050	MT	HV+16311		0
+VK426.SG	viking_scandinavia	Sweden	Varnhem	1050	Y		R-M269	0
+cambridgeshire410.SG	viking_scandinavia	United Kingdom	Cambridgeshire	1250	Y		P-P337	0
+vik_stg021.SG	viking_scandinavia	Sweden	Sigtuna, church 1	1031	MT	J1d1b1		0
+C1365.AG	xinjiang	China	Jirentaigoukou (Xinjiang, Yili Region, Nileke County)		MT	H13a2b3		0
+C1701.AG	xinjiang	China	Tuoganbai (Xinjiang, Aletai Region, Habahe County)		Y		P-P337	0
+C2036.AG	xinjiang	China	Chaganguole (Chagangole) (Xinjiang, Aletai Region, Qinghe County)		Y		Q-L275	0
+C3312.AG	xinjiang	China	Caishichang (Xinjiang, Yili Region, Nileke County)		Y		E-M78	0
+C3654.AG	xinjiang	China	Zhagunluke (Zaghunluq) (Xinjiang, Bayinguoleng Region, Qiemo Count)		Y		R-Y482	0
+C4272.AG.SG	xinjiang	China	Abusanteer (Xinjiang, Yili Region, Chabuchaer (Qapqal) County)		Y		Q-F1213	0
+C787.AG.SG	xinjiang	China	Tangbalesayi (Xinjiang, Yili Region, Nileke County)		Y		R-M269	0
+C840.AG	xinjiang	China	Zhagunluke (Zaghunluq) (Xinjiang, Bayinguoleng Region, Qiemo Count)		Y		P-P337	0

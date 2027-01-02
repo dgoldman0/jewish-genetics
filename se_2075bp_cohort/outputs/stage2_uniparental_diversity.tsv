@@ -1,0 +1,5 @@
+group	n_mt	k_mt_unique	h_mt	n_y	k_y_unique_supp	h_y_supp	k_y_major	h_y_major
+ALL_27	27	25	0.9943	25	24	0.9967	7	0.79
+SE_2075BP_25	25	23	0.9933	24	23	0.9964	7	0.7862
+I158xx_2075BP	17	17	1.0	16	16	1.0	7	0.8333
+I224xx_2075BP	8	8	1.0	8	8	1.0	4	0.75

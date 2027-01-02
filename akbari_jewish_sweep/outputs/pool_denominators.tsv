@@ -1,0 +1,6 @@
+sweep	pool	tested_total	held_pairs_separated	tested_nonheld	assessable_nonheld	assessable_nonheld_tv_guarded	nominated_nonheld	nominated_nonheld_clean_udg	nominated_held	stage2_validated	stage2_numerical_pass
+sweep2_se_local	mj_vs_se	103068	168	102900	102257	7966	2	1	0	25	0
+sweep2_se_local	wave1_vs_other_se	65529	108	65421	65421	432	0	0	0	20	0
+sweep2_se_local	wave1_internal	351	0	351	351	0	0	0	0	5	0
+sweep1_full_akbari	mj_vs_full_akbari	395892	2310	393582	389422	30259	4	3	0	25	0
+sweep1_full_akbari	wave1_vs_nonse_akbari	188244	1377	186867	186867	1080	2	2	0	5	0

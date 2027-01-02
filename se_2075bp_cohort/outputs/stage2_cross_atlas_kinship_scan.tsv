@@ -1,0 +1,159 @@
+se_id	se_group	atlas_gid	atlas_master	atlas_panel	atlas_country	atlas_site	atlas_mean_ce	ov_all	p0_all	med_p0_all_across_27	ratio_vs_27med	ov_tv	p0_tv	ratio_tv_vs_27med	dup_flag
+I15857	I158xx_2075BP	vik_urm161.SG	vik_urm161	viking_scandinavia	Sweden	Sigtuna, church 1	1093	21484	0.12819	0.14777	0.8675	14313	0.11786	0.8504	0
+I15862	I158xx_2075BP	vik_urm161.SG	vik_urm161	viking_scandinavia	Sweden	Sigtuna, church 1	1093	20052	0.12852	0.14777	0.8697	13330	0.11695	0.8439	0
+I15857	I158xx_2075BP	I11857.SG	I11857	south_caucasus	Georgia	Dzudzuana Cave	-24400	20484	0.15163	0.17405	0.8712	4894	0.12158	0.8144	0
+I15857	I158xx_2075BP	PCA0254.SG	PCA0254	viking_scandinavia	Poland	Poznań-Śródka	1100	23370	0.14356	0.16373	0.8768	5604	0.11367	0.8043	0
+I15857	I158xx_2075BP	VAS79-2.SG	VAS79-2	iron_age_nw_europe	France	"Vasseny ""Dessus des Groins"" (Hauts-de-France Region, Aisne Department, Soissons Arrondissement)"		67947	0.15534	0.17717	0.8768	16358	0.12783	0.8045	0
+I15856	I158xx_2075BP	ERS83-2.SG	ERS83-2	iron_age_nw_europe	France	Untergasse (Grand Est Region, Bas-Rhin Department, Sélestat Arrondissement, Erstein)		79551	0.15435	0.1756	0.879	19274	0.12815	0.8112	0
+I22433	I224xx_2075BP	vik_urm161.SG	vik_urm161	viking_scandinavia	Sweden	Sigtuna, church 1	1093	28497	0.13015	0.14777	0.8808	19186	0.11941	0.8616	0
+I15862	I158xx_2075BP	DA355.SG	DA355	siberia_far_east	Russia	Ust'-Ida	-3519	102532	0.14045	0.15931	0.8816	50586	0.12579	0.8636	0
+I15862	I158xx_2075BP	VAS75.SG	VAS75	iron_age_nw_europe	France	"Vasseny ""Dessus des Groins"" (Hauts-de-France Region, Aisne Department, Soissons Arrondissement)"		64866	0.15541	0.17621	0.882	15556	0.13069	0.8231	0
+I15857	I158xx_2075BP	J30.SG	J30	medieval_nw_europe	United Kingdom	Cambridgeshire (England)		32281	0.14609	0.1654	0.8832	8663	0.12086	0.8323	0
+I15857	I158xx_2075BP	DA355.SG	DA355	siberia_far_east	Russia	Ust'-Ida	-3519	109570	0.14076	0.15931	0.8836	54266	0.12238	0.8402	0
+I22434	I224xx_2075BP	vik_urm161.SG	vik_urm161	viking_scandinavia	Sweden	Sigtuna, church 1	1093	27195	0.13061	0.14777	0.8839	18179	0.12146	0.8764	0
+I15856	I158xx_2075BP	PT7.SG	PT7	punic_greek_med	France	Oppidum du Plan de la Tour (Occitanie Region, Gard Department, Le Vigan Arrondissement, Gaillhan)		62468	0.15562	0.17606	0.8839	15025	0.13012	0.8258	0
+I15857	I158xx_2075BP	CCH294.SG	CCH294	anatolia_levant_early_neolithic	Turkey	Çatalhöyük	-6550	25309	0.12901	0.1459	0.8842	17117	0.11865	0.8533	0
+I15862	I158xx_2075BP	VAS79-2.SG	VAS79-2	iron_age_nw_europe	France	"Vasseny ""Dessus des Groins"" (Hauts-de-France Region, Aisne Department, Soissons Arrondissement)"		61616	0.15675	0.17717	0.8847	14802	0.13025	0.8198	0
+I15857	I158xx_2075BP	SB676.SG	SB676	jewish	United Kingdom	Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)		569226	0.13993	0.15798	0.8858	131301	0.12262	0.8418	0
+I15857	I158xx_2075BP	PCA0049.SG	PCA0049	iron_age_nw_europe	Poland	Kowalewko (Greater Poland Province, Oborniki County)		67990	0.14455	0.16313	0.8861	16149	0.11394	0.8153	0
+I15857	I158xx_2075BP	poz584.SG	poz584	central_europe_steppe_ba	Poland	Dacharzów-1	-1349	21932	0.14495	0.16355	0.8863	5978	0.11308	0.806	0
+I15857	I158xx_2075BP	PEY73.SG	PEY73	iron_age_nw_europe	France	Le Peyrou-2 (Occitanie Region, Hérault Department, Béziers Arrondissement, Agde)		47647	0.15432	0.17409	0.8865	11560	0.12785	0.8185	0
+I15857	I158xx_2075BP	BK12.SG	BK12	central_europe_steppe_ba	Hungary	Balatonkeresztúr-Réti-dűlő	-2091	68780	0.15084	0.1701	0.8868	16375	0.12831	0.8337	0
+I15862	I158xx_2075BP	ERS83-2.SG	ERS83-2	iron_age_nw_europe	France	Untergasse (Grand Est Region, Bas-Rhin Department, Sélestat Arrondissement, Erstein)		77886	0.15577	0.1756	0.887	18709	0.1317	0.8336	0
+I15857	I158xx_2075BP	PCA0497.SG	PCA0497	iron_age_nw_europe	Poland	Pruszcz Gdański (Pomeranian Province, Gdańsk, Pruszcz Gdański)		39066	0.14624	0.16471	0.8878	10042	0.12119	0.8598	0
+I15857	I158xx_2075BP	ILS01.SG	ILS01	late_medieval_early_modern_europe	Estonia	Vana-Kuuste	1575	22999	0.12957	0.14592	0.888	13946	0.11609	0.8446	0
+I15857	I158xx_2075BP	pcw110.SG	pcw110	central_europe_steppe_ba	Poland	Szczytna	-2350	27492	0.14375	0.16189	0.888	7273	0.11316	0.812	0
+I15857	I158xx_2075BP	SB605.SG	SB605	jewish	United Kingdom	Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)		583556	0.13675	0.15395	0.8883	141407	0.12323	0.8509	0
+I15857	I158xx_2075BP	CGG101833.SG	CGG101833	late_medieval_early_modern_europe	Denmark	Ahlgade 15-17	1325	166284	0.15093	0.1699	0.8883	40727	0.12068	0.8133	0
+I15857	I158xx_2075BP	MT7.SG	MT7	south_caucasus	Azerbaijan	Mentesh Tepe	-5000	31780	0.14135	0.1591	0.8884	7647	0.12109	0.8414	0
+I15857	I158xx_2075BP	PCA0232.SG	PCA0232	viking_scandinavia	Poland	Poznań-Śródka	1100	37142	0.1473	0.16578	0.8885	8814	0.12094	0.8263	0
+I15857	I158xx_2075BP	PCA0200.SG	PCA0200	viking_scandinavia	Poland	Ląd	1100	46925	0.14898	0.16766	0.8886	12827	0.11593	0.8122	0
+I15857	I158xx_2075BP	NEO746.SG	NEO746	europe_paleo_meso	Denmark	Henriksholm-Bøgebakken	-5221	46225	0.13741	0.15451	0.8893	12740	0.10895	0.8347	0
+I22422	I224xx_2075BP	PCA0414.SG	PCA0414	viking_scandinavia	Poland	Santok	1100	26845	0.14386	0.16178	0.8893	6346	0.12433	0.8726	0
+I22434	I224xx_2075BP	I11857.SG	I11857	south_caucasus	Georgia	Dzudzuana Cave	-24400	26909	0.15478	0.17405	0.8893	6482	0.12928	0.866	0
+I15857	I158xx_2075BP	PCA0119.SG	PCA0119	viking_scandinavia	Poland	Niemcza	950	46189	0.14501	0.16295	0.8899	12228	0.11465	0.8246	0
+I15857	I158xx_2075BP	cch155.SG	cch155	anatolia_levant_early_neolithic	Turkey	Çatalhöyük	-6550	25159	0.14428	0.16211	0.89	6604	0.12326	0.8628	0
+I15857	I158xx_2075BP	SCPG2.SG	SCPG2	iron_age_nw_europe	France	Oberes Holzackerfeld (Grand Est Region, Haut-Rhin Department, Colmar Arrondissement, Sainte Croix en Plaine)		47608	0.15558	0.17482	0.89	11150	0.12798	0.8236	0
+I15856	I158xx_2075BP	DA355.SG	DA355	siberia_far_east	Russia	Ust'-Ida	-3519	103373	0.14182	0.15931	0.8902	51069	0.12552	0.8617	0
+I15857	I158xx_2075BP	PT7.SG	PT7	punic_greek_med	France	Oppidum du Plan de la Tour (Occitanie Region, Gard Department, Le Vigan Arrondissement, Gaillhan)		66931	0.15676	0.17606	0.8904	15988	0.13016	0.8261	0
+I22433	I224xx_2075BP	PCA0351.SG	PCA0351	viking_scandinavia	Poland	Dziekanowice-22	1100	29650	0.14331	0.16092	0.8905	7184	0.12055	0.8589	0
+I15857	I158xx_2075BP	PCA0191.SG	PCA0191	carpathian_migration	Poland	Ląd (Greater Poland Province, Słupca County, Lądek)		69991	0.14392	0.1616	0.8906	17720	0.11495	0.8199	0
+I22422	I224xx_2075BP	PCA0202.SG	PCA0202	viking_scandinavia	Poland	Ląd	1100	55145	0.14821	0.16642	0.8906	14110	0.12077	0.8369	0
+I15857	I158xx_2075BP	RISE349.SG	RISE349	central_europe_steppe_ba	Hungary	Battonya-Vörös-Oktober	-1943	22698	0.12556	0.14095	0.8908	13330	0.11448	0.8785	0
+I15857	I158xx_2075BP	PCA0478.SG	PCA0478	iron_age_nw_europe	Poland	Pruszcz Gdański (Pomeranian Province, Gdańsk, Pruszcz Gdański)		96210	0.14697	0.16498	0.8908	23020	0.11794	0.828	0
+I15857	I158xx_2075BP	PCA0054.SG	PCA0054	iron_age_nw_europe	Poland	Kowalewko (Greater Poland Province, Oborniki County)		34329	0.14597	0.16384	0.8909	8255	0.11254	0.8074	0
+I15857	I158xx_2075BP	PCA0138.SG	PCA0138	carpathian_migration	Poland	Niemcza (Lower Silesian Province, Dzierżoniów County, Niemcza)		66646	0.14699	0.16499	0.8909	16760	0.11706	0.8357	0
+I15857	I158xx_2075BP	scy011.SG	scy011	iron_age_nw_europe	Ukraine	Nesterivka (Cherkasy Oblast, Uman District, Mankivka Municipality)		58849	0.13052	0.14644	0.8913	37004	0.11953	0.8673	0
+I15856	I158xx_2075BP	DA379.SG	DA379	central_asia_bmac_steppe	Turkmenistan	Kara-Depe	-3210	29922	0.14133	0.15857	0.8913	8235	0.11937	0.8649	0
+I15856	I158xx_2075BP	PCA0213.SG	PCA0213	viking_scandinavia	Poland	Ląd	1100	21793	0.14372	0.16124	0.8913	5143	0.1153	0.8305	0
+I15862	I158xx_2075BP	NEO554.SG	NEO554	pontic_volga_steppe_ba	Russia	Pogostishche-1	-6286	26716	0.1376	0.15432	0.8916	9617	0.11168	0.844	0
+I22433	I224xx_2075BP	PCA0497.SG	PCA0497	iron_age_nw_europe	Poland	Pruszcz Gdański (Pomeranian Province, Gdańsk, Pruszcz Gdański)		52731	0.14688	0.16471	0.8917	13722	0.11952	0.8479	0
+I15862	I158xx_2075BP	PCA0213.SG	PCA0213	viking_scandinavia	Poland	Ląd	1100	21710	0.1438	0.16124	0.8919	5130	0.1154	0.8312	0
+I15857	I158xx_2075BP	KBS31.SG	KBS31	central_europe_neolithic_ca	Hungary	Balatonlelle-Felső-Gamász	-3446	32273	0.14842	0.1664	0.892	7682	0.12354	0.8523	0
+I15856	I158xx_2075BP	vik_urm161.SG	vik_urm161	viking_scandinavia	Sweden	Sigtuna, church 1	1093	20316	0.13182	0.14777	0.8921	13546	0.11826	0.8533	0
+I15857	I158xx_2075BP	PCA0474.SG	PCA0474	iron_age_nw_europe	Poland	Pruszcz Gdański (Pomeranian Province, Gdańsk, Pruszcz Gdański)		28840	0.1449	0.16241	0.8922	6981	0.11488	0.8305	0
+I15857	I158xx_2075BP	PN3.SG	PN3	punic_greek_med	Italy	Novilara (Marche, Pesaro e Urbino)		42092	0.14074	0.15773	0.8923	10886	0.11115	0.8223	0
+I15857	I158xx_2075BP	VAS75.SG	VAS75	iron_age_nw_europe	France	"Vasseny ""Dessus des Groins"" (Hauts-de-France Region, Aisne Department, Soissons Arrondissement)"		71171	0.15724	0.17621	0.8923	17050	0.13138	0.8274	0
+I22433	I224xx_2075BP	VAS79-2.SG	VAS79-2	iron_age_nw_europe	France	"Vasseny ""Dessus des Groins"" (Hauts-de-France Region, Aisne Department, Soissons Arrondissement)"		108359	0.1581	0.17717	0.8924	26585	0.13778	0.8672	0
+I15857	I158xx_2075BP	DA230.SG	DA230	central_asia_bmac_steppe	Kazakhstan	Butakty	1067	244102	0.13829	0.15495	0.8925	119740	0.12152	0.8515	0
+I15862	I158xx_2075BP	SB605.SG	SB605	jewish	United Kingdom	Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)		548813	0.13744	0.15395	0.8927	132539	0.1234	0.8521	0
+I15857	I158xx_2075BP	AHPS184W.SG	AHPS184W	carpathian_migration	Hungary	Székesfehérvár-Sárkeresztúri-út (Fejér County, Székesfehérvár)		111097	0.14684	0.16447	0.8928	26727	0.12115	0.8298	0
+I15857	I158xx_2075BP	kro006.SG	kro006	late_medieval_early_modern_europe	Sweden	Kronan	1676	29463	0.14262	0.15972	0.8929	6861	0.11922	0.836	0
+I15857	I158xx_2075BP	PCA0202.SG	PCA0202	viking_scandinavia	Poland	Ląd	1100	43298	0.1486	0.16642	0.8929	10904	0.12133	0.8408	0
+I15862	I158xx_2075BP	CCH294.SG	CCH294	anatolia_levant_early_neolithic	Turkey	Çatalhöyük	-6550	23808	0.13029	0.1459	0.893	16043	0.11968	0.8606	0
+I15856	I158xx_2075BP	BES1154.SG	BES1154	punic_greek_med	France	La Monédière (Occitanie Region, Hérault Department, Béziers Arrondissement, Bessan)		35221	0.15752	0.17639	0.893	8486	0.13198	0.8313	0
+I15856	I158xx_2075BP	PCA0200.SG	PCA0200	viking_scandinavia	Poland	Ląd	1100	44196	0.14974	0.16766	0.8931	11895	0.12055	0.8446	0
+I22422	I224xx_2075BP	ERS83-2.SG	ERS83-2	iron_age_nw_europe	France	Untergasse (Grand Est Region, Bas-Rhin Department, Sélestat Arrondissement, Erstein)		120030	0.15684	0.1756	0.8931	29293	0.13317	0.8429	0
+I15857	I158xx_2075BP	NEO130.SG	NEO130	central_europe_neolithic_ca	Hungary	Dezsk	-5808	59789	0.14151	0.15843	0.8932	15007	0.11568	0.8407	0
+I15857	I158xx_2075BP	DA89.SG	DA89	central_asia_bmac_steppe	Kazakhstan	Beregovaya	719	179504	0.14278	0.15983	0.8933	49248	0.11818	0.8398	0
+I15857	I158xx_2075BP	PCA0564.SG	PCA0564	viking_scandinavia	Poland	Poznań-Śródka	1100	22119	0.14571	0.1631	0.8934	5151	0.11706	0.824	0
+I15857	I158xx_2075BP	PCA0452.SG	PCA0452	iron_age_nw_europe	Poland	Czarnówko (Pomeranian Province, Lębork County, Nowa Wieś Lęborska)		55419	0.14697	0.16451	0.8934	14437	0.11401	0.8205	0
+I22422	I224xx_2075BP	BES1154.SG	BES1154	punic_greek_med	France	La Monédière (Occitanie Region, Hérault Department, Béziers Arrondissement, Bessan)		53415	0.15758	0.17639	0.8934	13004	0.13965	0.8796	0
+I15857	I158xx_2075BP	SB604.SG	SB604	jewish	United Kingdom	Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)		616566	0.14125	0.15804	0.8937	148492	0.12162	0.8477	0
+I15862	I158xx_2075BP	RISE349.SG	RISE349	central_europe_steppe_ba	Hungary	Battonya-Vörös-Oktober	-1943	21153	0.12599	0.14095	0.8938	12349	0.11248	0.8631	0
+I15862	I158xx_2075BP	SB676.SG	SB676	jewish	United Kingdom	Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)		535521	0.1412	0.15798	0.8938	123190	0.12227	0.8394	0
+I15862	I158xx_2075BP	PCA0189.SG	PCA0189	carpathian_migration	Poland	Ląd (Greater Poland Province, Słupca County, Lądek)		56139	0.14744	0.16496	0.8938	13234	0.11818	0.8173	0
+I15857	I158xx_2075BP	PCA0126.SG	PCA0126	carpathian_migration	Poland	Niemcza (Lower Silesian Province, Dzierżoniów County, Niemcza)		149589	0.1481	0.1657	0.8938	36702	0.11751	0.8214	0
+I22422	I224xx_2075BP	UKR169.SG	UKR169	iron_age_nw_europe	Ukraine	Rovantsi (Volyns'ka Oblast , Luts'kyi District, Rovantsi Village)		45675	0.14139	0.15817	0.8939	17040	0.12306	0.8702	0
+I15856	I158xx_2075BP	CAN.048.SG	CAN.048	maghreb_canaries	Canary Islands	Salitre (Canary Islands Islands, Tenerife Region)		34525	0.15235	0.17043	0.8939	8902	0.13053	0.8477	0
+I15857	I158xx_2075BP	ERS83-2.SG	ERS83-2	iron_age_nw_europe	France	Untergasse (Grand Est Region, Bas-Rhin Department, Sélestat Arrondissement, Erstein)		85212	0.15697	0.1756	0.8939	20460	0.13079	0.8279	0
+I15857	I158xx_2075BP	AED432b.SG	AED432b	carpathian_migration	Germany	Altenerding-Klettham (Bayern, Oberbayern, Erding)		64221	0.14498	0.16217	0.894	16433	0.11806	0.8363	0
+I15857	I158xx_2075BP	CGG_2_106779.SG	CGG_2_106779	viking_scandinavia	Denmark	Bogøvej	976	66309	0.14407	0.1611	0.8943	17258	0.11571	0.8435	0
+I15857	I158xx_2075BP	MA2203.SG	MA2203	aegean_anatolia_ba	Turkey	Kalehöyük (Kırşehir, Kaman)		197542	0.13076	0.1454	0.8993	101609	0.11553	0.8625	0
+I15856	I158xx_2075BP	MA2203.SG	MA2203	aegean_anatolia_ba	Turkey	Kalehöyük (Kırşehir, Kaman)		186426	0.13087	0.1454	0.9001	95950	0.11594	0.8656	0
+I15862	I158xx_2075BP	scy011.SG	scy011	iron_age_nw_europe	Ukraine	Nesterivka (Cherkasy Oblast, Uman District, Mankivka Municipality)		55274	0.13187	0.14644	0.9005	34622	0.1194	0.8664	0
+I15862	I158xx_2075BP	MA2208.SG	MA2208	aegean_anatolia_ba	Turkey	Kalehöyük (Kırşehir, Kaman)		69862	0.137	0.15134	0.9053	18574	0.11075	0.8591	0
+I15857	I158xx_2075BP	CTG025.SG	CTG025	aegean_anatolia_ba	Turkey	Çine-Tepecik (Aydın, Çine)		54074	0.13284	0.14652	0.9066	33867	0.12029	0.8706	0
+I15856	I158xx_2075BP	scy011.SG	scy011	iron_age_nw_europe	Ukraine	Nesterivka (Cherkasy Oblast, Uman District, Mankivka Municipality)		55662	0.13284	0.14644	0.9071	34990	0.11875	0.8617	0
+I15862	I158xx_2075BP	MA2203.SG	MA2203	aegean_anatolia_ba	Turkey	Kalehöyük (Kırşehir, Kaman)		185596	0.13206	0.1454	0.9082	95332	0.11709	0.8741	0
+I22434	I224xx_2075BP	CTG025.SG	CTG025	aegean_anatolia_ba	Turkey	Çine-Tepecik (Aydın, Çine)		68891	0.13307	0.14652	0.9082	43507	0.1223	0.8851	0
+I15857	I158xx_2075BP	NEO551.SG	NEO551	pontic_volga_steppe_ba	Ukraine	Vovnihy-1	-5639	54878	0.13656	0.15009	0.9098	13747	0.10911	0.8528	0
+I15862	I158xx_2075BP	CTG025.SG	CTG025	aegean_anatolia_ba	Turkey	Çine-Tepecik (Aydın, Çine)		50821	0.13335	0.14652	0.9101	31784	0.12075	0.8739	0
+I22422	I224xx_2075BP	VOR005.SG	VOR005	pontic_volga_steppe_ba	Russia	Voronkovo	-2531	101227	0.13618	0.14948	0.911	26890	0.11406	0.8832	0
+I22422	I224xx_2075BP	NEO501.SG	NEO501	pontic_volga_steppe_ba	Ukraine	Vasylivka-Dnieperpetrovsk-1	-9304	111412	0.13665	0.14987	0.9118	29144	0.1133	0.8775	0
+I22422	I224xx_2075BP	scy011.SG	scy011	iron_age_nw_europe	Ukraine	Nesterivka (Cherkasy Oblast, Uman District, Mankivka Municipality)		72442	0.13367	0.14644	0.9128	45999	0.12298	0.8924	0
+I22433	I224xx_2075BP	MA2203.SG	MA2203	aegean_anatolia_ba	Turkey	Kalehöyük (Kırşehir, Kaman)		262093	0.13287	0.1454	0.9138	136838	0.11894	0.888	0
+I22422	I224xx_2075BP	CTG025.SG	CTG025	aegean_anatolia_ba	Turkey	Çine-Tepecik (Aydın, Çine)		67436	0.13396	0.14652	0.9143	42589	0.12358	0.8943	0
+I22422	I224xx_2075BP	MA2203.SG	MA2203	aegean_anatolia_ba	Turkey	Kalehöyük (Kırşehir, Kaman)		246542	0.13311	0.1454	0.9155	128445	0.11913	0.8894	0
+I22434	I224xx_2075BP	MA2203.SG	MA2203	aegean_anatolia_ba	Turkey	Kalehöyük (Kırşehir, Kaman)		251938	0.13312	0.1454	0.9155	131311	0.11929	0.8906	0
+I15856	I158xx_2075BP	CTG025.SG	CTG025	aegean_anatolia_ba	Turkey	Çine-Tepecik (Aydın, Çine)		51349	0.13428	0.14652	0.9164	32176	0.12258	0.8871	0
+I22433	I224xx_2075BP	CTG025.SG	CTG025	aegean_anatolia_ba	Turkey	Çine-Tepecik (Aydın, Çine)		71433	0.13434	0.14652	0.9168	45209	0.1227	0.8879	0
+I22434	I224xx_2075BP	scy011.SG	scy011	iron_age_nw_europe	Ukraine	Nesterivka (Cherkasy Oblast, Uman District, Mankivka Municipality)		73964	0.13446	0.14644	0.9182	46989	0.12445	0.9031	0
+I22433	I224xx_2075BP	NIK005.SG	NIK005	pontic_volga_steppe_ba	Russia	Nikultsino	-2696	101831	0.12825	0.13931	0.9206	28239	0.1073	0.8855	0
+I22433	I224xx_2075BP	scy011.SG	scy011	iron_age_nw_europe	Ukraine	Nesterivka (Cherkasy Oblast, Uman District, Mankivka Municipality)		76587	0.13493	0.14644	0.9214	48738	0.12362	0.897	0
+I15857	I158xx_2075BP	NIK005.SG	NIK005	pontic_volga_steppe_ba	Russia	Nikultsino	-2696	80257	0.12841	0.13931	0.9218	21936	0.10531	0.8691	0
+I15857	I158xx_2075BP	Loschbour.AG	Loschbour	europe_paleo_meso	Luxembourg	Loschbour	-6075	264055	0.12954	0.14047	0.9222	61180	0.10494	0.8883	0
+I15857	I158xx_2075BP	NIK003.SG	NIK003	pontic_volga_steppe_ba	Russia	Nikultsino	-2480	89826	0.13609	0.14748	0.9228	22967	0.11025	0.882	0
+I22433	I224xx_2075BP	NIK003.SG	NIK003	pontic_volga_steppe_ba	Russia	Nikultsino	-2480	115261	0.13633	0.14748	0.9244	30014	0.11305	0.9044	0
+I22422	I224xx_2075BP	NIK003.SG	NIK003	pontic_volga_steppe_ba	Russia	Nikultsino	-2480	109838	0.13646	0.14748	0.9253	28475	0.11164	0.8932	0
+I22434	I224xx_2075BP	NIK005.SG	NIK005	pontic_volga_steppe_ba	Russia	Nikultsino	-2696	98758	0.12902	0.13931	0.9261	27441	0.10805	0.8917	0
+I22422	I224xx_2075BP	NIK005.SG	NIK005	pontic_volga_steppe_ba	Russia	Nikultsino	-2696	97153	0.12915	0.13931	0.927	26812	0.10768	0.8886	0
+I22422	I224xx_2075BP	RISE386.SG	RISE386	pontic_volga_steppe_ba	Russia	Bulanovo	-2197	259258	0.13592	0.14637	0.9286	64577	0.11103	0.8897	0
+I22434	I224xx_2075BP	NIK003.SG	NIK003	pontic_volga_steppe_ba	Russia	Nikultsino	-2480	111435	0.13697	0.14748	0.9287	28859	0.11199	0.896	0
+I22434	I224xx_2075BP	NEO110.SG	NEO110	south_caucasus	Armenia	Aknashen	-5818	60374	0.13542	0.14573	0.9292	16246	0.11283	0.9082	0
+I22433	I224xx_2075BP	RISE386.SG	RISE386	pontic_volga_steppe_ba	Russia	Bulanovo	-2197	266964	0.13637	0.14637	0.9317	66758	0.11214	0.8985	0
+I15862	I158xx_2075BP	NIK005.SG	NIK005	pontic_volga_steppe_ba	Russia	Nikultsino	-2696	75913	0.12981	0.13931	0.9318	20715	0.10587	0.8737	0
+I15857	I158xx_2075BP	RISE386.SG	RISE386	pontic_volga_steppe_ba	Russia	Bulanovo	-2197	226221	0.13646	0.14637	0.9323	55312	0.10989	0.8805	0
+I22422	I224xx_2075BP	NEO110.SG	NEO110	south_caucasus	Armenia	Aknashen	-5818	59390	0.13603	0.14573	0.9334	16068	0.11395	0.9172	0
+I22422	I224xx_2075BP	Loschbour.AG	Loschbour	europe_paleo_meso	Luxembourg	Loschbour	-6075	331932	0.13114	0.14047	0.9336	77956	0.10984	0.9299	0
+I15862	I158xx_2075BP	Loschbour.AG	Loschbour	europe_paleo_meso	Luxembourg	Loschbour	-6075	247681	0.13123	0.14047	0.9343	57370	0.10715	0.907	0
+I22434	I224xx_2075BP	RISE386.SG	RISE386	pontic_volga_steppe_ba	Russia	Bulanovo	-2197	260053	0.13695	0.14637	0.9357	64812	0.11177	0.8956	0
+I22422	I224xx_2075BP	RISE434.SG	RISE434	central_europe_steppe_ba	Germany	Tiefbrunn	-2753	96449	0.13514	0.14414	0.9376	24360	0.11084	0.9061	0
+I22434	I224xx_2075BP	Loschbour.AG	Loschbour	europe_paleo_meso	Luxembourg	Loschbour	-6075	338927	0.13206	0.14047	0.9401	79550	0.11025	0.9333	0
+I15856	I158xx_2075BP	Loschbour.AG	Loschbour	europe_paleo_meso	Luxembourg	Loschbour	-6075	249652	0.13233	0.14047	0.9421	57708	0.1086	0.9193	0
+I15856	I158xx_2075BP	NIK005.SG	NIK005	pontic_volga_steppe_ba	Russia	Nikultsino	-2696	76330	0.13134	0.13931	0.9428	20869	0.10863	0.8965	0
+I22433	I224xx_2075BP	Loschbour.AG	Loschbour	europe_paleo_meso	Luxembourg	Loschbour	-6075	353228	0.13244	0.14047	0.9429	83086	0.11155	0.9443	0
+I22433	I224xx_2075BP	RISE434.SG	RISE434	central_europe_steppe_ba	Germany	Tiefbrunn	-2753	99134	0.13607	0.14414	0.944	25117	0.11116	0.9087	0
+I15857	I158xx_2075BP	ST2299.SG	ST2299	medieval_nw_europe	Belgium	Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)		142861	0.13715	0.14511	0.9451	34013	0.1134	0.9177	0
+I15856	I158xx_2075BP	RISE434.SG	RISE434	central_europe_steppe_ba	Germany	Tiefbrunn	-2753	80528	0.13631	0.14414	0.9457	20029	0.10939	0.8943	0
+I22422	I224xx_2075BP	ST0563.SG	ST0563	medieval_nw_europe	Belgium	Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)		135537	0.1366	0.1441	0.9479	32780	0.11312	0.9265	0
+I15857	I158xx_2075BP	RISE434.SG	RISE434	central_europe_steppe_ba	Germany	Tiefbrunn	-2753	84545	0.13668	0.14414	0.9483	21016	0.1072	0.8764	0
+I22434	I224xx_2075BP	RISE434.SG	RISE434	central_europe_steppe_ba	Germany	Tiefbrunn	-2753	96637	0.13679	0.14414	0.949	24391	0.1123	0.918	0
+I22433	I224xx_2075BP	ST0563.SG	ST0563	medieval_nw_europe	Belgium	Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)		138764	0.13679	0.1441	0.9493	33691	0.11246	0.9211	0
+I15857	I158xx_2075BP	I0013.AG	I0013	europe_paleo_meso	Sweden	Kanaljorden	-5772	193601	0.12751	0.13425	0.9498	44344	0.10342	0.9419	0
+I15857	I158xx_2075BP	ST0563.SG	ST0563	medieval_nw_europe	Belgium	Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)		121462	0.13715	0.1441	0.9518	28982	0.1119	0.9165	0
+I22422	I224xx_2075BP	I0013.AG	I0013	europe_paleo_meso	Sweden	Kanaljorden	-5772	234022	0.1284	0.13425	0.9564	54225	0.10396	0.9468	0
+I22434	I224xx_2075BP	I0013.AG	I0013	europe_paleo_meso	Sweden	Kanaljorden	-5772	237849	0.12847	0.13425	0.957	55164	0.10538	0.9598	0
+I22433	I224xx_2075BP	I0013.AG	I0013	europe_paleo_meso	Sweden	Kanaljorden	-5772	245266	0.12849	0.13425	0.9571	56995	0.1044	0.9508	0
+I15862	I158xx_2075BP	I0013.AG	I0013	europe_paleo_meso	Sweden	Kanaljorden	-5772	182581	0.12938	0.13425	0.9637	41815	0.10487	0.9551	0
+I15856	I158xx_2075BP	I0013.AG	I0013	europe_paleo_meso	Sweden	Kanaljorden	-5772	183170	0.12945	0.13425	0.9642	41951	0.10696	0.9742	0
+I15851	I158xx_2075BP	NIK005.SG	NIK005	pontic_volga_steppe_ba	Russia	Nikultsino	-2696	92316	0.13688	0.13931	0.9825	25800	0.11411	0.9417	0
+I15861	I158xx_2075BP	I0013.AG	I0013	europe_paleo_meso	Sweden	Kanaljorden	-5772	193411	0.13209	0.13425	0.9839	44164	0.10665	0.9714	0
+I15859	I158xx_2075BP	I0013.AG	I0013	europe_paleo_meso	Sweden	Kanaljorden	-5772	256233	0.13248	0.13425	0.9868	59166	0.10619	0.9672	0
+I22431	I224xx_2075BP	I0013.AG	I0013	europe_paleo_meso	Sweden	Kanaljorden	-5772	205370	0.1332	0.13425	0.9922	46910	0.10857	0.9889	0
+I15851	I158xx_2075BP	I0013.AG	I0013	europe_paleo_meso	Sweden	Kanaljorden	-5772	205586	0.13347	0.13425	0.9942	46902	0.10761	0.9801	0
+I15865	I158xx_2075BP	I0013.AG	I0013	europe_paleo_meso	Sweden	Kanaljorden	-5772	243654	0.13385	0.13425	0.997	56308	0.10949	0.9972	0
+I15854	I158xx_2075BP	I0013.AG	I0013	europe_paleo_meso	Sweden	Kanaljorden	-5772	237067	0.13408	0.13425	0.9987	54620	0.11034	1.005	0
+I15860	I158xx_2075BP	I0013.AG	I0013	europe_paleo_meso	Sweden	Kanaljorden	-5772	264289	0.13409	0.13425	0.9988	61351	0.10851	0.9883	0
+I22435	I224xx_2075BP	I0013.AG	I0013	europe_paleo_meso	Sweden	Kanaljorden	-5772	203022	0.13425	0.13425	1.0	46583	0.1124	1.0238	0
+I15855	I158xx_2075BP	I0013.AG	I0013	europe_paleo_meso	Sweden	Kanaljorden	-5772	266561	0.13439	0.13425	1.001	61806	0.1107	1.0083	0
+I15870	I158xx_2075BP	I0013.AG	I0013	europe_paleo_meso	Sweden	Kanaljorden	-5772	252025	0.13446	0.13425	1.0016	58237	0.10979	1.0	0
+I22381	I223xx_2026BP	I0013.AG	I0013	europe_paleo_meso	Sweden	Kanaljorden	-5772	216120	0.13448	0.13425	1.0017	49461	0.11041	1.0056	0
+I22428	I224xx_2075BP	I0013.AG	I0013	europe_paleo_meso	Sweden	Kanaljorden	-5772	200309	0.13468	0.13425	1.0032	45723	0.10922	0.9948	0
+I15866	I158xx_2075BP	I0013.AG	I0013	europe_paleo_meso	Sweden	Kanaljorden	-5772	225824	0.13483	0.13425	1.0043	51788	0.11103	1.0113	0
+I22430	I224xx_2075BP	I0013.AG	I0013	europe_paleo_meso	Sweden	Kanaljorden	-5772	165505	0.13511	0.13425	1.0064	37882	0.11021	1.0038	0
+I22425	I224xx_2075BP	I0013.AG	I0013	europe_paleo_meso	Sweden	Kanaljorden	-5772	171619	0.13513	0.13425	1.0065	39227	0.11207	1.0207	0
+I15867	I158xx_2075BP	I0013.AG	I0013	europe_paleo_meso	Sweden	Kanaljorden	-5772	205445	0.1354	0.13425	1.0085	46802	0.11111	1.012	0
+I15858	I158xx_2075BP	I0013.AG	I0013	europe_paleo_meso	Sweden	Kanaljorden	-5772	197017	0.13627	0.13425	1.015	44770	0.11309	1.03	0
+I15852	I158xx_2075BP	I0013.AG	I0013	europe_paleo_meso	Sweden	Kanaljorden	-5772	209796	0.13629	0.13425	1.0152	47944	0.11192	1.0194	0
+I22378	I223xx_2026BP	I0013.AG	I0013	europe_paleo_meso	Sweden	Kanaljorden	-5772	221915	0.13662	0.13425	1.0176	50734	0.11012	1.003	0

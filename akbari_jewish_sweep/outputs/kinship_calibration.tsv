@@ -1,0 +1,5 @@
+sweep	profiles	basis	mode	rank	bg_pairs	med_z	mad_scale
+sweep2_se_local	2496	2169	all	25	302040	-0.006	1.0725
+sweep2_se_local	2496	2169	tv	25	302040	-0.0065	0.7889
+sweep1_full_akbari	9468	7965	all	25	283201	-0.0108	1.0508
+sweep1_full_akbari	9468	7965	tv	25	283201	-0.007	0.7868

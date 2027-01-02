@@ -1,0 +1,3 @@
+source_file	wave1_id	other_id	other_pool	other_region	other_site	other_mean_bp	ov_all	r_all	z_all	z_tv	numerical_pass	longest_4way_cm	gk_best_tv
+joint_leads.tsv	akbari4:I15866.AG.TW	syr013.SG	historical	Syria	TellQarassa (Al-Hasakah Governorate, Al Qamisil, Hasawiyah Fawgani)		558567	0.9737668633460999	10.678767204284668	4.944513320922852			
+validation.tsv	akbari4:I15866.AG.TW	syr013.SG	historical	Syria	TellQarassa (Al-Hasakah Governorate, Al Qamisil, Hasawiyah Fawgani)		558567				0	0.0	unrelated
